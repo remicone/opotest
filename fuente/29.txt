@@ -1,0 +1,123 @@
+=== página 1 ===
+4 PLAZAS
+OFICIAL ELECTRICISTA
+(PROMOCIÓN INTERNA )
+AYUNTAMIENTO DE ZARAGOZA
+26 de septiembre de 2020
+Segundo ejercicio teórico-práctico y escrito que consistirá en contestar a dos supuestos teórico-
+prácticos con cinco preguntas por supuesto, relacionados con las funciones propias de la plaza objeto de la
+- convocatoria y/o con las materias establecidas en el anexo /l parte segunda que se adjunta a las presentes
+bases. Cada una de las preguntas tendrá cuatro respuestas alternativas siendo sólo una de ellas la correcta
+O más correcta de las alternativas propuestas.
+En este ejercicio se evaluará la aplicación de los conocimientos teóricos a la resolución de los
+supuestos prácticos que se planteen y la preparación de las personas aspirantes en relación al desempeño
+de las funciones de los puestos de trabajo a desempeñar.
+Para la realización conjunta de los dos ejercicios las personas aspirantes dispondrán de un
+tiempo máximo de sesenta minutos.
+=== página 2 ===
+SEGUNDO EJERCICIO OFICIAL ELECTRICISTA :
+(PROMOCIÓN INTERNA)
+SUPUESTO PRACTICO N." 1
+Del siguiente esquema de fuerza y maniobra responder las siguientes preguntas.
+e L2 13 PE
+1 "
+13 15 Í '
+a Ha HE
+ai h
+LEERTE]: L:
+2 NA 6: 7
+ami l - do ra
+2 la 16 i
+: T
+a 30 E- ,
+ls ' 12
+NEC
+5 i 1 13 | 1 3 |s5 “E
+SF = deus Ne ve Ne e A 1
+Tee: 2 la l6 2 la |s
+, 55 h3 13
+: KM E — 7 «3 A a
+; 55 19 14
+" | 1" 1"
+u“ vi |wr |PE
+.—M ( A. y 5 M7
+y 7 172
+U7 |y?
+A L A A Lal
+«KAI «KMS KM H3 (>
+AZ AZ AZ xd
+z
+1.- ¿Qué mecanismo es el elemento del esquema de potencia y mando identificado como F1,
+que protege y cómo actúa? .
+a) Unrelé térmico, protege al motor y actúa por sobrecargas de baja intensidad de larga duración y
+por ausencia de fase.
+b) Unrelé magnetotérmico, protege al motor y actúa por sobrecargas transitorias de alta intensidad
+de corta duración y por ausencia de fase.
+c) Un relé térmico, protege el cableado del circuito de fuerza y de mando.
+d) a,b yc son correctas
+1
+=== página 3 ===
+2.- ¿Qué dos contactores ponen en marcha el motor en conexión estrella?
+a) KM5 y KM3
+b) KM1 y KM3
+c) KM1 y KM5
+d) Ninguno de los anteriores.
+3-- El contacto temporizado actuá:
+a) Después del tiempo seleccionado del temporizador a la conexión de KM1
+b) Después de la desconexión del contactor que hace la estrella
+c) Ala desconexión de KM1
+d) Alaconexión de KM1 -
+4 Supongamos que el esquema acciona un motor trifásico P=75CV,coseno de fi=0,7 y
+rendimiento=0,9. Y la linea es de 400 voltios.
+a) Intensidad triangulo = 120.44 Amperios.
+Intensidad estrella = 69.61 Amperios.
+b) Intensidad triangulo = 120.44 Amperios.
+Intensidad estrella = 40.14 Amperios.
+c) Intensidad triangulo = 126.44 Amperios.
+Intensidad estrella = 42.14 Amperios.
+d) Intensidad triángulo = 78 Amperios.
+Intensidad estrella = 26 Amperios. :
+5- Supongamos un motor trifásico de rotor en cortocircuito de 2 polos con una potencia absorvida y
+Pz= 20 KVA y conectado a una red lil de 400V 50 Hz. La velocidad en revoluciones por minuto
+sera de:
+a) 1500 rpm en conexión estrella, 3000 rom conexión triángulo.
+b) 750 rpm en conexión estrella, 1500 rem conexión triángulo. .
+c) 3000 rpm conexión estrella, 3000 rem conexión triangulo.
+d) 1500 rpm en conexión estrella, 1500 rem conexión triangulo.
+2
+=== página 4 ===
+SUPUESTO PRACTICO N.2 2
+Tenemos diez baterías de 3V de iguales características y cuatro lámparas de 12W
+6V. :
+6.- ¿Cuál será la capacidad en amperios hora obtenida al conectarlas en serie?
+a) La de una de ellas multiplicada por diez -
+- b) La misma que una de las baterías
+Cc) La de una de ellas dividida por diez
+d) La de una de ellas multiplicada por diez restando las pérdidas internas
+Le ¿Cómo las conectaremos para obtener el mejor rendimiento?
+a) En serie con las baterías.
+b) Conexión mixta de lámparas con todas las baterías.
+c) En paralelo con las baterías en paralelo.
+d) En serie con ocho baterías.
+8. Estas mismas lámparas se conectan dos en serie y a su vez en paralelo con las otras dos en
+serie.¿Cómo se hará la conexión para obtener el mejor rendimiento?
+a) Con todas la baterías en paralelo.
+b) Con cuatro baterías en serie.
+c) Con dos baterías en serie y a su vez otras dos en paralelo.
+d) Con todas las baterías en serie.
+- 9. ¿Qué máxima tensión se puede obtener independientemente de la tensión nominal de las
+lámparas?
+a) 24v.
+b) 12V.
+c) 30v.
+d) 48v.
+3
+=== página 5 ===
+10-- Se conectan dos baterías en serie para alimentar una lámpara, teniendo en cuenta que la
+capacidad de la batería es de 4Ah. ¿Cuánto durará la carga de la batería?
+a) Cuatro horas.
+b) Ocho horas.
+c) Seis horas.
+d) Dos horas.
+Zaragoza 26 de septiembre de 2020
+4

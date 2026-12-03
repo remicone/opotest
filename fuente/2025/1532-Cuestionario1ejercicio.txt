@@ -1,0 +1,486 @@
+=== página 1 ===
+AYU NTAMIENTO DE ZARAG OZA
+TECNICA/O AUXILIAR
+t
+INFORMATICA
+(PRTMER EJERCICIO)
+TURNO LIBRE
+26 de noviembre de 2024
+=== página 2 ===
+TÉcN rcA/o AUXILIAR' tN Fo RuÁrlcn
+PRIMER EJERCICIO
+y de la
+título de la Constitución española tiene como epígrafe "Del Gobierno
+l.- ¿Qué
+Administración"?
+a) EITítulo lV
+b) El Título V.
+c) EITítulo Vl
+Ley 39t2015, de I de octubre, del Procedimiento
+2.- De acuerdo con el artículo 54 de la
+de las Administraciones Públicas, los procedimientos podrán
+Administrativo Común
+iniciarse:
+a) De oficio o por denuncia.
+b) De oficio o a solicitud del interesado.
+A petición razonada de otros órganos o a solicitud del interesado.
+c)
+de 1 de octubre, del Procedimiento
+3.- De acuerdo con el artícuto 80.1 de la Ley 39t20'15,
+Públicas, salvo disposición expresa en
+Administfativo Común de las Administraé¡ones
+contrario, los informes serán:
+a) Facultativos y no vinculantes.
+b) Freceptivos.
+c) Vinculantes
+Ley 39/2015, de 1 de octubre, del
+4.- De acuerdo con el artícuto 82 (Trámite de audiencia) de la
+Administraciones Públicas, los interesados
+Procedimiento Administrativo Común de las
+justificaciones que estimen pertinentes en un
+podrán alegar y presentar los documentos y
+a:
+plazo no inferior a diez días ni superior
+a)
+Quince
+b) Veinte.
+c) Treinta.
+la Ley 39/2015, de 1 de
+5.- De acuerdo con el artículo 100 (Medios de ejecución forzosa) de
+Públicas, si fuese
+octubre, del Procedimiento Administrativo Gomún de las Administraciones
+los restantes lugares que requieran la
+necesario entrar en el domicilio del afectado o en
+autorización de su titular:
+Las Administraciones Públicas deberán obtener el consentimiento del mismo.
+a)
+b) Las Administraciones Públicas deberán obtener la oportuna autorización judicial.
+obtener el consentimienio del mismo o, en su defecto, la
+c) Las Administraciones Públicas deberán
+judicial.
+oportuna autorización
+I
+=== página 3 ===
+6.- De acuerdo con
+el artículo 71.6a del Estatuto de Autonomia de Aragón,
+en materia de
+organización territorial propia
+de la Comunidad corresponde a la Comunidad Autónoma
+la
+competencia:
+a)
+Exclusiva.
+b) Compartida
+c) Ejecutiva.
+7-- De acuerdo
+con el artículo 11.2 de la Ley 711985, de 2 de abril, reguladora de las
+bases del
+Régimen
+Local, son elementos del municipio elterritorio, la población y:
+a) El poder.
+b) La organización
+c) La competencía
+8.- De acuerdo con el artículo 11.2 de la Ley 7t1985,
+de 2 de abril, regutadora de las bases del
+Régimen Local, eltérmino municipal es elterritorio:
+a) En que el ayuntamiento presta sus servicios.
+b) En que el ayuntamiento ejerce sus competencias.
+c) En que
+reside la población del municipio.
+9.- De acuerdo con el artículo 59 del Real Decreto
+Legislativo 2t2004, de 5 de matzo, que aprueba
+el tefo refundido de la Ley Reguladora de las
+Haciendas Locales, el lmpuesto sobre Bienes
+lnmuebles es un impuesto que los Ayuntamientos:
+a) No existe dicho impuesto.
+b) No podrán establecer y exigir
+c)
+EXrgrran.
+10.- De acuerdo con el artículo 2 del
+Real Decreto Legislativo 2t20t04, de 5 de marzo, que aprueba
+el texto refundido de lá l-ey Reguladora
+de las Hac¡enoas'lá"J1"", io" recursos de la
+hacienda de las entidades locales se encuentran: "ntr"
+a) Las participaciones en
+los tributos del Estado.
+b) Las participaciones en los tributos
+de las comunidades autónomas
+c) Las respuestas a) y b) son correctas.
+11.- lndique cuál de los siguientes
+es el estándar de WiFi G.
+a) IEEE 802.3ab.
+b) IEEE 802.11ac
+c) IEEE 802.11ax
+2
+=== página 4 ===
+DataGenter en 4 niveles de disponibilidad TIER?
+12.- es el estándar que clasifica los
+¿Cuál
+a) ISO-27001
+b) TrE-924
+c) TIA-942.
+13.- Un servidortipo Blade contiene:
+y buses.
+a) Microprocesador, memoria
+b) Microprocesador, alimentación y memoria.
+c) Microprocesador, memoria, buses y almacenamiento.
+lnterfaz de Programación de Aplicaciones de Java para servicios de
+14.- Señale cuál es uRa
+directorio.
+a) JMS
+b) JNDI
+c) JTA.
+15.- Los ficheros Redo Log de una base de datos Oracle:
+por
+a) Protegen la base de datos de la pérdida de integridad en casos de fallos causados
+suministro eléctrico y errores en discos duros.
+de Oracle Database.
+b) Contienen datos e información de control para una instancia
+e información de control exclusivamente para uso de un proceso Oracle.
+c) Contiene datos
+16.- Decimos que una entidad está en 3a Forma Normal:
+y si no hay ninguna dependencia transitiva de ningún atributo no
+a) Si está en 2a Forma Normal
+la clave primaria.
+clave sobre
+de la
+b) Si está en 2a Forma Normal y si todos sus atributos no clave dependen completamente
+clave primaria.
+y es atómica y única.
+c) Si está en 2a Forma Normal cada entrada
+de
+17.- En una base de datos Oracle se ha creado la secuencia SQ1, ¿cuál es la forma correcta
+recuperar el siguiente valor de dicha secuencia?
+a) SQl.NEXTVALUE
+b) SQl.NEXTVAL
+c) SQl.NEXT
+3
+=== página 5 ===
+18.- es la frase
+¿Cuál INCORRECTA sobre EJBs?
+a) Los FJBs proporcionan un modelo de componentes
+distribuido estándar del lado del cliente
+b) Los EJBs pueden facilitar la ejecución de transacciones.
+c) Los EJBs se disponen
+en un contenedor EJB dentro del servidor de aplicaciones.
+19.- lndique a qué lenguaje de sGBD pertenece la instrucción
+sel GRANT,
+a) DDL.
+b) DML.
+c) DCL.
+20.- Señale cuáles son las
+siglas del catálogo de negocios de lnternet que es uno de
+los estándares básicos de los
+servicios Web baéados en SOAp.
+a) lBC.
+b) uDDr.
+c) WSDL
+21.- diagrama ofrece una
+Qué visión general de los actores involucrados en un
+sistema, las
+diferentes funciones que
+necesitan esos actores y cómo interactúan estas diferentes
+funciones.
+a) Diagrama de objetos.
+b) Diagrama de flujo.
+c) Diagrama de casos de uso.
+22-
+¿Cuál es el objetivo principal de configurar un dominio en un entorno de red?
+a) Proporcionar acceso a los recursos compartidos.
+b) Controlar y supervisar las actividades de los usuarios.
+c) Unificar la autenticación
+y autorización de usuarios para acceder a recursos del
+dominio.
+23.- es la diferencia entre un proceso y una
+¿Cuál sesión en Linux?
+a) proceso
+Un es una unidad independiente de ejecución, mientras que una
+sesión es una
+coleccióndeprocesosyrecurSoSrelacionados.
+b) Una sesión es un conjunto de procesos compartiendo la misma lD de sesión, mientras que
+un
+proceso es una instancia del mismo.
+c) proceso es un
+Un programa ejecutándose, mientras que una sesión
+es un contexto de usuario.
+4
+=== página 6 ===
+grupo de controladores de dispositivo (driver) y una tabla de
+24.- ¿Cuál es la diferencia entre un
+gestión (DM)?
+de dispositivos
+y mientras que ta DM
+a) Un driver es una capa de abstracción entre el so ware el hardware,
+gestiona la asignación de recursos a los dispositivos
+para emular discos virtuales, mientras que un driver se utiliza para interactuar
+b) Una DM se utiliza
+con dispositivos reales.
+que de
+c) Un driver se encarga de manejar los dispositivos hardware, mientras la DM se encarga
+gestionar las particiones.
+protocolo utilizado para autenticar y autorizar usuarios en una red?
+25.- ¿Cuál es el
+a) SSH.
+b) ssL/TLS
+c) RADIUS.
+. gestionar y servicios de
+26.: es una herramienta común utilizada para directorios
+¿Cuál
+autenticación?
+a) PowerShell.
+b) ADUC
+c) System Manager,
+27.- es la diferencia clave entre un atributo estándar y un atributo personalizado en un
+¿Cuál
+directorio LDAP?
+para todas las entidades, mientras que atributo
+a) Un atributo estándar es requerido
+personalizado es opcional.
+b) Un atributo estándar tiene una definición fíja, mientras que un atributo personalizado se define
+según las necesidades específicas de la organización.
+puede múltiples directorios, mientras que un atributo
+c) Un atributo estándar se utilizar en
+personalizado es exclusivo de un solo directorio.
+28.- servicios ofrece una plataforma de Cloud?
+¿Qué
+procesamiento de datos.
+a) Almacenamiento en línea y
+a aplicaciones y recursos desde cualquier ubicaciÓn.
+b) Acceso remoto
+c) Ambas opciones anteriores.
+lntelligence y Data Mining?
+29.- ¿Cuál es la principal diferencia entre Business
+a) El tipo de datos que se analizan.(estructurados vs. no estructurados)
+predictiva).
+b) La finalidad del análisis (informada vs.
+de los algoritmos utilizados.
+c) La complejidad
+5
+=== página 7 ===
+30.- lo que
+¿Qué es diferencia la metodología Métrica v3 del modelo en cascada?
+a) La utilización de métricas para evaluar progreso.
+b) El
+enfoque iterativo en lugar de lineal.
+c) La capacidad para adaptarse a cambios durante
+el desarrollo.
+31.- ¿Cuál es una ventaja importante del uso de objetos en lenguajes programación
+de
+orientados a objetos?
+a) Mejora significativa en la velocidad de ejecución.
+b) Menor complejidad del código.
+c) Abstracción y encapsulación
+de datos.
+32.- es la diferencia principal entre un lenguaje de programación
+¿Cuál dinámico y un lenguaje de
+prog ramación estático ?
+a) La capacidad para
+realizar depuración en tiempo de ejecución
+b) La capacidad para verificar tipos de datos en tiempo de compilación.
+c) La capacidad para modificar el estado del programa durante la ejecución
+33'- El ENS está constituido por principios
+los básicos y requisitos mínimos necesarios para.una
+protección adecuada de la información tratada
+y los servicios prestados por las entidades de
+su ámbito de aplicación, con objeto de:
+a) Asegurar solamente
+el acceso, la confidencialidad y la integridad.
+b) Asegurar el acceso, la confidenciafidad,
+la integridad, la trazabilidad, la autenticidad, la
+disponibilidad y la conservación de los datos, la información y los servicios utilÍzados por
+medios
+electrónicos que gestionen en el ejercicio de sus competencias.
+c) Asegurar únicamente el acceso.
+34.- el propósito del 'ActivityManager'en Android
+¿cuál es y cómo se utiliza?
+a) El ActivityManager es una clase que gestiona las actividades en y permite
+ejecución al
+desarrollador controlar la vida de una actividad.
+b) El ActivityManager es una interfaz que proporciona acceso
+a los servicios del sistema, como la
+lista de apficaciones en ejecución
+c) ElActivityManager es un servicio que se utiliza para realizaroperaciones asíncronas en
+segundo
+plano.
+35.- es "RESTful" en el contexto
+¿Qué de servicios web?
+protocolo
+a) un de comunicación para transferir datos entre sistemas.
+b) Un patrón arquitectónico que
+describe cómo los recursos son identificados, accedidos y
+manipulados mediante una interfaz
+de programación de aplicaciones
+c) Una biblioteca de utilidades para codificar y decodificar formatos
+de intercambio de datos.
+6
+=== página 8 ===
+papel la Ley
+36.- ¿Cuál es el del Estado en la gestión de la sociedad de la información según
+3912015?
+a) El Estado debe garantizar la neutralidad del espectro radioeléctrico.
+electrónicas.
+b) El Estado tiene la competencia exclusiva para regular las comunicaciones
+c) El Estado debe promover la innovación y el desarrof lo tecnológico en todos los sectores.
+por que se regula
+37.- De acuerdo con lo dispuesto en el Real Decreto 31112022, de 3 de mayo, el
+el Esquema Nacional de Seguridad, en su artículo 26:
+a) Los sistemas dispondrán de copias de seguridad semanales y se establecerán los mecanismos
+necesarios para garantizar la continuidad de las operaciones en caso de pérdida de los medios
+habituales.
+y
+b) Los sistemas dispondrán de copias de seguridad mensuales se establecerán los mecanismos
+pérdida de los medios
+necesarios para garantizar la continuidad de las operaciones en caso de
+habituales.
+c) Los sistemas dispondrán de copias de seguridad y se establecerán los mecanismos necesarios
+para garantizar la continuidad de las operaciones en caso de pérdida de los medios habituales.
+propósito de un gestión de riesgos (SGR) en un entorno de sistemas
+38.- ¿Cuál es el sistema de
+de información?
+a) ldentificar y mitigar riesgos potenciales que puedan afectar la disponibilidad y el acceso a los
+sistemas.
+recuperación ante incidentes para minimizar el tiempo de
+b) Proporcionar procedimientos de
+inactividad.
+c) Establecer límites de acceso para todos los empleados.
+39- ¿Cuál de las siguientes frases es INCORRECTA?
+a) Para firmar electrónicamente un documento se usa la clave privada del emisor de la firma.
+que le con
+b) El receptor utiliza su clave privada para descifrar mensajes han enviado cifrados
+cri ptografia simétrica
+sistema de clave asimétrico cifra el mensaje con la clave publica
+c) El emisor de un mensaje en un
+del receptor
+y
+40.' A efectos del Reglamento (ue) 20161679 del Parlamento Europeo del Gonsejo de 27 de
+personas físicas lo que respecta al
+abril de 2016 relativo a la protección de las en
+personales y estos datos y por el que se
+tratamiento de datos a la libre circulación de
+general de protección de datos), el tratamiento de
+deroga fa Directiva 95/46/CE (Reglamento
+lícito si al menos una de las siguientes condiciones:
+datos solo será se cumple
+a) El tratamiento es necesario para el cumplimiento de una obligación legal aplicable al
+responsable del tratamiento.
+proteger intereses vitales del interesado o de otra persona
+b) El tratamiento es necesario para
+física.
+c) La respuesta a y b son correctas.
+7
+=== página 9 ===
+41.-
+¿Cuál de estos conectores no es adecuado en la conexión de pantallas para transmitir
+la
+señal de video?
+a) HDMI.
+b) D|MM.
+c) DisplayPort.
+42.- Una red de área local(LAN)
+a) Requiere acceso
+a lnternet para funcionar.
+b) Solo pueden cubrir un área de hasta
+10 metros de distancia.
+c) Conecta dispositivos dentro de un área geográfica limitada, como una casa,
+oficina o edificio.
+43.- de las siguientes opciones no
+¿cuál es un software de control remoto?
+a) MyDesk.
+b) ieamViewer,
+c) VNC.
+44.- En protocolos
+cuanto a de mensajería instantánea:
+a) XMPP y SIMPLE son protocolos basados en propietarios
+estándares o ceirados.
+b) XMPP y SÍMPLE son protocolos basados en estándares abiertos.
+c) xMPP y SIMPLE no se refieren protocolos
+a de mensajería instantánea.
+45.- ¿cuál de estas características del superuéuario en Linux
+es falsa?
+a) No puede cambiar
+la configuración de la red o las interfaces de red.
+b) Puede instalar, actualizar o eliminar paquetes de software en el sistema.
+c) Puede modificar cualquier archivo del sistema, independientemente
+de su propietario
+46. Según la estructura
+estándar de directorios en Linux definida por el Filesystem Hierarchy
+Standard (FHS)
+a) El directorio /bin contiene archivos estáticos del cargador de arranque.
+b) El directorio /bin
+debe estar disponible para programas que requieren archivos temporales.
+c) No debe haber subdirectorios en /bin.
+B
+=== página 10 ===
+(el Bloc de notas de Windows) en el directorio
+47.-' S¡ se tiene un archivo llamado notepad.exe
+el siguiente comando de Wine:
+actual de Linux, se puede ejecutar con
+a) wine notepad.exe
+b) wine -cf notepad.exe
+-x
+c) wine notepad.exe
+48.- UEFI (Unified Extensible Firmware Interface)
+BIOS.
+a) Carece de compatibilidad con
+b) Está limitado a discos duros de tamaño máximo 2 TB
+c) Utiliza GPT
+Real Decreto 311t2022, de 3 de mayo, por el que se regula el Esquema
+49.- Lo dispuesto en el
+para la
+Nacional.de Seguridad, por cuanto afecta a los sistemas de información utilizados
+y
+prestación de los servicios públicos, deberá considerarse comprendido en los recursos
+en:
+procedimientos integrantes del Sistema de Seguridad Nacional recogidos
+Seguridad Nacional
+a) La Ley 4012015, de27 de septiembre, de
+Nacional
+b) La Ley 3912015, de 28 de septiembre, de Seguridad
+c) La Ley 36t2015, de 28 de septiembre, de Seguridad Nacional
+50.- Los puntos de acceso inalámbricos Wi-Fi (o Access Point AP)
+como RADIUS.
+a) Pueden incluir opciones de autenticación
+opciones de seguridad con encriptación como WPA2, WPA3
+b) Pueden incluir
+c) Las dos respuestas anteriores son correctas. .
+=== página 11 ===
+PREGUNTAS DE RESERVA
+Rl.- Señale cuál de las siguientes opciones NO es un
+sistema de control de versiones.
+a) VND.
+b) Mercurial.
+c) BitKeeper
+R2.- pe los siguientes dispositivos
+de almacenamiento, señale cual podría tener un fallo de
+funcionamiento debido a sus elementos móviles:
+a) Una memoria USB.
+b) Un disco duro de estado sólido SSD interno.
+c) Un disco duro FIDD.
+R3.- KDE en elsistema
+operativo Linux es:
+a) Un sistema operativo.
+b) Un entorno gráfico de escritorio
+c) Un gestor de arranque.
+R4.=
+De acuerdo con los artículos 23y 24 del Real Decreto Legislativo
+SIZOIS, de 30 de octubre,
+que
+aprueba el texto refundido de la Ley del Estatuto Básico del Empleado público,
+el sueldo
+y los trienios
+son:
+a) Retribucionesbásicas.
+b) Retribuciones complementarias.
+c) El sueldo es una retribución básica
+y los trienios son una retribución complementaria
+R5.- De acuerdo con el artículo 39.1 del Real Decreto
+Legislativo Sl2O15, de 30 de octubre, que
+aprueba el texto refundido de la Ley del Estatuto Básico público,
+del Empleado los órganos
+específicos de representación
+de los funcionarios son:
+a) Los Delegados de Personal.
+b) Las Juntas de Personal.
+c) Los Delegados personal
+de Personal y las Juntas de
+10

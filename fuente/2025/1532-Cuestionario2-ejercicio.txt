@@ -1,0 +1,436 @@
+=== página 1 ===
+AYUNTAMIENTO DE ZARAGOZA
+TÉ AUXILIAR
+CNICA/O
+rNFonmÁncA
+(SEGUNDO EJERCICIO)
+TURNO LIBRE
+26 de noviembre de 2024
+=== página 2 ===
+rÉcucA/o AUXI LIAR I N FoRuÁrlcl
+SEGUNDO EJERCICIO
+sUPUESTo reónrco-pnÁcnco Nol
+Como Té.cnico Auxiliar lnformática del Ayuntamiento de Zaragoza se le solicitan las siguientes
+sobre Python 3:
+cuestiones
+1.- ¿Cuál es la salida delsiguiente código en Python?
+s = 'zaragoza.es'
+index s.find('es')
+=
+print ( index)
+a) I
+10
+b)
+c) I
+-1
+d)
+Python?
+2.- ¿Cuál es la salida del siguiente código en
+def func(x=[]):
+x.append(1)
+return x
+print(funcO)
+print(funcO
+)
+a)
+I1l
+l1l
+b)
+t1j
+1l
+t1,
+c) [1]
+,
+l2l
+d) Error
+3.- es la salida del siguiente código en Python?
+¿Cuál
+stríngl 'helloi
+=
+stringl-unicode ='heII\uOOf6'
+print(stringl != stringl-unicode)
+a) True
+b) False
+c) Error
+d) None
+1
+=== página 3 ===
+4.. la salida del siguienfe código en python?
+¿Guáles
+setl 7, 2I
+= lt,
+set2
+= 12, 3, 4l
+result=setl¡set2
+print (result
+)
+a)
+{1,1,2,2,3,4}
+b)
+{1,3,4}
+c) {1, 2,3,4}
+d) 1,2,3, 4I
+{1,
+5.- python?
+¿Cuál es la salida del siguiente código en
+def fun(x, y):
+ifx==0:
+elsei
+returnfun(x-1,x*y)
+print ( fun (4
+, '21!-
+a) 48
+b) e6
+c) 16
+d) 32
+2
+=== página 4 ===
+SUPUESTO TEORICO.PRACTICO NO2
+Se dispone de un servidor de desarrollo con Ubuntu 2Q.04 y se necesita implementar un sistema
+versiones de código y contenedores. Se decide utilizar Git como sistema de versiones y
+de
+contenedores. Se crea un repositorio Git para almacenar el código
+Docker como plataforma de
+la y se configura un servidor Git en el servidor de desarrotlo. Luego, se crea
+fuente de aplicación
+para y configura un contenedor Docker para ejecutar la
+una imagen Docker la aplicación se
+para que reinicie automáticamente en caso de
+aplicación. El contenedor Docker se configura se
+para Git y se decide utilizar
+fallo. Se necesita implementar un sistema de autenticación el servidor
+y genera un certificado
+SSL/TLS para cifrar la comunicación entre el servidor Git los clientes. Se
+para que utilice el
+autofirmado para el servidor Git y se configura el servidor Git certificado.
+se reinicie automáticamente en
+6.- ¿Cuál es el comando para crear un contenedor Docker que
+caso de fallo?
+a) docker run -d
+-restart=always
+b) docker run -restart=on-failure
+c) docker run -d --restart=on-failure
+d) docker run
+-restart=unless-stopped
+7.- es el comando para configurar el servidor Git para que utilice un certificado
+¿Cuál
+autofirmado?
+a) git config http.sslCertificate server.crt
+-global
+git config http.sslKey
+b) -global server.key
+c) git config http.SslCertificate server.crt; git config --global http.sslKey server.key
+-global
+d) git config http.sslVerify false
+-global
+es el comando para crear un repositorio Git vacío?
+8.- ¿Cuál
+a) git init --bare
+b) git init --non-bare
+c) git init --empty
+d) git init -template=empty
+una imagen Docker a partir de un contenedor?
+9.- ¿Cuál es el comando para crear
+a) docKer save
+b) docker commit
+load
+c) docker
+d) docker export
+3
+=== página 5 ===
+10.- pára
+¿Guáles el comando crear un volumen Docker que se pueda utilizar para persistir datos
+en un contenedor?
+a) docker volume create
+b) docker volume
+mount
+c) docker volume attach
+d) docker volume detach
+4
+=== página 6 ===
+SUPUESTO TEORICO.PRACTICO N.O 3
+las siguientes tablas
+Disponenos de un SGBDR ORACLE con
+CREAIE TABLE AII]MNO (
+A ID_AIT]MNO NT'MBER NOT NT'I], I
+A_NOMBRE VARCHAR2 (200) NOr lilrf,L/
+A_TELEFONO VARCHAR2 (15) ,
+(1)
+A CLASE VARCHAR2 NOT NUT,L,
+Co=NSTNETHT AIUMNO PK PRIb4ARY KEY (A-ID_ATUMNO)
+);
+CREATE TABLE CAIIFICACION (
+C_ID ASIGNATURA NUMBER NOT NULL/
+NOT NULL/
+c_rD_AruMNO NUMBER
+C NOTA NUMBER NOT N(II,L
+/
+(C ASIGNATURA AIUMNO)
+CONSTRAINT CA],IFICACION PK PRII'{ARY KEY ID IC fD
+y tenga
+quiere añadir que el campo C_ID_ALUMNO de la tabla CALIFICACION sea clave ajena
+11.- Se
+valores que ya existen en el campo Á-lo-nUUulNO de ALUMNO.
+para hacerlo?
+opción de las siguientes es la CORRECTA
+¿Qué
+(C_ID_ALUMNO)
+ALTER TABLE CALIíICACION ADD CONSTRAINT FK1 ¡'OREIGN KEY
+a)
+(A ID
+REIERENCtrS ALUY]NO A]-UMNO) ;
+(A_ID_A-UMNO)
+Aj-TER TABIE ALUMNO ADD CONSTRAINT l',Kl ÍOREIGN KEY
+b)
+(C
+R,E]ERENCES CA-I T I CACION ID A-UMNO) ,'
+(A-ID-AI-UMNO)
+ALTER TAB:E CALI"ICACION ADD CONSTRAINT FK1 aOREIGN KEY
+c)
+RE: ¡RENCES A-UMNO (C- I D-A-UMNO) ,'
+ALTER TABLE ALUMNO ADD CONSTRAINT lK1 FORETGN KEY (C_ID_ALUMNO)
+d)
+RE:ERENCES CAil TICACiON (A ID A-UMNO);
+alumnos que no tienen asociado ningún registro en la
+12.- Se necesita una lista de los nombres de los
+GALIFICACION.
+tabla
+opción de las siguientes obtiene esta información GORRECTAMENTE?
+¿Qué
+a) SE -ECT A_NOIVIBRE
+,ROM
+A-UMNO, CA- 1 ITCACION
+(+) AND C ID ASIGNATURA IS NUi-;
+WHERE A ID ATUMNO: C ID A.T"UMNO
+SE-ECT A NOMBRE
+b)
+: C-ID A-LUMNO
+¡ROM A-UMNO :E¡'T JOIN CA:IaICACION ON A-ID-A:UMNC
+r¡/rlgRE C LD A-UMNO 1S NU--;
+SE-ECT A_NOtvlBRE
+c)
+¡ROM A-UMNO
+:
+1 TROM CA.I'ICACION I/üI-{ERE A iD A:UMNO C ID A''UV]NO);
+I^IHERE NOT EXISTS (SE-ECT
+d) Las opclones a, b y c son correctas
+5
+=== página 7 ===
+13.- Se necesita una lista de
+alumnos que tengan calificaciones con asignaturas suspendidas
+(considerando igual o-mayor de 5 comb aprobádo¡,
+mostrando;"rbrei"j¿6ilt et número de
+as_ignaturas
+suspendidas, sin que se repitan alumnos.
+opcíón de las siguientes obtiene
+¿Qué esta información coRREGTAMENTE?
+SELECT A_NOMBRE,
+a) A_TELEFONO, COUNT(*)
+FROM ALUMNO, CALIFICACION
+WHERtr A.ID-ALUMNO : C ID ALUMNO
+GROUP BY
+A NOMBRE, n raLErono
+HAVTNC NorÁ<5,-
+SELECT
+b) A NOMBRE, A TELEFONO, COUNT(*)
+. FROM ALUMNO/ CALIFICACTON
+WHERE A_ID-ALUMNO : C ID ALUMNO AND
+NOTA<5
+cRoup By
+A*NoMBRE, a_iel-EroNto;
+c) SELECT DISTINCT A_NOMBRE, A TELEFONO,
+COUNT(*)
+rRoM ALUMNO, CALIFICACION
+hIHERE A_ID_ALUMNO :
+C_ID_ALUMNO AND NOTA<5;
+d) Las opciones a y b son correctas.
+14.' se ha creado una función:
+FUNGTIoN MEDIA_GLASE (cLAsE tN VARGHAR2) RETURN NUMBER
+que calcula la calificación media de pasada
+la clase como parámetro de entráda.
+En un procedimiento PUSQL, señale cuál es la forma coÉREcTA
+de asignar a ta variable MEDIA
+el valor de la media
+de la clase A.
+a) SELECT MEDIA_CLASE('A') tNTO
+MEDTA FROM DUAL;
+b) MEDIA:= MEDIA_CLASE(A);
+c) SELECT MEDTA-CLASE('A') tNTO MEDTA;
+d) MEDIA=
+MEDIA_CLASE('A');
+15.-
+Dada la función MEDIA-CLASE de la pregunta anterior, quiere obtener un
+se listado de clases de
+la tabla alumno, con
+la media de esa clase, sin que se repitan filas.
+opción de las siguientes
+¿Qué obtiene esta infoimac¡ón bORREGTAMENTE?
+a) SELECT DISTINCT A CLASE, MEDIA CLASE(A CI,AStr)
+FROM ALUMNO;
+b) SELECT A_CLASE, MEDIA CLASE(A CLASE)
+.'ROM ALUMNO
+GROUP BY A-CLASE;
+c) Las opciones a y b son correctas.
+d) Las opciones a y b son incorrectas
+6
+=== página 8 ===
+TEORICO-PRACTICO NO4
+SUPUESTO
+y se le
+Usted es Técnica/o Auxiliar lnformático y esta trabajando en un equipo de desarrollo Software
+plantean
+las siguientes cuestiones:
+16.- Dada la siguiente interfaz en Java:
+public interface VehicuLo
+{...}
+lndique cuál de los siguientes usos es GORRECTO.
+a) public class Coche extends Vehiculo i.
+c1ass Coche rmplements Vehiculo
+b) public
+c) Vehiculo veh = new Vehicu[oO;
+d) public class Coche extend Vehiculo {.
+es CORRECTA para comentar un texto.
+17.- En JAVA cuál de las siguientes opciones
+a) <-- I iexto -->
+b) # iexto
+c) -- iexto
+*/
+r:exi-o
+d) /*
+y
+18.- Una aplicación web está fallando los logs muestran lo siguiente
+Caused by: sun.security.validator.ValidatorException: No trusted ceñificate found
+at sun.security.validator.SimpleValidator.buildTrustedChain(SimpleValidator.java:304)
+SimpleValidatorengineValidate(SimpleValidator.java:107)
+at sun.security.validator.
+j
+at su n. sec urtty.val id ator. Va I i d ato r. v al id ate (V al id ator¡ av a : 20 3)
+at com.sun.nef.ss/.rnfernal.ssl.XS)gTrustManagerlmpl.checkServerTrusted(XS09TrustManagerlmpl.iava:172)
+java:320)
+at com.sun.nef.ss/.rnfernal.ss l.JsseX\1gTrustManager.checkserverTrusfed(SSlContextlmpl.
+at com.sun.net.ssl.internal.ssl.ClientHandshaker.serverCertificate(ClientHandshaker.java:840)
+... 64 more
+la afirmación GORRECTA que se deduce de dicho error?
+¿lndíque
+a) Falta una clave privada en el almacén de certificados de confianza correspondiente.
+,La https.
+b) aplicación intenta acceder a una url con
+c) La aplicación intenta acceder a una url con http y da error por no ser segura.
+una url que tiene su certificado de SSUTLS revocado.
+d) La aplicación intenta acceder a
+19.- En elsiguiente código HTML
+1a id="enface" href:"destino. htnl" cfass:"enlace">Enface</a>
+En una página que usa el siguiente código CSS:
+a cólori red;
+{' }
+a.enlace { coJor: qreetl; }
+a#en I ace { cc}cr: bLack ; }
+Señale de qué color se verá el enlace.
+a) Rojo.
+b) Verde.
+c) Negro.
+d) Azul, que es el estilo por defecto que le aplica el navegador
+7
+=== página 9 ===
+20.- cuál de estos ficheros
+¿En podemos encontrar la configuración del puerto de
+escucha o el
+directorio raíz de un servidor Apache?
+a) catalina.properties
+b) httpd.conf
+c) wls.properties
+d) Apache:conf:
+=== página 10 ===
+SUPUESTO TEÓRICO-PRÁCTICO NOs
+un programa informático,
+Gomo Técnica/o Auxiliar lnformático se encuentra desafrollando
+y de comprobar y
+previamente y antes de iniciar la programación del mismo con la finalidad
+con el
+adoptar las medidas de seguridad necesarias de conformidad con el ENS en relación
+programa que está desarrollándo, se le plantean las siguientes preguntas:
+a
+21.- Afin de determinar el impacto que tendría sobre la organización un incidente que afectara
+prestados y, en su consecuencia,
+ta seguridad de !a información tratada o de los servicios
+información en cuestión, tendrá en
+establecer la categoría de seguridad del sistema de
+la seguridad, que se identificarán por sus
+cuenta las siguientes dimensiones de
+correspondientes iniciales en mayúsculas.
+las siguientes es INCORRECTA?
+¿Guálde
+a) Confidencialidad
+[C]
+b) lnformación fl1.
+c) Disponibilidad [D].
+Autenticidad
+d) [A].
+plantea un incidente de seguridad en una de las dimensiones causando un daño
+22- Se
+significativo en los activos de la organización.
+considerará dicho perjuicio y a qué nivel de seguridad se adscribirá?
+¿Como se
+a) Perjuicio grave. Nivel MEDIO.
+grave. NivelALTO.
+b) Perjuicio muy
+c) Perjuicio leve. Nivel BAJO.
+d) Perjuicio limitado. N¡vel BÁSICO
+9
+=== página 11 ===
+Posteriormente se
+le solicita que trabaje con la herramienta Libreoffice Calc:
+23.'Dada la siguiente tabla de LibreOffice
+Galc conteste las siguientes cuestiones:
+Barrios Forcentajes
+¡ Delicias
+J
+La Alnrwaara
+Ads¡tanana 1
+q
+5 San José
+s
+Factor
+1,699
+Si en la celda C2 se introduce
+la fórmula
+,'Alta,';
+"B sl(Y(82>3;
+=sl(Y(8.2>=0;.B2<=f)¡ ia"; B2<=g). "Media"; sl(B2>g; ',No definido,,)))
+y se rellenan las celdas C3, C4 y G5 con doble
+clic sobre la esquina inferior derecha Ae óá.
+¿Qué valores dará como resultado?
+a) En
+C2 Alta, en C3 Media, en C4 BaJa y en C5 Alta.
+b) En C2 No definido, en C3
+Media, en C4 Baja y en C5 Atta.
+c) La función devolverá Err:509 en las celdas
+C2, C3, C4 y C5.
+d)
+La función devolverá #¡VALOR| en tas cetdas C2, C3, C4 y
+C5.
+24.- Le piden que añada en
+ta columna D el resultado de aplicar un factor de multiplicación
+definido en la celda 87 a los respectivos valores de población
+introducirá en la
+¿eué fórmula
+celda para
+D2 obtener el resultado de multiplicar 82 por dicho factor y que el resultado tenga
+dos decimales con redondeo estándar?
+a)
+=REDONDEAR(82.$B$7)
+b) =REDONDEAR(B2.gBg7;2;0)
+c)
+=REDONDEAR(B2.$B$7;2)
+d)
+=REDONDEAR(82-$Bg7;0)
+.25.- En LibreOffice Calc ejecutándose
+en Windows o Linux si pulsamos las
+¿qué sucede teclas
+Gtrl+N?
+a) Repite el último comando utilizado.
+b) Elimina el formato directo deltexto u objetos selercionados.
+Aplica el atributo
+c) negrita a los caracteres y al texto seleccionados.
+d) No realiza ninguna acción.
+l0

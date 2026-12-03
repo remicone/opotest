@@ -1,0 +1,571 @@
+[
+ {
+  "i": 0,
+  "g": "ITI",
+  "titulo": "Ingeniero Técnico Industrial · Turno libre",
+  "fecha": "2024-05-15",
+  "ej": "1º ejercicio (test)",
+  "tipo": "def",
+  "n": 63,
+  "lineas": 626
+ },
+ {
+  "i": 1,
+  "g": "ITI",
+  "titulo": "Ingeniero Técnico Industrial · Estabilización (EET)",
+  "fecha": "2022-06-17",
+  "ej": "1º ejercicio (test)",
+  "tipo": "def",
+  "n": 62,
+  "lineas": 772
+ },
+ {
+  "i": 2,
+  "g": "ITI",
+  "titulo": "Ingeniero Técnico Industrial · Turno libre (consolidación)",
+  "fecha": "2020-01-24",
+  "ej": "1º ejercicio (test)",
+  "tipo": "def",
+  "n": 64,
+  "lineas": 666
+ },
+ {
+  "i": 3,
+  "g": "ITI",
+  "titulo": "Ingeniero Técnico Industrial · Lista de espera extraordinaria",
+  "fecha": "2019-12-13",
+  "ej": "1ª prueba (test)",
+  "tipo": "def",
+  "n": 20,
+  "lineas": 420
+ },
+ {
+  "i": 4,
+  "g": "ITI",
+  "titulo": "Ingeniero Técnico Industrial · Lista de espera extraordinaria",
+  "fecha": "2019-12-13",
+  "ej": "2ª prueba (supuestos)",
+  "tipo": "def",
+  "n": 20,
+  "lineas": 420
+ },
+ {
+  "i": 5,
+  "g": "ITI",
+  "titulo": "Ingeniero Técnico Industrial · Promoción interna",
+  "fecha": "2019",
+  "ej": "1º ejercicio (test)",
+  "tipo": "def",
+  "n": 49,
+  "lineas": 499
+ },
+ {
+  "i": 6,
+  "g": "ITI",
+  "nivel": "extra",
+  "titulo": "Ingeniero Industrial (nivel superior) · Turno libre",
+  "fecha": "2025-03-14",
+  "ej": "1º ejercicio (test)",
+  "tipo": "def",
+  "n": 79,
+  "lineas": 723
+ },
+ {
+  "i": 7,
+  "g": "ITI",
+  "nivel": "extra",
+  "titulo": "Ingeniero Industrial (nivel superior) · Promoción interna",
+  "fecha": "2023-02-24",
+  "ej": "1º ejercicio (test)",
+  "tipo": "prov",
+  "n": 60,
+  "lineas": 570
+ },
+ {
+  "i": 8,
+  "g": "ITI",
+  "nivel": "extra",
+  "titulo": "Ingeniero Industrial (nivel superior) · Turno libre",
+  "fecha": "2018-02",
+  "ej": "1º ejercicio (test)",
+  "tipo": "prov",
+  "n": 80,
+  "lineas": 843
+ },
+ {
+  "i": 9,
+  "g": "OM",
+  "titulo": "Oficial de Mantenimiento · Promoción interna",
+  "fecha": "2018-01-20",
+  "ej": "1º ejercicio (test)",
+  "tipo": "def",
+  "n": 21,
+  "lineas": 0
+ },
+ {
+  "i": 10,
+  "g": "OM",
+  "titulo": "Oficial de Mantenimiento · Promoción interna",
+  "fecha": "2018-01-20",
+  "ej": "2º ejercicio (supuestos test)",
+  "tipo": "prov",
+  "n": 10,
+  "lineas": 0
+ },
+ {
+  "i": 11,
+  "g": "OM",
+  "titulo": "Oficial de Mantenimiento · Concurso-oposición",
+  "fecha": "2014-04-12",
+  "ej": "1º ejercicio (test)",
+  "tipo": "def",
+  "n": 100,
+  "lineas": 610
+ },
+ {
+  "i": 12,
+  "g": "OM",
+  "titulo": "Oficial de Mantenimiento · Discapacidad",
+  "fecha": "2014-02-28",
+  "ej": "1º ejercicio (test)",
+  "tipo": "def",
+  "n": 99,
+  "lineas": 620
+ },
+ {
+  "i": 13,
+  "g": "OM",
+  "titulo": "Oficial de Mantenimiento · Turno libre",
+  "fecha": "2014-01-25",
+  "ej": "1º ejercicio (test)",
+  "tipo": "def",
+  "n": 100,
+  "lineas": 553
+ },
+ {
+  "i": 14,
+  "g": "OMX",
+  "titulo": "Maestro/a de Mantenimiento (C1) · Promoción interna",
+  "fecha": "2018-02-03",
+  "ej": "1º ejercicio (test)",
+  "tipo": "def",
+  "n": 39,
+  "lineas": 0
+ },
+ {
+  "i": 15,
+  "g": "OMX",
+  "titulo": "Maestro/a de Mantenimiento (C1) · Promoción interna",
+  "fecha": "2018-02-03",
+  "ej": "2º ejercicio (supuestos test)",
+  "tipo": "prov",
+  "n": 20,
+  "lineas": 0
+ },
+ {
+  "i": 16,
+  "g": "OMX",
+  "titulo": "Oficial Albañil · Turno libre",
+  "fecha": "2023-12-12",
+  "ej": "1º ejercicio (test)",
+  "tipo": "def",
+  "n": 50,
+  "lineas": 472
+ },
+ {
+  "i": 17,
+  "g": "OMX",
+  "titulo": "Oficial Albañil · Turno libre",
+  "fecha": "2023-12-12",
+  "ej": "2º ejercicio (supuestos)",
+  "tipo": "def",
+  "n": 19,
+  "lineas": 472
+ },
+ {
+  "i": 18,
+  "g": "OMX",
+  "titulo": "Maestro/a Albañil (C1) · Turno libre",
+  "fecha": "2023-11-28",
+  "ej": "1º ejercicio (test)",
+  "tipo": "def",
+  "n": 49,
+  "lineas": 330
+ },
+ {
+  "i": 19,
+  "g": "OMX",
+  "titulo": "Maestro/a Albañil (C1) · Turno libre",
+  "fecha": "2023-11-28",
+  "ej": "2º ejercicio (supuestos)",
+  "tipo": "def",
+  "n": 24,
+  "lineas": 330
+ },
+ {
+  "i": 20,
+  "g": "OMX",
+  "titulo": "Maestro/a Fontanero (C1) · Promoción interna",
+  "fecha": "2022-10-25",
+  "ej": "1º ejercicio (test)",
+  "tipo": "def",
+  "n": 40,
+  "lineas": 0
+ },
+ {
+  "i": 21,
+  "g": "OMX",
+  "titulo": "Maestro/a Fontanero (C1) · Promoción interna",
+  "fecha": "2022-10-25",
+  "ej": "2º ejercicio (supuestos)",
+  "tipo": "def",
+  "n": 20,
+  "lineas": 0
+ },
+ {
+  "i": 22,
+  "g": "OMX",
+  "titulo": "Oficial Carpintero · Estabilización (EET)",
+  "fecha": "2021-11-26",
+  "ej": "1º ejercicio (test)",
+  "tipo": "def",
+  "n": 50,
+  "lineas": 576
+ },
+ {
+  "i": 23,
+  "g": "OMX",
+  "titulo": "Oficial Carpintero · Estabilización (EET)",
+  "fecha": "2021-11-26",
+  "ej": "2º ejercicio (supuestos)",
+  "tipo": "def",
+  "n": 20,
+  "lineas": 243
+ },
+ {
+  "i": 24,
+  "g": "OMX",
+  "titulo": "Oficial Albañil · Promoción interna",
+  "fecha": "2020-09-26",
+  "ej": "1º ejercicio (test)",
+  "tipo": "def",
+  "n": 40,
+  "lineas": 292
+ },
+ {
+  "i": 25,
+  "g": "OMX",
+  "titulo": "Oficial Albañil · Promoción interna",
+  "fecha": "2020-09-26",
+  "ej": "2º ejercicio (supuestos)",
+  "tipo": "def",
+  "n": 10,
+  "lineas": 143
+ },
+ {
+  "i": 26,
+  "g": "OMX",
+  "titulo": "Oficial Albañil · Consolidación (TLC)",
+  "fecha": "2020",
+  "ej": "1º ejercicio (test)",
+  "tipo": "def",
+  "n": 49,
+  "lineas": 0
+ },
+ {
+  "i": 27,
+  "g": "OMX",
+  "titulo": "Oficial Albañil · Consolidación (TLC)",
+  "fecha": "2020",
+  "ej": "2º ejercicio (supuestos)",
+  "tipo": "def",
+  "n": 18,
+  "lineas": 0
+ },
+ {
+  "i": 28,
+  "g": "OMX",
+  "titulo": "Oficial Electricista · Promoción interna",
+  "fecha": "2020-09-26",
+  "ej": "1º ejercicio (test)",
+  "tipo": "def",
+  "n": 40,
+  "lineas": 267
+ },
+ {
+  "i": 29,
+  "g": "OMX",
+  "titulo": "Oficial Electricista · Promoción interna",
+  "fecha": "2020-09-26",
+  "ej": "2º ejercicio (supuestos)",
+  "tipo": "def",
+  "n": 10,
+  "lineas": 123
+ },
+ {
+  "i": 30,
+  "g": "OMX",
+  "titulo": "Oficial Fontanero · Promoción interna",
+  "fecha": "2020-09-26",
+  "ej": "1º ejercicio (test)",
+  "tipo": "def",
+  "n": 40,
+  "lineas": 294
+ },
+ {
+  "i": 31,
+  "g": "OMX",
+  "titulo": "Oficial Fontanero · Promoción interna",
+  "fecha": "2020-09-26",
+  "ej": "2º ejercicio (supuestos)",
+  "tipo": "def",
+  "n": 10,
+  "lineas": 110
+ },
+ {
+  "i": 32,
+  "g": "OMX",
+  "titulo": "Oficial Carpintero · Promoción interna",
+  "fecha": "2020-09-26",
+  "ej": "2º ejercicio (supuestos)",
+  "tipo": "def",
+  "n": 10,
+  "lineas": 101
+ },
+ {
+  "i": 33,
+  "g": "OMX",
+  "titulo": "Oficial Fontanero · Turno libre",
+  "fecha": "2019-04",
+  "ej": "1º ejercicio (test)",
+  "tipo": "def",
+  "n": 48,
+  "lineas": 706
+ },
+ {
+  "i": 34,
+  "g": "OMX",
+  "titulo": "Oficial Fontanero · Turno libre",
+  "fecha": "2019-04",
+  "ej": "2º ejercicio (supuestos)",
+  "tipo": "def",
+  "n": 20,
+  "lineas": 706
+ },
+ {
+  "i": 35,
+  "g": "OMX",
+  "titulo": "Oficial Fontanero · Consolidación",
+  "fecha": "2019-05-14",
+  "ej": "1º ejercicio (test)",
+  "tipo": "def",
+  "n": 49,
+  "lineas": 599
+ },
+ {
+  "i": 36,
+  "g": "OMX",
+  "titulo": "Oficial Fontanero · Consolidación",
+  "fecha": "2019-05-14",
+  "ej": "2º ejercicio (supuestos)",
+  "tipo": "def",
+  "n": 20,
+  "lineas": 599
+ },
+ {
+  "i": 37,
+  "g": "OMX",
+  "titulo": "Oficial Carpintero · Turno libre",
+  "fecha": "2019-05-10",
+  "ej": "1º y 2º ejercicio",
+  "tipo": "def",
+  "n": 50,
+  "lineas": 604
+ },
+ {
+  "i": 38,
+  "g": "OMX",
+  "titulo": "Oficial (consolidación)",
+  "fecha": "2019-05",
+  "ej": "1º y 2º ejercicio",
+  "tipo": "prov",
+  "n": 50,
+  "lineas": 718
+ },
+ {
+  "i": 39,
+  "g": "OMX",
+  "titulo": "Oficial Carpintero · Lista de espera",
+  "fecha": "2018-07-26",
+  "ej": "Test",
+  "tipo": "def",
+  "n": 19,
+  "lineas": 208
+ },
+ {
+  "i": 40,
+  "g": "OMX",
+  "titulo": "Maestro/a Fontanero (C1) · Promoción interna",
+  "fecha": "2018-02-03",
+  "ej": "1º ejercicio (test)",
+  "tipo": "prov",
+  "n": 40,
+  "lineas": 0
+ },
+ {
+  "i": 41,
+  "g": "OMX",
+  "titulo": "Maestro/a Fontanero (C1) · Promoción interna",
+  "fecha": "2018-02-03",
+  "ej": "2º ejercicio (supuestos)",
+  "tipo": "prov",
+  "n": 20,
+  "lineas": 0
+ },
+ {
+  "i": 42,
+  "g": "OMX",
+  "titulo": "Oficial Electricista · Promoción interna",
+  "fecha": "2018-01-20",
+  "ej": "1º ejercicio (test)",
+  "tipo": "prov",
+  "n": 20,
+  "lineas": 0
+ },
+ {
+  "i": 43,
+  "g": "OMX",
+  "titulo": "Oficial Electricista · Promoción interna",
+  "fecha": "2018-01-20",
+  "ej": "2º ejercicio (supuestos)",
+  "tipo": "prov",
+  "n": 10,
+  "lineas": 0
+ },
+ {
+  "i": 44,
+  "g": "OMX",
+  "titulo": "Oficial Fontanero · Promoción interna",
+  "fecha": "2018-01-20",
+  "ej": "1º ejercicio (test)",
+  "tipo": "prov",
+  "n": 20,
+  "lineas": 0
+ },
+ {
+  "i": 45,
+  "g": "OMX",
+  "titulo": "Oficial Fontanero · Promoción interna",
+  "fecha": "2018-01-20",
+  "ej": "2º ejercicio (supuestos)",
+  "tipo": "prov",
+  "n": 10,
+  "lineas": 0
+ },
+ {
+  "i": 46,
+  "g": "OMX",
+  "titulo": "Oficial Carpintero · Promoción interna",
+  "fecha": "2018-01-20",
+  "ej": "1º ejercicio (test)",
+  "tipo": "prov",
+  "n": 20,
+  "lineas": 0
+ },
+ {
+  "i": 47,
+  "g": "OMX",
+  "titulo": "Oficial Carpintero · Promoción interna",
+  "fecha": "2018-01-20",
+  "ej": "2º ejercicio (supuestos)",
+  "tipo": "def",
+  "n": 10,
+  "lineas": 0
+ },
+ {
+  "i": 48,
+  "g": "OMX",
+  "titulo": "Oficial Pintor · Promoción interna",
+  "fecha": "2018-01-20",
+  "ej": "1º ejercicio (test)",
+  "tipo": "prov",
+  "n": 20,
+  "lineas": 0
+ },
+ {
+  "i": 49,
+  "g": "OMX",
+  "titulo": "Oficial Pintor · Promoción interna",
+  "fecha": "2018-01-20",
+  "ej": "2º ejercicio (supuestos)",
+  "tipo": "prov",
+  "n": 10,
+  "lineas": 0
+ },
+ {
+  "i": 50,
+  "g": "OMX",
+  "titulo": "Oficial de Museos · Promoción interna",
+  "fecha": "2018-01-20",
+  "ej": "1º ejercicio (test)",
+  "tipo": "prov",
+  "n": 19,
+  "lineas": 0
+ },
+ {
+  "i": 51,
+  "g": "OMX",
+  "titulo": "Oficial de Museos · Promoción interna",
+  "fecha": "2018-01-20",
+  "ej": "2º ejercicio (supuestos)",
+  "tipo": "prov",
+  "n": 10,
+  "lineas": 0
+ },
+ {
+  "i": 52,
+  "g": "OMX",
+  "titulo": "Maestro/a Carpintero (C1) · Promoción interna",
+  "ej": "1º ejercicio (test)",
+  "tipo": "def",
+  "n": 40,
+  "lineas": 0
+ },
+ {
+  "i": 53,
+  "g": "OMX",
+  "titulo": "Maestro/a Carpintero (C1) · Promoción interna",
+  "ej": "2º ejercicio (supuestos)",
+  "tipo": "def",
+  "n": 20,
+  "lineas": 0
+ },
+ {
+  "i": 54,
+  "g": "OMX",
+  "titulo": "Maestro/a Electricista (C1) · Promoción interna",
+  "ej": "1º ejercicio (test)",
+  "tipo": "def",
+  "n": 40,
+  "lineas": 0
+ },
+ {
+  "i": 55,
+  "g": "OMX",
+  "titulo": "Maestro/a Electricista (C1) · Promoción interna",
+  "ej": "2º ejercicio (supuestos)",
+  "tipo": "def",
+  "n": 20,
+  "lineas": 0
+ },
+ {
+  "i": 56,
+  "g": "OMX",
+  "titulo": "Maestro/a Albañil (C1) · Promoción interna",
+  "fecha": "2013-11-06",
+  "ej": "1º ejercicio (test)",
+  "tipo": "def",
+  "n": 25,
+  "lineas": 263
+ }
+]

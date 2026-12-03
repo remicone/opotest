@@ -1,0 +1,411 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Opotest</title>
+<meta name="theme-color" content="#0f172a">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Opotest">
+<link rel="apple-touch-icon" href="icono-180.png">
+<link rel="icon" href="icono-180.png">
+<link rel="manifest" href="manifest.webmanifest">
+<style>
+:root{
+  --bg:#f4f5f8; --card:#ffffff; --ink:#0f172a; --muted:#64748b; --line:#e2e8f0;
+  --brand:#4f46e5; --brand2:#7c3aed; --ok:#16a34a; --okbg:#dcfce7; --ko:#dc2626; --kobg:#fee2e2;
+  --warn:#b45309; --warnbg:#fef3c7; --chip:#eef2ff; --shadow:0 1px 2px rgba(15,23,42,.06),0 4px 14px rgba(15,23,42,.06);
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#0b1020; --card:#151b2e; --ink:#e7eaf3; --muted:#94a3b8; --line:#263049;
+    --chip:#1e2442; --okbg:#0f2e1c; --kobg:#3a1316; --warnbg:#3a2a0a; --warn:#fbbf24; --ok:#22c55e; --ko:#f87171; --shadow:none; }
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 -apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,sans-serif}
+body{padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
+#app{max-width:560px;margin:0 auto;padding:12px 16px 40px;min-height:100vh}
+h1{font-size:26px;margin:8px 0 2px;letter-spacing:-.02em}
+h2{font-size:19px;margin:22px 0 10px;letter-spacing:-.01em}
+p{margin:6px 0}
+.muted{color:var(--muted)} .small{font-size:13.5px}
+.card{background:var(--card);border-radius:18px;padding:16px;box-shadow:var(--shadow);border:1px solid var(--line)}
+.stack>*+*{margin-top:12px}
+.row{display:flex;gap:10px;align-items:center}
+.between{justify-content:space-between}
+button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;padding:15px 16px;border-radius:14px;font-weight:650;background:var(--card);border:1px solid var(--line);box-shadow:var(--shadow);transition:transform .12s ease}
+.btn:active{transform:scale(.98)}
+.btn.primary{background:linear-gradient(135deg,var(--brand),var(--brand2));color:#fff;border:0;font-size:17px;padding:18px}
+.btn.ghost{background:transparent;box-shadow:none}
+.btn.small{padding:10px 12px;font-size:14px;width:auto}
+.top{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:6px}
+.back{font-size:15px;color:var(--brand);font-weight:600;padding:8px 0}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:2px 0 6px;scrollbar-width:none}
+.chip{white-space:nowrap;padding:8px 13px;border-radius:999px;background:var(--chip);font-size:14px;font-weight:600;border:2px solid transparent}
+.chip.on{border-color:var(--brand);background:var(--card)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px;text-align:center;box-shadow:var(--shadow)}
+.stat b{display:block;font-size:24px;letter-spacing:-.02em}
+.stat span{font-size:12.5px;color:var(--muted)}
+.lvl{height:10px;background:var(--line);border-radius:99px;overflow:hidden;margin-top:8px}
+.lvl i{display:block;height:100%;background:linear-gradient(90deg,var(--brand),var(--brand2));border-radius:99px;transition:width .6s ease}
+.menu{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;text-align:left;box-shadow:var(--shadow);min-height:96px;display:flex;flex-direction:column;gap:4px;transition:transform .12s ease}
+.tile:active{transform:scale(.98)}
+.tile .ic{font-size:24px}
+.tile b{font-size:15px}
+.tile span{font-size:12.5px;color:var(--muted)}
+.badge{display:inline-block;font-size:12px;font-weight:700;padding:2px 8px;border-radius:99px;background:var(--kobg);color:var(--ko)}
+.done{background:var(--okbg);color:var(--ok)}
+/* test */
+.prog{height:6px;background:var(--line);border-radius:99px;overflow:hidden;margin:6px 0 14px}
+.prog i{display:block;height:100%;background:var(--brand);transition:width .25s ease}
+.qmeta{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px}
+.tag{font-size:12px;padding:3px 8px;border-radius:8px;background:var(--chip);color:var(--muted);font-weight:600}
+.qtext{font-size:18px;font-weight:600;line-height:1.4;margin:4px 0 16px}
+.opt{display:flex;gap:12px;align-items:flex-start;width:100%;text-align:left;padding:14px;border-radius:14px;background:var(--card);border:2px solid var(--line);margin-bottom:10px;font-size:16px;transition:border-color .15s,background .15s}
+.opt .l{flex:0 0 28px;height:28px;border-radius:9px;background:var(--chip);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:14px}
+.opt.sel{border-color:var(--brand)} .opt.sel .l{background:var(--brand);color:#fff}
+.opt.ok{border-color:var(--ok);background:var(--okbg)} .opt.ok .l{background:var(--ok);color:#fff}
+.opt.ko{border-color:var(--ko);background:var(--kobg)} .opt.ko .l{background:var(--ko);color:#fff}
+.opt:disabled{opacity:1;cursor:default}
+.expl{border-radius:14px;padding:14px;margin:6px 0 12px;background:var(--chip);font-size:15px}
+.expl b{display:block;margin-bottom:4px}
+.aviso{border-radius:12px;padding:10px 12px;background:var(--warnbg);color:var(--warn);font-size:14px;margin-top:8px}
+.bar{position:sticky;bottom:0;padding:12px 0 calc(8px + env(safe-area-inset-bottom));background:linear-gradient(transparent,var(--bg) 30%)}
+.ring{width:150px;height:150px;margin:8px auto;position:relative}
+.ring svg{transform:rotate(-90deg)}
+.ring .v{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.ring .v b{font-size:38px;letter-spacing:-.03em}
+.fallo{border-left:4px solid var(--ko)}
+.ans{font-size:14.5px;margin:4px 0}
+.ans.k{color:var(--ko)} .ans.o{color:var(--ok);font-weight:600}
+.trow{display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid var(--line);width:100%;text-align:left}
+.trow:last-child{border-bottom:0}
+.tbar{flex:0 0 90px;height:8px;background:var(--line);border-radius:99px;overflow:hidden}
+.tbar i{display:block;height:100%}
+.perfil{display:flex;align-items:center;gap:14px;padding:18px;font-size:20px;font-weight:700;width:100%;text-align:left}
+.perfil .av{flex:0 0 54px}
+.perfil .av{width:54px;height:54px;border-radius:16px;display:flex;align-items:center;justify-content:center;font-size:28px;background:var(--chip)}
+.toast{position:fixed;left:50%;top:calc(14px + env(safe-area-inset-top));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:12px;font-weight:600;font-size:14px;z-index:9;animation:pop .25s ease}
+@keyframes pop{from{opacity:0;transform:translate(-50%,-8px)}to{opacity:1;transform:translate(-50%,0)}}
+@keyframes up{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.fade{animation:up .22s ease}
+textarea{width:100%;min-height:120px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:10px;font:13px ui-monospace,monospace}
+@media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div id="app"><p class="muted" style="margin-top:40vh;text-align:center">Cargando…</p></div>
+<script>
+'use strict';
+// ---------- utilidades ----------
+const $app = document.getElementById('app');
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const hoy = (d = new Date()) => `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+const sumaDias = (f, n) => { const d = new Date(f + 'T12:00:00'); d.setDate(d.getDate() + n); return hoy(d); };
+const barajar = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const LETRAS = 'abcde';
+function toast(t) { const d = document.createElement('div'); d.className = 'toast'; d.textContent = t; document.body.appendChild(d); setTimeout(() => d.remove(), 2200); }
+const store = {
+  get(k, def) { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : def; } catch { return def; } },
+  set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} },
+};
+
+// ---------- datos ----------
+let B = null;           // banco
+let P = null;           // perfil activo (definición)
+let S = null;           // estado del perfil
+let T = null;           // test en curso
+const INTERVALOS = [0, 1, 3, 7, 16, 35];   // días de espera según la «caja» de repaso
+const NIVELES = ['Aspirante', 'Opositor/a novato', 'Opositor/a', 'Opositor/a constante', 'Veterano/a de academia', 'Máquina de tests', 'Casi funcionario/a', 'Plaza a la vista', 'Funcionario/a', 'Leyenda del tribunal'];
+const nivelDe = xp => { const n = Math.floor(Math.sqrt(xp / 60)); const base = 60 * n * n, sig = 60 * (n + 1) * (n + 1); return { n: n + 1, nombre: NIVELES[Math.min(n, NIVELES.length - 1)], pct: (xp - base) / (sig - base) * 100, falta: sig - xp }; };
+
+function estadoNuevo() { return { op: null, xp: 0, racha: { n: 0, ult: null, max: 0 }, q: {}, hist: [], diario: null }; }
+function cargarPerfil(id) {
+  P = B.perfiles.find(p => p.id === id);
+  S = Object.assign(estadoNuevo(), store.get('opotest:' + id, {}));
+  if (!S.op || (S.op !== 'ALL' && !P.ops.includes(S.op))) S.op = P.ops.length > 1 ? 'ALL' : (P.ops[0] || null);
+  store.set('opotest:ultimo', id);
+}
+const guardar = () => store.set('opotest:' + P.id, S);
+const banco = () => B.preguntas.filter(q => P.ops.includes(q.op) && (S.op === 'ALL' || q.op === S.op));
+const opNombre = c => c === 'ALL' ? 'Todas' : (B.oposiciones[c] || {}).corto || c;
+
+function rachaViva() { const r = S.racha; if (!r.ult) return 0; return (r.ult === hoy() || r.ult === sumaDias(hoy(), -1)) ? r.n : 0; }
+function apuntarRacha() {
+  const h = hoy(), r = S.racha;
+  if (r.ult === h) return false;
+  r.n = (r.ult === sumaDias(h, -1)) ? r.n + 1 : 1; r.ult = h; r.max = Math.max(r.max || 0, r.n);
+  return true;
+}
+function stats() {
+  const ids = new Set(banco().map(q => q.id));
+  let vistas = 0, dominadas = 0, falladas = 0, pendientes = 0;
+  for (const [id, s] of Object.entries(S.q)) {
+    if (!ids.has(id)) continue;
+    vistas++; if (s.b >= 3) dominadas++; if (s.f > 0 && s.b < 3) falladas++; if (s.d <= hoy() && s.b < 5) pendientes++;
+  }
+  return { total: ids.size, vistas, dominadas, falladas, pendientes };
+}
+
+// ---------- pantallas ----------
+function render(html) { $app.innerHTML = html; $app.firstElementChild && $app.firstElementChild.classList.add('fade'); window.scrollTo(0, 0); }
+
+function pantallaPerfiles() {
+  T = null;
+  render(`<div class="stack">
+    <div style="text-align:center;margin:28px 0 10px"><img src="icono-180.png" alt="" width="76" height="76" style="border-radius:20px"><h1>Opotest</h1><p class="muted">¿Quién va a estudiar?</p></div>
+    ${B.perfiles.map(p => `<button class="card perfil" data-p="${p.id}"><span class="av">${p.emoji}</span><span>${esc(p.nombre)}<br><span class="muted small" style="font-weight:500">${p.ops.length ? p.ops.map(opNombre).join(' · ') : 'Sin oposiciones todavía'}</span></span></button>`).join('')}
+  </div>`);
+  $app.querySelectorAll('[data-p]').forEach(b => b.onclick = () => { cargarPerfil(b.dataset.p); pantallaInicio(); });
+}
+
+function pantallaInicio() {
+  T = null;
+  if (!P.ops.length) {
+    render(`<div class="stack"><div class="top"><button class="back" id="volver">‹ Perfiles</button></div>
+      <h1>Hola, ${esc(P.nombre)} ${P.emoji}</h1>
+      <div class="card"><p><b>Aquí aparecerán tus tests.</b></p><p class="muted">Cuando tengas el temario y los exámenes de tu oposición, pásaselos a Claude y los convertirá en preguntas con su explicación, igual que las de Adrián.</p></div></div>`);
+    document.getElementById('volver').onclick = pantallaPerfiles; return;
+  }
+  const st = stats(), lv = nivelDe(S.xp), racha = rachaViva(), hechoHoy = S.diario === hoy();
+  const nFallos = Object.entries(S.q).filter(([id, s]) => s.f > 0 && s.b < 3 && banco().some(q => q.id === id)).length;
+  render(`<div class="stack">
+    <div class="top"><button class="back" id="volver">‹ ${esc(P.nombre)}</button><button class="back" id="ajustes">Ajustes</button></div>
+    <div><h1>${hechoHoy ? '¡Hoy ya has cumplido! ✅' : `Hola, ${esc(P.nombre)} ${P.emoji}`}</h1>
+      <p class="muted">${hechoHoy ? 'Si te apetece, repasa fallos o haz otro test.' : 'Tu examen de hoy te está esperando.'}</p></div>
+    ${P.ops.length > 1 ? `<div class="chips">${['ALL', ...P.ops].map(c => `<button class="chip ${S.op === c ? 'on' : ''}" data-op="${c}">${esc(opNombre(c))}</button>`).join('')}</div>` : ''}
+    <div class="stats">
+      <div class="stat"><b>${racha ? '🔥 ' + racha : '0'}</b><span>días seguidos</span></div>
+      <div class="stat"><b>${st.dominadas}</b><span>dominadas de ${st.total}</span></div>
+      <div class="stat"><b>${nFallos}</b><span>por repasar</span></div>
+    </div>
+    <div class="card"><div class="row between"><b>Nivel ${lv.n} · ${lv.nombre}</b><span class="muted small">${S.xp} XP</span></div>
+      <div class="lvl"><i style="width:${Math.max(3, lv.pct)}%"></i></div><p class="muted small">Te faltan ${lv.falta} XP para el siguiente nivel</p></div>
+    <button class="btn primary" id="diario">${hechoHoy ? '🎯 Otro examen de 20' : '🎯 Examen del día · 20 preguntas'}</button>
+    <div class="menu">
+      <button class="tile" id="fallos"><span class="ic">🩹</span><b>Repaso de fallos</b><span>${nFallos ? nFallos + ' preguntas que se te resisten' : 'Aún no tienes fallos'}</span></button>
+      <button class="tile" id="top"><span class="ic">💀</span><b>Las más falladas</b><span>Examen con tus 20 peores preguntas</span></button>
+      <button class="tile" id="temas"><span class="ic">📚</span><b>Por temas</b><span>Mira dónde flojeas y practica</span></button>
+      <button class="tile" id="oficial"><span class="ic">📝</span><b>Simulacro oficial</b><span>Un examen real completo</span></button>
+      <button class="tile" id="rapido"><span class="ic">⚡</span><b>Test rápido</b><span>10 preguntas, corrección al momento</span></button>
+      <button class="tile" id="hist"><span class="ic">📈</span><b>Mi progreso</b><span>${S.hist.length} tests hechos · mejor racha ${S.racha.max || 0}</span></button>
+    </div>
+    <p class="muted small" style="text-align:center">${st.vistas} de ${st.total} preguntas vistas · banco ${B.version.slice(0,10)}</p>
+  </div>`);
+  const on = (id, f) => { const e = document.getElementById(id); if (e) e.onclick = f; };
+  on('volver', pantallaPerfiles); on('ajustes', pantallaAjustes);
+  $app.querySelectorAll('[data-op]').forEach(b => b.onclick = () => { S.op = b.dataset.op; guardar(); pantallaInicio(); });
+  on('diario', () => empezar('diario'));
+  on('fallos', () => nFallos ? empezar('fallos') : toast('Sin fallos que repasar 👏'));
+  on('top', () => empezar('top'));
+  on('temas', pantallaTemas);
+  on('oficial', pantallaOficiales);
+  on('rapido', () => empezar('rapido'));
+  on('hist', pantallaProgreso);
+}
+
+// ---------- selección de preguntas ----------
+function elegir(modo, extra) {
+  const pool = banco(), h = hoy();
+  const est = id => S.q[id];
+  if (modo === 'oficial') return B.preguntas.filter(q => q.ex === extra);
+  if (modo === 'tema') return barajar(pool.filter(q => q.t === extra)).slice(0, 15);
+  if (modo === 'repasoLista') return extra.map(id => B.preguntas.find(q => q.id === id)).filter(Boolean);
+  if (modo === 'fallos') return barajar(pool.filter(q => est(q.id) && est(q.id).f > 0 && est(q.id).b < 3)).sort((a, b) => est(b.id).f - est(a.id).f).slice(0, 20);
+  if (modo === 'top') {
+    const conFallos = pool.filter(q => est(q.id) && est(q.id).f > 0).sort((a, b) => (est(b.id).f - est(b.id).a * .5) - (est(a.id).f - est(a.id).a * .5));
+    return conFallos.length >= 5 ? barajar(conFallos.slice(0, 20)) : null;
+  }
+  const n = modo === 'rapido' ? 10 : 20;
+  // 1º las que tocan repasar hoy (más falladas primero), 2º nuevas, 3º el resto
+  const toca = barajar(pool.filter(q => est(q.id) && est(q.id).d <= h && est(q.id).b < 5)).sort((a, b) => est(b.id).f - est(a.id).f);
+  const nuevas = barajar(pool.filter(q => !est(q.id)));
+  const resto = barajar(pool.filter(q => est(q.id) && !(est(q.id).d <= h)));
+  const sel = [...toca.slice(0, Math.ceil(n / 2)), ...nuevas, ...toca.slice(Math.ceil(n / 2)), ...resto].slice(0, n);
+  return barajar(sel);
+}
+
+const NOMBRES = { diario: 'Examen del día', fallos: 'Repaso de fallos', top: 'Las más falladas', rapido: 'Test rápido', tema: 'Práctica por tema', oficial: 'Simulacro oficial', repasoLista: 'Repaso de fallos' };
+function empezar(modo, extra) {
+  const qs = elegir(modo, extra);
+  if (!qs) return toast('Necesitas haber fallado al menos 5 preguntas');
+  if (!qs.length) return toast('No hay preguntas para esto todavía');
+  // al momento = ves la corrección tras cada pregunta; examen = corrección al final
+  const alMomento = ['fallos', 'rapido', 'tema', 'repasoLista'].includes(modo);
+  T = { modo, extra, qs, i: 0, resp: Array(qs.length).fill(null), alMomento, inicio: Date.now(), visto: false };
+  pantallaPregunta();
+}
+
+function pantallaPregunta() {
+  const q = T.qs[T.i], r = T.resp[T.i], corr = T.alMomento && T.visto;
+  const ex = B.examenes.find(e => e.id === q.ex) || {};
+  render(`<div>
+    <div class="top"><button class="back" id="salir">✕ Salir</button><span class="muted small">${T.i + 1} / ${T.qs.length}</span></div>
+    <div class="prog"><i style="width:${(T.i) / T.qs.length * 100}%"></i></div>
+    <div class="qmeta"><span class="tag">${esc(q.t)}</span><span class="tag">${esc(opNombre(q.op))}</span><span class="tag">${q.of ? 'Oficial ' + esc((ex.fecha || '').slice(0, 4)) : 'No oficial'}</span></div>
+    <div class="qtext">${esc(q.p)}</div>
+    ${q.o.map((o, k) => {
+      let cl = '';
+      if (corr) { if (k === q.c) cl = 'ok'; else if (k === r) cl = 'ko'; }
+      else if (k === r) cl = 'sel';
+      return `<button class="opt ${cl}" data-k="${k}" ${corr ? 'disabled' : ''}><span class="l">${LETRAS[k]}</span><span>${esc(o)}</span></button>`;
+    }).join('')}
+    ${corr ? `<div class="expl"><b>${r === q.c ? '✅ ¡Bien!' : r === -1 ? '🤷 En blanco' : '❌ Fallo'} · La correcta es la ${LETRAS[q.c]})</b>${esc(q.e)}${q.aviso ? `<div class="aviso">⚠️ ${esc(q.aviso)}</div>` : ''}</div>` : ''}
+    <div class="bar">${corr
+      ? `<button class="btn primary" id="sig">${T.i + 1 < T.qs.length ? 'Siguiente →' : 'Ver resultado'}</button>`
+      : `<div class="row"><button class="btn" id="blanco" style="flex:1">No lo sé</button>${T.alMomento ? '' : `<button class="btn primary" id="sig" style="flex:2;${r === null ? 'opacity:.45' : ''}" ${r === null ? 'disabled' : ''}>${T.i + 1 < T.qs.length ? 'Siguiente →' : 'Terminar'}</button>`}</div>
+         ${!T.alMomento && T.i > 0 ? '<button class="btn ghost small" id="ant" style="margin:6px auto 0">‹ Anterior</button>' : ''}`}
+    </div></div>`);
+  document.getElementById('salir').onclick = () => { if (confirm('¿Salir del test? No se guardará.')) pantallaInicio(); };
+  if (!corr) $app.querySelectorAll('.opt').forEach(b => b.onclick = () => responder(+b.dataset.k));
+  const bl = document.getElementById('blanco'); if (bl) bl.onclick = () => responder(-1);
+  const sg = document.getElementById('sig'); if (sg) sg.onclick = siguiente;
+  const an = document.getElementById('ant'); if (an) an.onclick = () => { T.i--; pantallaPregunta(); };
+}
+function responder(k) {
+  T.resp[T.i] = k;
+  if (T.alMomento) { T.visto = true; if (navigator.vibrate) navigator.vibrate(k === T.qs[T.i].c ? 15 : [30, 40, 30]); pantallaPregunta(); }
+  else if (k === -1) siguiente(); else pantallaPregunta();
+}
+function siguiente() {
+  if (!T.alMomento && T.resp[T.i] === null) return;
+  T.visto = false;
+  if (T.i + 1 < T.qs.length) { T.i++; pantallaPregunta(); } else terminar();
+}
+
+// ---------- corrección ----------
+function terminar() {
+  const h = hoy(); let ok = 0, ko = 0, bl = 0, xp = 0;
+  T.qs.forEach((q, i) => {
+    const r = T.resp[i], s = S.q[q.id] || { b: 0, d: h, f: 0, a: 0 };
+    if (r === q.c) { ok++; xp += 10; s.a++; s.b = Math.min(5, s.b + 1); s.d = sumaDias(h, INTERVALOS[s.b]); }
+    else { r === -1 ? bl++ : ko++; xp += 1; s.f++; s.b = 0; s.d = h; }
+    s.u = h; S.q[q.id] = s;
+  });
+  // como en el examen real: cada fallo resta 1/(nº de opciones − 1) de acierto; el blanco no resta
+  const n = T.qs.length;
+  const resta = T.qs.reduce((s, q, i) => s + (T.resp[i] !== q.c && T.resp[i] !== -1 ? 1 / (q.o.length - 1) : 0), 0);
+  const nota = Math.max(0, (ok - resta) / n * 10);
+  const bonus = [];
+  if (ok === n && n >= 10) { xp += 50; bonus.push('¡Pleno! +50 XP'); }
+  if (T.modo === 'diario' && S.diario !== h) { S.diario = h; xp += 40; bonus.push('Examen del día +40 XP'); }
+  if (n >= 10 && apuntarRacha()) bonus.push(S.racha.n > 1 ? `🔥 Racha de ${S.racha.n} días` : '🔥 Empiezas racha');
+  const nivelAntes = nivelDe(S.xp).n; S.xp += xp; const subido = nivelDe(S.xp).n > nivelAntes;
+  S.hist.push({ f: h, m: T.modo, n, ok, ko, bl, xp, nota: +nota.toFixed(2), op: S.op, ...(T.modo === 'oficial' ? { ex: T.extra } : {}) });
+  if (S.hist.length > 400) S.hist = S.hist.slice(-400);
+  guardar();
+  pantallaResultado({ ok, ko, bl, n, xp, nota, bonus, subido });
+}
+
+function pantallaResultado(R) {
+  const pct = R.ok / R.n, C = 2 * Math.PI * 62;
+  const fallos = T.qs.map((q, i) => ({ q, r: T.resp[i] })).filter(x => x.r !== x.q.c);
+  const msg = pct >= .9 ? '¡Brutal! 🏆' : pct >= .7 ? '¡Muy bien! 💪' : pct >= .5 ? 'Aprobado, a seguir 👍' : 'Toca repasar, ¡tú puedes! 📖';
+  render(`<div class="stack">
+    <div class="top"><span></span><span class="muted small">${NOMBRES[T.modo]}</span></div>
+    <div class="card" style="text-align:center">
+      <div class="ring"><svg width="150" height="150"><circle cx="75" cy="75" r="62" fill="none" stroke="var(--line)" stroke-width="13"/><circle cx="75" cy="75" r="62" fill="none" stroke="${pct >= .5 ? 'var(--ok)' : 'var(--ko)'}" stroke-width="13" stroke-linecap="round" stroke-dasharray="${C}" stroke-dashoffset="${C * (1 - pct)}" style="transition:stroke-dashoffset 1s ease"/></svg>
+        <div class="v"><b>${R.ok}/${R.n}</b><span class="muted small">aciertos</span></div></div>
+      <h2 style="margin:4px 0">${msg}</h2>
+      <p class="muted small">✅ ${R.ok} · ❌ ${R.ko} · 🤷 ${R.bl} en blanco</p>
+      <p class="small">Nota con penalización (los fallos restan, el blanco no): <b>${R.nota.toFixed(2)}</b> / 10</p>
+      <p style="font-weight:700;margin-top:10px">+${R.xp} XP ${R.subido ? '· 🎉 ¡Subes de nivel!' : ''}</p>
+      ${R.bonus.map(b => `<p class="small muted">${esc(b)}</p>`).join('')}
+    </div>
+    ${fallos.length ? `<button class="btn primary" id="repasar">🩹 Repasar estos ${fallos.length} fallos ahora</button>` : ''}
+    <button class="btn" id="inicio">Volver al inicio</button>
+    ${fallos.length && !T.alMomento ? `<h2>Tus fallos y por qué</h2>${fallos.map(({ q, r }) => `<div class="card fallo">
+      <div class="qmeta"><span class="tag">${esc(q.t)}</span></div>
+      <p style="font-weight:600">${esc(q.p)}</p>
+      ${r === -1 ? '<p class="ans k">Lo dejaste en blanco</p>' : `<p class="ans k">✗ Tú: ${LETRAS[r]}) ${esc(q.o[r])}</p>`}
+      <p class="ans o">✓ Correcta: ${LETRAS[q.c]}) ${esc(q.o[q.c])}</p>
+      <div class="expl" style="margin-bottom:0"><b>Por qué</b>${esc(q.e)}${q.aviso ? `<div class="aviso">⚠️ ${esc(q.aviso)}</div>` : ''}</div>
+    </div>`).join('')}` : ''}
+    <p class="muted small" style="text-align:center">Las explicaciones las ha redactado Claude; la respuesta correcta es siempre la de la plantilla oficial.</p>
+  </div>`);
+  const rp = document.getElementById('repasar'); if (rp) rp.onclick = () => empezar('repasoLista', fallos.map(x => x.q.id));
+  document.getElementById('inicio').onclick = pantallaInicio;
+}
+
+// ---------- temas, oficiales, progreso ----------
+function pantallaTemas() {
+  const m = {};
+  for (const q of banco()) { const t = m[q.t] = m[q.t] || { n: 0, a: 0, f: 0 }; t.n++; const s = S.q[q.id]; if (s) { t.a += s.a; t.f += s.f; } }
+  const lista = Object.entries(m).map(([t, v]) => ({ t, ...v, pct: v.a + v.f ? v.a / (v.a + v.f) : null })).sort((x, y) => (x.pct ?? 2) - (y.pct ?? 2) || y.n - x.n);
+  const color = p => p === null ? 'var(--line)' : p >= .75 ? 'var(--ok)' : p >= .5 ? '#eab308' : 'var(--ko)';
+  render(`<div class="stack"><div class="top"><button class="back" id="volver">‹ Inicio</button></div>
+    <h1>Por temas</h1><p class="muted">Los que peor llevas salen arriba. Toca uno para practicarlo con corrección al momento.</p>
+    <div class="card" style="padding:4px 16px">${lista.map(x => `<button class="trow" data-t="${esc(x.t)}">
+      <span style="flex:1"><b style="font-size:15px">${esc(x.t)}</b><br><span class="muted small">${x.n} preguntas${x.pct !== null ? ` · ${Math.round(x.pct * 100)} % aciertos` : ' · sin empezar'}</span></span>
+      <span class="tbar"><i style="width:${x.pct === null ? 0 : Math.max(6, x.pct * 100)}%;background:${color(x.pct)}"></i></span></button>`).join('')}</div></div>`);
+  document.getElementById('volver').onclick = pantallaInicio;
+  $app.querySelectorAll('[data-t]').forEach(b => b.onclick = () => empezar('tema', b.dataset.t));
+}
+
+function pantallaOficiales() {
+  const exs = B.examenes.filter(e => P.ops.includes(e.op) && (S.op === 'ALL' || e.op === S.op)).sort((a, b) => b.fecha.localeCompare(a.fecha));
+  const mejor = id => { const h = S.hist.filter(x => x.m === 'oficial' && x.ex === id); return h.length ? Math.max(...h.map(x => x.nota)) : null; };
+  render(`<div class="stack"><div class="top"><button class="back" id="volver">‹ Inicio</button></div>
+    <h1>Simulacro oficial</h1><p class="muted">Exámenes reales completos, en su orden, con la plantilla oficial. Corrección al final, como el día del examen.</p>
+    ${exs.map(e => { const m = mejor(e.id); return `<button class="card" style="width:100%;text-align:left" data-e="${e.id}">
+      <div class="row between"><b>${esc(e.titulo)}</b>${m !== null ? `<span class="badge done">${m.toFixed(1)}</span>` : ''}</div>
+      <p class="muted small">${esc(e.fecha)} · ${e.n} preguntas · plantilla ${esc(e.plantilla)}${e.nota ? '<br>' + esc(e.nota) : ''}</p></button>`; }).join('')}
+  </div>`);
+  document.getElementById('volver').onclick = pantallaInicio;
+  $app.querySelectorAll('[data-e]').forEach(b => b.onclick = () => { empezar('oficial', b.dataset.e); });
+}
+
+function pantallaProgreso() {
+  const h = S.hist.slice(-30), st = stats();
+  const max = 10, w = 300, hh = 110, n = h.length;
+  const pts = h.map((x, i) => `${n === 1 ? w / 2 : i / (n - 1) * w},${hh - (x.ok / x.n) * hh}`).join(' ');
+  render(`<div class="stack"><div class="top"><button class="back" id="volver">‹ Inicio</button></div>
+    <h1>Mi progreso</h1>
+    <div class="stats"><div class="stat"><b>${S.hist.length}</b><span>tests hechos</span></div><div class="stat"><b>${st.vistas}</b><span>preguntas vistas</span></div><div class="stat"><b>${S.racha.max || 0}</b><span>mejor racha</span></div></div>
+    <div class="card"><b>% de aciertos en tus últimos tests</b>
+      ${n ? `<svg viewBox="-6 -6 ${w + 12} ${hh + 12}" width="100%" style="margin-top:10px"><line x1="0" x2="${w}" y1="${hh / 2}" y2="${hh / 2}" stroke="var(--line)" stroke-dasharray="4 4"/><polyline points="${pts}" fill="none" stroke="var(--brand)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>${h.map((x, i) => `<circle cx="${n === 1 ? w / 2 : i / (n - 1) * w}" cy="${hh - (x.ok / x.n) * hh}" r="4" fill="var(--brand)"/>`).join('')}</svg><p class="muted small">La línea discontinua es el 50 %.</p>` : '<p class="muted">Todavía no has hecho ningún test.</p>'}</div>
+    <div class="card" style="padding:4px 16px">${S.hist.slice(-15).reverse().map(x => `<div class="trow"><span style="flex:1"><b style="font-size:15px">${esc(NOMBRES[x.m] || x.m)}</b><br><span class="muted small">${esc(x.f)} · ${esc(opNombre(x.op || 'ALL'))}</span></span><span><b>${x.ok}/${x.n}</b> <span class="muted small">+${x.xp}</span></span></div>`).join('') || '<p class="muted">Sin tests aún.</p>'}</div>
+  </div>`);
+  document.getElementById('volver').onclick = pantallaInicio;
+}
+
+function pantallaAjustes() {
+  render(`<div class="stack"><div class="top"><button class="back" id="volver">‹ Inicio</button></div>
+    <h1>Ajustes</h1>
+    <div class="card stack"><b>⏰ Recordatorio diario</b>
+      <p class="muted small">Añade a tu Calendario un aviso todos los días a las 20:00 con el enlace a la app. Después puedes cambiar la hora en el propio Calendario.</p>
+      <a class="btn" href="recordatorio.ics">Añadir recordatorio al Calendario</a></div>
+    <div class="card stack"><b>💾 Copia de seguridad</b>
+      <p class="muted small">Tu progreso se guarda solo en este móvil. Copia este texto y guárdalo en Notas de vez en cuando; si cambias de móvil o se borra, lo pegas aquí y lo recuperas.</p>
+      <textarea id="copia" readonly>${esc(JSON.stringify({ perfil: P.id, estado: S }))}</textarea>
+      <div class="row"><button class="btn small" id="copiar">Copiar</button><button class="btn small" id="restaurar">Pegar y restaurar</button></div></div>
+    <div class="card stack"><b>Borrar progreso de ${esc(P.nombre)}</b><button class="btn small" id="borrar" style="color:var(--ko)">Empezar de cero</button></div>
+    <p class="muted small">Preguntas de exámenes oficiales del Ayuntamiento de Zaragoza. Las explicaciones las ha escrito Claude y pueden contener errores: ante la duda, manda la norma.</p>
+  </div>`);
+  document.getElementById('volver').onclick = pantallaInicio;
+  document.getElementById('copiar').onclick = async () => { const t = document.getElementById('copia'); try { await navigator.clipboard.writeText(t.value); toast('Copiado'); } catch { t.select(); document.execCommand('copy'); toast('Copiado'); } };
+  document.getElementById('restaurar').onclick = () => {
+    const txt = prompt('Pega aquí tu copia de seguridad:'); if (!txt) return;
+    try { const d = JSON.parse(txt); if (d.perfil !== P.id || !d.estado || !d.estado.q) throw 0; S = Object.assign(estadoNuevo(), d.estado); guardar(); toast('Progreso restaurado'); pantallaInicio(); }
+    catch { alert('Ese texto no es una copia válida de este perfil.'); }
+  };
+  document.getElementById('borrar').onclick = () => { if (confirm('¿Seguro? Se borrará todo tu progreso.')) { const op = S.op; S = estadoNuevo(); S.op = op; guardar(); pantallaInicio(); } };
+}
+
+// ---------- arranque ----------
+(async function () {
+  try {
+    const r = await fetch('datos/banco.json', { cache: 'no-cache' });
+    B = await r.json();
+  } catch (e) { render('<div class="card" style="margin-top:30vh"><b>No se pudo cargar el banco de preguntas.</b><p class="muted">Abre la app con conexión una vez para que se guarde en el móvil.</p></div>'); return; }
+  const ult = store.get('opotest:ultimo', null);
+  if (ult && B.perfiles.some(p => p.id === ult)) { cargarPerfil(ult); pantallaInicio(); } else pantallaPerfiles();
+  if ('serviceWorker' in navigator && location.protocol !== 'file:') navigator.serviceWorker.register('sw.js').catch(() => {});
+})();
+</script>
+</body>
+</html>

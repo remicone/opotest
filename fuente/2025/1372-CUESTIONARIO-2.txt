@@ -1,0 +1,524 @@
+=== página 1 ===
+AYU NTAMIENTO DE ZARAG OZA
+rÉc NIcA/o AUXTLTAR rN FoRMATtcA
+(coNcuRso oPoslctóru Pt)
+SEGUNDO EJERCICIO
+7 de octubre de 2025
+=== página 2 ===
+TÉcNrcA/o AUXTLTAR TNFoRMÁTrco (pr)
+SEGUNDO EJERCICIO
+SUPUESTo reónrco-PRAcnco No1
+La empresa de desarrollo por una
+de software lnnovación Digital S.L. ha sido contratada
+Administración para
+Pública crear una nueva aplicación móvil llamada "eTrámite".
+El objetivo de esta aplicación es permitir a los ciudadanos presentar solicitudes, consultar
+el estado de sus expedientes y firmar documentos de manera segura utilizando
+su certificado digital.
+Para la gestión del proyecto, el equipo de desarrollo ha optado por un modelo de desarrollo
+iterativo para poder ir adaptándose a los cambios de requisitos.
+Han decidido usar una arquitectura de 3 capas para garantizar una buena separación de las
+responsabilidades. El equipo usa Git para el control de versiones del código y un IDE
+moderno que incluye un depurador.
+1.- En el contexto del desarrollo de la aplicación'eTrámite', el equipo debe decidir qué tipo de
+aplicación móvil crear para llegar a la mayor cantidad de usuarios posible. sería la
+¿Cuál
+que que
+decisión más adecuada para la app funcione tanto en Android como en iOS sin tener
+desarrollar dos aplicaciones separadas desde cero?
+a) Desarrollar una aplicación nativa para Android con Kotlin y otra para iOS con Swift.
+b) Desarrollar una aplicación híbrida usando tecnologías web como HTML, CSS y JavaScript,
+empaquetada
+con frameworks como Capacitor o Cordova.
+c) Crear una Aplicación Web Progresiva (PWA)que se ejecute en el navegador móvil.
+d) Utilizar solo C++ para el desarrollo, ya que es un lenguaje de propósito general.
+2.- Una vez desarrollada la aplicación, el equipo necesita probarla en diferentes dispositivos
+antes de su lanzamiento. tipo de herramienta le proporcionaría el IDE para sinnular los
+¿Qué
+dispositivos y probar la aplicación sin necesidad de tener un móvil físico?
+a) Un compilador.
+b) Un emulador.
+c) Un depurador.
+d)
+Una librería de código
+3.- El equipo de lnnovación Digital S.L. utiliza Git para el control de versiones. Un desarrollador
+acaba de terminar de implementar una nueva funcionalidad y quiere guardar sus cambios en
+el historial del proyecto. comando de Git debe usar para hacer esto?
+¿Qué
+a) git clone.
+b) git push.
+git pull.
+c)
+d) git commit
+I
+=== página 3 ===
+4.- Dado que el equipo utiliza Git y un lDE, la'gestión
+se enfrentan a de la configuración'. ¿Qué
+parte de su trabajo se incluye en la gestión de la configuración?
+a) El diseño de la interfaz de usuario de la aplicación.
+b) La planificación de las reuniones diarias del
+equipo.
+c) El control de los cambios en los archivos de código fuente y la documentación.
+d) La selección de los servidores en la nube para alojar la aplicación.
+5.- Para poder firmar documentos de manera legal en la aplicación 'eTrámite', se necesita una
+firma electrónica que tenga la misma validez que una firma manuscrita. tipo de firma
+¿Qué
+electrónica cumple con el requisito, según la normativa europea eIDAS?
+a) Firma electrónica simple.
+b) Firma electrónica avanzada.
+c) Firma de lápiz
+digital.
+d) Firma electrónica cualificada
+permitirá
+6.- La aplicación 'eTrámite' a los ciudadanos gestionar sus trámites con la
+Administración para
+Pública sin necesidad de ir a una oficina. Este uso de las tecnologías
+mejorar la interacción entre la Administración y los ciudadanos se conoce como:
+a) E-commerce.
+b) Administración
+de empresas
+c) E-Learning.
+d) Administración Electrónica.
+7.- El equipo de desarrollo ha optado por un modelo iterativo. es una
+de desarrollo ¿Cuál
+característica fundamental de este modelo?
+a) Las fases del proyecto se completan de forma secuencial y sin posibilidad de volver atrás
+b) Se crean versiones funcionales del software
+en ciclos cortos y repetitivos.
+c) Todo el proyecto se planifica en una sola fase inicial.
+d) No se realizan pruebas hasta que el software está completamente terminado.
+8.- Dentro del ciclo de vida de la aplicación 'eTrámite', el equipo se en la fase de
+encuentra
+'implementación'. es la siguiente fase inmediata que debe realizar el equipo?
+¿Cuál
+a) Fase de análisis de requisitos.
+b) Fase planificación del proyecto
+de
+c) Fase de mantenimiento.
+d) Fase de pruebas.
+2
+=== página 4 ===
+9.- El equ¡po de desarrollo ha por capas.
+optado una arquitectura de 3 ¿Qué responsabilidad
+tiene la capa de presentación?
+a) Gestionar las conexiones con la base de datos.
+b) Contener la lógica de negocio y las reglas de la aplicación.
+c) Mostrar la interfaz de usuario y gestionar la interacción con el ciudadano.
+d) Coordinar los servidores y la red de la aplicación.
+10.- Siguiendo con la arquitectura de 3 capas, el equipo debe decidir qué componente se
+encargará de gestionar el acceso a la base de datos para almacenar la información de los
+usuarios y sus trámites. qué capa se ubicaría este componente?
+¿En
+presentación
+a) Capa de
+b) Capa de red.
+c) Capa de negocio.
+d) Capa de datos.
+3
+=== página 5 ===
+SUPUESTO TEÓRICO-PRACTICO
+NO2
+Una empresa
+de ferretería dispone de un departamento comercial formado por las
+y
+secciones de ventas compras. Esta estructura se refleja en la Base de Datos Oracle de la
+empresa a través de dos esquemas denominados GOMPRAS y VENTAS. Dadas las
+siguientes tablas del esquema COMPRAS:
+PROVEEDOR con las siguientes columnas:
+Nombre Tipo
+¿Nulo?
+ID_PROVEEDOR NOT NULL NUMBER
+NOMBRE NOT NULL VARCHAR2(3o)
+DTRECCTON NOT NULL VARCHAR2(so)
+cruDAD NOT NULL VARCHAR2(1s)
+TELEFONO NOT NULL VARCHAR2(15)
+PAGTNAWEB
+VARCHAR2(60)
+PRODUCTO con las siguientes columnas:
+Nombre
+¿Nulo? Tipo
+ID-PRODUCTO
+NOT NULL NUMBER
+NOMBRE
+NOT NULL VARCHAR2(30)
+DESCRIPCION
+NOT NULL VARCHAR2(50)
+ID_PROVEEDOR NOT NULL NUMBER
+COLOR NOT NULL VARCHAR2(1s)
+STOCK NUMBER
+De tal manera que la columna ID_PROVEEDOR de la tabla PROVEEDOR está relacionada
+con la columna ID_PROVEEDOR de la tabla PRODUCTO. Teniendo en cuenta que un
+proveedor puede ofrecer ene productos pero cada producto solo puede ser suministrado
+por un único proveedor. Usted pertenece al departamento de COMPRAS y dispone de los
+derechos y entorno apropiados para gestionar dichas tablas. Conteste
+a las siguientes
+preguntas.
+11.- ¿Cómo obtendría la estructura de la tabla producto?
+a) seiect from proveedor, producto;
+"
+b) desc producto;
+producto;
+c) view
+d) Ninguna de las anteriores.
+12.- obtendría solo las ciudades donde la empresa tiene proveedores?
+¿Cómo
+*
+a) select producto;
+from
+b) select ciudad from producto;
+c) select ciudad from proveedor;
+d) desc ciudad from proveedor;
+4
+=== página 6 ===
+13.- color verde que posee la empresa?
+¿Cómo obtendría los productos de
+producto 'VERDE';
+a) select nombre from where color =
+b) select color from proveedor where color
+= 'VERDE';
+c) insert nombre from producto where color = 'VERDE';
+producto,
+d) select verde from
+14.- borraría los productos de color rojo que posee la empresa?
+¿Cómo
+producto;
+a) delete from
+b) delete from producto where color 'ROJO';
+=
+c) drop from producto where color = 'ROJO';
+d) Ninguna de las anteriores es correcta.
+proveedor
+15.- Al comprar un nuevo producto la empresa tiene que dar alta un nuevo ¿cual es la
+sentencia correcta?
+a) insert into proveedor values (4,'Proveedor 4','Calle 4', 'CIUDAD 4','976998844',
+'www. proveedo14. es')
+;
+(4,'Proveedor 4','Calle
+b) lnsert new row into proveedor VALUES 4', 'CIUDAD 4','976998844',
+'vrnruW. proveedo14. es'),
+c) insert into proveedor
+( I D_PROVE E DOR, N OM BR E, D lR ECC I ON,C I U DAD,T E LE FON O, PAG I NAWE B) val ues
+(4,'Proveedor 4','Calle 4', 'CIUDAD 4','976998844', 'www.proveedor4.es');
+d) Respuestas a y c son correctas
+16.- Al dar de alta al nuevo proveedor, identificado como 4, se ha cometido un error en Ia
+columna PAGINAWEB procedería para subsanar el error en el nuevo proveedor?
+¿Cómo
+a) modify proveedor set paginaweb
+='www.proveedor4_new.es';
+b) update proveedor set paginaweb
+='www.Froveedor4_new.es';
+c) update proveedor set paginaweb = 'www.proveedor4_new.es'where id_proveedor = 4;
+d) Todas las anteriores son correctas.
+17.- Para compartir parte de la información de la tabla proveedor, concretamente las columnas
+nombre y telefono, con el departamento de ventas (el esquema de la sección ventas en la
+Base de Datos se llama VENTAS) se crea una vista ¿Cuálsería la sentencia correcta?
+a) create view proveedores_para_ventas as select id_proveedor, teléfono from proveedor;
+b) create view proveedores_para_ventas as select nombre, telefono from proveedor;
+producto;
+c) create vista proveedores_para_ventas as select nombre, telefono from
+d) aycsoncorrectas.
+5
+=== página 7 ===
+18.- Desde la sección de ventas notifican a la sección de compras que no pueden acceder a la
+vista proveedores_para_ventas, solucionaría este problema?
+¿Gómo
+a) Eliminaría la vista y
+la volverÍa a crear incluyendo la clausula'for ventas' al final de la sentencia;
+b) Otorgaría derechos de select al esquema de ventas con el comando: grant select on
+proveedores_para_ventas to ventas
+;
+c) Otorgaría derechos de select al esquema de ventas con el comando: grant select on ventas to
+proveed
+ores_para_ventas ;
+d) Modificaría la vista incluyendo la clausula'for ventas'al final de la sentencia.
+19.- ¿Cómo obtendría el nombre de aquellos proveedores de los que empresa tiene stock en este
+momento?
+a) select a.id_proveedor, b.nombre from producto a, proveedor
+b where a.id_proveedor =
+b.id_proveedor and stock > 0;
+> 0'
+b) select id_proveedor, nombre from proveedor where stock
+c) select stock from producto where stock
+= 0;
+d) aycsoncorrectas.
+20.- Finalmente y por problemas
+financieros la empresa debe abandonar su actividad. Desde
+gerencia se ordena la eliminación procedería?
+de toda la información de COMPRAS ¿Cómo
+a) Como usuario con los suficientes privilegios ejecutaría: drop user compras cascade;
+b) Como usuario compras ejecutaría:
+delete user compras cascade;
+c) aybsoncorrectas.
+d) Como usuario con los suficientes privilegios ejecutaría: delete user compras all cascade;
+6
+=== página 8 ===
+SUPUESTO TEÓRICO-PRACTICO N.O 3
+A un desarrollador se le plantea analizar el siguiente código
+<!DOCryPE html PUBLIC "-/A/V3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtmll/DTD/xhtmll-
+transitional.dtd">
+<html xmlns="http://www,w3.org/'1
+99g/xhtml" lang=''ss">
+<head>
+<title>M in isterio de Hacienda</title>
+<meta http-equiv="Conten!Type"
+content="text/html; charset=iso-8859-1" />
+<link rel="stylesheet" hreF"css/estilo. css" type="texVcss" />
+</head>
+<body>
+<div id="contenedor">
+<div id="cabecera">
+<div id="cabecera_menu">
+<div>
+<div id="cabecera menu_superior">
+<table>
+<tr rd="fila-menu">
+<td>Menu lnicio</td>
+<td>
+Contratar</td>
+</tr>
+</table>
+</div>
+</div> </div> </div>
+<div
+id-"cuerpo">
+<div id="cuerpo_central_menu">
+<bri>
+<p class="texto">El Portal de Contrataci&oacute;n Centralizada temporalmente fuera de servicio por
+</p>
+labores de mantenimiento.
+<p class="texto">Rogamos disculpen las molestias.</p>
+<p class="texto">Puedes contactar con la DGRCC mediante:</p>
+<br/>
+<ul style="display: table; margin: 0 auto; padding; 0; font-size: 20px;">
+<li>
+<ahref="tel +3491
+Telefono: 5955706">91 5955706</a>(L-Jde9.00a18:00,Vde9:00a15:00)
+</li>
+<li>
+<a hreF"¡¡ailto:atencionusuariosDGRCC@hacienda.gob.es-">
+Correo electron¡co:
+atencronusuariosDG RCC@hacienda. gob. es
+<la>
+</li>
+<li>
+Puede acceder a la aplicacion AUNA a traves de este
+<a href="https://app.serviciosinternos.hacienda.gob.es/Auna/Default.aspx">
+enlace
+<la>.
+<lli>
+</ul>
+</div> </div> </div>
+<brl>
+<div id=,,pie,,>
+<ul>
+<li>
+&nbsP;
+</li>
+</ul>
+<p
+style="margin-left: 10px;width:'100%;font-weight:normal;font-size:12px;text-align:center;font-
+style:italic,">Gobierno de Espa&ntilde;a</p>
+</div>
+</body>
+</html>
+n
+=== página 9 ===
+21.- finalidad
+¿Qué tiene el el código anterior?
+a) Un programa que desarrolla un calendario.
+b) Una página
+web escrita en HTML para un portal corporativo.
+c) Un programa en C para calcular un importe.
+d) Un fuente en CSV para intercambiar datos.
+22.- código elegirías para poder añadir
+¿Qué la opción 'Salir'al menú de la sección cabecera?
+a) lncluir la cláusula exitQ; al inicio del menú.
+b) lncluir
+la cláusula <td>Salir</td>.
+c) lncluir la cláusula <h1>Salir</h1>
+al final del documento.
+d) lncluir la cláusula class ExitMenufl alfinal del documento
+23.' representa <ulstyle="display:
+¿Qué la cláusula table; margin: 0 auto; padding: 0; font-size:
+20px;">?
+a) Una lista de opciones con un estilo específico respecto a márgenes y tamaño de fuente
+b) Una tabla con distinta filas y columnas.
+c) un párrafo con un estilo especÍfico respecto a márgenes y tamaño
+de fuente.
+d) Un estilo que afecta a todas las etiquetas <ul> del documento.
+24.' efecto tendría añadir dentro de <head> el
+¿Qué la etiqueta siguiente código
+<style>
+u I
+{list-style-type: none}
+</style>
+?
+a) Elimina las viñetas que acompañan <ul>.
+a las listas
+b) Elimina por completo las listas <ul>.
+c) Elimina cada elemento <li> contenido dentro de las listas <ul>.
+d) Transofrma <ul>
+cada elemento <li> contenido dentro de las listas en un enlace
+25.- pasa
+¿Qué si se elimina del <head> la etiqueta:
+< I in k rel= "styles
+h eet" h ref="css/esti lo.css" ty pe="texUcss" /> ?
+a) Los enlaces de la página dejan de funcionar.
+b) Error crítico del navegador.
+c) El HTML se
+mostrará pero sin los estilos visuales definidos en estilo.css
+d) Se mostrará un error'400 Bad Request'.
+B
+=== página 10 ===
+HTML un salto de línea?
+26.- ¿Qué elemento se utiliza paraforzar
+a) <hr/>
+<bw>
+b)
+c) <br/>
+d) <line/>
+27.- indica la entidad &oacute; dentro de un párrafio?
+¿Qué
+a) Un carácter inválido.
+b) La letra'ó'con tilde.
+c) Una comilla doble.
+d) Un carácter no legible.
+28.- ¿Qué tipo de lista se define con <ul>?
+a) Lista ordenada con números.
+b) Lista desordenada con viñetas
+c) Lista de definiciones.
+d) Lista de enlaces obligatorios.
+29.- aplica al texto de España" incluido en <div i6l="pie")?
+¿Qué estilo se "Gobierno
+a) Texto centrado, no negrita, cursiva.
+no
+b) Texto centrado, no negrita, cursiva.
+c) Texto centrado, negrita, no cursiva.
+justificado,
+d) Texto negrita, cursiva
+la etiqueta <title>?
+30.- ¿Qué significa
+<body>.
+a) Título aplicado por defecto a la etiqueta
+que página.
+b) Título se mostrará en el menú de la
+c) Título que sustituye a al atributo alt de las imágenes.
+d) Titulo que aparecerá en la pestaña del navegador.
+9
+=== página 11 ===
+SUPUESTO TEÓruCO.PRACTICO NO 4
+El equipo de asistencia a usuarios de la empresa Pyme Triciclos de
+SA se encarga
+mantener un entorno con varios equipos Microsoft Windows y algunos equipos con
+sistema operativo Linux
+conectados en una red cooperativa, la red ofrece los recursos de
+acceso a internet y tiene servicios de aplicaciones web y ficheros compartidos, además de
+una impresora compartida en red, accesible por protocolo TCP/!P.
+31.- Varios usuarios llaman indicando que al acceder al portal web
+de la empresa
+https://intranet.triciclos.es les aparece un Error 500 en la pantalla del navegador,
+¿cómo
+actuarias?
+a) Les indicas que hay un error
+en la tarjeta de red y que reinicien el ordenador.
+b) Les indicas que hay un error del navegador y que se va a lanzar una actualización del sistema
+operativo de los equipos.
+c) Que hay un error en el servidor y portal
+se lo comunicas a lo servicios de soporte del para que
+inicien la resolución del problema.
+d) Ejecutas ping intranet.triciclos.es para comprobar si el destino está operativo.
+32.- Un usuario de Windows no puede acceder a Internet y sospecha que su dirección lP no es
+correcta. primero para
+¿Qué comando usaría verificar de forma rápida su configuración de
+red TCP/lP?
+a) netstat -a
+b) ipconfig
+c) nmap
+d) ls -l
+33.- Un usuario puede hacer'ping' a la dirección lP pero
+del servicio de aplicaciones web, no al
+'intranet.triciclos.es'.
+nombre de dominio protocolo de la capa de aplicación está
+¿Qué
+fallando en los elementos TCP/IP del equipo?
+a) DHCP
+b) ARP
+c) FTP
+d) DNS
+10
+=== página 12 ===
+34.- Uno de los usuarios dice que no puede acceder a la página de búsqueda de Altavista
+(wwwaltavista"eom)que prefiere, aunque sí a otros buscadores de internet, ¿cual podría ser
+una acción para identificar el problema?
+a) Abrir una consola del sistema y ejecutar ping www.altavista.com para ver si el servidor responde.
+b) Abrir una consola del sistema y ejecutar find www.altavista.com para identificar si es capaz de
+encontrar el recurso.
+c) Abrir el administrador de tareas y consultar el estado del proceso network.exe.
+d) Comprobar si queda espacio disponible en el sistema de almacenamiento local.
+puede
+35.- Para verificar si un equipo Linux establecer la ruta completa hasta el servidor de
+aplicaciones web en Internet y determinar dónde ocurre un posible retraso, comando
+¿qué
+de traza debería usar el equipo de soporte?
+ping
+a) t flP_servidorl
+b) ip a show
+c) traceroute
+I P_servidor]
+d) netstat -ltp
+para proteger los sistemas operativos la
+36.- Una medida de ciberseguridad clave en el ENS es
+'Gestión de la Configuración Segura'. de tas siguientes acciones es un ejernplo directo
+¿Cuál
+de esta medida?
+por contraseña.
+a) Deshabilitar la autenticación de usuarios
+b) Mantener un registro de las versiones del sistema operativo y el software de aplicación
+actualizados (parcheados) y las configuraciones válidas y procedimientos de actualización.
+permisos de para
+c) Conceder administrador a todos los usuarios facilitar tareas.
+d) Configurar el DHCP para que asigne lPs muy lentamente.
+37 En el entorno de Pyme Triciclos, dos equipos tienen lPs 192.168.1.5y 192.168.2.5. Si ambos
+usan la máscara 255.255.255.0, ¿por qué no pueden comunicarse directamente entre ellos?
+a) Porque sus direcciones lP son de Clase B.
+b) Porque la máscara de subred es incorrecta para esa clase de lP.
+c) Porque pertenecen lP diferentes (red 1 y red2) y el enrutador no está configurado
+a subredes
+para enviar tráfico entre ellas.
+d) Porque necesitan usar el protocolo ARP para resolver la comunicación.
+11
+=== página 13 ===
+38.- Si un usuario de Windows
+o Linux quiere verificar rápidamente cuál es el servidor DNS que
+está configurado en su equipo, comando de sistema operativo debe utilizar?
+¿qué
+a) route print
+b) ipconfig /all (Windows) o cat /etc/resolvconf (Linux)
+-a
+c) netstat
+d) tracert 1.1.1.1
+39.- Si un empleado recibe un email aparentemente de gerencia que le pide urgentemente sus
+credenciales para un "mantenimiento crítico", ¿ante qué tipo de amenaza de ingeniería
+socialestá el usuario y que le indicarias"l
+a) Ataque de Fuerza Bruta, le pediría ejecutar ipconfig /all para validar la configuración de red del
+equipo.
+b) Phishing, le pediría que revisara la cuenta de correo remitente para confirmar si es un dominio
+conocido y reenviar el correo a los servicios de soporte del
+SOC.
+c) Ataque de Denegación de Servicio (DoS) , le pediría ejecutar netstat -a para revisar las
+conexiones con el servidor.
+d) Spoofing de direcciones MAC, le pediría hacer ping a la dirección del servidor del remitente para
+validar si está operativo.
+40.- Un usuario contacta con el equipo porque ha detectado que no puede acceder a los
+ficheros parece que un archivo malicioso ha cifrado los del servidor de ficheros
+, datos
+compartidos y exigiendo un rescate, ¿ante qué tipo de malware se encuentra la empresa y
+que le propondrías?
+a) Parece que se está ejecutando un Gusano (Worm) y le pediría
+desconectar el equipo.
+b) Parece que se está ejecutando un Troyano (Trojan) y le indicaría que apagara el equipo
+inmediatamente
+c) Parece que está sufriendo un Phising, debe revisar el sistema antiSpam.
+que
+d) Parece ha sufrido un ataque de Ransomware, le pediría revisar sus copias de seguridad
+L2

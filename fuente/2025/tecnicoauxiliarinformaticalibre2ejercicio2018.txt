@@ -1,0 +1,550 @@
+=== página 1 ===
+SEGUNDA PRUEBA PRÁCTICA Y ESCRITA
+7 PLAZAS TÉCN|CA/O AUX|L|AR TNFORMÁT|CO (1
+PLAZA RESERVADA PARA PERSONAS CON
+DTSGAPACTDAD)
+Conforme a lo establecido en las Bases Sexta y Séptima:
+Segunda prueba práctica y
+escrita consistirá en la resolución de un supuesto
+práctíco que será determinado por el tribunal inmediatamente antes de dar comienzo al
+ejercicio, y estará relacionado con el ejercicio las funciones propias plaza
+. de de la
+convocada y/o con las materias establecidas en el anexo Il.
+En esta parte del ejercicio se evaluará la aplicación práctica de las materias
+contenidas en el anexo ll.
+El Tribunal de Selección determinará las condiciones de forma y estructura del
+supuesto práctico que se y deberá comunicarlo
+formule a las personas aspirantes antes de
+comenzar el ejercicio. Asimismo el Tríbunal de Selección determinará el material
+complementario o bibliografía que permita prueba,
+en su caso, se utilizar durante la
+debiendo comunicarlo a las personas aspirantes con una antelación mínima de setenta y
+dos horas.
+pruebas personas
+Para la realización conjunta de las dos las aspirantes
+dispondrán de un tiempo máximo de tres horas.
+Segunda prueba.- Se
+calificara de 0 a 10 puntos, siendo preciso alcanzar una
+puntuación mínima de 5 puntos para superar la prueba.
+A partir de la publicacíón en la página web municipal de la plantilla provisional de
+primera prueba, las
+respuestas de la personas aspirantes dispondrán de un plazo de 5
+días naturales, a los efectos de presentar las alegaciones que estimen conveniente a la
+prueba.
+segunda
+En el acta de la sesión o sesiones de calificación, y en las relaciones adjuntas a
+aquella se hará que
+constar exclusivamente la calificación final se adjudique a cada
+persona aspirante.
+Zaragoza a 15 de mayo de 2018
+=== página 2 ===
+=== página 3 ===
+ElAyuntamiento de Zaragoza quiere poner en marcha un programa de formación
+para su personal. Para la gestión y puesta en marcha del proyecto se necesita
+realizar una serie de tareas informáticas entre las que se encuentran la
+programación del software de gestión y la administración de sistemas servidor y
+escritorio.
+Elentorno tecnológico se basa en:
+a
+Software de gestión desarrollado en lenguaje Java y BBDD Oracle.
+Presentación y uso vía navegador web a través de servidor web Apache sobre
+sistema operativo Linux. Ðiseño visual basado en hojas de estilo en cascada
+CSS.
+a
+Aula con 12 ordenadores de sobremesa con sistema operativo Ubuntu 16.04
+'con
+conectados en red local salida a lnternet.
+DIAGRAMA DE RED de base para todos los supuestos:
+DIAGRAMA DE RËD
+RËt) 2: AULA
+WÅBI
+itcP{P9iûo I
+lô.ê4
+iì
+RED O: INTERNET
+J
+J) RED 1: SERVIDORES (NAS, DIRECTORIO, WEB, host Virtualización con VMWARE y
+DNS)
+RED 2:AULA (PC
+alumnos e impresoras)
+RED 3: TRABAJADORES
+1 ROUTER de unión, SIN NAT excepto para la salida a lnternet
+Página 1 de 10
+=== página 4 ===
+Responda a las siguientes cuestiones relativas a este proyecto
+I Proponga justificadamente un direccionamiento lPv4 para las zonas I, 2 y 3 en
+)
+función de equipos máximo que puede llegar a tener.
+del número
+RED 1: Servidores - 25 servidores físicos y 225 virtuales
+RED 2:AULA- 254PC
+REÐ 3: TRABAJADORES 3000 PC
+-
+*nota.
+el direceionamiento debe permitir la conectividad entre las 4 zonas existentes.
+2) Se requiere un dispositivo de red que permita:
+Limitar las conexiones TCP y UDP entre redes en þase a dirección origen,
+dirección destino y puerto ó servicio.
+Limitar el ancho de banda de salida a lnternet por puesto de la red
+(URL Filter) en eltráfico a lnternet
+Aplicar un control de contenidos
+'
+:
+Realizar un análisis antivirus deltráfico
+Realizar una inspección profunda deltráfico de navegación cifrado por https
+cuál es el más
+De los siguientes tipos de dispositivos, responda motivadamente
+indicado :
+Router L3: SllNO.
+1. Motivos:
+Cortafuegos L7. SI/NO.
+1. Motivos:
+Switch L2: SI/NO.
+1. Motivos:
+3) Proponga dos soluciones en los PCs Linux del aula que permitan disponer de
+con el objetivo de dar soporte remoto al usuario y
+acceso remoto seguro
+Deben usarse soluciones Software Libre locales
+telemantenimiento del equipo.
+al puesto (no basadas en servicios en la nube).
+que del aula puedan usar una impresora
+4) Se requiere los PCs Linux
+(impresión
+multifunción conectada a su red local TCP/IP por puerto 9100).
+que lo permitan.
+4.1) lndique al menos 2 sistemas de impresión de Linux
+4.2) Usando el ,sistema estándar (por defecto) de impresión en el Linux del aula
+(Ubuntu 16.04), indique los comandos requeridos para las siguientes funciones:
+- creación de impresoras
+-
+borrado de impresoras
+- gestión (rkronitorización y colas de impresión y los trabajos
+control) de las
+pendientes.
+Pågina 2 de 10
+=== página 5 ===
+4.3) Describa las acciones necesarias para traducir los drivers de impresión
+disponibles al idioma local si no estuviesen disponibles por defecto.
+5) Se necesita para un curso ejecutar en los Pcs Linux del aula una aplicación
+disponible solamente para SO Windows (ej. MS Access '97). Describa
+motivadamente al menos 2 soluciones a este problema (sin usar servicios
+externos a la red delAyuntamiento).
+(LibreOffice
+6) Se necesita instalar software en español) en los Pcs Linux del
+aula.
+6.1) lndique al menos 2 formas para proveer (orígenes o fuentes) el Software.
+6.2) lndique los comandos requeridos sobre cada forma descrita para las siguientes
+funciones:
+- instalar el software
+- desinstalar el software incluyendo los ficheros de configuración
+- verificar la instalación del software
+Págína 3 de 10
+=== página 6 ===
+7) lncluida, en el código de la aplicación, se dispone de la siguiente clase java:
+public class CursoBean
+{
+//Código del curso
+private Long codGurso;
+//nombre del curso
+private
+String nombre;
+public
+void mostrarDatosQ {
+System. out.println("Cu¡se; "+getNombre0) ;
+Ì
+por
+7.1) Definir dos métodos constructores de la clase, uno sin parámetros que defecto
+que pase por parámetro los
+asigne los valores nombre='cursol' y codCurso='1', y otro
+valores para asignar a nombre y código del curso.
+7.2) Definir una subclase pública CursoCompletoBean que herede de CursoBean.
+Debe tener dos atributos privados, uno que se llame'valoracion'tipo Long y otro
+llamado String. Definir los métodos get y set correspondientes al atributo
+'area'tipo
+'valoracion'.
+en CursoCompletoBean, de manera que
+7.3) Sobrescribir el método mostrarDatos
+y
+invoque al,método mostrarDatos de CursoBean, después muestre los valores de los
+atributos'valoracion' y'atea' .
+8) Dado el esquema de Base de Datos siguiente:
+PH cl¡,BËrrçûñ r,rprË€Ê PK PÌd
+ssgEüEts.-ü!ðEËe
+Fr{
+Hùl'dFnC \'ÀfisttAñ*(tc! FK þ¡üt\¡tHftË vrlñtþtÂRã{âsi
+þi0RA^$ Nt'¡stSEÊ ÅP€I¿IÛ$S \jÂñcfi,åñsftûl
+T'I.Fü MJ$dË}EÑ Ets\il NtJKISER
+8.1) Definir una única sentencia SQL que seleccione todos los empleados que hayan
+realizado en total más de 15 horas de cursos entre los años 2015y 2A17 incluidos.
+de horas de cursos
+Debe mostrarse el código y el apellido del empleado, y eltotal
+por
+realizados en esos años, ordenado código de empleado ascendente.
+8.2) Definir una única sentencia SQL que seleccione la lista de todos los empleados
+con todos los cursos que ha realizado en todos los'años.
+Mostrar el código y eläpellido del empleado, el nombre del curso, el año de realización
+y las horas del curso, teniendo en cuenta que las horas de los cursos de tipo 1 se
+mostrarán multiplicadas por 2 y las de los cursos de tipo 2, multiplicadas por 3.
+Deberán aparecer todos los empleados registrados aunque no hayan realizado ningún
+curso.
+curso y nombre del curso.
+Ordenarlo por código de empleado, año del
+Página 4 de 10
+=== página 7 ===
+9) Se define en java un método que accede a Base de Datos con una sentencia
+SQL y devuelve el resultado en un vector de objetos de tipo CursoBean, definido
+en elejercicio 7.
+Completar el código sustituyendo los círculos numerados por las partes de
+código que faltan y que se encuentran entre las opciones ofrecidas (no
+es necesario
+usar todas)
+public List<O > listar(Long vCodEmple)
+{
+Sking sÇls =
+"select distinct(c. codcurso), c. nombre" +
+" from realizados r, curso c" +
+" where codemple=" + vCodEmple+
+" and c.codcurso=r.codcurso"
+;
+List<O>
+resultados = new ArraylistcO>g;
+StringBuffer sql = new StringBuffer(sqls);
+Statement stmt = null;
+ResultSet rs null;
+=
+try {
+stmt = con.createStatement(
+);
+rs = stmt.executeQuery(sq l.toString
+0) ;
+Ø 1rs.@Ol t
+CursoBean objeto = new CursoBean 0;
+objeto.setCodCurso (
+rs. @("codcurso") );
+objeto. setNombre ( rs. getStrin g ("nombre") ;
+)
+resultados. O
+1oO¡eto¡;
+)
+(SOr-exception se) {
+) @
+System. out. println ("Error");
+finally {
+)
+try {
+. ¡f (rs != null) rs.closeQ;
+stmt.close$;
+mie)
+1@ lrxception {
+printStackTrace$
+mie. ;
+)
+)
+return resultados;
+iones ofrecidas:
+notEnd addElement for case
+haveNext insert
+during catch
+next ;
+append while caplure
+finalize contaíns lastlndexOf size
+!
+long add until throws
+getlong 1 remove ¡f throught
+getLongValue link toString CursoBean
+while vCurso c letoBean
+Página 5 de 10
+=== página 8 ===
+l0) En base a la estructura de tablas definidas en eleiercicio I con los
+siguientes datos almacenados:
+p*pe
+Earcie
+¡$o-nre:
+cariss ;fernandee
+¡
+I :.5
+Curso
+'i
+tÕ
+;,1
+aterlcirin p*hlicc
+3*
+admin. efectrdnic*
+Realizados:
+t
+4:
+I L:
+I 1
+?81
+1i
+t*1
+3 T 2q!
+3 r.s1
+java
+Se dispone del siguiente método en
+public void listarCursos(Long vCodEmple) throws MiException
+{
+,DAOFactory f null;
+=
+try
+f = new DAOFactory(Names. DATA_SOURCE);
+ConexionDAO dao = f.getConexionDAO0;
+//-cuerpo del programa
+List<CursoBean> lista= dao. listar(vCodEmple) ;
+StringBuffer mensaje;
+System. out. pri ntln ("Cursos del Empleado "+vCod Emple) ;
+for (CursoBean curso : lista)
+{
+Stri n g texto Formateado Strin g.format("70-20s", cu rso. getCodCu rso0+" "+
+=
+curso.getNombre0);
+mensaje=new StringBuffe$;
+mensaje. append(textoFormateado+" ") ;
+List<Long> listaAnnos=dao. listarAnnos(vCod Emple, curso.getCodCu rso0) ;
+for (Long vAnno : listaAnnos) {
+mensaje.append(" "+ vAnno);
+'
+)
+System. out. pri ntln (mensaje) ;
+)
+//--fin del cuerpo del programa ,
+i
+)
+Página 6 de 10
+=== página 9 ===
+Donde
+CursoBean es la clase descrita en el ejercicio 7.
+El método listar, es el método descrito en el ejercicio 9.
+El método listarAnnos se define como
+public List<Long> listarAnnos(Long vCodEmple, Long vCurso){..}
+y devuelve la lista de años que devuelve el select definido en el siguiente String
+String sqls ="select anno from realizados where codemple=" +
+vCodEmple+ " and codcurso=" + vCurso+ " order by anno "
+;
+Dar por hecho que, aunque no se muestre, la clase contiene el código necesario para
+que todo funcione correctamente (conexión a BD, importación de librerías, declaración
+de excepciones, etc.).
+En la BD solo se guardan datos de los últimos 4
+años.
+10.1) Mostrar la salida por pantalla delprograma listarCursos al invocarlo con la
+llamada:
+listarCursos(1L);
+10.2) Reescribir el código del cuerpo que sea necesario para que se muestre el
+resultado en forma de tabla, con el siguiente formato:
+Empleado 1 2015 2016 2017 2018
+jardineria
+1 X x
+2 bricolaje X
+'x'-curso realizado
+' '-curso no realizado
+Si lo considera necesario, en eldesarrollo de la solución puede utilizar elsiguiente
+código:
+//Definición de un array
+tipo_datofi nom b re_array = new tipo_dato[ta maño]
+;
+l/Obtener el año actual (devuelve un tipo int)
+Calendar.getI nstance(). get(Calendar.YEAR)
+llcast de
+int a Long
+new Long(integer);
+Página 7 de 10
+=== página 10 ===
+11) Dada una página html, con las siguientes etiquetas:
+<html>
+<head>
+< link rel="sty lesheet" h ref="./sty les. css" type="texUcss" />
+</head>
+<body>
+<p>Apartado 1. </p>
+<p class="nuevo">Apartado 2. </p>
+<div>
+<p </p>
+class="nuevo">Apartado 3.
+<p>Apartado 4. </p>
+<ldiv>
+<div class="viejo">
+Apartado 5.
+(p
+class="nuevo">Apartado 6. <ip>
+<p>Apartado 7.<lp>
+</div>
+<p class="nuevo">Apartado 8. </p>
+<div id='Viejo">
+<p>Apartado 9. </p>
+</div>
+<div>
+<p>Apartado
+10. </p>
+</div>
+</body>
+</html>
+v dado elfichero styles.css:
+p
+{color: black;}
+p.nuevo
+{color: þlue;}
+p#nuevo
+{color:green;}
+div feolor'#qg0nFF'Ì
+div.viejo 3px solid;}
+{border: black
++PFCC33;}
+div p.nuevo {color:
+p.
+d iv.viejo nuevo {color:#66FF66 ;}
+p
+div#vieio {color: #FF00FF;}
+lndicar el color con el que se mostrará cada apartado (código o nombre del color) y si
+lleva borde o no.
+Página I de 10
+=== página 11 ===
+12) Describa el objetivo global del scripú que se detalla a continuación
+(/servicioslscriptOpl.sh), así como una explicación detallada de las siguientes
+líneas de su código:
+12.1) líneas de la hasta la 14.
+t
+12.2)líneas y 16.
+15
+12.3) líneas de la 29 hasta la 35
+12.4) línea 38.
+12.5) líneas dela44 hasta la 59
+12.6) líneas 60 y 67.
+12.7) líneas 41, 42 y 69.
+I # ! /bin/bash
+2 ####it###f############*#*+### VARTABT.ES +########f#####*###+###f########
+3 export A_L:"/a.Imacen/L"
+4 if tt ! -d S{A_L}/E,]EMPLo ll
+q
+then
+6 echo "ERROR, -NO- exisL.e el dírectorio ORIGEN"
+7 exit 1
+I fi
+o
+export M:"$(echo ${HOSTNAME} I /ust/bín/awk -F\.' {print 91}')"
+10 export B_L="/NAS/alnacen/L. $ {M} "
+11- if il ! -d 9{B_L},/E,IEMPLO ll
+I2 t.hen
+13
+mkdir -pv S{B_L}/EJEMPITO
+1A fi
+15 export FECHA:$ (date +åYtm?d-?HåM)
+L6 export L:${A_L}/RyS/$ (basenane .${FECHA},1o9
+$10} )
+L1 if ! -d
+tt ${A*L},zRys ll
+18 theri
+L9 mkdir -pv $ {A_L},¿RyS
+20 fi
+2l ##############.###+##*#####*# pRocEsos ####*###*##+##*#*#######*#######*
+22 proceso_A ( )
+23 {
+*.1o9)
+for i in $(1s
+/\ do
+26 nv -v $tj-Ì S{B_L}/EJEMPLo/S{i}.${FECHA}
+2i done
+28
+]
+29 proceso_B (
+)
+30
+t
+31 for i in. (Is grep .gz'l
+$ $ {B_L} /E,IEMPLO/* I -v '
+aa do
+33 qzip -f9v ${i}
+34 done
+35 Ì
+36 proceso C ( )
+37, {
+38 find -name "*.92" -mLime +1,80 -exec rn -fv {} \;
+39 )
+40 ####+r##+###tf#############+###+# MAIN #######+###+######################
+4T for proceso in I
+42 do
+43 ACCTON:trA B Ctr
+44 untif It -z $t1] ll
+45 do
+46 case $(11 in
+f-ñr\ -hi €r
+47 v / Jt¡LLu
+4B
+ACCION:$(echo ${1} ltr' [a-z]', [A-z]')
+49 if : A : B c ll
+ll ${ACcrcN} lt $tACCroN} ll ${ACcroN} =
+50 then
+51 shi Ft
+52 e Ise
+ecl-ro en proceso tecleado: -$ 1
+"ERROR t l -"
+54 exic L
+55
+Página 9 de 10
+=== página 12 ===
+*)
+56 echo "ERROR, se ha tecleado un parámetro NO válido -9{1}"
+57 exic 1;i
+58 esac
+59 done
+pushd
+60 $lA_LllEJEV1PLO
+61 for x in
+$(echo $IACCION])
+62 do
+63 echo'tPROCESO: ${x}"
+64 proceso S{x} 2>&1
+65 echo ""
+66 done
+61 popd
+68 echo "SCRIPT $(basename ${0}) TERPIINADO"
+69 done 2>&lltee S{L}
+f E¡ delarchivo crontab del usuario rooten nuestro sistema es el
+3) conten¡do
+siguiente:
+* * * * systemctlrefoad-or-try-restartaþache.service
+1) 0,15,30,45
+>> Ioglapache , txt
+/var /
+* *
+2) 00 03 1-15 operador -c "/servicios/scriptopl.sh" /dev/nuIL 2>*I
+*/15* * * *
+3) /usr/bin/who>> /var/Ioglusuarios.txt
+4\ 00 03 1,15 * * su operador 2>tI
+- -c "/servicios,/scriptOpl.sh" > /dev/nulL
+* * 0
+5) 23 0-23/2 cd /rootlisos;wget
+http : / / example.. com/ f iche ro_a_des cargar . i so
+justificada, a
+Conteste, explicando de manera las siguiente cuestiones:
+13.1) ¿Cuál de las líneas de este crontab nos permite la ejecución del scnpf del
+ejercicio 12por parte del usuario operador,los días 1 y 15 de cada mes a las 3 de la
+madrugada?
+13.2) elresto de líneas delcrontab?
+¿Qué hacen
+hay definido un
+14) En el archivo httpd.conf del Servidor web Apache,
+publicación
+VirtualHosf para la de los ficheros de log de las aplicac¡ones de
+Gestión:
+<Virtual-Host *:80>
+1)
+2) ServerName ejemplo.red.zaragoza.es
+3) DocumentRoot "/almacen / Ioq /
+"
+4l Alias /Iog/
+', /almacen/Loq/u
+(Directory
+s) " / almacen/ 1og / " >
+6) Options FollowSymlinks MultiViews Indexes
+"t) IndexOptions Eancylndexing FoldersFirst NameWidth:*
+B) AllowOverride AuthConf 19
+e) AuLhType Basíc
+10) AuthName de Gestión"
+"Logs
+11) AuthUserFile /etc,/httpd./conf .d/. htpasswd ejemplo
+L2\ Require vaÌid-user
+13) </Directory>
+</VirtuafHost>
+14\
+Explicar detalladamente cada línea de este VirtualHost.
+Página 10 de 10
