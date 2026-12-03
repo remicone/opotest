@@ -14,8 +14,9 @@ const limpiar = s => s
   .replace(/\b(m|mm)[?*”"]/g, '$1²').replace(/\bmr\./g, 'm².').replace(/dBa\b/g, 'dBA').replace(/IPXO/g, 'IPX0')
   .replace(/Anexo (lll|\[II|ill)/g, 'Anexo III').replace(/anexo \|/g, 'anexo I').replace(/\s+([.,:;])/g, '$1').replace(/\s{2,}/g, ' ').replace(/\s+e$/, '').trim();
 const temaDe = n => { const k = Object.keys(N.temas).find(r => { if (r === n) return true; const [a, b] = r.split('-'); const x = parseInt(String(n).replace('R', '')), ra = String(a).startsWith('R'); if (ra !== String(n).startsWith('R')) return false; return x >= parseInt(a.replace('R', '')) && x <= parseInt((b || a).replace('R', '')); }); return k ? N.temas[k] : 'General'; };
-const preg = [];
+const preg = [], vistos = new Set();
 for (const q of B) {
+  if (vistos.has(q.n)) continue; vistos.add(q.n);
   if (q.c === null || q.c === undefined || q.c < 0) continue;
   if (!N.e[q.n]) throw new Error('Falta explicación de la ' + q.n);
   const o = (N.o && N.o[q.n]) || q.o.map(limpiar), p = (N.p && N.p[q.n]) || limpiar(q.p);

@@ -1,0 +1,212 @@
+[
+ {
+  "n": "1",
+  "p": "La reparación propuesta será la de sustituir el material afectado por tubería de fundición dúctil. Teniendo en cuenta que las tuberías de fibrocemento contienen amianto indique cuál de las siguientes opciones es correcta.",
+  "o": [
+   "No es de aplicación la normativa en materia de “trabajos en presencia de amianto”, dado que se trata de una actividad corta y discontinua sólo de mantenimiento.",
+   "No es de aplicación la normativa en materia de “trabajos en presencia de amianto”, siempre que los materiales con amianto se encuentren siempre mojados, por lo que no pueden desprenderse fibras.",
+   "No es de aplicación la normativa en materia de “trabajos en presencia de amianto”, dado que se trata de tubería de fibrocemento, y por tanto el material con amianto es material “no friable”.",
+   "Es de aplicación la normativa en materia de “trabajos en presencia de amianto”, dado que hay que retirar parte de la instalación con contenido en amianto."
+  ],
+  "c": 3
+ },
+ {
+  "n": "2",
+  "p": "El procedimiento de trabajo deberá cumplir las siguientes condiciones:",
+  "o": [
+   "Se realizará siempre de forma que no se liberen fibras de amianto.",
+   "Se realizarán de forma que no se liberen fibras de amianto, o que no haya dispersión de éstas en el aire.",
+   "Todas las herramientas y equipos utilizados se desecharán tras su utilización.",
+   "Todos los elementos que contengan amianto se evacuarán lo antes posible, para que después puedan ser embalados, etiquetados y transportados a vertedero adecuado."
+  ],
+  "c": 1
+ },
+ {
+  "n": "3",
+  "p": "La realización de la retirada del tramo de tubería de fibrocemento averiada se realizará de la siguiente manera:",
+  "o": [
+   "Se realizarán dos cortes en el tramo de tubería afectado, sustituyendo dicho tramo con tubería de fundición dúctil unida al resto del fibrocemento con dos manguitos, minimizando así la cantidad de fibrocemento manipulado.",
+   "Se buscarán, siempre que sea posible, las dos uniones gibault del tubo de fibrocemento afectado, para sustituir el tubo entero.",
+   "Se descubrirá la longitud necesaria de tubería para aprovechar la máxima longitud del tubo de fundición dúctil.",
+   "Se colocarán los manguitos de reparación que sean necesarios sobre la fractura del tubo roto."
+  ],
+  "c": 1
+ },
+ {
+  "n": "4",
+  "p": "En los momentos en los que se manipule el fibrocemento, o haya riesgo de liberación de fibras de amianto, será necesario tomar varias medidas de protección; de las que se exponen a continuación seleccione la opción incorrecta:",
+  "o": [
+   "Se delimitará el lugar dónde se realiza la actividad, permaneciendo en su interior durante todo el proceso todos los trabajadores intervinientes.",
+   "Se delimitará el lugar dónde se realiza la actividad, siendo obligatorio señalizar que en el mismo hay riesgo de exposición al amianto.",
+   "Se delimitará el lugar dónde se realiza la actividad, accediendo sólo al mismo los trabajadores que en cada momento deban realizar labores en su interior.",
+   "Se delimitará el lugar dónde se realiza la actividad, quedando prohibido comer, beber y fumar en su interior."
+  ],
+  "c": 0
+ },
+ {
+  "n": "5",
+  "p": "La limitación del tiempo de utilización de los equipos de protección individual de las vías respiratorias para cada trabajador es de:",
+  "o": [
+   "4 horas al día.",
+   "8 horas al día.",
+   "8 horas al día, fraccionadas en dos periodos de 4 horas como máximo.",
+   "d) No existe limitación. SUPUESTO 2 (Deberá contestar de la casilla n” 6 a la n* 10) En un equipamiento municipal del Ayuntamiento de Zaragoza se ha producido una avería en uno de los lavabos de los aseos. La persona responsable del edificio genera un aviso a través de la plataforma SIARQ donde indica el problema y solicita su reparación. El Servicio competente da traslado al personal de fontanería y se personan en el equipamiento para la inspección y en su caso reparación. Cuando llegan al sitio observan que se trata de un atasco y que será necesario localizar la arqueta de saneamiento para intentar reparar el problema. La arqueta es profunda y se hace necesario llegar al fondo para inspeccionar y desatascar. Antes de iniciar estos trabajos se deberán seguir ciertos protocolos."
+  ],
+  "c": 0
+ },
+ {
+  "n": "1",
+  "p": "Al tratarse de un espacio confinado, la persona que ocupa el puesto de Maestro/a Fontanero/a u otro/a superior jerárquico/a deberá adoptar una serie de medidas preventivas. Para ello deberá:",
+  "o": [
+   "Designar una persona que desempeñe las funciones del recurso preventivo, de vigilancia y comprobación de la eficacia de las medidas preventivas.",
+   "Mantener personal de vigilancia en el exterior.",
+   "Las respuestas a y b son correctas.",
+   "Ninguna de las anteriores es correcta."
+  ],
+  "c": 3
+ },
+ {
+  "n": "2",
+  "p": "Una vez solucionado el problema en la arqueta se observa que existe otro problema en el suministro de agua del aseo, no hay suficiente presión en el lavabo. Por ello, la persona a cargo de solucionar la avería consulta el Código Técnico de la Edificación en concreto, el documento HS Salubridad que en su capítulo 4 indica los valores mínimos. Teniendo en cuenta estos datos, cuál sería la presión mínima que debería tener el lavabo:",
+  "o": [
+   "100 kPa(1 bar).",
+   "150 kPa (1,5 bar).",
+   "300 kPa (3 bar).",
+   "250 kPa (2,5 bar)."
+  ],
+  "c": 1
+ },
+ {
+  "n": "3",
+  "p": "Además de los problemas detectados y mencionados, también existen quejas sobre la instalación de agua caliente sanitaria. Se inspecciona la instalación y se toman datos, comprobando la longitud de la tubería de ida al punto más alejado, todo ello considerando que se trata de una instalación de producción centralizada. Qué longitud debemos tener en cuenta, según el CTE-HS4, para saber si debemos disponer de una red de retorno:",
+  "o": [
+   "Cuando sea igual o mayor de 20 m.",
+   "Cuando sea igual o mayor de 5 m.",
+   "Cuando sea igual o mayor de 10 m.",
+   "Cuando sea igual o mayor de 15 m."
+  ],
+  "c": 1
+ },
+ {
+  "n": "4",
+  "p": "Antes de iniciar los trabajos, debemos utilizar los equipos de protección individual adecuados. Según la normativa vigente en esta materia, quién debe diseñar, aplicar y coordinar los planes y programas de actuación preventiva, en función de los riesgos detectados y evaluados:",
+  "o": [
+   "El Servicio de Prevención y Salud Laboral",
+   "El encargado del equipamiento donde se esté trabajando",
+   "El Instituto Nacional de Seguridad e Higiene en el Trabajo",
+   "Ninguna de las anteriores, es correcta"
+  ],
+  "c": 0
+ },
+ {
+  "n": "5",
+  "p": "Uno de los trabajos necesarios requiere del uso de una de las herramientas de corte de las que se dispone en el Taller de Fontanería. En atención y seguimiento de los riesgos laborales específicos en las funciones de fontanero leemos nuevamente para su correcta interpretación y uso, todas las medidas de seguridad impuestas para este tipo de trabajos. Entre la señalítica a tener en cuenta se encuentra la que hace referencia a EMISIÓN DE PARTICULAS. Cuál de las siguientes imágenes hace referencia a este riesgo:",
+  "o": [
+   "b) c) d) PENN a: -_ » IA SUPUESTO 3 (Deberá contestar de la casilla n” 11 a la n* 15) ——————————]]—Ñi———————]——————]————]——————]—]]] NO oo dÓóN Aia La LE YE : Y V Y Y LL Ya | O MON | —- , - A. | | | “ A | | f | > | MOS | CNN Y % ñ ke ! A A — 9 0 No o | |! as | EEE EE E T—]í—— — En un edificio de cinco plantas, se dispone de varios núcleos sanitarios por planta y un sistema único de producción de ACS de tipo centralizado. En los aseos indicados en el esquema adjunto, con la distribución de la red de fontanería indicada y cuya simbología se ajusta a lo indicado en el CTE, se ha realizado una modificación en la distribución de la zona accesible y por tanto se ha modificado el saneamiento de la zona. 1.- Las tuberías indicadas a trazos se corresponden con ACS, ¿será importante que el aislamiento disponga de barrera de vapor?",
+   "No, si su espesor es superior a 20 mm.",
+   "No, por ser tubería de ACS.",
+   "Si, por estar dentro del edificio.",
+   "Ninguna de las tres respuestas son válidas."
+  ],
+  "c": 0
+ },
+ {
+  "n": "2",
+  "p": "En esta red de fontanería, no esta dibujada la red de retorno de ACS, esta tubería debe llegar hasta:",
+  "o": [
+   "No es necesario que llegue retorno de ACS, al núcleo sanitario por haber un único lavabo.",
+   "La entrada general al núcleo sanitario junto a la válvula de corte.",
+   "La válvula de corte del propio lavabo. :",
+   "Ninguna de las tres respuestas son validas."
+  ],
+  "c": 1
+ },
+ {
+  "n": "3",
+  "p": "Si tenemos una fuga en el tramo de tubería que alimenta a uno de los inodoros con fluxor, prepararemos una tubería de diámetro:",
+  "o": [
+   "1”",
+   "1/2”",
+   "3/4”",
+   "2?”"
+  ],
+  "c": 1
+ },
+ {
+  "n": "4",
+  "p": "Cuando accionamos las elementos designados con el (2), si tenemos abierta la toma de agua fría del punto (3), ¿que sucederá?:",
+  "o": [
+   "Se producirá un golpe de ariete.",
+   "No funcionaran los elementos indicados con (4).",
+   "Variara algo el caudal de salida en la toma (3).",
+   "Ninguna de las tres respuestas son validas."
+  ],
+  "c": 0
+ },
+ {
+  "n": "5",
+  "p": "El saneamiento del núcleo disponía de bote sifónico, de dimensiones adecuadas para el número de equipos; el técnico de la empresa decide mantener el bote sifónico y conectar el desagiie del lavabo, tras su sifón individual, al bote sifónico existente, ya que estima que la instalación mejora en estanqueidad a los malos olores sin dificultar la salida del agua ¿El criterio adoptado por el técnico es correcto?",
+  "o": [
+   "Sí, se asegura una buena estanquidad a los olores.",
+   "Es correcto por estar el bote sifónico bajo el forjado.",
+   "Es correcto si la derivación individual del lavabo es de 40 mm.",
+   "Ninguna de las tres respuestas es correcta. SUPUESTO 4 (Deberá contestar de la casilla n* 16 a la n” 20) En el esquema adjunto, de un sistema único de producción de ACS de tipo centralizado, resolver las cuestiones siguientes."
+  ],
+  "c": 0
+ },
+ {
+  "n": "1",
+  "p": "En este tipo de instalaciones descritas en el croquis adjunto la canalización indicada por la letra (B) es necesaria y obligatoria en instalaciones de cierta importancia, con ella se consigue:",
+  "o": [
+   "Que la presión en los grifos de la instalación sea la adecuada.",
+   "Que la temperatura del ACS aumente mas rápidamente.",
+   "Que el ACS este a temperatura adecuada en todos los puntos de la instalación.",
+   "Que la bomba del primario funcione durante menos tiempo."
+  ],
+  "c": 3
+ },
+ {
+  "n": "2",
+  "p": "En la misma instalación citada anteriormente, la sonda (4) ha quedado averiada ¿ que puede suceder?:",
+  "o": [
+   "La bomba (2) se para automáticamente.",
+   "La temperatura del ACS comienza a descender.",
+   "La bomba (1) se para y sube la temperatura del ACS.",
+   "Ninguna de las tres respuestas anteriores son válidas. *"
+  ],
+  "c": 1
+ },
+ {
+  "n": "3",
+  "p": "Nos avisan que ha empezado a evacuar agua, la válvula de seguridad situada en el deposito del ACS, para localizar el problema empezaremos por realizar las tareas mas sencillas, ¿que haremos lo primero ?:",
+  "o": [
+   "Desmontar el vaso de expansión.",
+   "Verificar el funcionamiento de la bomba (2).",
+   "Verificar la temperatura del ACS en el deposito.",
+   "Ninguna de las tres opciones anteriores es lógica."
+  ],
+  "c": 1
+ },
+ {
+  "n": "4",
+  "p": "Esta instalación de ACS alimenta al lavabo de un aseo en el que hay instalado un grifo monomando, el grifo no cierra y continuamente deja salir agua fría, como no dispone de válvulas de corte individual de aparato, para repararlo lo primero, debemos:",
+  "o": [
+   "Cerrar una de las válvulas situadas junto a la bomba (2) para evitar que salga ACS por el retorno cuando desmontemos el monomando.",
+   "Cerramos las válvulas generales de agua fría y caliente del aseo.",
+   "Cerrar solo la válvula de agua fría general del aseo y reparar.",
+   "Ninguna de las tres respuestas son validas."
+  ],
+  "c": 0
+ },
+ {
+  "n": "5",
+  "p": "En las operaciones de mantenimiento de estas instalaciones es importante:",
+  "o": [
+   "Verificar la estanquidad semestralmente. :",
+   "Controlar la proliferación y dispersión de Legionella. .",
+   "Controlar la limpieza de la sala.",
+   "Ninguna de las tres respuestas es correcta. . A Y Y 3 13 ; dl... 9 O FO su NN. . 5 *—— epa T O) | ti : i A Ri = 7 hi = + 3 YH 1 peta Es (5 |- — = Den x —_ q i poe | a ] i 1 UT ET Ti 1 Le == — 0D y ! Xx L 1.C. de Zaragoza a 15 marzo de 2019"
+  ],
+  "c": 0
+ }
+]
