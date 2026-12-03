@@ -40,7 +40,7 @@ for (const f of fs.readdirSync(LIMPIO).filter(f => f.endsWith('.json')).sort()) 
     if (ids.has(id)) throw new Error(`${f}: pregunta repetida ${q.n}`);
     ids.add(id);
     if (!(q.c >= 0 && q.c < q.o.length)) throw new Error(`${f}: respuesta fuera de rango en ${q.n}`);
-    preguntas.push({ id, ex: exId, op: d.op, n: q.n, t: q.t, p: q.p, o: q.o, c: q.c, e: q.e, ...(q.aviso ? { aviso: q.aviso } : {}), of: (d.generada || q.nueva) ? 0 : 1 });
+    preguntas.push({ id, ex: exId, op: d.op, n: q.n, t: q.t, p: q.p, ...(q.cod ? { cod: q.cod } : {}), o: q.o, c: q.c, e: q.e, ...(q.aviso ? { aviso: q.aviso } : {}), of: (d.generada || q.nueva) ? 0 : 1 });
   }
   // los bloques generados no son exámenes: no salen en «Simulacro oficial»
   if (!d.generada) examenes.push({ id: exId, op: d.op, titulo: d.titulo, fecha: d.fecha, plantilla: d.plantilla, nota: d.nota || '', n: d.preg.length });
