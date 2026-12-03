@@ -212,7 +212,7 @@ const SUP = () => B.supuestos || {};
 function bloqueSupuesto(q, abierto = true) {
   const s = q.s && SUP()[q.s]; if (!s) return '';
   return `<details class="sup" ${abierto ? 'open' : ''}><summary>📐 ${esc(s.titulo)}</summary>
-    ${s.texto ? `<div class="txt">${esc(s.texto)}</div>` : ''}
+    ${s.texto ? `<div class="txt">${esc(s.texto)}</div>` : ''}${s.cod ? `<div class="qtext" style="margin:0;font-size:inherit"><code>${esc(s.cod)}</code></div>` : ''}
     ${(s.img || []).map(src => `<img src="datos/${esc(src)}" alt="Plano o imagen del supuesto" loading="lazy" data-zoom>`).join('')}
     ${(s.img || []).length ? '<p class="muted small" style="margin:6px 0 0">Toca la imagen para verla en grande.</p>' : ''}</details>`;
 }

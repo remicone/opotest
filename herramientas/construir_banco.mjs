@@ -36,7 +36,7 @@ for (const f of fs.readdirSync(LIMPIO).filter(f => f.endsWith('.json')).sort()) 
   if (!oposiciones[d.op]) throw new Error(`${f}: oposición desconocida ${d.op}`);
   const ids = new Set();
   // supuestos prácticos: enunciado común (y planos/esquemas) que comparten varias preguntas → "sup": { "1": { titulo, texto, img: [...] } } y en cada pregunta "s": "1"
-  for (const [k, s] of Object.entries(d.sup || {})) supuestos[`${exId}-s${k}`] = { titulo: s.titulo, texto: s.texto || '', img: (s.img || []).map(existeImg), op: d.op, ex: d.generada ? null : exId, ...(d.generada ? { origen: d.titulo } : {}) };
+  for (const [k, s] of Object.entries(d.sup || {})) supuestos[`${exId}-s${k}`] = { titulo: s.titulo, texto: s.texto || '', ...(s.cod ? { cod: s.cod } : {}), img: (s.img || []).map(existeImg), op: d.op, ex: d.generada ? null : exId, ...(d.generada ? { origen: d.titulo } : {}) };
   for (const q0 of d.preg) {
     const id = `${exId}-${q0.n}`;
     const q = d.generada && !d.nobarajar ? barajarFijo(q0, id) : q0;
