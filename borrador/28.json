@@ -1,0 +1,440 @@
+[
+ {
+  "n": "1",
+  "p": "La evaluación de riegos laborales es un documento técnico donde se identifican, analizan y valoran los posibles riesgos a los que se exponen los trabajadores para preservar su seguridad y salud, sirve para:",
+  "o": [
+   "Determinar las medidas preventivas específicas.",
+   "Elección de EPI,s específicos.",
+   "Las dos respuestas anteriores son correctas."
+  ],
+  "c": 2
+ },
+ {
+  "n": "2",
+  "p": "De conformidad con el Manual Básico de Prevención de Riesgos Laborales todos los trabajadores deben:",
+  "o": [
+   "Utilizar correctamente los equipos de protección individual facilitados. .",
+   "Velar exclusivamente por su propia seguridad. -",
+   "Ninguna de las dos respuestas es correcta. . -"
+  ],
+  "c": 0
+ },
+ {
+  "n": "3",
+  "p": "Respecto a la habilidad para escuchar SEÑALAR LA RESPUESTA INCORRECTA",
+  "o": [
+   "La verdadera escucha debe ser activa.",
+   "La verdadera escucha debe ser pasiva.",
+   "La verdadera escucha requiere empatía."
+  ],
+  "c": 1
+ },
+ {
+  "n": "4",
+  "p": "Cualquier comportamiento basado en la identidad de género y/o expresión de género u orientación sexual de una persona que tenga la finalidad o provoque el efecto de atentar contra su dignidad o su integridad física o psíquica o de crear un entorno intimidatorio, hostil, degradante, humillante, ofensivo o molesto, se denomina...",
+  "o": [
+   "Acoso por orientación sexual.",
+   "Acoso sexual.",
+   "Acoso por razón de género."
+  ],
+  "c": 0
+ },
+ {
+  "n": "5",
+  "p": "De conformidad con el art 54 del Texto Refundido del Estatuto Básico del Empleado Público, los empleados públicos: (Señale la respuesta incorrecta)",
+  "o": [
+   "Garantizarán la constancia y permanencia de los documentos para su transmisión y entrega a sus posteriores responsables.",
+   "Garantizarán la atención al ciudadano en la lengua que lo solicite aunque no sea oficial en el territorio.",
+   "Administrarán los recursos y bienes públicos con austeridad, y no utilizarán los mismos en provecho propio o de personas allegadas. Tendrán, asimismo, el deber de velar por su conservación. y , :"
+  ],
+  "c": 1
+ },
+ {
+  "n": "6",
+  "p": "En las redes aéreas de distribución, según el RE de BT, para los conductores aislados ¿Cual es la sección mínima a utilizar si se trata de conductores de aluminio?:",
+  "o": [
+   "16 mm”?",
+   "10 mm?",
+   "6 mm?"
+  ],
+  "c": 0
+ },
+ {
+  "n": "7",
+  "p": "En los cables posados, de las redes aéreas de distribución, de tensión nominal 0,6/1 kV, en « general debe respetarse, según el RE de BT, una altura mínima desde el suelo de:",
+  "o": [
+   "3 m como mínimo.",
+   "2,5 m como mínimo.",
+   "Ninguna de las dos respuestas es válida."
+  ],
+  "c": 1
+ },
+ {
+  "n": "8",
+  "p": "En las redes aéreas de distribución, cuando la distribución se hace con dos conductores por fase, la sección mínima del conductor neutro sera de:",
+  "o": [
+   "Igual ala de los conductores de fase.",
+   "Como mínimo la indicada en la tabla 1 de la ITC BT 07.",
+   "Ninguna de las dos respuestas anteriores es valida."
+  ],
+  "c": 0
+ },
+ {
+  "n": "9",
+  "p": "Las acometidas eléctricas según su trazado podrán ser, aéreas, subterráneas o mixtas; esta línea parte de la red de distribución y alimenta a:",
+  "o": [
+   "El interruptor de control de potencia.",
+   "La caja general de protección o unidad funcional equivalente.",
+   "Ninguna de las anteriores respuestas es correcta. ' ]"
+  ],
+  "c": 1
+ },
+ {
+  "n": "10",
+  "p": "El responsable de la acometida eléctrica de un edificio de viviendas será:",
+  "o": [
+   "La compañía eléctrica suministradora.",
+   "El propietario.",
+   "El ayuntamiento."
+  ],
+  "c": 0
+ },
+ {
+  "n": "11",
+  "p": "Según el RE de BT en las Cajas de Protección y Medida, se tendrá en cuenta que los equipos de medida se sitúen a:",
+  "o": [
+   "A una altura comprendida entre 1,3 y 1,8 m.",
+   "Auna altura comprendida entre 0,7 y 1,8 m.",
+   "Podrá situarse a más altura de 1,8 m. si se coloca una escala para su verificación."
+  ],
+  "c": 1
+ },
+ {
+  "n": "12",
+  "p": "Según el RE de BT la línea que une la CGP con la centralización de contadores, será de cobre o aluminio y su sección mínima de:",
+  "o": [
+   "10 mm2 si es de cobre. - b) 25 mm2 si es de aluminio.",
+   "Ninguna de las anteriores respuestas es correcta."
+  ],
+  "c": 0
+ },
+ {
+  "n": "13",
+  "p": "La caja general de protección del suministro a un edificio, aloja en su interior:",
+  "o": [
+   "Los portafusibles y fusibles de las tres fases y una conexión amovible del conductor neutro.",
+   "Las protecciones magnetotérmicas generales.",
+   "Ninguna de las anteriores respuestas és correcta."
+  ],
+  "c": 0
+ },
+ {
+  "n": "14",
+  "p": "Los conductores activos en una instalación de corriente alterna son : - a) Únicamente las fases en distribuciones trifásicas con neutro.",
+  "o": [
+   "Los conductores de fase y el neutro si existe.",
+   "Las fases, neutro y conductor de protección."
+  ],
+  "c": 1
+ },
+ {
+  "n": "15",
+  "p": "Tenemos un equipo de V.S.B.P. de 55w que debemos de ubicar en la arqueta al pié de la | columna. ¿Cuál será el arrancador más eficaz a instalar?",
+  "o": [
+   "Arrancador con reactancia como transformador de impulsos.",
+   "Arrancador independiente o de superposición. .",
+   "Arrancador independiente de dos hilos."
+  ],
+  "c": 2
+ },
+ {
+  "n": "16",
+  "p": "¿Cuál es la razón para la instalación de una reactancia o balasto en un equipo para una lámpara de descarga?",
+  "o": [
+   "Limitar la tensión en bornes de la lámpara.",
+   "Por la impedancia negativa de estas lámparas.",
+   "Proteger de posibles sobretensiones de la red:"
+  ],
+  "c": 1
+ },
+ {
+  "n": "17",
+  "p": "La característica más valorable de las lámpara de vapor de mercurio frente al resto de lámparas de descarga clásicas es:",
+  "o": [
+   "Una buena vida media.",
+   "El buen rendimiento en color por su luz fría.",
+   "Óptimo rendimiento lumínico."
+  ],
+  "c": 0
+ },
+ {
+  "n": "18",
+  "p": "Un cebador actúa como:",
+  "o": [
+   "Cortocircuita los bornes del tubo fluorescente.",
+   "Interruptor N/C con gas de relleno.",
+   "Produce una sobretensión en el balasto."
+  ],
+  "c": 2
+ },
+ {
+  "n": "19",
+  "p": "¿Qué recomendación es válida para el cableado de equipos de arranque de lámparas de descarga?",
+  "o": [
+   "Cablearlos lo más juntos posible.",
+   "Evitar curvados en ángulo recto o menor.",
+   "No utilizar conductores tipo manguera. 20.: Una Lámpara de descarga se enciende y apaga constantemente. ¿Cuál es la razón por la que debemos sustituirla?",
+   "Es molesto para los viandantes .",
+   "Acorta la vida del ignitor.",
+   "Viene especificado en el pliego de condiciones de la contrata."
+  ],
+  "c": 2
+ },
+ {
+  "n": "21",
+  "p": "Las lámparas fluorescentes son lámparas:",
+  "o": [
+   "De vapor de mercurio a baja presión.",
+   "De vapor fluorescente a baja presión.",
+   "De vapor de sodio a baja presión."
+  ],
+  "c": 0
+ },
+ {
+  "n": "22",
+  "p": "Identificar este símbolo: | q I ——Caj — I I I —— Ca —",
+  "o": [
+   "Colector de anillos.",
+   "Contacto trifásico por arco.",
+   "Base y clavija multipolares. ."
+  ],
+  "c": 2
+ },
+ {
+  "n": "23",
+  "p": "Identificar este símbolo:",
+  "o": [
+   "Pararrayos.",
+   "Resistencia variable.",
+   "Resistencia variable por presión."
+  ],
+  "c": 0
+ },
+ {
+  "n": "24",
+  "p": "Uno de los efectos que produce sobre el cuerpo humano el paso de la corriente eléctrica es la tetanización, la cual podemos definir como:",
+  "o": [
+   "La rotura del ritmo cardíaco.",
+   "La imposibilidad de separarse del punto de contacto.",
+   "Ninguna de las anteriores."
+  ],
+  "c": 1
+ },
+ {
+  "n": "25",
+  "p": "Cuales son las 5 reglas de oro. Para la protección frente a riesgo eléctrico.",
+  "o": [
+   "Abrir con corte efectivo las fuentes de tensión. . Enclavamiento o bloqueo de aparatos de corte. Verificación de la ausencia de tensión. - Puesta a tierra y en cortocircuito. Delimitación y señalización de zona de trabajo.",
+   "Las anteriores del aparta a) menos la puesta a tierra y en cortocircuito. -C) Las anteriores del aparta a) menos la delimitación y señalización de zona de trabajo"
+  ],
+  "c": 0
+ },
+ {
+  "n": "26",
+  "p": "En quemaduras por electricidad, deberíamos:",
+  "o": [
+   "Tocar al electrocutado sin haber desconectado previamente la fuente de energía y sin sistemas aislantes.",
+   "Tratar de quitar las ropas que estén adheridas a la quemadura.",
+   "Las anteriores son falsas."
+  ],
+  "c": 2
+ },
+ {
+  "n": "27",
+  "p": "Teniendo en cuenta condiciones de seguridad las herramientas eléctricas deberán cumplir:",
+  "o": [
+   "Los cables estarán protegidos por material flexible y resistencia a roces.",
+   "Cuando se utilicen en lugares muy conductores la alimentación no superara 24V, si no se utiliza un transformador de separación de circuitos.",
+   "Las anteriores son verdaderas."
+  ],
+  "c": 2
+ },
+ {
+  "n": "28",
+  "p": "En una batería:",
+  "o": [
+   "En general cuanto mayor es la profundidad de descarga, más ciclos de vida se soportan.",
+   "Los ciclos de vida son el número de ciclos consecutivos de carga-descarga que un puede soportar en determinadas condiciones (en baterías hasta que su capacidad se reduce al 80% de la nominal)",
+   "Las dos anteriores son correctas."
+  ],
+  "c": 1
+ },
+ {
+  "n": "29",
+  "p": "Para que sirve un regulador o controlador de carga. ay Para aumentar la vida útil de la batería.",
+  "o": [
+   "Para controlar la corriente y la tensión de la batería evitando la sobrecarga.",
+   "Todas son correctas."
+  ],
+  "c": 2
+ },
+ {
+  "n": "30",
+  "p": "Dentro de los generadores son verdaderas:",
+  "o": [
+   "Los grupos electrógenos diesei son más pesados y más voluminosos que ios generadores gasolina, pero son más eficientes.",
+   "Son necesarios en edificios aislados, sin conexión a la red eléctrica.",
+   "Todas son correctas:"
+  ],
+  "c": 2
+ },
+ {
+  "n": "31",
+  "p": "Para el dimensionamiento de las baterías hay que tener en cuenta:",
+  "o": [
+   "Las tasas de carga y descarga no deben ser demasiado altas.",
+   "La capacidad de la batería C debe ser superior a 20 veces la corriente de cortocircuito del generador fotovoltaico. ;",
+   "Todas son correctas."
+  ],
+  "c": 0
+ },
+ {
+  "n": "32",
+  "p": "Velocidades de sincronismo más corrientes en un motor trifásico.",
+  "o": [
+   "3000 r.p.m 1500 r.p.m 1000 r.p.m 750 r.p.m.",
+   "3000 r.p.m 1500 r.p.m 900 r.p.m 750 r.p.m.",
+   "3000 r.p.m 1300 r.p.m 1000 r.p.m 750 r.p.m."
+  ],
+  "c": 0
+ },
+ {
+  "n": "33",
+  "p": "Cuando se corrige el factor de potencia de una instalación, la potencia activa:",
+  "o": [
+   "Aumenta.",
+   "Disminuye.",
+   "Permanece constante."
+  ],
+  "c": 2
+ },
+ {
+  "n": "34",
+  "p": "Consecuencias de la reacción de inducido en un motor de corriente continua.",
+  "o": [
+   "Acorta la vida del motor.",
+   "Aumenta la tensión en el inductor.",
+   "Provoca la desviación de las escobillas."
+  ],
+  "c": 2
+ },
+ {
+  "n": "35",
+  "p": "En un motor de corriente continua, la linea neutra del campo magnético se hace:",
+  "o": [
+   "Enel sentido de giro del motor.",
+   "En sentido contrario al giro del motor.",
+   "Enlos dos sentidos respetando el ángulo."
+  ],
+  "c": 1
+ },
+ {
+  "n": "36",
+  "p": "En el momento de arranque de un motor serie la intensidad será:",
+  "o": [
+   "Intensidad nominal. .",
+   "Depende de la carga.",
+   "Intensidad de cortocircuito:"
+  ],
+  "c": 2
+ },
+ {
+  "n": "37",
+  "p": "¿Qué motor presenta peligro de embalamiento al retirar la carga?",
+  "o": [
+   "Serie.",
+   "Shunt.",
+   "Compound."
+  ],
+  "c": 0
+ },
+ {
+  "n": "38",
+  "p": "En el ensayo de vacio de un transformador, el principal dato a determinar es:",
+  "o": [
+   "La intensidad máxima.",
+   "La resistencia de los devanados.",
+   "Las pérdidas en el hierro."
+  ],
+  "c": 2
+ },
+ {
+  "n": "39",
+  "p": "En el ensayo de cortocircuito de un transformador:",
+  "o": [
+   "Cortocircuitamos el devanado secundario y aplicamos la V nominal a devanado primario.",
+   "Se sube la tensión en el devanado primario hasta que se produce un cortocircuito. e) Ninguna de las dos."
+  ],
+  "c": 2
+ },
+ {
+  "n": "40",
+  "p": "El relé Bulchholz avisa o desconecta el transformador si:",
+  "o": [
+   "Varia la carga. -",
+   "Se abre la puerta de la celda del trafo en tensión.",
+   "Salto de chispas dentro del trafo."
+  ],
+  "c": 2
+ },
+ {
+  "n": "R1",
+  "p": "Cuando se establecen condiciones formalmente neutras respecto al sexo pero que resulten desfavorables para las mujeres y carecen, además, de una causa objetiva y justificada hablamos de:",
+  "o": [
+   "Segregación ocupacional.",
+   "Segregación por género.",
+   "Discriminación indirecta."
+  ],
+  "c": 2
+ },
+ {
+  "n": "R2",
+  "p": "Los empleados públicos deberán desempeñar con diligencia las tareas que tengan asignadas y velar por los intereses generales con sujeción y observancia de la Constitución y del resto del ordenamiento jurídico, y deberán actuar con arreglo a los siguientes principios:",
+  "o": [
+   "objetividad, integridad, neutralidad, responsabilidad, imparcialidad, confidencialidad, dedicación al servicio público, transparencia, ejemplaridad, austeridad, accesibilidad, eficacia, honradez, promoción del entorno cultural y medioambiental, y respeto a la igualdad entre mujeres y hombres.",
+   "objetividad, integridad, responsabilidad, parcialidad, confidencialidad, dedicación al servicio .. público, transparencia, ejemplaridad, austeridad, accesibilidad, eficiencia, honradez, promoción del entorno cultural y medioambiental, y respeto a la igualdad entre mujeres y hombres",
+   "Ninguna de las respuestas anteriores es correcta."
+  ],
+  "c": 0
+ },
+ {
+  "n": "R3",
+  "p": "Identificar este símbolo:",
+  "o": [
+   "Contador de energía activa monofásico.",
+   "Contador de energía activa doble aislamiento.",
+   "Contador de energía activa de doble tarifa."
+  ],
+  "c": 2
+ },
+ {
+  "n": "R4",
+  "p": "Un motor trifásico puede funcionar en una red monofásica.",
+  "o": [
+   "No nunca.",
+   "Si colocando un condensador permanente.",
+   "Si colocando una bobina."
+  ],
+  "c": 1
+ },
+ {
+  "n": "R5",
+  "p": "Para corregir el factor de potencia inductivo se utiliza:",
+  "o": [
+   "Bobinas y condensadores formando un circuito RLC.",
+   "Reactancias en paralelo.",
+   "Condensadores en paralelo. Zaragoza 26 de septiembre de 2020"
+  ],
+  "c": 2
+ }
+]

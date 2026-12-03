@@ -1,0 +1,769 @@
+[
+ {
+  "n": "R1",
+  "p": "Uno de los siguientes no es un principio de los establecidos por el artículo 103 de la Constitución para la actuación de la Administración Pública.",
+  "o": [
+   "Jerarquía.",
+   "Objetividad.",
+   "Coordinación."
+  ],
+  "c": 0
+ },
+ {
+  "n": "R2",
+  "p": "Son funcionarios/as interinos/as los que son nombrados para ejecutar funciones propias de funcionarios/as de carrera por una de las siguientes circunstancias:",
+  "o": [
+   "Disminución de efectivos.",
+   "La sustitución transitoria de los titulares.",
+   "Comisión de servicios. ."
+  ],
+  "c": 2
+ },
+ {
+  "n": "R3",
+  "p": "El personal laboral:",
+  "o": [
+   "Se clasifica dentro de los empleados públicos.",
+   "No se clasifica dentro de los empleados públicos.",
+   "Se clasifica dentro de los empleados públicos si es fijo."
+  ],
+  "c": 0
+ },
+ {
+  "n": "R4",
+  "p": "Uno de los siguientes es un principio que deben respetar las Administraciones Públicas en su actuación y relaciones:",
+  "o": [
+   "Servicio efectivo a los ciudadanos.",
+   "Contracción de la deuda.",
+   "Dirección participativa."
+  ],
+  "c": 2
+ },
+ {
+  "n": "R5",
+  "p": "Los interesados en un procedimiento administrativo tienen, entre otros, uno de los siguientes derechos:",
+  "o": [
+   "Que los procedimientos se tramiten por personal funcionario de carrera. .",
+   "Aobtener copia de los documentos contenidos en los procedimientos.",
+   "Alsilencio positivo."
+  ],
+  "c": 2
+ },
+ {
+  "n": "R6",
+  "p": "Una de las siguientes es una de las subescalas en que se subdivide la escala de funcionarios de administración local con habilitación de carácter nacional.",
+  "o": [
+   "Intervención por delegación.",
+   "Secretaría por delegación.",
+   "intervención-tesorería."
+  ],
+  "c": null
+ },
+ {
+  "n": "R7",
+  "p": "Los estados de gastos de los presupuestos generales de las entidades locales aplicarán las clasificaciones:",
+  "o": [
+   "Por ejecucución y por control del gasto.",
+   "Funcional y estructural.",
+   "Por programas y económica."
+  ],
+  "c": null
+ },
+ {
+  "n": "R8",
+  "p": "La conducta de naturaleza sexual, desarrollada en el ámbito de organización y dirección de una entidad empleadora o en relación o como consecuencia de una relación laboral, en la que se plantea una amenaza que afecta al empleo o a las condiciones de trabajo de la víctima a fin de obtener provecho sexual, se denomina:",
+  "o": [
+   "Acoso ambiental.",
+   "Acoso sexual.",
+   "Acoso de intercambio."
+  ],
+  "c": null
+ },
+ {
+  "n": "R9",
+  "p": "Una de las siguientes es una de las situaciones administrativas de los funcionarios de carrera:",
+  "o": [
+   "Servicios especiales.",
+   "Atribución de funciones.",
+   "Comparecencia de servicios."
+  ],
+  "c": null
+ },
+ {
+  "n": "R10",
+  "p": "El Plan de Igualdad para las empleadas y empleados del Ayuntamiento de Zaragoza en su Anexo | dedicado al lenguaje de género, define que, “... cuando se establecen condiciones formalmente neutras respecto al sexo pero que resulten desfavorables para las mujeres y carecen, además, de una causa objetiva y justificada”, estamos frente a una situación de:",
+  "o": [
+   "Discriminación negativa.",
+   "Discriminación indirecta.",
+   "Discriminación directa."
+  ],
+  "c": null
+ },
+ {
+  "n": "R11",
+  "p": "La derivación de una toma de agua desde la red generaí de abastecimiento en ei municipio de Zaragoza se realizará mediante:",
+  "o": [
+   "Codo de latón, con sus enlaces correspondientes.",
+   "Grifo de toma o escuadra, tanto de latón como de bronce.",
+   "Grifo de toma o escuadra con cuerpo de fundición dúctil."
+  ],
+  "c": null
+ },
+ {
+  "n": "R12",
+  "p": "Para la realización de la derivación de una toma de agua desde la red general de abastecimiento en el municipio de Zaragoza se utilizará una brida que rodeará a la tubería general de forma completa. En cuanto a los diferentes tipos de brida a utilizar sólo una de las siguientes afirmaciones es correcta, indique cuál:",
+  "o": [
+   "Hay dos tipos de brida normalizados, pudiéndose usar cualquiera de los dos en cualquier caso.",
+   "La utilización de los diferentes tipos de brida se encontrará en función del material de la tubería general.",
+   "La utilización de los diferentes tipos de brida se encontrará en función de los diámetros, tanto de la tubería general como de la tubería de la acometida."
+  ],
+  "c": null
+ },
+ {
+  "n": "R13",
+  "p": "¿Cuál de las siguientes expresiones es correcta?:",
+  "o": [
+   "Las acometidas de agua que sirven a un inmueble son de titularidad municipal, en su tramo ubicado bajo la vía pública.",
+   "Las acometidas de agua que sirven a un inmueble privado son de titularidad privada, pudiendo actuar sobre la misma el Ayuntamiento de Zaragoza en determinadas circunstancias.",
+   "Las acometidas de agua que sirven a un inmueble privado son de titularidad privada, y sólo puede actuar en ellas el propietario de la misma."
+  ],
+  "c": null
+ },
+ {
+  "n": "R14",
+  "p": "Cuando un particular solicita la reparación de la toma de agua que abastece a su propiedad, y que se encuentra averiada, ¿Qué actuaciones debe realizar el Ayuntamiento de Zaragoza?",
+  "o": [
+   "Aportar la mano de obra de instalación del collarín y grifo de toma sobre la tubería general y realizar el corte y restitución del agua de la red general de abastecimiento.",
+   "Únicamente el corte y restitución de agua de la red general de abastecimiento.",
+   "La reparación por parte municipal del tramo de acometida que se encuentre bajo la vía pública."
+  ],
+  "c": null
+ },
+ {
+  "n": "R15",
+  "p": "En una instalación de tubería general de abastecimiento, o conducción para toma de agua realizada con tubería de polietileno, ¿qué tipo de unión es la indicada para realizar la conexión entre dos tuberías? '",
+  "o": [
+   "La unión mediante manguito para electrofusión.",
+   "La unión mediante accesorios mecánicos.",
+   "Las dos respuestas anteriores son correctas."
+  ],
+  "c": null
+ },
+ {
+  "n": "R16",
+  "p": "Las válvulas de mariposa autorizadas para su instalación en la red general de abastecimiento del Ayuntamiento de Zaragoza deberán cumplir con la siguiente característica, en lo referente a su montaje:",
+  "o": [
+   "Cada una de sus bridas dispondrá de 2 tornillos de centrado, de forma que la válvula dispondrá en total de 4 roscas hembras no pasantes.",
+   "Cada una de sus bridas dispondrá de 4 tornillos de centrado, de forma que la válvula dispondrá en total de 8 roscas hembras no pasantes.",
+   "Todos los agujeros de las bridas de la válvula serán pasantes."
+  ],
+  "c": null
+ },
+ {
+  "n": "R17",
+  "p": "Una brida normalizada de diámetro nominal DN-300 mm. y de presión nominal PN-16 atm., ¿cuántos agujeros tiene, y de qué métrica deben de ser los tomillos a colocar en ella?",
+  "o": [
+   "8 agujeros con tornillos de métrica M20.",
+   "12 agujeros con tornillos de métrica M20.",
+   "12 agujeros con tornillos de métrica M24."
+  ],
+  "c": null
+ },
+ {
+  "n": "R18",
+  "p": "La instalación completa de un hidrante a colocar en la vía pública del municipio de Zaragoza, dispondrá de:",
+  "o": [
+   "Un rácor de salida y dos válvulas de corte.",
+   "Dos rácores de salida y una válvula de corte.",
+   "Dos rácores de salida y dos válvulas de corte."
+  ],
+  "c": null
+ },
+ {
+  "n": "R19",
+  "p": "En la realización de un trabajo en el que haya presencia de materiales con amianto, ¿Qué funciones serán propias de un trabajador asignado como recurso preventivo?",
+  "o": [
+   "Mantener contacto continuo y actuar en coordinación con los trabajadores, junto con la observación de que se toman las medidas preventivas contenidas en el procedimiento de trabajo.",
+   "Mantener contacto continuo y actuar en coordinación con los trabajadores, acudiendo con urgencia a ponerse en contacto con su superior directo en el caso de que observe que no se cumplen algunas de las condiciones de seguridad y salud.",
+   "Responsabilizándose de la colocación y retirada de los medios de protección perimetral al inicio del trabajo, y volviendo al lugar al finalizar para comprobar la idoneidad del trabajo ejecutado, y procediendo a la retirada de la protección perimetral de forma segura."
+  ],
+  "c": null
+ },
+ {
+  "n": "R20",
+  "p": "Es necesario realizar un trabajo de fontanería en el interior de una cámara subterránea, en la que sólo se dispone de un acceso desde el exterior. ¿De qué será necesario disponer?",
+  "o": [
+   "Cada trabajador que vaya a introducirse en la cámara deberá disponer de una “Autorización de Trabajo en Espacios Confinados”, cumplimentada y firmada por el “Recurso Preventivo”, que previamente habrá entrado en la cámara para comprobar la viabilidad de la realización del trabajo en materia de seguridad.",
+   "Cada trabajador que vaya a introducirse en la cámara deberá disponer de una “Autorización de Trabajo en Espacios Confinados”, cumplimentada y firmada por el responsable. Deberá estar presente un \"Recurso Preventivo”, que vigilará todas las operaciones desde el interior de la cámara. :",
+   "Cada trabajador que vaya a introducirse en la cámara deberá disponer de una “Autorización de Trabajo en Espacios Confinados”, cumplimentada y firmada por el responsable. Deberá estar presente un “Recurso Preventivo”, que vigilará todas las operaciones desde el exterior de la cámara."
+  ],
+  "c": null
+ },
+ {
+  "n": "R21",
+  "p": "En el caso de Soldadura Eléctrica al Arco, a qué elemento auxiliar del equipo de soldadura nos estamos refiriendo si decimos que: “Se utiliza para sujetar el cable de masa a la pieza a soldar facilitando un buen contacto entre ambos”",
+  "o": [
+   "Pinza de masa.",
+   "Pinza portaelectrodos.",
+   "Pinza eléctrica bipolar."
+  ],
+  "c": null
+ },
+ {
+  "n": "R22",
+  "p": "La función que desarrollan es la transformación de la presión de la botella de gas (150 atm.) a la presión de trabajo (de 0,1 a 10 atm.) de una forma constante. Están situados entre las botellas y los sopletes. ¿A qué parte del equipo para oxiacetileno nos referimos?",
+  "o": [
+   "Manorreductores. :",
+   "Sopletes.",
+   "Válvulas antirretroceso."
+  ],
+  "c": null
+ },
+ {
+  "n": "R23",
+  "p": "Dentro de los equipos de protección individual necesarios para realizar los trabajos de soldadura tenemos: SEÑALAR LA RESPUESTA INCORRECTA.",
+  "o": [
+   "Yelmo de soldador (Casco y careta de protección).",
+   "Polainas de material plástico. .",
+   "Mandil de cuero."
+  ],
+  "c": null
+ },
+ {
+  "n": "R24",
+  "p": "Cuando realizamos la técnica de soldeo TIG, que gas de protección se usa generalmente.",
+  "o": [
+   "Gas CO.",
+   "Gas Argón.",
+   "Gas Butano."
+  ],
+  "c": null
+ },
+ {
+  "n": "R25",
+  "p": "En el caso de la soldadura oxiacetilénica el calor lo proporciona una llama obtenida por combustión de un gas combustible con un coburente (oxígeno). Cuál es el gas combustible más utilizado en este tipo de soldadura:",
+  "o": [
+   "Acetileno. - b) Argón.",
+   "Nitrógeno."
+  ],
+  "c": null
+ },
+ {
+  "n": "R26",
+  "p": "¿Cuál de los siguientes gases se obtiene de la destilación del petróleo y se envasa licuado?:",
+  "o": [
+   "Oxígeno.",
+   "Propano.",
+   "Acetileno."
+  ],
+  "c": null
+ },
+ {
+  "n": "R27",
+  "p": "El Servicio de Prevención tendrá carácter interdisciplinario, debiendo sus medios ser apropiados para cumplir sus funciones. Para ello se tendrán en cuenta algunas circunstancias. Señalar la respuesta INCORRECTA.",
+  "o": [
+   "Tipos de riesgo a los que puedan encontrarse expuestos los trabajadores.",
+   "Tamaño de la empresa.",
+   "Distribución de riesgos de los trabajadores."
+  ],
+  "c": null
+ },
+ {
+  "n": "R28",
+  "p": "El empresario podrá asumir personalmente las funciones señaladas en el apartado 1 del artículo 30 de la Ley 31/1995 en las empresas de hasta:",
+  "o": [
+   "10 trabajadores.",
+   "15 trabajadores.",
+   "20 trabajadores."
+  ],
+  "c": null
+ },
+ {
+  "n": "R29",
+  "p": "¿Aqué herramienta de fontanería se refiere la imagen?",
+  "o": [
+   "Mordaza. A",
+   "Cortatubos. S",
+   "Curvatubos."
+  ],
+  "c": null
+ },
+ {
+  "n": "R30",
+  "p": "Es una herramienta que ofrece un agarre perfecto y excepcional, y esto se utiliza para lograr un manejo perfecto a los instrumentos que han perdido su forma natural. A qué herramienta nos estamos refiriendo:",
+  "o": [
+   "La llave grifa o llave Stillson.",
+   "Tenazas grip o alicates a presión.",
+   "La llave inglesa."
+  ],
+  "c": null
+ },
+ {
+  "n": "R31",
+  "p": "Para que casos, en las instalaciones Térmicas, según el RITE, el titular de la instalación podrá realizar con personal propio el mantenimiento de sus instalaciones, si se cumplen los requisitos exigidos en el Art. 41 del RITE referente a camet profesional en instalaciones térmicas y este autorizado por el Órgano competente de la comunidad:",
+  "o": [
+   "Para cualquier potencia de la instalación. :",
+   "Solo para potencias menores de 5 kW.",
+   "Para potencias de la instalación comprendidas entre 5 y 70 kW."
+  ],
+  "c": null
+ },
+ {
+  "n": "R32",
+  "p": "Según el RITE, las instalaciones térmicas que requieren Salas de Maquinas de riesgo alto son aquellas que cumplen una de las siguientes condiciones:",
+  "o": [
+   "Las que trabajan con temperaturas del agua superior a 100 “C.",
+   "Las que se encuentran en edificios de publica concurrencia.",
+   "Las que cumplen simultáneamente las dos condiciones anteriores."
+  ],
+  "c": null
+ },
+ {
+  "n": "R33",
+  "p": "Las conexiones entre tuberías y equipos accionados por motor (bomba de circulación), en las instalaciones térmicas indicadas en el RITE, se ejecutarán con elementos elásticos cuando:",
+  "o": [
+   "La potencia del motor sea superior a 3 KW.",
+   "La potencia del motor sea superior a 1 kW.",
+   "- Siempre es obligatorio. -"
+  ],
+  "c": null
+ },
+ {
+  "n": "R34",
+  "p": "Una instalación de distribución de tuberías para radiadores de calefacción, con retorno invertido se caracteriza por :",
+  "o": [
+   "“La conexión de las tuberías de ida y retorno en el radiador están siempre en lados opuestos.",
+   "En el circuito hidráulico, las pérdidas de carga en los emisores más próximos y más alejados a la caldera están compensadas.",
+   "La distribución se realiza mediante sistema monotubular."
+  ],
+  "c": null
+ },
+ {
+  "n": "R35",
+  "p": "Los grupos de presión de caudal variable, en general, permiten deposito de presión de menor tamaño y además:",
+  "o": [
+   "Noes necesario que dispongan en algunos casos de deposito de acumulación.",
+   "El accionamiento de las bombas se realiza con sistema estrella-triangulo.",
+   "Noes necesario que dispongan de presostato para su accionamiento o control."
+  ],
+  "c": null
+ },
+ {
+  "n": "R36",
+  "p": "El emplazamiento de los extintores debe ser tal que, el recorrido horizontal desde cualquier punto del sector de incendio considerado como origen de evacuación, hasta el extintor no superará:",
+  "o": [
+   "20m.",
+   "10 615 m según los casos.",
+   "5m."
+  ],
+  "c": null
+ },
+ {
+  "n": "R37",
+  "p": "Las nuevas instalaciones destinadas a Bocas de Incendio Equipadas (BIE), en general, se dotan con equipos, BIE, de diámetro 25 mm y no de 45 mm, debido a:",
+  "o": [
+   "Las mangueras son de mayor longitud. -",
+   "Por proporcionar mayor caudal de agua.",
+   "Son de más fácil manejo."
+  ],
+  "c": null
+ },
+ {
+  "n": "R38",
+  "p": "Según el tipo o configuración del grupo de presión destinado a la red de BIE, no es obligatorio algún equipo de los definidos a continuación:",
+  "o": [
+   "Bomba principal y auxiliar.",
+   "Válvula de retención y válvula de corte. -",
+   "Depósito de cebado."
+  ],
+  "c": null
+ },
+ {
+  "n": "R39",
+  "p": "Según el Pliego de Prescripciones Técnicas de Infraestructuras municipales, las canalizaciones de agua cuando se sitúen en zanjas, se colocarán :",
+  "o": [
+   "En el fondo compactado de las zanjas y sobre una capa de arena de espesor variable según diámetro.",
+   "Sobre la solera de hormigón que será obligatóriamente la base de la zanja.",
+   "Ninguna de las dos respuestas anteriores es valida."
+  ],
+  "c": null
+ },
+ {
+  "n": "R40",
+  "p": "Porque se recomienda no utilizar juntas realizadas con corchetes de ladrillo, en tuberías de hormigón para las canalizaciones de saneamiento?",
+  "o": [
+   "Por ser el tiempo de ejecución muy elevado.",
+   "Por no conseguir una adecuada estanquidad.",
+   "Por no ser compatibles los materiales empleados."
+  ],
+  "c": null
+ },
+ {
+  "n": "R41",
+  "p": "Los sistemas de evacuación en la red privada pueden ser:",
+  "o": [
+   "Mixto o semiseparativo",
+   "Separativos",
+   "Ambas respuestas a) y b) son correctas"
+  ],
+  "c": null
+ },
+ {
+  "n": "R42",
+  "p": "La pérdida de carga debida a los elementos singulares de la conducción se denomina:",
+  "o": [
+   "Lineal",
+   "De rozamiento -",
+   "Localizada"
+  ],
+  "c": null
+ },
+ {
+  "n": "R43",
+  "p": "¿A qué se denomina en fontanería “golpe de ariete”?",
+  "o": [
+   "Ala velocidad del agua al salir del grifo.",
+   "Ala variación brusca de presión de un fluido dentro de una tubería.",
+   "Ala presión que soporta la tubería. -"
+  ],
+  "c": null
+ },
+ {
+  "n": "R44",
+  "p": "La presión en cualquier punto de consumo no debe superar:",
+  "o": [
+   "500 KPa",
+   "250 KPa",
+   "300 KPa"
+  ],
+  "c": null
+ },
+ {
+  "n": "R45",
+  "p": "En las instalaciones de suministro de agua, se dispondrán sistemas antirretorno para evitar la inversión del sentido del flujo:",
+  "o": [
+   "Antes de los contadores",
+   "Después de los aparatos de refrigeración o climatización",
+   "En los tubos de alimentación no destinados a usos domésticos"
+  ],
+  "c": null
+ },
+ {
+  "n": "R46",
+  "p": "Dentro de los Sistemas antirretorno que podemos encontrar en el mercado están:",
+  "o": [
+   "Desconectadores",
+   "Válvulas antirretorno",
+   "Ambas respuestas a) y b) son correctas"
+  ],
+  "c": null
+ },
+ {
+  "n": "R47",
+  "p": "¿Cuál es la fórmula que demuestra la relación entre caudal (Q), volumen (V) y tiempo (t)?:",
+  "o": [
+   "Q=V/t",
+   "Q=t/V",
+   "Q=V/2t"
+  ],
+  "c": null
+ },
+ {
+  "n": "R48",
+  "p": "¿Qué tipo de tubos están prohibidos debido a las alteraciones que producen en la potabilidad del agua?:",
+  "o": [
+   "Fundición.",
+   "Aluminio y aquellos que contengan plomo.",
+   "De cobre con uniones sin soldadura."
+  ],
+  "c": null
+ },
+ {
+  "n": "R49",
+  "p": "Indique la afirmación correcta en cuanto a la sección de un tubo y la velocidad del agua que circula dentro del mismo:",
+  "o": [
+   "A mayor sección, menor velocidad.",
+   "A mayor sección, mayor velocidad.",
+   "A menor sección, menor velocidad."
+  ],
+  "c": null
+ },
+ {
+  "n": "R50",
+  "p": "El cálculo del valor de la pérdida de carga en una instalación dependerá de los siguientes parámetros. Indica cual es incorrecto:",
+  "o": [
+   "El caudal de agua que va a circular.",
+   "La presión estática del agua.",
+   "El número y forma de los accesorios necesarios."
+  ],
+  "c": null
+ },
+ {
+  "n": "R1",
+  "p": "Los procedimientos administrativos podrán iniciarse:",
+  "o": [
+   "A solicitud del interesado.",
+   "En cualquier registro válido.",
+   "Necesariamente por representante legal."
+  ],
+  "c": 0
+ },
+ {
+  "n": "R2",
+  "p": "La Constitución Española fue aprobada en:",
+  "o": [
+   "1979",
+   "1980",
+   "1978"
+  ],
+  "c": 2
+ },
+ {
+  "n": "R3",
+  "p": "La selección de funcionarios interinos habrá de realizarse mediante procedimientos ágiles que respetarán en todo caso los principios de:",
+  "o": [
+   "Igualdad, mérito, capacidad y publicidad.",
+   "Igualdad, mérito, capacidad, transparencia y publicidad.",
+   "Igualdad, mérito, capacidad, independencia, discrecionalidad técnica y publicidad."
+  ],
+  "c": 0
+ },
+ {
+  "n": "R4",
+  "p": "El Estatuto de Autonomía de Aragón dispone los siguientes tipos de competencias en los Artículos 71, 75 y 77:",
+  "o": [
+   "Propias, impropias y compartidas.",
+   "Transferidas, no transferidas y compartidas.",
+   "Exclusivas, compartidas y ejecutivas."
+  ],
+  "c": 2
+ },
+ {
+  "n": "R5",
+  "p": "Dentro de los principios éticos que recoge el artículo 53 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el Texto Refundido de la Ley del Estatuto Básico del Empleado Público se encuentra el que los empleados públicos:",
+  "o": [
+   "Informarán a los ciudadanos sobre aquellas materias o asuntos que tengan derecho a conocer, y facilitarán el ejercicio de sus derechos y el cumplimiento de sus obligaciones.",
+   "Obedecerán las instrucciones y órdenes profesionales de los superiores, salvo que constituyan una infracción manifiesta del ordenamiento jurídico.",
+   "Respetarán la Constitución y el resto de normas que integran el ordenamiento jurídico. SEGUNDO EJERCICIO OFICIAL FONTANERA/O (CONSOLIDACIÓN EMPLEO TEMPORAL) (CUAL ES LA RESPUESTA CORRECTA O MAS CORRECTA DE LAS SIGUIENTES PREGUNTAS) SUPUESTO NÚM. 1. Se ha producido una rotura en la red general de abastecimiento de agua. Dicha rotura se encuentra en un tubo de fibrocemento de 300 mm. de diámetro nominal, y de 4 m. de longitud. Además se indica que la rotura se ha producido en un punto bajo relativo de la rasante de la conducción, y que se encuentran vecinos afectados por el corte de agua realizado."
+  ],
+  "c": 2
+ },
+ {
+  "n": "R1",
+  "p": "Se propone sustituir la tubería afectada por otra de material fundición dúctil. ¿Qué elementos de unión es posible que puedan utilizarse para conexionar la nueva tubería a colocar con la tubería existente?",
+  "o": [
+   "Con dos manguitos de reparación.",
+   "Con dos uniones universales de tolerancia: 295-325 mm.",
+   "Con dos uniones universales de tolerancia: 315-345 mm.",
+   "Con dos uniones universales de tolerancia: 328-358 mm."
+  ],
+  "c": 0
+ },
+ {
+  "n": "R2",
+  "p": "¿Cuál será la forma más procedente de realizar la reparación?",
+  "o": [
+   "Se realizarán dos cortes en el tramo de tubería afectado, sustituyendo dicho tramo con tubería de fundición dúctil.",
+   "Se buscarán, siempre que sea posible, las dos uniones gibault del tubo de fibrocemento afectado, para sustituir el tubo roto completamente en toda su longitud.",
+   "Se realizará la sustitución del tubo roto, más parte de otro tubo para utilizar la longitud total útil - de un tubo completo de fundición dúctil (6 m.).",
+   "Se prolongará la reparación hasta los 12 metros de longitud, para aprovechar enteros dos tubos de fundición dúctil, y además no cortar en tubería de fibrocemento."
+  ],
+  "c": 2
+ },
+ {
+  "n": "R3",
+  "p": "Dado que se trata de un punto bajo se decide la colocación de un desagiie. ¿De qué diámetro nominal y material podrá ser la tubería a utilizar como conducción del desagiie?",
+  "o": [
+   "de 80 mm. de fundición dúctil.",
+   "de 99 mm. de polietileno",
+   "de 100 mm. de fundición dúctil.",
+   "de 110 mm. de P.V.C."
+  ],
+  "c": 0
+ },
+ {
+  "n": "R4",
+  "p": "¿Qué condición deberá cumplir obligatoriamente la conducción del desagie en su conexión con la red municipal de alcantarillado?",
+  "o": [
+   "Deberá disponer de una válvula de retención.",
+   "Deberá conectar a una cota superior a la inundable.",
+   "Deberá conectar con aproximadamente la misma dirección y mismo sentido que el del flujo del agua del saneamiento.",
+   "Deberá conectar justo frente a la ubicación de los pates de acceso al fondo del pozo de registro."
+  ],
+  "c": 2
+ },
+ {
+  "n": "R5",
+  "p": "Habida cuenta de que se trata de un trabajo con presencia de materiales con amianto, es obligatoria la presencia de un Recurso Preventivo. ¿Quién podrá realizar esta función?",
+  "o": [
+   "El trabajador que sea asignado por escrito por un superior jerárquico.",
+   "Un superior jerárquico a los que realizan el trabajo debidamente formado que se encuentre al cargo de la ejecución, aunque no haya sido asignado por otro superior suyo.",
+   "Un trabajador que fuera en su momento asignado para tal fin en el Plan de Trabajo o en una Instrucción Operativa.",
+   "El que disponga de una mayor antiguedad en el puesto de trabajo que ocupa de entre todos los que realizan el trabajo. SUPUESTO NÚM. 2"
+  ],
+  "c": 2
+ },
+ {
+  "n": "R2",
+  "p": "Tras la entrada al Taller de Fontanería de varias personas de nuevo ingreso, se decide por parte de la persona responsable realizar una reunión informativa acerca de los riesgos inherentes a la profesión de oficial fontanera/o. Se revisan las máquinas y herramientas del taller repasando el manual de instrucciones y los posibles riesgos en su uso. Se revisa también las condiciones de trabajo, haciendo especial mención a la prevención de riesgos laborales y en particular a los Servicios de Prevención. Además se tendrá en cuenta el apartado de soldadura y corte de metales, ya que en este periodo en particular se están realizando diversos trabajos en esta materia. 6.- Herramienta manual de corte que se utiliza para el roscado manual de pernos y tornillos, que deben estar calibrados de acuerdo con la característica de la rosca que se trate. ¿A qué herramienta nos estamos refiriendo?",
+  "o": [
+   "Terraja.",
+   "Abocinador.",
+   "Abocardador.",
+   "Llave aireador."
+  ],
+  "c": 2
+ },
+ {
+  "n": "R7",
+  "p": "La imagen anexa corresponde a: | >",
+  "o": [
+   "Llave de grifa. ¿ - |",
+   "Llave especial para el WC. ” a“ |",
+   "Llave sueca. | | ! |",
+   "Llave lavabo tuerca plana. —"
+  ],
+  "c": null
+ },
+ {
+  "n": "R8",
+  "p": "Con respecto al equipo para oxiacetileno: “Son dispositivos de seguridad instalados en las conducciones y que sólo permiten el paso de gas en un sentido impidiendo, por tanto, que la llama pueda retroceder”. Señalar la respuesta correcta:",
+  "o": [
+   "Válvula anticomburente.",
+   "Válvula anticombustión.",
+   "Válvula antirretroceso.",
+   "Válvula manorreductora."
+  ],
+  "c": null
+ },
+ {
+  "n": "R9",
+  "p": "La ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales regula en el Capítulo IV los Servicios de Prevención. En el artículo 32 bis de este capítulo se regula la presencia de los recursos preventivos. Se consideran recursos preventivos, a los que el empresario podrá asignar la presencia, los siguientes: SEÑALAR LA RESPUESTA INCORRECTA",
+  "o": [
+   "Uno o varios trabajadores designados de la empresa. -",
+   "Uno o varios trabajadores designados de la Mutua Aseguradora.",
+   "Uno o varios miembros del servicio de prevención propio de la empresa.",
+   "Uno o varios miembros del o los servicios de prevención ajenos concertados por la empresa."
+  ],
+  "c": null
+ },
+ {
+  "n": "R10",
+  "p": "Los servicios de prevención deberán estar en condiciones de proporcionar a la empresa el asesoramiento y apoyo que precise en función de los tipos de riesgo en ella existentes y en lo referente a: SENALAR LA RESPUESTA INCORRECTA",
+  "o": [
+   "La prestación de los primeros auxilios y planes de emergencia.",
+   "La vigilancia de la salud de los trabajadores en relación con los riesgos derivados del trabajo. . c) La planificación de la actividad preventiva y la determinación de las prioridades en la adopción de las medidas preventivas 'y la vigilancia de su eficacia.",
+   "El diseño, implantación y aplicación de un plan de integración indefinida de los trabajadores ajenos a la empresa. SUPUESTO NUM.3 En un Edificio municipal hay instalada una red contra incendios con BIE, disponiendo de un grupo de presión, se adjunta un esquema tipo y se plantean los siguientes supuestos."
+  ],
+  "c": null
+ },
+ {
+  "n": "R11",
+  "p": "En el citado esquema, cual es la función del elemento que esta reseñado en su interior con la letra C:",
+  "o": [
+   "Medir los consumos mensuales de agua de la instalación.",
+   "Poder verificar el caudal proporcionado por los equipos de bombeo.",
+   "Controlar el arranque de la bomba principal.",
+   "Ninguna de las respuestas anteriores es valida."
+  ],
+  "c": null
+ },
+ {
+  "n": "R12",
+  "p": "Si esta instalación fuese de las denominadas de aspiración negativa (Deposito de acumulación situado a nivel inferior que las Bombas) que elemento de los siguientes sería obligatorio en su instalación:",
+  "o": [
+   ". Motor de la bomba principal de tipo Diesel.",
+   "Válvula de pie en las tuberías de aspiración.",
+   "Válvula automática de corte en la impulsión.",
+   "Colector común en aspiración."
+  ],
+  "c": null
+ },
+ {
+  "n": "R13",
+  "p": "Cuando en una instalación de las denominadas de aspiración negativa, nos indican que se ha perforado el depósito de cebado, quieren decir que:",
+  "o": [
+   "El depósito de acumulación de 24 m* tiene una fuga o rotura.",
+   "El depósito que alimenta a la red de aspiración, de las bombas, tiene pérdidas o fugas.",
+   "El depósito de membrana se ha perforado.",
+   "Ninguna de las tres opciones anteriores es válida."
+  ],
+  "c": null
+ },
+ {
+  "n": "R14",
+  "p": "Nos avisan del edificio en el que se encuentra la instalación de BIE, que alguien ha actuado con una Boca de Incendio para sofocar un conato de incendio y después de verter grandes cantidades de agua, el encargado del edificio nos indica que la Bomba principal no se ha parado, ¿Que se debe de hacer para intentar solucionar este supuesto problema?",
+  "o": [
+   "Cambiar el fusible que controla el mando de la Bomba Principal.",
+   "Verificar con un polímetro y el esquema de la instalación eléctrica, si se ha soltado algún conductor.",
+   "Sustituir la batería situada en el cuadro de control.",
+   "Ninguna de las tres verificaciones anteriores es lógica."
+  ],
+  "c": null
+ },
+ {
+  "n": "R15",
+  "p": "Nos avisan de la instalación indicada en el anterior apartado, señalando que se ha producido una fuga de agua en una de las canalizaciones que hay en el pasillo y que alimenta a una BIÉ de 25 mm; para poder repararlo cual sería el elemento más adecuado que se debe llevar? .",
+  "o": [
+   "Una canalización de polietileno de diámetro 1 1/2”.",
+   "Una canalización de acero inoxidable de 3/4”.",
+   "Canalización de acero de diámetro 1 1/2”.",
+   "Canalización de cobre de 3/4” . SUPUESTO NUM. 3 ” ZA Z Z b Z | —É z 7 7 % z , z z % Z Z 72727224 | ALLPLLSLLILILLA. = E l O V \" E de A — E | e = Ss. TITT = | E. : | Le] a ó h vo => a ELECTRICO | NA xa NA : : : | a | lL-.—.—- 1 | | No ho e V V No ÓN o PAUL SON ; , | | | COLECTOR l | >< — p LA MED \" - A Ka mu — | = 0 — — — Z . ; | ; | : : | | t ' _ v \" | —_ - ; ; e : ; | - : : | L . | —_ e | - s | | ! : : ; ; ; . | | . - : | : | , | . | : : : ; 15 : ' y ; | - SUPUESTO NÚM. 4 Se va a realizar un plan de mantenimiento y conservación de las instalaciones de saneamiento de los edificios municipales según el DB SH5 del CTE."
+  ],
+  "c": null
+ },
+ {
+  "n": "R16",
+  "p": "Se deberán limpiar los sumideros de locales húmedos y cubiertas transitables, y los botes sifónicos",
+  "o": [
+   "Cada 3 meses.",
+   "Una vez al año. ce) Cada 6 meses.",
+   "Cada dos años."
+  ],
+  "c": null
+ },
+ {
+  "n": "R17",
+  "p": "Los sumideros y calderetas de cubiertas no transitables se limpiarán, al menos",
+  "o": [
+   "Una vez al año.",
+   "Cada 3 meses.",
+   "Dos veces al año.",
+   "Cada 6 meses."
+  ],
+  "c": null
+ },
+ {
+  "n": "R18",
+  "p": "Serevisarán los colectores suspendidos, se limpiarán las arquetas sumidero y el resto de posibles elementos de la instalación tales como pozos de registro, bombas de elevación",
+  "o": [
+   "Cada 6 meses.",
+   "Dos veces al año.",
+   "Una vez al año.",
+   "Cada 3 meses."
+  ],
+  "c": null
+ },
+ {
+  "n": "R19",
+  "p": "Se procederá a la limpieza de arquetas de pie de bajante, de paso y sifónicas o antes si se apreciaran olores.",
+  "o": [
+   "Cada año.",
+   "Cada 10 años .",
+   "Cada 2 años.",
+   "Cada 5 años."
+  ],
+  "c": null
+ },
+ {
+  "n": "R20",
+  "p": "Se limpiará el separador de grasas y fangos si este existiera",
+  "o": [
+   "Cada 6 meses.",
+   "Dos veces al año.",
+   "Una vez al año.",
+   "Cada 3 meses. 1.C. de Zaragoza a 10 de mayo de 2019"
+  ],
+  "c": null
+ }
+]

@@ -1,0 +1,97 @@
+[
+ {
+  "n": "1",
+  "p": "¿Qué mecanismo es el elemento del esquema de potencia y mando identificado como F1, que protege y cómo actúa? .",
+  "o": [
+   "Unrelé térmico, protege al motor y actúa por sobrecargas de baja intensidad de larga duración y por ausencia de fase.",
+   "Unrelé magnetotérmico, protege al motor y actúa por sobrecargas transitorias de alta intensidad de corta duración y por ausencia de fase.",
+   "Un relé térmico, protege el cableado del circuito de fuerza y de mando.",
+   "a,b yc son correctas"
+  ],
+  "c": 0
+ },
+ {
+  "n": "2",
+  "p": "¿Qué dos contactores ponen en marcha el motor en conexión estrella?",
+  "o": [
+   "KM5 y KM3",
+   "KM1 y KM3",
+   "KM1 y KM5",
+   "Ninguno de los anteriores."
+  ],
+  "c": 1
+ },
+ {
+  "n": "3",
+  "p": "El contacto temporizado actuá:",
+  "o": [
+   "Después del tiempo seleccionado del temporizador a la conexión de KM1",
+   "Después de la desconexión del contactor que hace la estrella",
+   "Ala desconexión de KM1",
+   "Alaconexión de KM1 - 4 Supongamos que el esquema acciona un motor trifásico P=75CV,coseno de fi=0,7 y rendimiento=0,9. Y la linea es de 400 voltios.",
+   "Intensidad triangulo = 120.44 Amperios. Intensidad estrella = 69.61 Amperios.",
+   "Intensidad triangulo = 120.44 Amperios. Intensidad estrella = 40.14 Amperios.",
+   "Intensidad triangulo = 126.44 Amperios. Intensidad estrella = 42.14 Amperios.",
+   "Intensidad triángulo = 78 Amperios. Intensidad estrella = 26 Amperios. :"
+  ],
+  "c": 0
+ },
+ {
+  "n": "5",
+  "p": "Supongamos un motor trifásico de rotor en cortocircuito de 2 polos con una potencia absorvida y Pz= 20 KVA y conectado a una red lil de 400V 50 Hz. La velocidad en revoluciones por minuto sera de:",
+  "o": [
+   "1500 rpm en conexión estrella, 3000 rom conexión triángulo.",
+   "750 rpm en conexión estrella, 1500 rem conexión triángulo. .",
+   "3000 rpm conexión estrella, 3000 rem conexión triangulo.",
+   "1500 rpm en conexión estrella, 1500 rem conexión triangulo. SUPUESTO PRACTICO N.2 2 Tenemos diez baterías de 3V de iguales características y cuatro lámparas de 12W 6V. :"
+  ],
+  "c": 2
+ },
+ {
+  "n": "6",
+  "p": "¿Cuál será la capacidad en amperios hora obtenida al conectarlas en serie?",
+  "o": [
+   "La de una de ellas multiplicada por diez - - b) La misma que una de las baterías",
+   "La de una de ellas dividida por diez",
+   "La de una de ellas multiplicada por diez restando las pérdidas internas Le ¿Cómo las conectaremos para obtener el mejor rendimiento?",
+   "En serie con las baterías.",
+   "Conexión mixta de lámparas con todas las baterías.",
+   "En paralelo con las baterías en paralelo.",
+   "En serie con ocho baterías."
+  ],
+  "c": 1
+ },
+ {
+  "n": "8",
+  "p": "Estas mismas lámparas se conectan dos en serie y a su vez en paralelo con las otras dos en serie.¿Cómo se hará la conexión para obtener el mejor rendimiento?",
+  "o": [
+   "Con todas la baterías en paralelo.",
+   "Con cuatro baterías en serie.",
+   "Con dos baterías en serie y a su vez otras dos en paralelo.",
+   "Con todas las baterías en serie."
+  ],
+  "c": 1
+ },
+ {
+  "n": "9",
+  "p": "¿Qué máxima tensión se puede obtener independientemente de la tensión nominal de las lámparas?",
+  "o": [
+   "24v.",
+   "12V.",
+   "30v.",
+   "48v."
+  ],
+  "c": 2
+ },
+ {
+  "n": "10",
+  "p": "Se conectan dos baterías en serie para alimentar una lámpara, teniendo en cuenta que la capacidad de la batería es de 4Ah. ¿Cuánto durará la carga de la batería?",
+  "o": [
+   "Cuatro horas.",
+   "Ocho horas.",
+   "Seis horas.",
+   "Dos horas. Zaragoza 26 de septiembre de 2020"
+  ],
+  "c": 3
+ }
+]

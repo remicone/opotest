@@ -1,0 +1,449 @@
+[
+ {
+  "n": "1",
+  "p": "Es lógico que, ante la baja calidad de un servicio con atención al público, éste se queje. En atención a la ciudadanía una queja debe entenderse como...",
+  "o": [
+   "Una oportunidad para descubrir nuestros déficits y demostrar nuestras competencias.",
+   "La expresión de las excesivas expectativas de la ciudadanía respecto de los servicios públicos.",
+   "La falta de comprensión de los procedimientos de trabajo."
+  ],
+  "c": 0
+ },
+ {
+  "n": "2",
+  "p": "En el apartado de metodología el Plan de Igualdad establece que debe ser de carácter...",
+  "o": [
+   "Colectivo-integral.",
+   "Integral-participativa.",
+   "Activa-participativa."
+  ],
+  "c": 0
+ },
+ {
+  "n": "3",
+  "p": "De conformidad con el artículo 53 del Real Decreto Legislativo 5/2015, señale cuál no es un principio de ético de los empleados públicos",
+  "o": [
+   "No aceptar ningún trato de favor o situación que implique privilegio o ventaja injustificada, por parte de personas físicas o entidades privadas",
+   "Los empleados públicos respetarán la Constitución y el resto de normas que integran el ordenamiento jurídico",
+   "Contraer obligaciones económicas e intervenir en operaciones financieras"
+  ],
+  "c": 2
+ },
+ {
+  "n": "4",
+  "p": "Señale la respuesta correcta según lo establecido en el art. 54.2 del Real Decreto Legislativo 5/2015 de 30 de octubre. .",
+  "o": [
+   "El desempeño de las tareas correspondientes a su puesto de trabajo se realizará de forma presencial cumpliendo la jornada y el horario establecidos.",
+   "El desempeño de las tareas correspondientes a su puesto de trabajo se realizará de forma diligente y cumpliendo la jomada y el horario establecidos. :",
+   "El desempeño de las tareas correspondientes a su puesto de trabajo se realizará de forma ordenada pudiéndose fuera de la jornada normalizada."
+  ],
+  "c": 1
+ },
+ {
+  "n": "5",
+  "p": "¿En qué artículo del Real Decreto Legislativo 5/2015 de 30 de octubre se regulan los _— principios de conducta de los empleados públicos?",
+  "o": [
+   "14",
+   "33",
+   "54"
+  ],
+  "c": 2
+ },
+ {
+  "n": "6",
+  "p": "En una tubería de fundición dúctil de diámetro nominal 200 mm., ¿qué dimensión representa dicha magnitud?",
+  "o": [
+   "El diámetro exterior de la tubería, que debe ser constante para posibilitar las conexiones. — b) El diámetro interior, que debe ser constante para que se cumplan los cálculos hidráulicos.",
+   "Ninguna de las respuestas anteriores es correcta, ya que el diámetro interior varía en función de la clase de la clase de presión."
+  ],
+  "c": 2
+ },
+ {
+  "n": "7",
+  "p": "En la vigente Ordenanza para la Ecoeficiencia y la Calidad de la Gestión Integral del Agua se definen dos tipos de depósitos domiciliarios de agua. ¿Qué indica la mencionada Ordenanza respecto de ambos?",
+  "o": [
+   "La Ordenanza autoriza de igual forma tanto los depósitos atmosféricos como los estancos a . presión, sin establecer ningún régimen especial para ninguno de ellos.",
+   "La Ordenanza dispone de un régimen específico para los depósitos atmosféricos.",
+   "El depósito estanco a presión se encuentra desautorizado en determinadas circunstancias."
+  ],
+  "c": 1
+ },
+ {
+  "n": "8",
+  "p": "¿Qué presión mínima establece la Ordenanza para la Ecoeficiencia y la Calidad de la Gestión Integral del Agua, para que no sea necesario en un edificio la implantación de instalaciones complementarias de aumento de presión?",
+  "o": [
+   "1,5 kg/cm” en el punto más alto de consumo.",
+   "2 kg/cm? en el punto más alto de consumo. ]",
+   "3 kg/em* en la derivación de la toma de agua en la vía pública."
+  ],
+  "c": 0
+ },
+ {
+  "n": "9",
+  "p": "Cuál de las siguientes expresiones es correcta:",
+  "o": [
+   "Las acometidas de agua que sirven a un inmueble privado son de titularidad privada, correspondiendo al titular su mantenimiento.",
+   "Las acometidas de agua que sirven a un inmueble privado son de titularidad municipal, una vez que se hayan construido por el promotor y autorizado por el Ayuntamiento.",
+   "Las acometidas de agua que sirven a un inmueble privado son de titularidad privada, y sólo puede actuar en ellas el propietario de la misma."
+  ],
+  "c": 0
+ },
+ {
+  "n": "10",
+  "p": "En la Ordenanza para la Ecoeficiencia y la Calidad de la Gestión Integral del Agua se indica la forma de realizar la instalación de abastecimiento de agua para el caso de que sea necesaria la utilización de grupo de bombeo. Para este caso:",
+  "o": [
+   "El bombeo deberá realizarse a un depósito elevado desde donde partirá la única batería de contadores.",
+   "Obligatoriamente todas las tomas domiciliarias partirán del grupo de bombeo, dado que sólo puede existir una batería de contadores.",
+   "Se podrá realizar doble batería de contadores, dejando una batería no conectada al bombeo, siempre que se cumplan las presiones mínimas."
+  ],
+  "c": 2
+ },
+ {
+  "n": "11",
+  "p": "¿En qué consiste el método de unión de dos tubos de polietileno mediante “electrofusión”? -",
+  "o": [
+   "Es la unión de ambos tubos mediante un manguito que contiene en ambos lados espiras por la que se hace pasar corriente a baja tensión (24-40 V) para que se unan por fusión cada tubo con el manguito.",
+   "Es la unión de ambos tubos utilizando un manguito que contiene en ambos lados espiras por la que se hace pasar corriente a baja tensión (24-40 V) para que se unan por fusión las puntas de ambos tubos, pudiendo retirar posteriormente el manguito.",
+   "Es la unión de ambos tubos mediante un manguito que contiene en su parte central espiras por la que se hace pasar corriente a baja tensión (125-220 V) para que se unan por fusión las puntas de ambos tubos, pudiendo retirar posteriormente el manguito."
+  ],
+  "c": 0
+ },
+ {
+  "n": "12",
+  "p": "¿Qué significa que una tubería de polietileno sea de “Alta Densidad” (PE-100)?",
+  "o": [
+   "Que el polietileno con el que está fabricado esa tubería tiene una mayor resistencia que los de baja (PE-40) o media densidad (PE-80).",
+   "Que es una tubería con un diámetro interior de 100 mm.",
+   "Que es una tubería que tiene una Presión de Funcionamiento Admisible de 10 atmósferas (es decir 10 kg/cm”). 2 ."
+  ],
+  "c": 0
+ },
+ {
+  "n": "13",
+  "p": "Una brida normalizada DN-200 mm. de PN-16 atm. dispondrá de:",
+  "o": [
+   "8 agujeros de 20 mm. de diámetro.",
+   "- 12 agujeros de 23 mm. de diámetro.",
+   "12 agujeros de 20 mm. de diámetro."
+  ],
+  "c": 1
+ },
+ {
+  "n": "14",
+  "p": "¿Cuál de las siguientes características debe cumplir la compuerta de una “válvula de compuerta”, para que pueda ser autorizada para su instalación en la red general de abastecimiento del Ayuntamiento de Zaragoza?",
+  "o": [
+   "Debe ser de fundición dúctil vulcanizada con EPDM (etileno-propileno).",
+   "Debe ser una compuerta fabricada completamente con EPDM (etileno-propileno).",
+   "Debe ser de acero inoxidable vulcanizada con NBR (caucho-nitrílico)."
+  ],
+  "c": 0
+ },
+ {
+  "n": "15",
+  "p": "Las tuberías que contengan fluidos con temperatura inferior a la temperatura ambiente del local es importante que dispongan de aislamiento:",
+  "o": [
+   "De espesor adecuado y con barrera de vapor.",
+   "Siempre de espesor superior a.5 cm.",
+   "La terminación del aislamiento será con chapa de aluminio. -"
+  ],
+  "c": 0
+ },
+ {
+  "n": "16",
+  "p": "Según el CTE las tuberías de agua fría deben discurrir separadas de las de ACS por una distancia de:",
+  "o": [
+   "4 cm como mínimo.",
+   "10 em como mínimo. !",
+   "Ninguna de las dos respuestas es válida."
+  ],
+  "c": 0
+ },
+ {
+  "n": "17",
+  "p": "Las redes de tuberías destinadas a las instalaciones de BIE, ubicadas en los pasillos de los edificios, se pueden ejecutar de los materiales siguientes:",
+  "o": [
+   "Polipropileno.",
+   "Acero negro. a -",
+   "Ninguna de las dos respuestas anteriores son correctas."
+  ],
+  "c": 1
+ },
+ {
+  "n": "18",
+  "p": "Las canalizaciones destinadas al retorno de ACS, tienen establecido un diámetro nominal mínimo, que será el siguiente:",
+  "o": [
+   "Depende del caudal recirculado pudiendo ser de un mínimo de 3/8”. -",
+   "El mínimo será de 1/2”.",
+   "No hay un diámetro mínimo establecido."
+  ],
+  "c": 1
+ },
+ {
+  "n": "19",
+  "p": "Los sistemas de protección para las canalizaciones, denominados cómo protección catódica, se destinan para proteger las canalizaciones de:",
+  "o": [
+   "Los fenómenos de corrosión.",
+   "Sobrepresión debido al aumento de temperatura.",
+   "Bajas temperaturas por heladas."
+  ],
+  "c": 0
+ },
+ {
+  "n": "20",
+  "p": "Los grupos de presión de las instalaciones de fontanería, pueden ser de tipo convencional o de accionamiento regulable (caudal variable), en estos últimos se puede prescindir de:",
+  "o": [
+   "Válvulas de retención.",
+   "Deposito auxiliar de alimentación.",
+   "Presostatos de control."
+  ],
+  "c": 1
+ },
+ {
+  "n": "21",
+  "p": "En los sistemas de suministro de agua, cuando se disponga de sistemas de sobreelevación con grupos de presión, estos, ¿deben funcionar continuamente para dar servicio a toda la instalación ?",
+  "o": [
+   "Siempre, para que la presión sea la adecuada.",
+   "Depende de la presión que se disponga en la red de distribución.",
+   "Solo deben funcionar continuamente, si son de los llamados de caudal variable."
+  ],
+  "c": 1
+ },
+ {
+  "n": "22",
+  "p": "En las instalaciones con grupos de presión de los llamados de caudal variable, es importante que:",
+  "o": [
+   "El volumen del depósito auxiliar de alimentación sea por lo menos dos veces el agua acumulada, en los distribuidores generales.",
+   "La alimentación eléctrica de las bombas dispondrá de sistema estrella-triangulo.",
+   "Noes importante el volumen del deposito auxiliar de alimentación. -"
+  ],
+  "c": 2
+ },
+ {
+  "n": "23",
+  "p": ",Por lo general en un grupo de sobreelevación para fontanería se cumple:",
+  "o": [
+   "La bomba aspira agua del depósito de presión.",
+   "El volumen del depósito de presión es inferior al del depósito de acumulación.",
+   "Es obligatorio que la aspiración de cada una de las bombas sea independiente desde el depósito de acumulación."
+  ],
+  "c": 1
+ },
+ {
+  "n": "24",
+  "p": "Las nuevas instalaciones destinadas a Bocas de Incendio Equipadas (BIE), en general, se dotan con equipos, BIE, de diámetro 25 mm y no de 45 mm, debido a:",
+  "o": [
+   "Las mangueras son de mayor longitud",
+   "Por proporcionar mayor caudal de agua",
+   "Son de más fácil manejo. ."
+  ],
+  "c": 2
+ },
+ {
+  "n": "25",
+  "p": "Los sistemas de evacuación en la red privada pueden ser: - a) Mixto o semiseparativo.",
+  "o": [
+   ". Separativos.",
+   "Ambas respuestas a) y b) son correctas."
+  ],
+  "c": 2
+ },
+ {
+  "n": "26",
+  "p": "La pérdida de carga debida a los elementos singulares de la conducción se denomina:",
+  "o": [
+   "Lineal.",
+   "De rozamiento.",
+   "Localizada."
+  ],
+  "c": 2
+ },
+ {
+  "n": "27",
+  "p": "¿A qué se denomina en fontanería “golpe de ariete”?",
+  "o": [
+   "Ala velocidad del agua al salir del grifo.",
+   "Ala variación brusca de presión de un fluido dentro de una tubería",
+   "Ala presión que soporta la tubería."
+  ],
+  "c": 1
+ },
+ {
+  "n": "28",
+  "p": "La presión en cualquier punto de consumo no debe superar:",
+  "o": [
+   "500 KPa.",
+   "250 KPa",
+   "300 KPa"
+  ],
+  "c": 0
+ },
+ {
+  "n": "29",
+  "p": "Definición de Fluxor:",
+  "o": [
+   "Elemento de descarga que dispone de cierre automático y que al ser accionado permite el paso de un gran caudal durante el tiempo que permanezca accionado.",
+   "Llave, temporizada, de cierre automático que al ser abierta es capaz de proporcionar un caudal de agua abundante en un breve periodo de tiempo, empleada generalmente para sustituir el depósito de descarga en los inodoros y otros aparatos empleados en servicios de uso público.",
+   "Ambas respuestas a) y b) son correctas."
+  ],
+  "c": 2
+ },
+ {
+  "n": "30",
+  "p": "Dentro de los Sistemas antirretorno que podemos encontrar en el mercado están:",
+  "o": [
+   "Desconectadores.",
+   "Válvulas antirretorno.",
+   "Ambas respuestas a) y b) son correctas."
+  ],
+  "c": 2
+ },
+ {
+  "n": "31",
+  "p": "Valor de la presión manométrica interna máxima para la que se ha diseñado el tubo, considerando un uso continuado de 50 años. Nos referimos a la:",
+  "o": [
+   "Presión de trabajo.",
+   "Presión de servicio.",
+   "Presión de prueba."
+  ],
+  "c": 0
+ },
+ {
+  "n": "32",
+  "p": "El tendido de las tuberías de agua fría debe hacerse de tal modo que no resulten afectadas por los focos de calor y por consiguiente deben discurrir siempre separadas de las canalizaciones de agua caliente (ACS o calefacción) a una distancia de:",
+  "o": [
+   "6 cm. como mínimo.",
+   "5 em. como mínimo.",
+   "4 em. como mínimo."
+  ],
+  "c": 2
+ },
+ {
+  "n": "33",
+  "p": "Las tuberías de agua deben ir por debajo de cualquier canalización o elemento que contenga dispositivos eléctricos o electrónicos, así como de cualquier red de telecomunicaciones, guardando una distancia en paralelo de al menos:",
+  "o": [
+   "30 cm.",
+   "25 em.",
+   "20 cm. ."
+  ],
+  "c": 0
+ },
+ {
+  "n": "34",
+  "p": "Cuál de las siguientes condiciones de la instalación de suministro, NO es cierta:",
+  "o": [
+   "La constitución de los aparatos y dispositivos instalados y su modo de instalación deben ser tales que se impida la introducción de cualquier fluido en la instalación y el retorno del agua salida de ella.",
+   "La instalación no puede empalmarse directamente a una conducción de evacuación de aguas residuales.",
+   "Pueden establecerse uniones entre las conducciones interiores empalmadas a las redes de — distribución pública y otras instalaciones, tales como las de aprovechamiento de agua que no sea procedente de la red de distribución pública."
+  ],
+  "c": 2
+ },
+ {
+  "n": "35",
+  "p": "En las redes de ACS debe disponerse una red de retorno cuando la longitud de la tubería de ida al punto de consumo más alejado sea igual o mayor que:",
+  "o": [
+   "15m.",
+   "20 m.",
+   "18m."
+  ],
+  "c": 0
+ },
+ {
+  "n": "36",
+  "p": "Condiciones mínimas de consumo. En los puntos de consumo la presión mínima debe ser:",
+  "o": [
+   "150 kPa para grifos comunes .",
+   "100 kPa para grifos comunes -",
+   "120 kPa para grifos comunes"
+  ],
+  "c": 1
+ },
+ {
+  "n": "37",
+  "p": "Caudal instantáneo mínimo de agua fría (dm*/s) para un inodoro con fluxor. Señalar el correcto:",
+  "o": [
+   "1,25. - b) 1,20.",
+   "0,10."
+  ],
+  "c": 0
+ },
+ {
+  "n": "38",
+  "p": "Caudal instantáneo mínimo de ACS (dm?/s) para un lavabo. Señalar el correcto:",
+  "o": [
+   "0,03.",
+   "0,065. - -",
+   "0,045."
+  ],
+  "c": 1
+ },
+ {
+  "n": "39",
+  "p": "Cálculo del depósito auxiliar de alimentación de un grupo de presión. El volumen del depósito se calculará en función del tiempo previsto de utilización, aplicando la siguiente expresión: V= Qxtx 60. Siendo Q: ,",
+  "o": [
+   "El caudal mínimo simultáneo (dm?/s).",
+   "El caudal constante simultáneo (dm/s). -",
+   "El caudal máximo simultáneo (dm*/s)."
+  ],
+  "c": 2
+ },
+ {
+  "n": "40",
+  "p": "En el grupo de presión, el número de bombas a instalar en el caso de un grupo de tipo convencional, excluyendo las de reserva, se determinará en función del caudal total del grupo. Se dispondrán dos bombas para caudales de hasta:",
+  "o": [
+   "10 dm*ís. E",
+   "20 dm*/s.",
+   "30 dm*/s."
+  ],
+  "c": 0
+ },
+ {
+  "n": "R1",
+  "p": "¿Qué Título de la Ley 7/2007, de 12 de abril, del Estatuto Básico del Empleado Público recoge los Derechos y deberes. Código de conducta de los empleados públicos?",
+  "o": [
+   "Título Il -",
+   "Título III",
+   "Título |"
+  ],
+  "c": 1
+ },
+ {
+  "n": "R2",
+  "p": "Las intervenciones que tratan de completar la legislación sobre la igualdad de trato con cualquier medida que contribuya a eliminar las desigualdades en la práctica, se denominan...",
+  "o": [
+   "Acciones de mainstreaming.",
+   "Acciones positivas.",
+   "Acciones proactivas."
+  ],
+  "c": 1
+ },
+ {
+  "n": "R3",
+  "p": "Las instalaciones o sistemas de protección contra incendios, es necesario señalizarlos en las siguientes condiciones:",
+  "o": [
+   "Cuando se trata únicamente de bocas de incendio equipadas y pulsadores.",
+   "Todos los sistemas de utilización manual.",
+   "Se señalizan únicamente cuando la iluminación es insuficiente"
+  ],
+  "c": 1
+ },
+ {
+  "n": "R4",
+  "p": "En las instalaciones de suministro de agua, se dispondrán sistemas antirretorno para evitar la inversión del sentido del flujo:",
+  "o": [
+   "Antes de los contadores.",
+   "Después de los aparatos de refrigeración o climatización.",
+   "En los tubos de alimentación no destinados a usos domésticos."
+  ],
+  "c": 2
+ },
+ {
+  "n": "R5",
+  "p": "Los Contadores divisionarios:",
+  "o": [
+   "Deben situarse en zonas de uso común del edificio, de acceso restringido.",
+   "Contarán con pre-instalación adecuada para una conexión de envío de señales para lectura a distancia del contador.",
+   ": Después de cada contador divisionario se dispondrá una llave de corte. Antes de cada contador se dispondrá una válvula de retención. , 1.C. de Zaragoza a 26 de septiembre de 2020"
+  ],
+  "c": 1
+ }
+]

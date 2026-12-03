@@ -1,0 +1,111 @@
+[
+ {
+  "n": "1",
+  "p": "Se deberán limpiar los sumideros de locales húmedos y cubiertas transitables, y los botes sifónicos",
+  "o": [
+   "Cada 3 meses , b) Una vez al año",
+   "Cada 2 años",
+   "Cada 6 meses"
+  ],
+  "c": 3
+ },
+ {
+  "n": "2",
+  "p": "Los sumideros y calderetas de cubiertas no transitables se limpiarán, al menos",
+  "o": [
+   "Cada 3 meses",
+   "Cada 6 meses *",
+   "Dos veces al año L",
+   "Una vez al año"
+  ],
+  "c": 3
+ },
+ {
+  "n": "3",
+  "p": "Se revisarán los colectores suspendidos, se limpiarán las arquetas sumidero y el resto de posibles elementos de la instalación tales como pozos de registro, bombas de elevación",
+  "o": [
+   "Cada 3 meses",
+   "Dos veces al año",
+   "Cada 6 meses",
+   "Una vez al año"
+  ],
+  "c": 3
+ },
+ {
+  "n": "4",
+  "p": "Se procederá a la limpieza de arquetas de pie de bajante, de paso y sifónicas o antes si se apreciaran olores.",
+  "o": [
+   "Cada 10 años",
+   "Cada año",
+   "Cada 5 años -",
+   "Cada 2 años"
+  ],
+  "c": 0
+ },
+ {
+  "n": "5",
+  "p": "Se limpiará el separador de grasas y fangos si este existiera",
+  "o": [
+   "Cada 3 meses",
+   "Una vez al año",
+   "Dos veces al año",
+   "Cada 6 meses SUPUESTO TEÓRICO-PRÁCTICO N?2 ENUNCIADO SUPUESTO N*2 Es necesario renovar una válvula de la red general de abastecimiento de agua potable. La válvula a sustituir es de compuerta de 150 mm. de diámetro, y se encuentra en la derivación de una te donde la tubería principal es de 200 mm. de diámetro. Las tres tuberías que llegan a la te de derivación son de material de fibrocemento. Todo el conjunto se encuentra en el interior de una cámara con registro desde el exterior."
+  ],
+  "c": 3
+ },
+ {
+  "n": "6",
+  "p": "Antes de comenzar los trabajos es necesario acceder al interior de la cámara para tomar las correspondientes medidas de los elementos del interior. Este acceso se realizará de la siguiente forma:",
+  "o": [
+   "Accediendo un trabajador, siempre en presencia de un recurso preventivo en el exterior.",
+   "Realizándose el acceso por parte de un recurso preventivo que llevará consigo un detector de gases correctamente calibrado y con alarma.",
+   "Sin necesidad de que se nombre a ningún recurso preventivo, mientras sólo sea para tomar medidas.",
+   "Accediendo el trabajador previamente autorizado por un superior en una reunión previa a la: visita a obra."
+  ],
+  "c": 0
+ },
+ {
+  "n": "7",
+  "p": "Una vez demolida la arqueta se observa que es necesario cambiar también la te de derivación; y que el nuevo conjunto de te más válvula a colocar tiene mayores dimensiones que originales en sus tres direcciones, por lo que:",
+  "o": [
+   "Será obligatorio buscar las tres juntas de tubería en las tres direcciones del nudo, dado que está prohibido cortar fibrocemento.",
+   "Se realizarán los cortes en el fibrocemento que pudieran ser precisos, de forma que pueda colocarse una te de derivación de enchufes introduciendo los mismos en las tuberías cortadas de fibrocemento.",
+   "Realizando un corte en la tubería de 200 mm. para poder colocar una te de bridas con uniones al fibrocemento mediante brida universal.",
+   "Se podrán realizar tres cortes en el fibrocemento en unos puntos que queden exteriores a la : cámara."
+  ],
+  "c": 3
+ },
+ {
+  "n": "8",
+  "p": "Una vez desmontado el material antiguo que se va a sustituir:",
+  "o": [
+   "Se colocará dicho material en el camión junto con el escombro para evacuarlo lo más rápido posible, dado que no pueden quedarse los restos de fibrocemento en la obra, realizando en el lugar de descarga la separación de los diferentes materiales residuales.",
+   "Se depositarán en un lugar aparte de la obra los restos de fibrocemento envueltos en material plástico, para evacuarlos todos juntos el día que ya no haya más fibrocemento que _ extraera depósito autorizado.",
+   "Se envolverán con material plástico los restos de fibrocemento nada más ser extraídos, que serán evacuados a depósito autorizado ese mismo día lo antes posible.",
+   "Se depositarán los restos de fibrocemento en una saca marcada como material con amianto, para ser evacuada al finalizar la obra."
+  ],
+  "c": 2
+ },
+ {
+  "n": "9",
+  "p": "¿Cuáles de las siguientes piezas de fontanería serán más óptimas para instalar?",
+  "o": [
+   "Una te de 200 mm. de diámetro con derivación a 200 mm. y una válvula de 200 mm. de diámetro, con un cono de reducción posterior a 150 mm. —.",
+   "Una te de 200 mm. de diámetro con derivación a 200 mm., una placa de reducción de 200 a 150 mm. de diámetro, y una válvula de 150 mm. de diámetro.",
+   "Una te de 200 mm. de diámetro con derivación a 150 mm. y una válvula de 150 mm. de diámetro.",
+   "Una te de 150 mm. de diámetro con derivación a 150 mm., una válvula de 150 mm. y tres bridas universales."
+  ],
+  "c": 2
+ },
+ {
+  "n": "10",
+  "p": "Una vez realizada la instalación se procederá a realizar la prueba de presión de la instalación, que podrá realizarse cuando:",
+  "o": [
+   "Se haya hormigonado el macizo de contrarresto de la te de derivación.",
+   "Se haya realizado el contrarresto de la te de derivación, aunque sea provisionalmente.",
+   "Sin realizar ningún contrarresto, siempre y cuando se deje cerrada la nueva válvula.",
+   "Sin realizar ningún contrarresto, siempre y cuando se retire la presión una vez transcurrida la prueba de presión. 1.C. de Zaragoza a 26 de septiembre de 2020"
+  ],
+  "c": 1
+ }
+]

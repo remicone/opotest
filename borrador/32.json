@@ -1,0 +1,112 @@
+[
+ {
+  "n": "1",
+  "p": "Los principales riesgos y causas asociadas al uso de la maquinaria, equipos portátiles, “ pequeño material y herramientas son: Señalar la respuesta incorrecta —.",
+  "o": [
+   "Contactos eléctricos directos e indirectos",
+   "Exposición a contaminantes químicos",
+   "Caídas a distinto nivel",
+   "Proyección de fragmentos o partículas E"
+  ],
+  "c": 2
+ },
+ {
+  "n": "2",
+  "p": "Los principales riesgos asociados al trabajo en andamios son: Señalar la respuesta incorrecta e ' :",
+  "o": [
+   "Caídas al mismo nivel y pisadas sobre objetos",
+   "Caída de personas a distinto nivel",
+   "Cortes :",
+   "Caida de objetos desprendidos"
+  ],
+  "c": 2
+ },
+ {
+  "n": "3",
+  "p": "Entre las causas asociadas al riesgo de Caída de objetos desprendidos en la obra están: Señalar la respuesta incorrecta",
+  "o": [
+   "Vuelco o hundimiento del andamio.",
+   "Rotura de una plataforma de trabajo.",
+   "Presencia de vapores orgánicos en tareas de uso de productos químicos.",
+   "Elevación o descenso de elementos utilizando cuerdas o poleas deficientes."
+  ],
+  "c": 2
+ },
+ {
+  "n": "4",
+  "p": "Entre las causas asociadas al riesgo de incendios se deberán de tener en cuenta las siguientes : Señalar la respuesta incorrecta",
+  "o": [
+   "Sobrecarga de la instalación eléctrica.",
+   "Presencia de material combustible en la zona de trabajo (madera, papel, plásticos...).",
+   "Los tablones sueltos se apilarán formando grada, estando en la base los de mayor longitud y anchura.",
+   "Uso de la pistola de aire caliente."
+  ],
+  "c": 2
+ },
+ {
+  "n": "5",
+  "p": "Para evitar el riesgo de Atrapamiento por o entre objetos se deberán de tener en cuenta las siguientes causas posibles: Señalar la respuesta incorrecta",
+  "o": [
+   "Manejo de cargas. :",
+   "Utilizar escalera metálica para trabajos de electricidad o próximos a conducciones eléctricas.",
+   "Falta de protecciones en los equipos de trabajo. 3",
+   "o de la maquinaria con la ropa holgada, cadenas en el cuello o en la muñeca, pelo suelto... SUPUESTO TEORICO-PRÁCTICO N*2 Enunciado del supuesto teórico-práctico n*2 En la Casa Consistorial, edificio sede del Ayuntamiento de Zaragoza, hay una sala en la que se ha solicitado forrar una pared con madera acorde con el resto de revestimientos originales. El encargo llega al Taller de Carpintería de las Brigadas de Arquitectura, donde-las personas * responsables establecen qué oficial se encargará de realizar las tareas."
+  ],
+  "c": 1
+ },
+ {
+  "n": "6",
+  "p": "En primer lugar debemos seleccionar la madera adecuada siguiendo un razomiento propio del oficio. Señalar de las siguientes definiciones cuál se considera el criterio adecuado de selección:",
+  "o": [
+   "Seleccionamos la madera según material disponible en el Taller con las medidas que necesitamos",
+   "Seleccionamos la madera según calidad y medida para el trabajo que vamos a realizar",
+   "Seleccionamos la madera que el suministrador tenga en stock independientemente de su calidad",
+   "Todas son correctas"
+  ],
+  "c": 1
+ },
+ {
+  "n": "7",
+  "p": "Una vez hemos hecho la selección de la madera según criterio de la persona al cargo procedemos a realizar el replanteo y preparar el material para su corte, en la sierra de cinta. Para ello debemos seguir ciertas pautas. Señalar la correcta:",
+  "o": [
+   "Serramos la madera a la medida justa para la elaboración del bastidor ,",
+   "Ajustamos la sierra de cinta, comprobamos su correcto funcionamiento y cortamos la madera a la medida justa para la elaboración del bastidor",
+   "Ajustamos la sierra de cinta, comprobamos su correcto funcionamiento y cortamos la madera dejando un margen de 5 cm. a cada lado",
+   "Ajustamos la sierra de cinta, comprobamos su correcto funcionamiento y cortamos la madera a la medida, dándole un centímetro de margen en cada lado (cara y canto)"
+  ],
+  "c": 3
+ },
+ {
+  "n": "8",
+  "p": "Tras el corte de las piezas el proceso siguiente será:",
+  "o": [
+   "Trazado y regruesado ,",
+   "Regruesado y cepillado",
+   "Cepillado y Regruesado",
+   "Trazado y cepillado"
+  ],
+  "c": 2
+ },
+ {
+  "n": "9",
+  "p": "Parte del proceso asignado consiste en espigar las piezas, siendo el orden adecuado:",
+  "o": [
+   "Trazar, cajear y después hacer las esigas en la tupí -",
+   "Trazar, hacer espigas en la tupí y luego cajear",
+   "Trazar, lijar, serrar, taladrar y luego cajear",
+   "El orden es indiferente"
+  ],
+  "c": 0
+ },
+ {
+  "n": "10",
+  "p": "Finalmente debemos armar y encolar el bastidor. Para ello debemos seguir ciertos pasos que nos ayudarán a realizar un trabajo de calidad. Señalar el proceso adecuado:",
+  "o": [
+   "Daremos cola a las cajas y espigas y las ensamblaremos comprobando el alabeo y corrigiendo su defecto si lo hubiere",
+   "Daremos cola a las cajas y espigas, las ensamblaremos y apretaremos con gatos, comprobando el alabeo y la escuadra",
+   "Daremos cola a las piezas, las ensamblaremos y las clavaremos con puntas adecuadas para que no traspasen",
+   "Daremos cola a las cajas y espigas, las ensamblaremos y corregiremos su defecto si lo hubiere 1.C. de Zaragoza a 26 de septiembre de 2020"
+  ],
+  "c": 1
+ }
+]

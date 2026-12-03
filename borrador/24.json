@@ -1,0 +1,443 @@
+[
+ {
+  "n": "1",
+  "p": "En una situación de tensión en un contacto con la ciudadanía conforme a la curva de la hostilidad, podemos comenzar a intervenir, a decir algo...",
+  "o": [
+   "En la fase de salida",
+   "En la fase de afrontamiento",
+   "Enlafase de enlentecimiento"
+  ],
+  "c": 1
+ },
+ {
+  "n": "2",
+  "p": "La atención a la Ciudadanía requiere cierta disciplina verbal. Cuando nos corresponda hablar, deberemos hacerlo con...",
+  "o": [
+   "Brevedad, claridad y precisión",
+   "Lentitud, vocalización y articulación",
+   "Exactitud, rapidez y oportunidad"
+  ],
+  "c": 0
+ },
+ {
+  "n": "3",
+  "p": "Cualquier comportamiento basado en la identidad de género y/o expresión de género u orientación sexual de una persona que tenga la finalidad o provoque el efecto de atentar contra su dignidad o su integridad física o psíquica o de crear un entorno intimidatorio, hostil, degradante, humillante, ofensivo o molesto, se denomina...",
+  "o": [
+   "Acoso por orientación sexual",
+   "Acoso sexual",
+   "Acoso por razón de género"
+  ],
+  "c": 0
+ },
+ {
+  "n": "4",
+  "p": "Según el artículo 53 del TREBEP no es un principio ético de los empleados públicos:",
+  "o": [
+   "No contraer obligaciones económicas ni intervenir en operaciones financieras, obligaciones patrimoniales o negocios jurídicos con personas o entidades cuando pueda suponer un conflicto de intereses con las obligaciones de su puesto público.",
+   "Garantizar la atención al ciudadano en la lengua que lo solicite siempre que sea oficial en el territorio.",
+   "No influir en la agilización o resolución de trámite o procedimiento administrativo sin justa causa y, en ningún caso, cuando ello comporte un privilegio en beneficio de los titulares de los cargos públicos o su entorno familiar y social inmediato o cuando suponga un menoscabo de los intereses de terceros."
+  ],
+  "c": 1
+ },
+ {
+  "n": "5",
+  "p": "Según el artículo 54 del TREBEP los empleados públicos:",
+  "o": [
+   "Obedecerán las instrucciones y órdenes profesionales de los superiores, salvo que constituyan una infracción manifiesta del ordenamiento jurídico, en cuyo caso las pondrán inmediatamente en conocimiento de los órganos de inspección procedentes.",
+   ".Obedecerán las instrucciones y órdenes profesionales de cualquier empleado público, salvo que constituyan una infracción manifiesta del ordenamiento jurídico, en cuyo caso las pondrán inmediatamente en conocimiento de los órganos de inspección procedentes.",
+   "Obedecerán las instrucciones y órdenes profesionales de los superiores, aún cuando constituyan una infracción manifiesta del ordenamiento jurídico, en cuyo caso las pondrán inmediatamente en conocimiento de los órganos de inspección procedentes."
+  ],
+  "c": 0
+ },
+ {
+  "n": "6",
+  "p": "La terminación del pavimento de una calle peatonal, pero que dispone de acceso restringido a vehículos podrá tener la siguiente sección de firme: :",
+  "o": [
+   "Solera de hormigón HNE-15 de 10 cm., capa de mortero de 4 cm. y adoquín de hormigón prefabricado de 6 cm.",
+   "Base de zahorra artificial de 15 cm., solera de hormigón HNE-15 de 15 cm., capa de mortero de 4 cm. y adoquín de hormigón prefabricado de 6 cm.",
+   "Base de zahorra artificial de 15 cm., solera de hormigón HNE-15 de 18 cm., capa de mortero de 4 cm. y adoquín de hormigón prefabricado de 8 cm."
+  ],
+  "c": 2
+ },
+ {
+  "n": "7",
+  "p": "Para ejecutar un correcto curado del hormigón es necesario tener en cuenta las condiciones meteorológicas, para en cada caso adoptar las medidas oportunas para evitar la evaporación del agua de amasado. ¿Cuál de los siguientes casos es más desfavorable en este sentido, y es por tanto en el que deben ser más cuidadosas estas medidas?",
+  "o": [
+   "Para temperaturas elevadas, alta velocidad de viento y alta humedad relativa.-",
+   "Para temperaturas elevadas, alta velocidad de viento y baja humedad relativa.",
+   "Para temperaturas elevadas, casi ausencia de viento y alta humedad relativa."
+  ],
+  "c": 1
+ },
+ {
+  "n": "8",
+  "p": "Se debe ejecutar un hormigón que va a estar en contacto con un terreno con alto contenido en yesos (alto contenido en sulfato SO). Para ello la fabricación del hormigón se realizará con un cemento especial para soportar dichos yesos solubles. ¿Qué abreviatura se utiliza para denominar a estos tipos de cemento que pueden soportar la acción de estos yesos?",
+  "o": [
+   "PAS",
+   "SR",
+   "YR"
+  ],
+  "c": 1
+ },
+ {
+  "n": "9",
+  "p": "En la ejecución de un pavimento de baldosa, ¿cuál es la distancia máxima a la que deben ejecutarse las Juntas de dilatación?",
+  "o": [
+   "4m.",
+   "5m.",
+   "em."
+  ],
+  "c": 1
+ },
+ {
+  "n": "10",
+  "p": "La ejecución de un pavimento de acera se pretende realizar con terminación en hormigón en árido natural visto mediante cepillado y lavado. El tipo de hormigón será HNE-15, pero ¿cuál deberá de ser el tamaño máximo del árido?",
+  "o": [
+   "12mm.",
+   "15 mm.",
+   "20 mm."
+  ],
+  "c": 0
+ },
+ {
+  "n": "11",
+  "p": "¿Qué es un caz?",
+  "o": [
+   "Es un elemento prefabricado de hormigón que se colocará a modo de encintado para separar tipos de pavimento diferente. -",
+   "Es ia obra de fábrica reaiizada a modo de caja donde se colocará una rejilla en su parte superior para recibir las aguas de lluvia, y de donde saldrá la tubería que conectará con la red de saneamiento.",
+   "Es un elemento prismático utilizado en terminación de firmes que dispone de una terminación en ángulo hacia su parte central para la canalización de agua de lluvia."
+  ],
+  "c": 2
+ },
+ {
+  "n": "12",
+  "p": "Se va a ejecutar una obra fija en una carretera afectando a la circulación de tráfico rodado, pero que dispone de alumbrado público noctumo, y la misma va a durar al menos dos días. Ante tal situación:",
+  "o": [
+   "Es innecesaria la colocación de elementos luminosos destelleantes acompañando a la señalización y balizamiento de la obra.",
+   "Es obligatoria la colocación de elementos luminosos destelleantes acompañando a la señalización y balizamiento de la obra. ,",
+   "Se observará la situación lumínica y de visibilidad en horario nocturno para detectar si la colocación de. elementos luminosos es necesaria o no."
+  ],
+  "c": 1
+ },
+ {
+  "n": "13",
+  "p": "Se va a ejecutar una obra fija en una carretera afectando a la circulación de tráfico rodado. En el interior del tramo y sentido en el que hay que colocar señalización y balizamiento de la obra aparece señalización permanente. Ante tal situación:",
+  "o": [
+   "Se retirarán las señales permanentes existentes en el interior del tramo afectado por la señalización de obra.",
+   "Se recomienda la realización de un tapado de las señales permanentes que resulten incoherentes con la señalización de obra.",
+   "Se taparán todas las señales permanentes que hubiera en el interior del tramo afectado por la . señalización de obra."
+  ],
+  "c": 1
+ },
+ {
+  "n": "14",
+  "p": "En el izado de una carga por medio de una grúa se van a utilizar dos eslingas colocadas a modo de ramales que partirán ambas del gancho terminal de la grúa. ¿El ángulo que formarán ambos ramales en el gancho influirá en la tensión que tendrán que soportar?",
+  "o": [
+   "Sí, cuanto mayor sea el ángulo, mayor será la tensión que tendrán que soportar ante una misma | carga.",
+   "Si, cuanto mayor sea el ángulo, menor será la tensión que tendrán que soportar ante una misma carga.",
+   "No, la tensión a soportar por las eslingas sólo dependerá del peso de la carga a izar."
+  ],
+  "c": 0
+ },
+ {
+  "n": "15",
+  "p": "Dentro de la ficha se seguridad en el puesto de oficial albañil del Ayuntamiento de Zaragoza, cual de las medidas preventivas es la correcta?",
+  "o": [
+   "Procedimientos de trabajo e instrucciones operativas para trabajos en espacios confinados.",
+   "Mantener las zonas de trabajo iluminadas y señalizadas:",
+   "Ambas son correctas."
+  ],
+  "c": 1
+ },
+ {
+  "n": "16",
+  "p": "En la misma ficha de seguridad del puesto de oficial albañil, que EPI's son necesarios en dicho puesto?",
+  "o": [
+   "Guantes protectores frente a riesgos químicos y biológicos.",
+   "Gafas de protección contra la radiación solar.",
+   "Protectores auditivos. -"
+  ],
+  "c": 2
+ },
+ {
+  "n": "17",
+  "p": "En el Manual Básico de Prevención de Riesgos Laborales del Ayuntamiento de Zaragoza, que riesgos van asociado a trabajos realizados en altura o en elementos estructurales?",
+  "o": [
+   "Riesgo de caídas a distinto nivel.",
+   ": Caída de objetos sobre personas.",
+   "Ambas son correctas. :"
+  ],
+  "c": 2
+ },
+ {
+  "n": "18",
+  "p": "En el Manual Básico de Prevención de Riesgos Laborales del Ayuntamiento de Zaragoza, los edificios y locales de trabajo, incluidas las plataformas de trabajo y escaleras, deberán:",
+  "o": [
+   "Disponer de un sistema de armado, sujeción y apoyo que asegure su estabilidad.",
+   "Sobrecargar los elementos estructurales.",
+   "Ambas son incorrectas."
+  ],
+  "c": 0
+ },
+ {
+  "n": "19",
+  "p": "En el Manual Básico de Prevención de Riesgos Laborales del Ayuntamiento de Zaragoza, las aperturas o desniveles que supongan un riesgo de caída de personas, se protegerán mediante barandillas u otros sistemas, excepto:",
+  "o": [
+   "En lados abiertos de escaleras y rampas de mas de 60 cm de altura.",
+   "En aberturas en paredes o tabiques con una altura de caída inferior a 2 metros.",
+   "Aberturas en el suelo."
+  ],
+  "c": 1
+ },
+ {
+  "n": "20",
+  "p": "En el Manual Básico de Prevención de Riesgos Laborales del Ayuntamiento de Zaragoza, que se entiende por herramientas manuales?",
+  "o": [
+   "El conjunto de partes asociadas de las cuales una es móvil. .",
+   "Cualquier instrumento o instalación utilizado en el trabajo.",
+   "Utensilio de trabajo utilizado de forma individual que requiera para su accionamiento la fuerza motriz humana."
+  ],
+  "c": 2
+ },
+ {
+  "n": "21",
+  "p": "En el Manual Básico de Prevención de Riesgos Laborales del Ayuntamiento de Zaragoza, para evitar o reducir el riesgo que entraña la manipulación de cargas, es aconsejable:",
+  "o": [
+   "Las posturas de trabajo deben ser forzosas. -",
+   "Utilizar medios mecánicos siempre que sea posible.",
+   "Ambas son correctas."
+  ],
+  "c": 1
+ },
+ {
+  "n": "22",
+  "p": "Según el procedimiento del Ayuntamiento de Zaragoza (PPRL.. 1601) para la realización de trabajos en espacios confinados, el tipo de espacio confinado se determina por:",
+  "o": [
+   "Su geometría, abiertos o cerrados según las aperturas de acceso y ventilación. .",
+   "En función de los riesgos potenciales, clase A, B o C, según el grado de peligro para la seguridad de los trabajadores. t) Ambas son correctas. -"
+  ],
+  "c": 2
+ },
+ {
+  "n": "23",
+  "p": "Herramienta que termina por uno de sus extremos en forma de azuela, y por el otro adopta la conformación de hacha. Señalar, de las siguientes, la herramienta que se está describiendo:",
+  "o": [
+   "Artesa",
+   "Espuerta -",
+   "Alcotana"
+  ],
+  "c": 2
+ },
+ {
+  "n": "24",
+  "p": "Batidera, rastrillo, zaranda. Estas son herramientas utilizadas para: , .",
+  "o": [
+   "La preparación de morteros y hormigones",
+   "El acabado de paredes E",
+   "La preparación de enlucidos de yeso"
+  ],
+  "c": 0
+ },
+ {
+  "n": "25",
+  "p": "Herramienta que deriva de la llana, es toda de madera y de longitud mucho mayor que el ancho. Se emplea para rematar la parte inferior del enfoscado contra el suelo. Nos referimos a:",
+  "o": [
+   "Carda",
+   "Fratas o talocha",
+   "Zaranda"
+  ],
+  "c": 0
+ },
+ {
+  "n": "26",
+  "p": "Con qué tipo de aparejo está construido el tabique de la imagen: LE Ma s penas ZA % ha Y AT NIUE AAA E + [SEN ase Linde TOC AAA 2 ma ACETUL MET Tas VIAS PAN ! A o PL | e A E uN",
+  "o": [
+   "Aparejo inglés",
+   "Aparejo de tizones o a la española",
+   "Aparejo de sogas"
+  ],
+  "c": 1
+ },
+ {
+  "n": "27",
+  "p": "Torno que se emplea para mover grandes pesos por medio de un cable o cuerda que se va arrollando en él, a medida que gira por medios manuales o motorizado. Se utiliza para elevar, descender y mantener cargas.",
+  "o": [
+   "Cáncamo",
+   "Cabestrante",
+   "Polea 28:- Cuál de los siguientes tipos de cimentación NO es directa:",
+   "Losa de cimentación",
+   "Zapata corrida",
+   "Pilotes"
+  ],
+  "c": 1
+ },
+ {
+  "n": "29",
+  "p": "De las siguientes definiciones señalar la que NO se refiere a las cimentaciones directas:",
+  "o": [
+   "Siempre que es posible se emplean cimentaciones superficiales, ya que son el tipo de cimentación menos costoso y más simple de ejecutar",
+   "Son aquellas que se posan en las capas superficiales o poco profundas del suelo",
+   "Se apoyan en el esfuerzo cortante entre el terreno y la cimentación '"
+  ],
+  "c": 2
+ },
+ {
+  "n": "30",
+  "p": "¿Cuál es el peso del hormigón armado?",
+  "o": [
+   "10.000 kg/m? (peso específico, 100 kN/m*)",
+   "2.500 kg/m? (peso específico, 25 kN/m?)",
+   "2.300 kg/m? (peso específico, 23 kN/m*)"
+  ],
+  "c": 1
+ },
+ {
+  "n": "31",
+  "p": "La testa de un ladrillo es:",
+  "o": [
+   "Cara menor del ladrillo (tizón x grueso)",
+   "Cara mediana del ladrillo (soga x grueso)",
+   "Cara mayor del ladrillo (soga x tizón)"
+  ],
+  "c": 0
+ },
+ {
+  "n": "32",
+  "p": "Según el Código Técnico de la Edificación, en la formación de pendientes de cubiertas inclinadas, ¿que pendiente mínima tendrá que tener las cubiertas de teja curva?",
+  "o": [
+   "10% -",
+   "20%",
+   "Ninguna de las anteriores es correcta"
+  ],
+  "c": 2
+ },
+ {
+  "n": "33",
+  "p": "Que es una limatesa:",
+  "o": [
+   "Linea de intersección de dos vertientes de cubierta que se juntan formando un angulo convexo",
+   "Linea de intersección de dos vertientes de cubierta que se juntan formando un angulo cóncavo",
+   "Linea de intersección de dos vertientes de cubierta que se juntan formando una cumbrera."
+  ],
+  "c": 0
+ },
+ {
+  "n": "34",
+  "p": "En la construcción de un arco de medio punto con un ladrillo normal, a que llamamos. “escopeta”",
+  "o": [
+   "Pieza del machón de ladrillo donde arranca el arco de medio punto y sirve de soporte de carga",
+   "Pieza central de ladrillo con la que se cierra un arco",
+   "La junta de mortero en forma de cuña generada en la formación de un arco, al no utilizar ladrillos aplantillados"
+  ],
+  "c": 2
+ },
+ {
+  "n": "35",
+  "p": "En pavimentación de aceras del termino municipal de Zaragoza, la solera de hormigón a realizar, previa al asiento de la baldosa, será de:",
+  "o": [
+   "Solera de hormigón de 13 cm de espesor con juntas a distancia no superior a 5 m",
+   "Solera de hormigón de 13 cm de espesor con juntas a distancia no superior a 6 m - c) Ninguna de las anteriores es correcta"
+  ],
+  "c": 0
+ },
+ {
+  "n": "36",
+  "p": "¿Cual será el espesor de una pared de ladrillos colocados a soga?",
+  "o": [
+   "La soga del ladrillo - 1",
+   "El grueso del ladrillo",
+   "Ninguna de las anteriores es correcta"
+  ],
+  "c": 2
+ },
+ {
+  "n": "37",
+  "p": "Enel aparejo holandes:",
+  "o": [
+   "Los ladrillos se colocan de canto guardando trabazón.",
+   "Se alternan las hiladas a sogas y a tizones.",
+   "Todas las hiladas van a tizón. ,"
+  ],
+  "c": 1
+ },
+ {
+  "n": "38",
+  "p": "Un mortero 2:3:5 esta formado por: :",
+  "o": [
+   "3 partes de arena.",
+   "2 partes de cal.",
+   "Ninguna de las anteriores es correcta. :"
+  ],
+  "c": 2
+ },
+ {
+  "n": "39",
+  "p": "Qué cantidad de hormigón tendríamos que pedir a la planta para hormigonar una zapata corrida de 10 m. de longitud, 1 m. de anchura y 0,50 m. de profundidad:",
+  "o": [
+   "5m?",
+   "10m?",
+   "25m L) 4"
+  ],
+  "c": 0
+ },
+ {
+  "n": "40",
+  "p": "Proceso de endurecimiento y pérdida de plasticidad del hormigón. Nos referimos a:",
+  "o": [
+   "Fresado",
+   "Proyectado",
+   "Fraguado"
+  ],
+  "c": 2
+ },
+ {
+  "n": "R1",
+  "p": "Si se reitera la conducta que ha motivado la denuncia por acoso por parte de la persona denunciada...",
+  "o": [
+   "Se abre un procedimiento informal",
+   "- Intervienen las figuras garantes del procedimiento",
+   "Se abre un procedimiento formal"
+  ],
+  "c": 2
+ },
+ {
+  "n": "R2",
+  "p": "Según el artículo 54 del TREBEP son princpios de conducta:",
+  "o": [
+   "Se rechazará cualquier regalo, favor o servicio en condiciones ventajosas que vaya más allá de los usos habituales, sociales y de cortesía, sin perjuicio de lo establecido en el Régimen Disciplinario.",
+   "Garantizarán la constancia y permanencia de los documentos para su transmisión y entrega a sus posteriores responsables.",
+   "Las dos anteriores son correctas -"
+  ],
+  "c": 1
+ },
+ {
+  "n": "R3",
+  "p": "¿A partir de qué peso se considera que una carga constituye muy probablemente un riesgo dorsolumbar no tolerable en caso de su manipulación manual, aunque no existan condiciones ergonómicas desfavorables?",
+  "o": [
+   "50 kg.",
+   "35 kg.",
+   "25 kg."
+  ],
+  "c": 2
+ },
+ {
+  "n": "R4",
+  "p": "En el R. D. 1627/1997, de 24 de octubre, por el que se establecen las disposiciones mínimas de seguridad y salud en las obras de construcción, que se entiende por Dirección Facultativa?",
+  "o": [
+   "Al autor ó autores de la totalidad o parte del proyecto de obra.",
+   "Persona por cuenta de la cual se realiza una obra. -",
+   "Técnico encargado de la dirección y control de ejecución de una obra."
+  ],
+  "c": 2
+ },
+ {
+  "n": "R5",
+  "p": "En el R. D. 1627/1997, de 24 de octubre, por el que se establecen las disposiciones mínimas de seguridad y salud en las obras de construcción, una de las disposiciones mínimas específicas a los puesto de trabajo en obras en el interior de locales, será:",
+  "o": [
+   "Las puertas de emergencia serán correderas o giratorias.",
+   "Deberá eliminarse con rapidez todo depósito de suciedad que pudiera entrañar riesgo.",
+   "Las puertas y portones que se cierran solos nunca serán transparentes."
+  ],
+  "c": 1
+ }
+]
