@@ -95,6 +95,26 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
 @keyframes pop{from{opacity:0;transform:translate(-50%,-8px)}to{opacity:1;transform:translate(-50%,0)}}
 @keyframes up{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
 .fade{animation:up .22s ease}
+.sup{border-radius:14px;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--brand);padding:12px 14px;margin:0 0 14px;font-size:15px}
+.sup summary{font-weight:700;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:8px}
+.sup summary::-webkit-details-marker{display:none}
+.sup summary::after{content:'Ocultar';font-size:13px;color:var(--brand);font-weight:600}
+.sup:not([open]) summary::after{content:'Ver enunciado'}
+.sup .txt{white-space:pre-wrap;margin-top:8px;line-height:1.5}
+.sup img,.qimg{display:block;max-width:100%;margin-top:10px;border-radius:10px;border:1px solid var(--line);background:#fff;cursor:zoom-in}
+.zoom{position:fixed;inset:0;background:rgba(0,0,0,.92);z-index:10;overflow:auto;-webkit-overflow-scrolling:touch}
+.zoom img{display:block;width:100%;background:#fff;transition:width .2s}
+.zoom.grande img{width:260%}
+.zoom .cerrar{position:fixed;top:calc(10px + env(safe-area-inset-top));right:12px;background:#fff;color:#000;border-radius:99px;padding:8px 14px;font-weight:700;z-index:11}
+.zoom .pista{position:fixed;bottom:calc(12px + env(safe-area-inset-bottom));left:0;right:0;text-align:center;color:#fff;font-size:13px;opacity:.8}
+.campo{width:100%;padding:14px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit;font-size:17px}
+.campo:focus{outline:2px solid var(--brand);border-color:transparent}
+label.lab{display:block;font-size:14px;font-weight:600;margin:10px 0 6px}
+.seg{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;background:var(--chip);padding:4px;border-radius:12px}
+.seg button{padding:10px 6px;border-radius:9px;font-size:14px;font-weight:600}
+.seg button.on{background:var(--card);box-shadow:var(--shadow);color:var(--brand)}
+.marca{white-space:nowrap;flex:0 0 auto;font-size:13px;font-weight:600;color:var(--muted);padding:4px 0}
+.marca.on{color:#d97706}
 textarea{width:100%;min-height:120px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:10px;font:13px ui-monospace,monospace}
 @media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}}
 </style>
@@ -125,12 +145,42 @@ const INTERVALOS = [0, 1, 3, 7, 16, 35];   // días de espera según la «caja»
 const NIVELES = ['Aspirante', 'Opositor/a novato', 'Opositor/a', 'Opositor/a constante', 'Veterano/a de academia', 'Máquina de tests', 'Casi funcionario/a', 'Plaza a la vista', 'Funcionario/a', 'Leyenda del tribunal'];
 const nivelDe = xp => { const n = Math.floor(Math.sqrt(xp / 60)); const base = 60 * n * n, sig = 60 * (n + 1) * (n + 1); return { n: n + 1, nombre: NIVELES[Math.min(n, NIVELES.length - 1)], pct: (xp - base) / (sig - base) * 100, falta: sig - xp }; };
 
-function estadoNuevo() { return { op: null, xp: 0, racha: { n: 0, ult: null, max: 0 }, q: {}, hist: [], diario: null }; }
+function estadoNuevo() { return { op: null, xp: 0, racha: { n: 0, ult: null, max: 0 }, q: {}, hist: [], diario: null, corr: 'auto', marcadas: [] }; }
 function cargarPerfil(id) {
   P = B.perfiles.find(p => p.id === id);
   S = Object.assign(estadoNuevo(), store.get('opotest:' + id, {}));
   if (!S.op || (S.op !== 'ALL' && !P.ops.includes(S.op))) S.op = P.ops.length > 1 ? 'ALL' : (P.ops[0] || null);
   store.set('opotest:ultimo', id);
+}
+
+// ---------- acceso con usuario y contraseña ----------
+// La contraseña nunca se guarda: solo una huella (PBKDF2 con sal) en este dispositivo.
+const credDe = id => store.get('opotest:cred:' + id, null);
+const bytesAHex = b => [...new Uint8Array(b)].map(x => x.toString(16).padStart(2, '0')).join('');
+async function huella(pass, salHex, it) {
+  const sal = new Uint8Array(salHex.match(/../g).map(h => parseInt(h, 16)));
+  const k = await crypto.subtle.importKey('raw', new TextEncoder().encode(pass), 'PBKDF2', false, ['deriveBits']);
+  return bytesAHex(await crypto.subtle.deriveBits({ name: 'PBKDF2', salt: sal, iterations: it, hash: 'SHA-256' }, k, 256));
+}
+async function guardarCred(id, usuario, pass) {
+  const sal = bytesAHex(crypto.getRandomValues(new Uint8Array(16))), it = 150000;
+  store.set('opotest:cred:' + id, { u: usuario.trim().toLowerCase(), sal, it, h: await huella(pass, sal, it) });
+}
+async function comprobarCred(id, usuario, pass) {
+  const c = credDe(id); if (!c) return false;
+  return c.u === usuario.trim().toLowerCase() && c.h === await huella(pass, c.sal, c.it);
+}
+function abrirSesion(id, recordar) {
+  try { sessionStorage.setItem('opotest:sesion', id); } catch {}
+  if (recordar) store.set('opotest:sesion', id); else { try { localStorage.removeItem('opotest:sesion'); } catch {} }
+}
+function sesionActiva() {
+  let s = null; try { s = sessionStorage.getItem('opotest:sesion'); } catch {}
+  return s || store.get('opotest:sesion', null);
+}
+function cerrarSesion() {
+  try { sessionStorage.removeItem('opotest:sesion'); localStorage.removeItem('opotest:sesion'); } catch {}
+  P = null; S = null; pantallaPerfiles();
 }
 const guardar = () => store.set('opotest:' + P.id, S);
 // preguntas del perfil: las de la oposición elegida + la parte común (que vale para todas) · opcionalmente solo oficiales
@@ -157,27 +207,112 @@ function stats() {
 // ---------- pantallas ----------
 function render(html) { $app.innerHTML = html; $app.firstElementChild && $app.firstElementChild.classList.add('fade'); window.scrollTo(0, 0); }
 
+// ---------- supuestos prácticos, imágenes y marcadas ----------
+const SUP = () => B.supuestos || {};
+function bloqueSupuesto(q, abierto = true) {
+  const s = q.s && SUP()[q.s]; if (!s) return '';
+  return `<details class="sup" ${abierto ? 'open' : ''}><summary>📐 ${esc(s.titulo)}</summary>
+    ${s.texto ? `<div class="txt">${esc(s.texto)}</div>` : ''}
+    ${(s.img || []).map(src => `<img src="datos/${esc(src)}" alt="Plano o imagen del supuesto" loading="lazy" data-zoom>`).join('')}
+    ${(s.img || []).length ? '<p class="muted small" style="margin:6px 0 0">Toca la imagen para verla en grande.</p>' : ''}</details>`;
+}
+function activarZoom() {
+  $app.querySelectorAll('[data-zoom]').forEach(im => im.onclick = e => {
+    e.preventDefault();
+    const z = document.createElement('div'); z.className = 'zoom';
+    z.innerHTML = `<button class="cerrar">✕ Cerrar</button><img src="${im.getAttribute('src')}" alt=""><div class="pista">Toca la imagen para ampliar o reducir · desliza para moverte</div>`;
+    z.querySelector('img').onclick = () => z.classList.toggle('grande');
+    z.querySelector('.cerrar').onclick = () => z.remove();
+    document.body.appendChild(z);
+  });
+}
+function marcar(id) {
+  const i = S.marcadas.indexOf(id);
+  if (i >= 0) { S.marcadas.splice(i, 1); toast('Quitada de marcadas'); } else { S.marcadas.push(id); toast('⭐ Guardada en «Mis marcadas»'); }
+  guardar();
+}
+// supuestos visibles para el perfil y la oposición elegida
+function supuestosPerfil() {
+  const ids = new Set(banco().map(q => q.s).filter(Boolean));
+  return Object.entries(SUP()).filter(([k]) => ids.has(k)).map(([k, v]) => ({ k, ...v, n: B.preguntas.filter(q => q.s === k).length }));
+}
+function pantallaSupuestos() {
+  const lista = supuestosPerfil();
+  const nota = k => { const h = S.hist.filter(x => x.m === 'supuesto' && x.ex === k); return h.length ? Math.max(...h.map(x => x.ok / x.n)) : null; };
+  render(`<div class="stack"><div class="top"><button class="back" id="volver">‹ Inicio</button></div>
+    <h1>Supuestos prácticos</h1><p class="muted">Cada caso con su enunciado (y su plano o esquema, si lo tiene) y todas sus preguntas seguidas, como en el examen.</p>
+    ${lista.map(s => { const m = nota(s.k); const ex = B.examenes.find(e => e.id === s.ex) || {}; return `<button class="card" style="width:100%;text-align:left" data-s="${esc(s.k)}">
+      <div class="row between"><b>${esc(s.titulo)}</b>${m !== null ? `<span class="badge ${m >= .5 ? 'done' : ''}">${Math.round(m * 100)} %</span>` : ''}</div>
+      <p class="muted small">${esc(opNombre(s.op))} · ${esc(ex.titulo || s.origen || 'Nuevo · no oficial')}${ex.fecha ? ' · ' + esc(ex.fecha.slice(0, 4)) : ''}<br>${s.n} preguntas${(s.img || []).length ? ' · 🖼️ con imagen' : ''}</p>
+      ${s.texto ? `<p class="small" style="margin-top:6px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden">${esc(s.texto)}</p>` : ''}</button>`; }).join('')}
+  </div>`);
+  document.getElementById('volver').onclick = pantallaInicio;
+  $app.querySelectorAll('[data-s]').forEach(b => b.onclick = () => empezar('supuesto', b.dataset.s));
+}
+
 function pantallaPerfiles() {
   T = null;
   render(`<div class="stack">
     <div style="text-align:center;margin:28px 0 10px"><img src="icono-180.png" alt="" width="76" height="76" style="border-radius:20px"><h1>Opotest</h1><p class="muted">¿Quién va a estudiar?</p></div>
     ${B.perfiles.map(p => `<button class="card perfil" data-p="${p.id}"><span class="av">${p.emoji}</span><span>${esc(p.nombre)}<br><span class="muted small" style="font-weight:500">${p.ops.length ? p.ops.map(opNombre).join(' · ') : 'Sin oposiciones todavía'}</span></span></button>`).join('')}
   </div>`);
-  $app.querySelectorAll('[data-p]').forEach(b => b.onclick = () => { cargarPerfil(b.dataset.p); pantallaInicio(); });
+  $app.querySelectorAll('[data-p]').forEach(b => b.onclick = () => pantallaAcceso(b.dataset.p));
+}
+
+function pantallaAcceso(id) {
+  const p = B.perfiles.find(x => x.id === id), c = credDe(id), nuevo = !c;
+  render(`<div class="stack">
+    <div class="top"><button class="back" id="volver">‹ Perfiles</button></div>
+    <div style="text-align:center;margin:10px 0 4px"><span class="perfil" style="display:inline-flex;width:auto;padding:0"><span class="av">${p.emoji}</span></span><h1>${esc(p.nombre)}</h1>
+      <p class="muted">${nuevo ? 'Primera vez en este dispositivo: crea tu usuario y contraseña.' : 'Introduce tu usuario y contraseña.'}</p></div>
+    <form class="card" id="f" autocomplete="on">
+      <label class="lab" for="u">Usuario</label>
+      <input class="campo" id="u" name="username" autocomplete="username" autocapitalize="none" autocorrect="off" spellcheck="false" value="${nuevo ? esc(p.id) : ''}" required>
+      <label class="lab" for="pw">Contraseña</label>
+      <input class="campo" id="pw" type="password" name="password" autocomplete="${nuevo ? 'new-password' : 'current-password'}" required minlength="4">
+      ${nuevo ? `<label class="lab" for="pw2">Repite la contraseña</label><input class="campo" id="pw2" type="password" autocomplete="new-password" required minlength="4">` : ''}
+      <label class="row" style="margin:14px 0 4px"><input type="checkbox" id="rec" checked style="width:22px;height:22px"><span class="small">Mantener la sesión abierta en este dispositivo</span></label>
+      <button class="btn primary" type="submit" style="margin-top:12px">${nuevo ? 'Crear acceso y entrar' : 'Entrar'}</button>
+      <p class="muted small" id="err" style="color:var(--ko);min-height:1.4em"></p>
+    </form>
+    ${nuevo ? '<p class="muted small">La contraseña no se guarda en ningún sitio: solo una huella cifrada en este dispositivo. Tu progreso también vive aquí; nadie que use otro móvil puede verlo.</p>'
+      : '<button class="btn ghost small" id="olvido" style="margin:0 auto">He olvidado la contraseña</button>'}
+  </div>`);
+  document.getElementById('volver').onclick = pantallaPerfiles;
+  const err = t => document.getElementById('err').textContent = t;
+  document.getElementById('f').onsubmit = async e => {
+    e.preventDefault();
+    const u = document.getElementById('u').value, pw = document.getElementById('pw').value, rec = document.getElementById('rec').checked;
+    if (!crypto.subtle) return err('Este navegador no permite contraseñas aquí (abre la app desde https).');
+    if (nuevo) {
+      if (u.trim().length < 2) return err('El usuario debe tener al menos 2 letras.');
+      if (pw.length < 4) return err('La contraseña debe tener al menos 4 caracteres.');
+      if (pw !== document.getElementById('pw2').value) return err('Las contraseñas no coinciden.');
+      await guardarCred(id, u, pw);
+    } else if (!(await comprobarCred(id, u, pw))) { document.getElementById('pw').value = ''; return err('Usuario o contraseña incorrectos.'); }
+    abrirSesion(id, rec); cargarPerfil(id); pantallaInicio();
+  };
+  const ol = document.getElementById('olvido');
+  if (ol) ol.onclick = () => {
+    if (!confirm('Sin la contraseña no se puede entrar. Puedes crear una nueva, pero se BORRARÁ el progreso de este perfil en este dispositivo (luego podrás recuperarlo si tienes una copia de seguridad). ¿Continuar?')) return;
+    try { localStorage.removeItem('opotest:cred:' + id); localStorage.removeItem('opotest:' + id); } catch {}
+    pantallaAcceso(id);
+  };
 }
 
 function pantallaInicio() {
   T = null;
   if (!P.ops.length) {
-    render(`<div class="stack"><div class="top"><button class="back" id="volver">‹ Perfiles</button></div>
+    render(`<div class="stack"><div class="top"><button class="back" id="volver">⏻ Salir</button></div>
       <h1>Hola, ${esc(P.nombre)} ${P.emoji}</h1>
       <div class="card"><p><b>Aquí aparecerán tus tests.</b></p><p class="muted">Cuando tengas el temario y los exámenes de tu oposición, pásaselos a Claude y los convertirá en preguntas con su explicación, igual que las de Adrián.</p></div></div>`);
-    document.getElementById('volver').onclick = pantallaPerfiles; return;
+    document.getElementById('volver').onclick = cerrarSesion; return;
   }
   const st = stats(), lv = nivelDe(S.xp), racha = rachaViva(), hechoHoy = S.diario === hoy();
   const nFallos = Object.entries(S.q).filter(([id, s]) => s.f > 0 && s.b < 3 && banco().some(q => q.id === id)).length;
+  const nSup = supuestosPerfil().length, nMarc = S.marcadas.filter(id => B.preguntas.some(q => q.id === id)).length;
   render(`<div class="stack">
-    <div class="top"><button class="back" id="volver">‹ ${esc(P.nombre)}</button><button class="back" id="ajustes">Ajustes</button></div>
+    <div class="top"><button class="back" id="volver">⏻ Salir</button><button class="back" id="ajustes">Ajustes</button></div>
     <div><h1>${hechoHoy ? '¡Hoy ya has cumplido! ✅' : `Hola, ${esc(P.nombre)} ${P.emoji}`}</h1>
       <p class="muted">${hechoHoy ? 'Si te apetece, repasa fallos o haz otro test.' : 'Tu examen de hoy te está esperando.'}</p></div>
     ${P.ops.length > 1 ? `<div class="chips">${['ALL', ...P.ops].map(c => `<button class="chip ${S.op === c ? 'on' : ''}" data-op="${c}">${esc(opNombre(c))}</button>`).join('')}</div>` : ''}
@@ -194,13 +329,18 @@ function pantallaInicio() {
       <button class="tile" id="top"><span class="ic">💀</span><b>Las más falladas</b><span>Examen con tus 20 peores preguntas</span></button>
       <button class="tile" id="temas"><span class="ic">📚</span><b>Por temas</b><span>Mira dónde flojeas y practica</span></button>
       <button class="tile" id="oficial"><span class="ic">📝</span><b>Simulacro oficial</b><span>Un examen real completo</span></button>
-      <button class="tile" id="rapido"><span class="ic">⚡</span><b>Test rápido</b><span>10 preguntas, corrección al momento</span></button>
+      ${nSup ? `<button class="tile" id="supuestos"><span class="ic">📐</span><b>Supuestos prácticos</b><span>${nSup} casos con su enunciado, planos y esquemas</span></button>` : ''}
+      <button class="tile" id="marcadas"><span class="ic">⭐</span><b>Mis marcadas</b><span>${nMarc ? nMarc + ' preguntas que guardaste' : 'Marca con ⭐ las que quieras repasar'}</span></button>
+      <button class="tile" id="rapido"><span class="ic">⚡</span><b>Test rápido</b><span>10 preguntas al azar</span></button>
       <button class="tile" id="hist"><span class="ic">📈</span><b>Mi progreso</b><span>${S.hist.length} tests hechos · mejor racha ${S.racha.max || 0}</span></button>
     </div>
+    <p class="muted small" style="text-align:center">Corrección: <b>${S.corr === 'instante' ? 'al instante' : S.corr === 'final' ? 'al final' : 'automática'}</b> · se cambia en Ajustes</p>
     <p class="muted small" style="text-align:center">${st.vistas} de ${st.total} preguntas vistas · banco ${B.version.slice(0,10)}</p>
   </div>`);
   const on = (id, f) => { const e = document.getElementById(id); if (e) e.onclick = f; };
-  on('volver', pantallaPerfiles); on('ajustes', pantallaAjustes);
+  on('volver', cerrarSesion); on('ajustes', pantallaAjustes);
+  on('supuestos', pantallaSupuestos);
+  on('marcadas', () => nMarc ? empezar('marcadas') : toast('Durante un test, toca ☆ para guardar una pregunta'));
   $app.querySelectorAll('[data-op]').forEach(b => b.onclick = () => { S.op = b.dataset.op; guardar(); pantallaInicio(); });
   on('diario', () => empezar('diario'));
   on('fallos', () => nFallos ? empezar('fallos') : toast('Sin fallos que repasar 👏'));
@@ -218,6 +358,8 @@ function elegir(modo, extra) {
   if (modo === 'oficial') return B.preguntas.filter(q => q.ex === extra);
   if (modo === 'tema') return barajar(pool.filter(q => q.t === extra)).slice(0, 15);
   if (modo === 'repasoLista') return extra.map(id => B.preguntas.find(q => q.id === id)).filter(Boolean);
+  if (modo === 'supuesto') return B.preguntas.filter(q => q.s === extra);
+  if (modo === 'marcadas') return barajar(S.marcadas.map(id => B.preguntas.find(q => q.id === id)).filter(Boolean)).slice(0, 30);
   if (modo === 'fallos') return barajar(pool.filter(q => est(q.id) && est(q.id).f > 0 && est(q.id).b < 3)).sort((a, b) => est(b.id).f - est(a.id).f).slice(0, 20);
   if (modo === 'top') {
     const conFallos = pool.filter(q => est(q.id) && est(q.id).f > 0).sort((a, b) => (est(b.id).f - est(b.id).a * .5) - (est(a.id).f - est(a.id).a * .5));
@@ -232,13 +374,15 @@ function elegir(modo, extra) {
   return barajar(sel);
 }
 
-const NOMBRES = { diario: 'Examen del día', fallos: 'Repaso de fallos', top: 'Las más falladas', rapido: 'Test rápido', tema: 'Práctica por tema', oficial: 'Simulacro oficial', repasoLista: 'Repaso de fallos' };
+const NOMBRES = { diario: 'Examen del día', fallos: 'Repaso de fallos', top: 'Las más falladas', rapido: 'Test rápido', tema: 'Práctica por tema', oficial: 'Simulacro oficial', repasoLista: 'Repaso de fallos', supuesto: 'Supuesto práctico', marcadas: 'Mis marcadas' };
+// En modo «automático»: los exámenes (diario, más falladas, simulacro) se corrigen al final, como el día del examen;
+// las prácticas (fallos, temas, rápido, supuestos, marcadas) al instante, que es como mejor se aprende.
+const MODOS_INSTANTE = ['fallos', 'rapido', 'tema', 'repasoLista', 'supuesto', 'marcadas'];
 function empezar(modo, extra) {
   const qs = elegir(modo, extra);
   if (!qs) return toast('Necesitas haber fallado al menos 5 preguntas');
   if (!qs.length) return toast('No hay preguntas para esto todavía');
-  // al momento = ves la corrección tras cada pregunta; examen = corrección al final
-  const alMomento = ['fallos', 'rapido', 'tema', 'repasoLista'].includes(modo);
+  const alMomento = S.corr === 'instante' ? true : S.corr === 'final' ? false : MODOS_INSTANTE.includes(modo);
   T = { modo, extra, qs, i: 0, resp: Array(qs.length).fill(null), alMomento, inicio: Date.now(), visto: false };
   pantallaPregunta();
 }
@@ -249,8 +393,11 @@ function pantallaPregunta() {
   render(`<div>
     <div class="top"><button class="back" id="salir">✕ Salir</button><span class="muted small">${T.i + 1} / ${T.qs.length}</span></div>
     <div class="prog"><i style="width:${(T.i) / T.qs.length * 100}%"></i></div>
-    <div class="qmeta"><span class="tag">${esc(q.t)}</span><span class="tag">${esc(opNombre(q.op))}</span><span class="tag">${q.of ? 'Oficial ' + esc((ex.fecha || '').slice(0, 4)) : 'Nueva · no oficial'}</span></div>
+    <div class="row between" style="align-items:flex-start"><div class="qmeta"><span class="tag">${esc(q.t)}</span><span class="tag">${esc(opNombre(q.op))}</span><span class="tag">${q.of ? 'Oficial ' + esc((ex.fecha || '').slice(0, 4)) : 'Nueva · no oficial'}</span></div>
+      <button class="marca ${S.marcadas.includes(q.id) ? 'on' : ''}" id="marca">${S.marcadas.includes(q.id) ? '★ Marcada' : '☆ Marcar'}</button></div>
+    ${bloqueSupuesto(q, T.supAbierto !== q.s)}
     <div class="qtext">${esc(q.p)}${q.cod ? `<code>${esc(q.cod)}</code>` : ''}</div>
+    ${q.img ? `<img class="qimg" src="datos/${esc(q.img)}" alt="Imagen de la pregunta" data-zoom>` : ''}
     ${q.o.map((o, k) => {
       let cl = '';
       if (corr) { if (k === q.c) cl = 'ok'; else if (k === r) cl = 'ko'; }
@@ -264,6 +411,10 @@ function pantallaPregunta() {
          ${!T.alMomento && T.i > 0 ? '<button class="btn ghost small" id="ant" style="margin:6px auto 0">‹ Anterior</button>' : ''}`}
     </div></div>`);
   document.getElementById('salir').onclick = () => { if (confirm('¿Salir del test? No se guardará.')) pantallaInicio(); };
+  document.getElementById('marca').onclick = () => { marcar(q.id); pantallaPregunta(); };
+  // el enunciado del supuesto se muestra desplegado la primera vez; luego recuerda si lo has plegado
+  const det = $app.querySelector('details.sup'); if (det) det.ontoggle = () => { T.supAbierto = det.open ? null : q.s; };
+  activarZoom();
   if (!corr) $app.querySelectorAll('.opt').forEach(b => b.onclick = () => responder(+b.dataset.k));
   const bl = document.getElementById('blanco'); if (bl) bl.onclick = () => responder(-1);
   const sg = document.getElementById('sig'); if (sg) sg.onclick = siguiente;
@@ -298,7 +449,7 @@ function terminar() {
   if (T.modo === 'diario' && S.diario !== h) { S.diario = h; xp += 40; bonus.push('Examen del día +40 XP'); }
   if (n >= 10 && apuntarRacha()) bonus.push(S.racha.n > 1 ? `🔥 Racha de ${S.racha.n} días` : '🔥 Empiezas racha');
   const nivelAntes = nivelDe(S.xp).n; S.xp += xp; const subido = nivelDe(S.xp).n > nivelAntes;
-  S.hist.push({ f: h, m: T.modo, n, ok, ko, bl, xp, nota: +nota.toFixed(2), op: S.op, ...(T.modo === 'oficial' ? { ex: T.extra } : {}) });
+  S.hist.push({ f: h, m: T.modo, n, ok, ko, bl, xp, nota: +nota.toFixed(2), op: S.op, ...(T.modo === 'oficial' || T.modo === 'supuesto' ? { ex: T.extra } : {}) });
   if (S.hist.length > 400) S.hist = S.hist.slice(-400);
   guardar();
   pantallaResultado({ ok, ko, bl, n, xp, nota, bonus, subido });
@@ -322,8 +473,10 @@ function pantallaResultado(R) {
     ${fallos.length ? `<button class="btn primary" id="repasar">🩹 Repasar estos ${fallos.length} fallos ahora</button>` : ''}
     <button class="btn" id="inicio">Volver al inicio</button>
     ${fallos.length && !T.alMomento ? `<h2>Tus fallos y por qué</h2>${fallos.map(({ q, r }) => `<div class="card fallo">
-      <div class="qmeta"><span class="tag">${esc(q.t)}</span></div>
+      <div class="row between" style="align-items:flex-start"><div class="qmeta"><span class="tag">${esc(q.t)}</span></div><button class="marca ${S.marcadas.includes(q.id) ? 'on' : ''}" data-m="${q.id}">${S.marcadas.includes(q.id) ? '★ Marcada' : '☆ Marcar'}</button></div>
+      ${bloqueSupuesto(q, false)}
       <p style="font-weight:600;white-space:pre-wrap">${esc(q.p)}</p>${q.cod ? `<div class="qtext" style="margin:0"><code>${esc(q.cod)}</code></div>` : ''}
+      ${q.img ? `<img class="qimg" src="datos/${esc(q.img)}" alt="" data-zoom>` : ''}
       ${r === -1 ? '<p class="ans k">Lo dejaste en blanco</p>' : `<p class="ans k">✗ Tú: ${LETRAS[r]}) ${esc(q.o[r])}</p>`}
       <p class="ans o">✓ Correcta: ${LETRAS[q.c]}) ${esc(q.o[q.c])}</p>
       <div class="expl" style="margin-bottom:0"><b>Por qué</b>${esc(q.e)}${q.aviso ? `<div class="aviso">⚠️ ${esc(q.aviso)}</div>` : ''}</div>
@@ -332,6 +485,8 @@ function pantallaResultado(R) {
   </div>`);
   const rp = document.getElementById('repasar'); if (rp) rp.onclick = () => empezar('repasoLista', fallos.map(x => x.q.id));
   document.getElementById('inicio').onclick = pantallaInicio;
+  $app.querySelectorAll('[data-m]').forEach(b => b.onclick = () => { marcar(b.dataset.m); const on = S.marcadas.includes(b.dataset.m); b.classList.toggle('on', on); b.textContent = on ? '★ Marcada' : '☆ Marcar'; });
+  activarZoom();
 }
 
 // ---------- temas, oficiales, progreso ----------
@@ -379,6 +534,12 @@ function pantallaProgreso() {
 function pantallaAjustes() {
   render(`<div class="stack"><div class="top"><button class="back" id="volver">‹ Inicio</button></div>
     <h1>Ajustes</h1>
+    <div class="card stack"><b>✅ Cuándo ver la respuesta correcta</b>
+      <div class="seg" id="corr">${[['auto', 'Automático'], ['instante', 'Al instante'], ['final', 'Al final']].map(([v, t]) => `<button data-c="${v}" class="${S.corr === v ? 'on' : ''}">${t}</button>`).join('')}</div>
+      <p class="muted small" id="corrTxt"></p></div>
+    <div class="card stack"><b>🔒 Tu cuenta</b>
+      <p class="muted small">Usuario: <b>${esc((credDe(P.id) || {}).u || '—')}</b>. La contraseña protege tu perfil en este dispositivo.</p>
+      <div class="row"><button class="btn small" id="cambiarPw">Cambiar contraseña</button><button class="btn small" id="salirCuenta">Cerrar sesión</button></div></div>
     <div class="card stack"><b>⏰ Recordatorio diario</b>
       <p class="muted small">Añade a tu Calendario un aviso todos los días a las 20:00 con el enlace a la app. Después puedes cambiar la hora en el propio Calendario.</p>
       <a class="btn" href="recordatorio.ics">Añadir recordatorio al Calendario</a></div>
@@ -392,6 +553,19 @@ function pantallaAjustes() {
     <p class="muted small">Preguntas de exámenes oficiales del Ayuntamiento de Zaragoza. Las explicaciones las ha escrito Claude y pueden contener errores: ante la duda, manda la norma.</p>
   </div>`);
   document.getElementById('volver').onclick = pantallaInicio;
+  const TXT = { auto: 'Exámenes (del día, más falladas, simulacro) corregidos al final, como el día del examen. Prácticas (fallos, temas, supuestos, marcadas, rápido) al instante, con la explicación. Es lo que recomendamos.', instante: 'Tras cada respuesta ves si has acertado y por qué, en todos los modos. Ideal para aprender temario nuevo.', final: 'Contestas todo y al terminar ves la nota y tus fallos explicados, en todos los modos. Ideal para entrenar el examen real.' };
+  const pintaCorr = () => { $app.querySelectorAll('[data-c]').forEach(b => b.classList.toggle('on', b.dataset.c === S.corr)); document.getElementById('corrTxt').textContent = TXT[S.corr]; };
+  $app.querySelectorAll('[data-c]').forEach(b => b.onclick = () => { S.corr = b.dataset.c; guardar(); pintaCorr(); });
+  pintaCorr();
+  document.getElementById('salirCuenta').onclick = cerrarSesion;
+  document.getElementById('cambiarPw').onclick = async () => {
+    const c = credDe(P.id); const act = prompt('Contraseña actual:'); if (act === null) return;
+    if (!c || !(await comprobarCred(P.id, c.u, act))) return alert('La contraseña actual no es correcta.');
+    const n1 = prompt('Nueva contraseña (mínimo 4 caracteres):'); if (!n1) return;
+    if (n1.length < 4) return alert('Debe tener al menos 4 caracteres.');
+    if (prompt('Repite la nueva contraseña:') !== n1) return alert('No coinciden. No se ha cambiado.');
+    await guardarCred(P.id, c.u, n1); toast('Contraseña cambiada');
+  };
   document.getElementById('soloOf').onchange = e => { S.soloOf = e.target.checked; guardar(); toast(S.soloOf ? 'Solo oficiales' : 'Oficiales + nuevas'); };
   document.getElementById('copiar').onclick = async () => { const t = document.getElementById('copia'); try { await navigator.clipboard.writeText(t.value); toast('Copiado'); } catch { t.select(); document.execCommand('copy'); toast('Copiado'); } };
   document.getElementById('restaurar').onclick = () => {
@@ -408,8 +582,9 @@ function pantallaAjustes() {
     const r = await fetch('datos/banco.json', { cache: 'no-cache' });
     B = await r.json();
   } catch (e) { render('<div class="card" style="margin-top:30vh"><b>No se pudo cargar el banco de preguntas.</b><p class="muted">Abre la app con conexión una vez para que se guarde en el móvil.</p></div>'); return; }
-  const ult = store.get('opotest:ultimo', null);
-  if (ult && B.perfiles.some(p => p.id === ult)) { cargarPerfil(ult); pantallaInicio(); } else pantallaPerfiles();
+  // solo se entra directo si hay una sesión abierta y ese perfil tiene contraseña creada en este dispositivo
+  const ses = sesionActiva();
+  if (ses && B.perfiles.some(p => p.id === ses) && credDe(ses)) { cargarPerfil(ses); pantallaInicio(); } else pantallaPerfiles();
   if ('serviceWorker' in navigator && location.protocol !== 'file:') navigator.serviceWorker.register('sw.js').catch(() => {});
 })();
 </script>
