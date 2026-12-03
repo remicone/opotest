@@ -7,12 +7,18 @@ const PARCHES = {
   '02': [[/^Lo Según el art\. 127/m, '14.- Según el art. 127'], [/^1\. De conformidad con el art\. 37/m, '11.- De conformidad con el art. 37']],
   '05': [[/^33= Se acurdo/m, '33.- De acuerdo'], [/^A3-- /m, '43.- ']],
 };
+const RUIDOSO = new Set(['11', '12']);
 let txt = fs.readFileSync(path.join(R, 'fuente', id + '.txt'), 'utf8');
 for (const [a, b] of PARCHES[id] || []) txt = txt.replace(a, b);
 const clave = JSON.parse(fs.readFileSync(path.join(R, 'fuente', id + '.clave.json'), 'utf8'));
 const lineas = txt.split(/\r?\n/).filter(l => !/^=== página/.test(l) && !/^\s*\d{1,2}\s*$/.test(l) && !/^PRIMERA PRUEBA|^SEGUNDA PRUEBA|^Página \d/i.test(l.trim()));
 const preg = []; let q = null, op = null, reserva = false;
 for (let l of lineas) {
+  if (RUIDOSO.has(id)) {
+    // escaneos con mucho ruido: quitar basura al principio, letras de opción mal leídas y basura final tras el punto
+    l = l.replace(/^[\s\-—–.:;*!¡“”"'>_|,=+~^]+/, '').replace(/^\d\s+(?=\d{1,3}\s*[.-])/, '').replace(/^[€e]\)/, 'c)').replace(/^8\)/, 'a)').replace(/^[(]?([abc])[).]\s*[.)]?/, '$1) ');
+    l = l.replace(/([.:?;])(\s+(?:[^\sA-Za-zÁÉÍÓÚáéíóúñÑ0-9]+|[A-Za-zÁÉÍÓÚ]{1,4}|\d{1,2}|0000\d+))+\s*$/, '$1');
+  }
   l = l.replace(/\s+/g, ' ').trim().replace(/^Ls (Según)/, '4.- $1').replace(/^Cc\)/, 'c)').replace(/^[|!:]\s+(?=[a-d]\))/, '').replace(/^dy\)/, 'd)'); if (!l) continue;
   if (/PREGUNTAS DE RESERVA|^RESERVA/i.test(l)) { reserva = true; continue; }
   let m = l.match(/^[^\w(]{0,4}\s*(?:[a-zA-Z|]{1,2}\s+)?(R?\d{1,3})\s*(?:\.\s*[-–]+|\.(?=\s+[A-ZÁÉÍÓÚ¿¡])|[-–]+)\s*(.*)$/);
