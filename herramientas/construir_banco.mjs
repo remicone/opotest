@@ -9,13 +9,14 @@ const SALIDA = path.join(RAIZ, 'web', 'datos', 'banco.json');
 const perfiles = [
   // comun: bloques de preguntas que salen en todas las oposiciones del perfil (sin duplicarlas)
   { id: 'adrian', nombre: 'Adrián', emoji: '🔧', ops: ['ITI', 'OM', 'TAI'], comun: ['COMUN'] },
-  { id: 'vero', nombre: 'Vero', emoji: '🌸', ops: [], comun: [] },
+  { id: 'vero', nombre: 'Vero', emoji: '🌸', ops: ['AUX'], comun: ['COMUN'] },
 ];
 const oposiciones = {
   COMUN: { nombre: 'Parte común (Ayto. Zaragoza)', corto: 'Parte común', color: '#0891b2' },
   ITI: { nombre: 'Ingeniero Técnico Industrial', corto: 'Ing. Téc. Industrial', color: '#2563eb' },
   OM: { nombre: 'Oficial de Mantenimiento General', corto: 'Oficial Mantenimiento', color: '#d97706' },
   TAI: { nombre: 'Técnico Auxiliar Informático', corto: 'Téc. Aux. Informático', color: '#7c3aed' },
+  AUX: { nombre: 'Auxiliar Administrativo', corto: 'Aux. Administrativo', color: '#db2777' },
 };
 
 const examenes = [], preguntas = [], supuestos = {};
