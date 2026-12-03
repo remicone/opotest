@@ -64,7 +64,9 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
 .prog i{display:block;height:100%;background:var(--brand);transition:width .25s ease}
 .qmeta{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px}
 .tag{font-size:12px;padding:3px 8px;border-radius:8px;background:var(--chip);color:var(--muted);font-weight:600}
-.qtext{font-size:18px;font-weight:600;line-height:1.4;margin:4px 0 16px}
+.qtext{font-size:18px;font-weight:600;line-height:1.4;margin:4px 0 16px;white-space:pre-wrap;overflow-wrap:anywhere}
+.qtext code,.opt code{font:14px/1.45 ui-monospace,Menlo,Consolas,monospace;display:block;background:var(--chip);border-radius:10px;padding:10px;margin-top:8px;font-weight:500;overflow-x:auto;white-space:pre}
+.opt span:last-child{white-space:pre-wrap;overflow-wrap:anywhere;min-width:0}
 .opt{display:flex;gap:12px;align-items:flex-start;width:100%;text-align:left;padding:14px;border-radius:14px;background:var(--card);border:2px solid var(--line);margin-bottom:10px;font-size:16px;transition:border-color .15s,background .15s}
 .opt .l{flex:0 0 28px;height:28px;border-radius:9px;background:var(--chip);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:14px}
 .opt.sel{border-color:var(--brand)} .opt.sel .l{background:var(--brand);color:#fff}
@@ -248,7 +250,7 @@ function pantallaPregunta() {
     <div class="top"><button class="back" id="salir">✕ Salir</button><span class="muted small">${T.i + 1} / ${T.qs.length}</span></div>
     <div class="prog"><i style="width:${(T.i) / T.qs.length * 100}%"></i></div>
     <div class="qmeta"><span class="tag">${esc(q.t)}</span><span class="tag">${esc(opNombre(q.op))}</span><span class="tag">${q.of ? 'Oficial ' + esc((ex.fecha || '').slice(0, 4)) : 'Nueva · no oficial'}</span></div>
-    <div class="qtext">${esc(q.p)}</div>
+    <div class="qtext">${esc(q.p)}${q.cod ? `<code>${esc(q.cod)}</code>` : ''}</div>
     ${q.o.map((o, k) => {
       let cl = '';
       if (corr) { if (k === q.c) cl = 'ok'; else if (k === r) cl = 'ko'; }
@@ -321,7 +323,7 @@ function pantallaResultado(R) {
     <button class="btn" id="inicio">Volver al inicio</button>
     ${fallos.length && !T.alMomento ? `<h2>Tus fallos y por qué</h2>${fallos.map(({ q, r }) => `<div class="card fallo">
       <div class="qmeta"><span class="tag">${esc(q.t)}</span></div>
-      <p style="font-weight:600">${esc(q.p)}</p>
+      <p style="font-weight:600;white-space:pre-wrap">${esc(q.p)}</p>${q.cod ? `<div class="qtext" style="margin:0"><code>${esc(q.cod)}</code></div>` : ''}
       ${r === -1 ? '<p class="ans k">Lo dejaste en blanco</p>' : `<p class="ans k">✗ Tú: ${LETRAS[r]}) ${esc(q.o[r])}</p>`}
       <p class="ans o">✓ Correcta: ${LETRAS[q.c]}) ${esc(q.o[q.c])}</p>
       <div class="expl" style="margin-bottom:0"><b>Por qué</b>${esc(q.e)}${q.aviso ? `<div class="aviso">⚠️ ${esc(q.aviso)}</div>` : ''}</div>
