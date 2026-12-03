@@ -1,0 +1,544 @@
+=== página 19 ===
+SEGUNDO EJERCICIO TEÓruCO.PRACTICO MAESTRO FONTANERO
+SUPUESTO No 1 (CAS|LLAS 1A5)
+Se adjunta croquis en el que se representa un tramo existente de la red de abastecimiento
+general. El mismo se encuentra compuesto por tres ramales que intersectan en un nudo. Los tres
+ramales son de tubería de hormigón armado con camisa de chapa, siendo el
+Ramal A de 750 mm.
+de diámetro nominal, y los Ramales B y C de mm.
+500 de diámetro nominal. Se indica en el
+croquis el sentido del abastecimiento principal (del
+RamalA hacia el Ramal B), estableciéndose un
+sentido de abastecimiento secundario por (de apoyo
+el Ramal C o refuezo). Se indica igualmente
+el sentido descendiente de
+la rasante de las tuberías de los tres ramales.
+Es objetivo futuro el cambiar las tuberías de los tres ramales colocando tubería de fundición dúctil,
+colocando diámetro nominal 800 mm. en los ramales del abastecimiento principal, y diámetro
+nominal 500 mm. en el ramalde abastecimiento secundario.
+No obstante, la primera actuación que se solicita realizar es la de reformar convenientemente el
+nudo de conexión de los tres ramales, incluyendo los elementos que en él aparecen, y de acuerdo
+con las expectativas futuras que se mencionaron en el párrafo anterior.
+1.-Ala hora de diseñarel nuevo nudo, ¿Cambiaría la ubicación o el número
+de las válvulas de
+corte? (deberá contestar en la casilla no 1)
+a) No, colocaría las que
+nuevas válvulas en la misma ubicación en se encuentran
+actualmente.
+b) Colocaría una válvula más, ubicada en el RamalA.
+Oe¡aría el mismo número de válvulas, pero quitando la del Ramal B para colocarla en el
+@
+Ramal A.
+2.- Ala hora de diseñar el nuevo nudo, ¿Cambiaría la ubicación o el número tanto de la ventosa
+como del desagüe? (deberá contestar en la casilla no 2)
+a) Alternaría la posición de la ventosa y el desagüe, y colocaría un nuevo desagüe en el
+Ramal C, al sur de la válvula, ya que también es punto bajo.
+Oe¡aria los dos elementos-como están, y adbmás colocaría una nueva ventosa
+@ en el
+Ramal C, al sur de la válvula.
+c) No colocaría ni desagües ni ventosas, dado que punto
+el nudo no se encuentra en bajo
+ni alto.
+3.- En el nudo será necesario colocar
+una te de derivación de fundición dúctil qué tipo deberá
+¿De
+(deberá contestar en
+de ser? la casilla no 3)
+una te DN 800 mm. de bridas con derivación DN 800 mm. en brida.
+@
+b) una te DN 500 mm. de bridas con derivación DN 500 mm. en brida.
+c) una te DN 800 mm. de bridas con derivación DN 800 mm. en echufe.
+4.- ¿Será necesario colocar algún carrete de desmontaje? (deberá contestar en la casilla no 4)
+Sí, tres en total, uno junto a cada derivación de la te.
+Sí, uno junto a cada válvula, y hacia el exterior respecto de la te.
+ð
+c) Sí, uno en la dirección del tronco (norte-sur), y
+de la te otro en la dirección de la
+derivación de la te (oeste).
+=== página 20 ===
+5.- Para conectar la nueva instalación del nudo con la tubería existente en el Ramal A será
+necesario. (deberá contestar en la casilla no 5)
+Colocar un tramo de tubería de fundición dúctil DN-8OO mm., y conectar mediante un
+@
+ãmpalme brida-enchufe (o brida-liso) de fundición dúctil unido a una pieza de calderería
+por brida DN-800 mm. y virola para soldar a la chapa de la tubería de 750-HA.
+compuesta
+en brida del nudo una pieza de calderería compuesta por
+b) Colocar desde la última pieza
+virola para soldar a la chapa de la tubería de 750-HA.
+brida DN-800 mm. y
+dúctil DN-800 mm., y conectar mediante un
+c) Colocar un tramo de tubería de fundición
+reducción en bridas
+empalme brida-enchufe (o brida-liso) de fundición dúctil, cono de
+y pieza por brida
+DN-800/ÐN-750 mm. de fundiiión dúctil una de calderería compuesta
+DN-750 mm. y virola para soldar a la chapa de la tubería de 750-HA.
+t-.,
+'Ír
+;:)
+=== página 21 ===
+Ë
+o N at
+å]\I ã¡¡ È'r d!¡ oq vr
+ffi
+ût
+¡,¡atrvrg
+Pf
+blçcâ,v
+ds
+&:rE
+&
+ts
+&
+bESfl6vl
+Víúur bl
+h¡¿nr
+{¿/.tAÃL
+R
+r
+I
+*d "J" ¡-* {:þ LdÌ
+I
+{*r} {} :Ï." Þ
+t,";,u
+vt
+(t
+\lf Nlo9e
+ûßfrsrr Sg,{1tt'.úAQto
+&Wsrcc,
+Pß.IUCIPûL
+f
+T
+ÐtN"(
+NT
+N
+tÍNf0
+NE
+?T,N bE5(.8
+f*'tNc'PhL
+&g$-rxctM
+&
+N0Rrr
+"-*
+IL
+¡4
+: r.-t\"
+=== página 22 ===
+=== página 23 ===
+SUPUESTO No 2 (CAS|LLAS 6A 10)
+Sobre el esquema adjunto se realizan preguntas posteriormente.
+1.- Tanto los lavabos, como las duchas de las distintas habitaciones de la Residencia Casa
+Amparo, tienen agua caliente de tipo centralizada. Nos avisan de una avería producida en la red
+de agua caliente del núcleo sanitario de una de las habitaciones. Para poder solucionar el
+problema, una vez en el lugar, lo primero debemos: (deberá contestar en la casilla no 6)
+la válvula de corte de la red de agua fría y la de agua caliente del
+núcleo sanitario.
+@enar
+b)Lo primero
+cerrar la válvula de corte de la red de retomo de Agua Caliente Sanitaria y
+después las generales y caliente
+de agua fría
+c)Desmontar el equipo sanitario averiado.
+2.- En el núcleo sanitario de cada habitación de las antes citadas, la red de desagüe de los distin
+tos aparatos va conducida a bote sinfónico, ubicado empotrado en el pavimento delsuelo del nú
+cleo sanitario. Nos avisan de una fuga en el tramo visto del desagüe del lavabo. Para reparar rá
+pida y adecuadamente la avería debemos: (deberá contestar en la casilla no 7)
+a) Llevar un nuevo sifón individual para colocarlo lo más rápido posible en el lavabo.
+b) Lo primero, cenar la válvula general de agua del edificio.
+'desagüe
+neparar el una vez ãetectada la ãvería.
+@
+3.- En la instalación representada por el esquema adjunto, se ha detectado que al vaso
+de
+expansión (3), se le ha perforado la membrana, como consecuencia de ello, en
+la instalación:
+(deberá contestar en la
+casilla no 8)
+a) La circulación del retorno de ACS no es adecuada
+la presión y a veces abre la válvula de seguridad
+@numenta
+c) No puede aumentar la temperatura delAgua caliente sanitaria del acumulador
+4.- En la misma instalación citada anteriormente, la sonda (4) ha quedado averiada y la
+consecuencia principal es la siguiente: (deberá contestar en la casilla no 9)
+se puede controlar la temperatura del Agua Caliente Sanitaria
+@ruo
+b) No se puede poner en marcha la bomba de circulación (2) de retomo de ACS.
+c) La bomba (1) siempre está en funcionamiento
+5.- En este tipo de instalaciones
+descritas en el croquis adjunto la canalización indicada por la letra
+(B) es necesaria y obligatoria en instalaciones de cierta
+importancia, con ella se consigue:
+(deberá contestar en
+la casilla no 10)
+a) Tener suficiente presión en la instalación de agua caliente sanitaria
+Controlar la temperatura del agua caliente del acumulador
+Ninguna de las dos respuestas es adecuada
+ð
+=== página 24 ===
+V
+f,g
+v /\Å
+tl
+"i*t
+r¡i .,'t-J
+I
+t
+I A L
+å
+-.
+rrJ-trþ{r1
+I x
+-Þ'.(l. -a
+rr¿rtrrrrrrr|rrr
+I
+I
+I
+i
+I
+x
+-¡------l
+I
+t
+I
+""Í
+t
+&{
+I
+x
+I
+I
+.)
+{t
+¿
+\-.
+=== página 25 ===
+SUPUESTO PRÁCTTCO No 3 (CAS|LLAS DE 11 A 15
+)
+1.- El plano adjunto, refleja actualmente la red de abastecimiento municipal y se utiliza para la
+explotación de la red de abastecimiento municipal de Zaragoza, según estos planos que utilizan
+los Oficiales Guardallaves, se puede apreciar en algunas válvulas la inscripción en rojo RC,
+¿Qué
+significa?: (deberá contestaren la casilla no l1)
+Válvula de compuerta
+Válvula rota y cerrada
+ð
+c) Válvula con caperuza
+2.- Ðe los puntos reflejados en el plano como B, C y D, pertenecientes, el B y el C a la tubería de
+150 mm de fundición dúctil y el D a la tubería de 750 mm de fundición gris , tal como marca en el
+plano,
+en un funcionamiento normalde la red de distribución de agua, cual de los tres puntos
+¿En
+existe mayor presión de agua en la red de distribución?: (deberá contestar en la casilla no 12)
+a)D
+b)c
+@a
+3.- En un funcionamiento normal de la red de abastecimiento, diferencia de presión de
+¿Qué
+agua, aproximada, hay entre el punto A, perteneciente a la tubería de 500 mm de diámetro de
+fundición dúctil del Paseo de Gran Yía, y el punto D, perteneciente a la tubería de 750 mm
+de
+diámetro de fundición gris del Paseo Sagasta?: (deberá contestar en la casilla no 13)
+fãs kotcm2
+los-Oos puntos presión
+Yf se encuentran prácticamente a la misma
+16
+c) metros de columna de agua
+4.- Si se produce una rotura en la tub'ería de 200 mm de diámetro de fundición dúctil que discurre
+por el Paseo Pamplona, se produce una salida de agua a tubo libre, suponiendo una velocidad de
+salida de agua de 3 m/sg, ¿Qué caudal aproximado estaría saliendo por la rotura?: (deberá
+contestar en la casilla no 14)
+a) 26 l/sg
+b) 31 l/so
+usi
+@s+
+5.- Esta rotura de la tubería producida punto A, en
+en el la tubería de 500 mm de diámetro de
+Paseo de Gran Vía, produce una salida que procede directamente
+de agua de la tubería, de uno
+de los depósitos donde y qué
+se almacena distribuye el agua a la ciudad de Zaragoza, ¿Ðe
+depósito?:(deberá contestaren la casilla no 15)
+a) Deoósito de Casablanca
+de Vatdespartera
+@oeþosito
+c) Depósito de Canteras
+=== página 26 ===
+I
+a
+e
+5Q0:FD
+GOYA
+¡lôo+O
+¡ll
+4v.
+()-
+ã
+h$B- B ()è* a
+s: hs €
+g 4- ds
+Iw:HÀ
+s z.
+# s (J ,jo.È
+t--
+4,
+ú o
+s
+''d, 2
+o z
+d c-{ r! 9 ó¡.ryc
+(,
+2 z
+o
+à-c ':'
+ñ
+300.F0 ð
+-63:lE
+,_,
+.
+-È:¡
+() óà/ôÉ
+nío nurnvn
+Q't
+I
+)
+ì50-FD
+MORALES ë:' 1\
+li
+a ÏORRFS
+(
+o
+o
+N
+o
+o-
+)
+o
+t
+o
+É
+N
+o @
+c
+N
+o @
+-ll
+o
+l5sfD
+¡q)-Fc
+lrl'ÀÊ oU t013
+ú
+51R
+o
+¡¡À 4
+Rr
+z\.
+\
+l
+\
+b
+a
+4t l)
+{
+U t
+q-{ a '{
+o o
+Þ ?
+-l:
+f o c
+-tl 4.
+\ t
+I s
+1..
+(l
+ü
+--Þ¿ ry
+"
+"íÑto
+-
+?5.
+U T
+oN L
+çþ'
+ø
+,s !
+\g
+t8
+.p
+È ru
+sf-
+A
+,4)
+ø. o
+s
+Ë
+È I
+d.
+^
+otf,r^rrs 30 ovorNn tc
+eaatw ^ clsu lc orNllwl3lrsvsv ]c vncv l]8vrod NVìüo v,^ vlsvcvs I v1v3s3 ooaz
+: gLOZ-¿-ZL
+N9lJvroldxl l(J SI(JJð uJ.ìrvJ vJrvöt
+=== página 27 ===
+=== página 28 ===
+SUPUESTO PRÁCTTCO No 4 (CAS|LLA 16 A20)
+potable,
+El siguiente plano corresponde a las tuberías de la red de abastecimiento de agua a la
+salida de los depósitos de Casablanca.
+1.-Para maniobrar una determinada válvula hay que introducirse dentro de la arqueta, que tiene
+una profundidad de el Procedimiento para la realización de Trabajos en
+?i90çm, ¿Según
+Espacios Confinados, flt!Ûèfa utilizarse un arnés de seguridad? (deberá contestar en la casilla no
+16)
+a) Si, además de comprobar que se dispone de extintores, trípode de rescate, equipo de
+respiración autónomo y linternas frontales antideflangrantes
+es obligatorio, aino tener una profundidad supérior a 2 metros
+€)Ño
+c) Sí, en cualquier caso, al existir un riesgo de caídas en altura.
+2.- Según el Procedimiento para la realización
+de Trabajos en Espacios Confinados, de las
+siguientes funciones,
+¿Cuál de ellas es competencia del responsable de la Ejecución de la
+(deberá
+Autorización del trabajo en espacios confinados? contestar en la casilla no 17)
+que procedimiento
+a) Controlar se toman las medidas preventivas contempladas en el de
+que los trabajadores disponen de los equipos de protección individuat,
+ötóåitrobar
+medios de lucha contra incendios y ropa reflectante
+c) Supervisar el abandono del lugar de trabajo y la evacuación en caso necesario
+3.- Para maniobrar la válvula hay que introducirse dentro de la arqueta, por lo que hay que realizar
+una medición de la atmósfera interior. Según el procedimiento para la realización de trabajos en
+espacios confinados, ¿En cuál de los siguientes gases hay que realizar una medición, con el
+equipo de medición de gases? (deberá contestar en la casilla no 18)
+carbónico
+@nnrtiOrido
+b) Monóxido de Hidrógeno
+c)Las dos anteriores son
+correctas
+4. plano adjunto, que corresponde
+Según el con la red de abastecimiento municipal a la salida de
+qué diámetro son puntos
+los depósitos de Casablanca, ¿De las tuberías marcadas con los A, B y
+C? (deberá contestar en la casilla no 19)
+1000mm, 1000mm
+@t+oorr,
+b) 1200mm, 1000mm, 1000mm
+c) 1400mm, 1200mm, 1000mm
+5. En caso de que se produzca una rotura en la tubería de 750 mm de diámetro de fundición gris
+del Paseo Sagasta, de entre las tres tuberías marcadas como A, B y C, cuál de ellas,
+¿Por
+aumentaría considerablemente el caudal de agua a través de la misma? (deberá contestar en la
+casilla no 20)
+a)A
+b)B
+@"
+=== página 29 ===
+rÊß6
++2333l,
+J
++2J¡t65
+2ttu
++
+7644
+o
+2t7ø
+f
++2tt2ft
+2t1-S {
+I
+x
+t! 7672 +¿rt9a
+N
++
+rÊn.
+6t
+7668
+2SA
+"22 +
+2til
+I
++2ttt21
+2Xt
+?
+o
+7
+2ttß
+Ê rÊJsl
+"ÊJ6rc
+4tt2. itl.
+2Lt
++
+ëw
++r5$
+JÊx,2 4w
+'-' " '' -
+þg'r:;;¡
+ÉE'
+82
+?
++
+¿ßr5
+t
+Ø
+?É
++¿u'gt cþ
+T.E.S.A
++tü
+rFn.z
+A
++Aøtt
+2å.2.5
+ol
+¡@
+l|rû,¡
+23
++3rat' P
+t X
+T
+tn
+(f
++rû¡,
+a
+J
+@ J
+M z
++ O
+AJ F
+J o
+VIALIDAD Y A6UAS
++üti o o_
+27
++zaKt
++¿$r o
+o
+Êtw. +Nt
+á4
++¿r55it
+ù
+ê
+'frst
+&
+ê
+è
+f&
+t
+\ .4 q 769ø
+I .4
+q\
+._l_ LJ
+È
+iì¡
+ì s
+,tþ
+ìÌ. 't,
+( e
+t vervrra Ð v¡t vt¿¡ ¡eer+ cum WT{I. ELE. ETT. e.c Î¡ßERlaS ¡50 fr-38ñlÂ5 É IrPtlLSlfFr ' EEO f}E RIEM æ POZO FC Ft8â(fEf{€Nr0 H^ xÞ,flcor mr,soo PROYECIO¡€S
+ff I UÏX ETRS8g
+AREA D€ LNEAT{SI'O Y SOSTEilN.D^D rLSERlÁS)=0lllY<¡a!0 nÊ0 É RtEGo
+r Boca RrEûo tmen" ú O ffiilETAS {o1EilDâ :: {QrEllflâ lE ElE(ll FD Fu¡{ICtO¡ f¡r.€r¡L PE ñrLrErrLEu¡
+--> g ESCAIA FECHA
+tnnpze ILAERIAS )= tlIt Y < a 5(x¡ ¡Ê0 âGrxr tl{tjsrRta.'
+El EÍ'!.OIACIOT DE NEOGI T CAITOORAFIA El x¡cnorr¡ rr.ttre vEiltotiâ tEsñrf, Fr¡otctfll fnts
+@ O lL€ERlåg )È I 500 Ë0 PâRf¡clrâR fEsacrf ff RlÊ60 FG PYC mrclñ.no $ vrìrlo l: 1000 26-1-2018
+-{>
