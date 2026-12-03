@@ -131,7 +131,8 @@ function cargarPerfil(id) {
   store.set('opotest:ultimo', id);
 }
 const guardar = () => store.set('opotest:' + P.id, S);
-const banco = () => B.preguntas.filter(q => P.ops.includes(q.op) && (S.op === 'ALL' || q.op === S.op));
+// preguntas del perfil: las de la oposición elegida + la parte común (que vale para todas) · opcionalmente solo oficiales
+const banco = () => B.preguntas.filter(q => ((P.ops.includes(q.op) && (S.op === 'ALL' || q.op === S.op)) || (P.comun || []).includes(q.op)) && (!S.soloOf || q.of));
 const opNombre = c => c === 'ALL' ? 'Todas' : (B.oposiciones[c] || {}).corto || c;
 
 function rachaViva() { const r = S.racha; if (!r.ult) return 0; return (r.ult === hoy() || r.ult === sumaDias(hoy(), -1)) ? r.n : 0; }
@@ -246,7 +247,7 @@ function pantallaPregunta() {
   render(`<div>
     <div class="top"><button class="back" id="salir">✕ Salir</button><span class="muted small">${T.i + 1} / ${T.qs.length}</span></div>
     <div class="prog"><i style="width:${(T.i) / T.qs.length * 100}%"></i></div>
-    <div class="qmeta"><span class="tag">${esc(q.t)}</span><span class="tag">${esc(opNombre(q.op))}</span><span class="tag">${q.of ? 'Oficial ' + esc((ex.fecha || '').slice(0, 4)) : 'No oficial'}</span></div>
+    <div class="qmeta"><span class="tag">${esc(q.t)}</span><span class="tag">${esc(opNombre(q.op))}</span><span class="tag">${q.of ? 'Oficial ' + esc((ex.fecha || '').slice(0, 4)) : 'Nueva · no oficial'}</span></div>
     <div class="qtext">${esc(q.p)}</div>
     ${q.o.map((o, k) => {
       let cl = '';
@@ -379,6 +380,8 @@ function pantallaAjustes() {
     <div class="card stack"><b>⏰ Recordatorio diario</b>
       <p class="muted small">Añade a tu Calendario un aviso todos los días a las 20:00 con el enlace a la app. Después puedes cambiar la hora en el propio Calendario.</p>
       <a class="btn" href="recordatorio.ics">Añadir recordatorio al Calendario</a></div>
+    <div class="card stack"><b>📋 Qué preguntas me salen</b>
+      <label class="row" style="justify-content:space-between"><span>Solo preguntas de exámenes oficiales<br><span class="muted small">${B.preguntas.filter(q => q.of).length} oficiales · ${B.preguntas.filter(q => !q.of).length} nuevas generadas del temario</span></span><input type="checkbox" id="soloOf" ${S.soloOf ? 'checked' : ''} style="width:24px;height:24px"></label></div>
     <div class="card stack"><b>💾 Copia de seguridad</b>
       <p class="muted small">Tu progreso se guarda solo en este móvil. Copia este texto y guárdalo en Notas de vez en cuando; si cambias de móvil o se borra, lo pegas aquí y lo recuperas.</p>
       <textarea id="copia" readonly>${esc(JSON.stringify({ perfil: P.id, estado: S }))}</textarea>
@@ -387,6 +390,7 @@ function pantallaAjustes() {
     <p class="muted small">Preguntas de exámenes oficiales del Ayuntamiento de Zaragoza. Las explicaciones las ha escrito Claude y pueden contener errores: ante la duda, manda la norma.</p>
   </div>`);
   document.getElementById('volver').onclick = pantallaInicio;
+  document.getElementById('soloOf').onchange = e => { S.soloOf = e.target.checked; guardar(); toast(S.soloOf ? 'Solo oficiales' : 'Oficiales + nuevas'); };
   document.getElementById('copiar').onclick = async () => { const t = document.getElementById('copia'); try { await navigator.clipboard.writeText(t.value); toast('Copiado'); } catch { t.select(); document.execCommand('copy'); toast('Copiado'); } };
   document.getElementById('restaurar').onclick = () => {
     const txt = prompt('Pega aquí tu copia de seguridad:'); if (!txt) return;
