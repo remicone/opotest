@@ -184,7 +184,20 @@ function cerrarSesion() {
 }
 const guardar = () => store.set('opotest:' + P.id, S);
 // preguntas del perfil: las de la oposición elegida + la parte común (que vale para todas) · opcionalmente solo oficiales
-const banco = () => B.preguntas.filter(q => ((P.ops.includes(q.op) && (S.op === 'ALL' || q.op === S.op)) || (P.comun || []).includes(q.op)) && (!S.soloOf || q.of));
+// Origen de las preguntas: 'todas', 'of' (solo de exámenes oficiales) o 'nuevas' (solo las creadas por Claude).
+const origen = () => S.origen || (S.soloOf ? 'of' : 'todas');
+const ORIGENES = [['of', '📝 Oficiales'], ['nuevas', '✨ Creadas por Claude'], ['todas', 'Todas']];
+const bancoPerfil = () => B.preguntas.filter(q => (P.ops.includes(q.op) && (S.op === 'ALL' || q.op === S.op)) || (P.comun || []).includes(q.op));
+const banco = () => { const o = origen(); return bancoPerfil().filter(q => o === 'todas' || (o === 'of' ? q.of : !q.of)); };
+function selectorOrigen() {
+  const bp = bancoPerfil(), nOf = bp.filter(q => q.of).length, cuenta = { of: nOf, nuevas: bp.length - nOf, todas: bp.length };
+  return `<div class="card stack"><b>¿Con qué preguntas practico?</b>
+    <div class="seg">${ORIGENES.map(([v, t]) => `<button data-orig="${v}" class="${origen() === v ? 'on' : ''}">${t}<br><span class="small">${cuenta[v]}</span></button>`).join('')}</div>
+    <p class="muted small">${origen() === 'of' ? 'Solo preguntas que han salido en exámenes reales, con la respuesta de la plantilla oficial.' : origen() === 'nuevas' ? 'Solo preguntas nuevas que ha redactado Claude a partir del temario. No son oficiales y pueden tener errores.' : 'Mezcla las oficiales con las creadas por Claude (estas llevan la etiqueta «Nueva · no oficial»).'}</p></div>`;
+}
+function activarOrigen(rehacer) {
+  $app.querySelectorAll('[data-orig]').forEach(b => b.onclick = () => { S.origen = b.dataset.orig; delete S.soloOf; guardar(); rehacer(); });
+}
 const opNombre = c => c === 'ALL' ? 'Todas' : (B.oposiciones[c] || {}).corto || c;
 
 function rachaViva() { const r = S.racha; if (!r.ult) return 0; return (r.ult === hoy() || r.ult === sumaDias(hoy(), -1)) ? r.n : 0; }
@@ -323,6 +336,7 @@ function pantallaInicio() {
     </div>
     <div class="card"><div class="row between"><b>Nivel ${lv.n} · ${lv.nombre}</b><span class="muted small">${S.xp} XP</span></div>
       <div class="lvl"><i style="width:${Math.max(3, lv.pct)}%"></i></div><p class="muted small">Te faltan ${lv.falta} XP para el siguiente nivel</p></div>
+    ${selectorOrigen()}
     <button class="btn primary" id="diario">${hechoHoy ? '🎯 Otro examen de 20' : '🎯 Examen del día · 20 preguntas'}</button>
     <div class="menu">
       <button class="tile" id="fallos"><span class="ic">🩹</span><b>Repaso de fallos</b><span>${nFallos ? nFallos + ' preguntas que se te resisten' : 'Aún no tienes fallos'}</span></button>
@@ -339,6 +353,7 @@ function pantallaInicio() {
   </div>`);
   const on = (id, f) => { const e = document.getElementById(id); if (e) e.onclick = f; };
   on('volver', cerrarSesion); on('ajustes', pantallaAjustes);
+  activarOrigen(pantallaInicio);
   on('supuestos', pantallaSupuestos);
   on('marcadas', () => nMarc ? empezar('marcadas') : toast('Durante un test, toca ☆ para guardar una pregunta'));
   $app.querySelectorAll('[data-op]').forEach(b => b.onclick = () => { S.op = b.dataset.op; guardar(); pantallaInicio(); });
@@ -543,8 +558,7 @@ function pantallaAjustes() {
     <div class="card stack"><b>⏰ Recordatorio diario</b>
       <p class="muted small">Añade a tu Calendario un aviso todos los días a las 20:00 con el enlace a la app. Después puedes cambiar la hora en el propio Calendario.</p>
       <a class="btn" href="recordatorio.ics">Añadir recordatorio al Calendario</a></div>
-    <div class="card stack"><b>📋 Qué preguntas me salen</b>
-      <label class="row" style="justify-content:space-between"><span>Solo preguntas de exámenes oficiales<br><span class="muted small">${B.preguntas.filter(q => q.of).length} oficiales · ${B.preguntas.filter(q => !q.of).length} nuevas generadas del temario</span></span><input type="checkbox" id="soloOf" ${S.soloOf ? 'checked' : ''} style="width:24px;height:24px"></label></div>
+    ${selectorOrigen()}
     <div class="card stack"><b>💾 Copia de seguridad</b>
       <p class="muted small">Tu progreso se guarda solo en este móvil. Copia este texto y guárdalo en Notas de vez en cuando; si cambias de móvil o se borra, lo pegas aquí y lo recuperas.</p>
       <textarea id="copia" readonly>${esc(JSON.stringify({ perfil: P.id, estado: S }))}</textarea>
@@ -566,7 +580,7 @@ function pantallaAjustes() {
     if (prompt('Repite la nueva contraseña:') !== n1) return alert('No coinciden. No se ha cambiado.');
     await guardarCred(P.id, c.u, n1); toast('Contraseña cambiada');
   };
-  document.getElementById('soloOf').onchange = e => { S.soloOf = e.target.checked; guardar(); toast(S.soloOf ? 'Solo oficiales' : 'Oficiales + nuevas'); };
+  activarOrigen(pantallaAjustes);
   document.getElementById('copiar').onclick = async () => { const t = document.getElementById('copia'); try { await navigator.clipboard.writeText(t.value); toast('Copiado'); } catch { t.select(); document.execCommand('copy'); toast('Copiado'); } };
   document.getElementById('restaurar').onclick = () => {
     const txt = prompt('Pega aquí tu copia de seguridad:'); if (!txt) return;
