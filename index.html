@@ -115,6 +115,15 @@ label.lab{display:block;font-size:14px;font-weight:600;margin:10px 0 6px}
 .seg button.on{background:var(--card);box-shadow:var(--shadow);color:var(--brand)}
 .marca{white-space:nowrap;flex:0 0 auto;font-size:13px;font-weight:600;color:var(--muted);padding:4px 0}
 .marca.on{color:#d97706}
+.hoja{position:fixed;inset:0;background:rgba(15,23,42,.55);z-index:8;display:flex;align-items:flex-end;justify-content:center;padding:12px 12px calc(12px + env(safe-area-inset-bottom));animation:pop2 .2s ease}
+.hoja .card{width:100%;max-width:560px;max-height:85vh;overflow:auto}
+@keyframes pop2{from{opacity:0}to{opacity:1}}
+.rejilla{display:grid;grid-template-columns:repeat(auto-fill,minmax(44px,1fr));gap:6px;margin-top:10px}
+.rejilla button{height:42px;border-radius:10px;border:1px solid var(--line);background:var(--card);font-weight:700;font-size:14px}
+.rejilla button.si{background:var(--brand);border-color:var(--brand);color:#fff}
+.rejilla button.bl{background:var(--chip);color:var(--muted)}
+.rejilla button.aqui{outline:3px solid var(--brand2);outline-offset:1px}
+.back.small{font-size:14px;padding:6px 0}
 textarea{width:100%;min-height:120px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:10px;font:13px ui-monospace,monospace}
 @media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}}
 </style>
@@ -319,8 +328,10 @@ function pantallaInicio() {
     document.getElementById('volver').onclick = cerrarSesion; return;
   }
   const st = stats(), lv = nivelDe(S.xp), racha = rachaViva(), hechoHoy = S.diario === hoy();
-  const nFallos = Object.entries(S.q).filter(([id, s]) => s.f > 0 && s.b < 3 && banco().some(q => q.id === id)).length;
-  const nSup = supuestosPerfil().length, nMarc = S.marcadas.filter(id => B.preguntas.some(q => q.id === id)).length;
+  const idsBanco = new Set(banco().map(q => q.id)), idsTodas = new Set(B.preguntas.map(q => q.id));
+  const nFallos = Object.entries(S.q).filter(([id, s]) => s.f > 0 && s.b < 3 && idsBanco.has(id)).length;
+  const nSup = supuestosPerfil().length, nMarc = S.marcadas.filter(id => idsTodas.has(id)).length;
+  const ec = S.enCurso, ecHechas = ec ? ec.resp.filter(r => r !== null).length : 0;
   render(`<div class="stack">
     <div class="top"><button class="back" id="volver">⏻ Salir</button><button class="back" id="ajustes">Ajustes</button></div>
     <div><h1>${hechoHoy ? '¡Hoy ya has cumplido! ✅' : `Hola, ${esc(P.nombre)} ${P.emoji}`}</h1>
@@ -333,6 +344,10 @@ function pantallaInicio() {
     </div>
     <div class="card"><div class="row between"><b>Nivel ${lv.n} · ${lv.nombre}</b><span class="muted small">${S.xp} XP</span></div>
       <div class="lvl"><i style="width:${Math.max(3, lv.pct)}%"></i></div><p class="muted small">Te faltan ${lv.falta} XP para el siguiente nivel</p></div>
+    ${ec ? `<div class="card stack" style="border-left:4px solid var(--brand)"><div class="row between"><b>▶︎ Tienes un test a medias</b><span class="muted small">${ec.f === hoy() ? 'de hoy' : esc(ec.f)}</span></div>
+      <p class="muted small" style="margin:0">${esc(NOMBRES[ec.modo] || ec.modo)}${ec.modo === 'oficial' ? ' · ' + esc((B.examenes.find(e => e.id === ec.extra) || {}).titulo || '') : ''} · ${ecHechas} de ${ec.ids.length} contestadas${ec.alMomento ? '' : ' · ⏱ ' + reloj(ec.ms || 0)}</p>
+      <div class="lvl" style="margin:0"><i style="width:${Math.max(3, ecHechas / ec.ids.length * 100)}%"></i></div>
+      <div class="row"><button class="btn primary" id="seguir" style="flex:2;padding:14px">Continuar</button><button class="btn" id="descartar" style="flex:1">Descartar</button></div></div>` : ''}
     ${selectorOrigen()}
     <button class="btn primary" id="diario">${hechoHoy ? '🎯 Otro examen de 20' : '🎯 Examen del día · 20 preguntas'}</button>
     <div class="menu">
@@ -350,6 +365,8 @@ function pantallaInicio() {
   </div>`);
   const on = (id, f) => { const e = document.getElementById(id); if (e) e.onclick = f; };
   on('volver', cerrarSesion); on('ajustes', pantallaAjustes);
+  on('seguir', reanudar);
+  on('descartar', () => { if (confirm('¿Descartar el test a medias? No cuenta para tu progreso.')) { delete S.enCurso; guardar(); pantallaInicio(); } });
   activarOrigen(pantallaInicio);
   on('supuestos', pantallaSupuestos);
   on('marcadas', () => nMarc ? empezar('marcadas') : toast('Durante un test, toca ☆ para guardar una pregunta'));
@@ -394,17 +411,62 @@ function empezar(modo, extra) {
   const qs = elegir(modo, extra);
   if (!qs) return toast('Necesitas haber fallado al menos 5 preguntas');
   if (!qs.length) return toast('No hay preguntas para esto todavía');
+  const ec = S.enCurso;
+  if (ec && ec.resp.some(r => r !== null) && !confirm(`Tienes a medias «${NOMBRES[ec.modo] || ec.modo}» (${ec.resp.filter(r => r !== null).length}/${ec.ids.length}). Si empiezas otro, se pierde. ¿Seguir?`)) return;
   const alMomento = S.corr === 'instante' ? true : S.corr === 'final' ? false : MODOS_INSTANTE.includes(modo);
-  T = { modo, extra, qs, i: 0, resp: Array(qs.length).fill(null), alMomento, inicio: Date.now(), visto: false };
+  T = { modo, extra, qs, i: 0, resp: Array(qs.length).fill(null), alMomento, inicio: Date.now(), visto: false, ms: 0, desde: Date.now() };
+  guardarCurso();
   pantallaPregunta();
+}
+
+// ---------- test a medias: se guarda solo para poder seguirlo luego ----------
+const tiempoTest = () => T.ms + (Date.now() - T.desde);
+const reloj = ms => { const s = Math.floor(ms / 1000), h = Math.floor(s / 3600), m = Math.floor(s / 60) % 60; return (h ? h + ':' + String(m).padStart(2, '0') : m) + ':' + String(s % 60).padStart(2, '0'); };
+function guardarCurso() {
+  S.enCurso = { modo: T.modo, extra: T.extra, ids: T.qs.map(q => q.id), i: T.i, resp: T.resp, alMomento: T.alMomento, visto: T.visto, inicio: T.inicio, ms: tiempoTest(), f: hoy() };
+  guardar();
+}
+function reanudar() {
+  const c = S.enCurso, qs = c.ids.map(id => B.preguntas.find(q => q.id === id));
+  if (qs.some(q => !q)) { delete S.enCurso; guardar(); toast('Ese test ya no se puede continuar (han cambiado las preguntas)'); return pantallaInicio(); }
+  T = { modo: c.modo, extra: c.extra, qs, i: c.i, resp: c.resp, alMomento: c.alMomento, inicio: c.inicio, visto: c.visto, ms: c.ms || 0, desde: Date.now() };
+  pantallaPregunta();
+}
+let relojTimer = null;
+function pararReloj() { clearInterval(relojTimer); relojTimer = null; }
+// al salir de la app o bloquear el móvil, el tiempo deja de correr y se guarda dónde ibas
+document.addEventListener('visibilitychange', () => {
+  if (!T || !S || !S.enCurso) return;
+  if (document.hidden) { T.ms = tiempoTest(); T.desde = Date.now(); guardarCurso(); T.pausa = true; }
+  else if (T.pausa) { T.pausa = false; T.desde = Date.now(); }
+});
+
+function hojaRespuestas() {
+  const z = document.createElement('div'); z.className = 'hoja';
+  const libres = T.resp.filter(r => r === null).length, blancos = T.resp.filter(r => r === -1).length;
+  z.innerHTML = `<div class="card"><div class="row between"><b>Hoja de respuestas</b><button class="back" id="hCerrar">Cerrar</button></div>
+    <p class="muted small">${T.qs.length - libres - blancos} contestadas · ${blancos} en blanco · ${libres} sin mirar. Toca un número para ir a esa pregunta.</p>
+    <div class="rejilla">${T.resp.map((r, k) => `<button data-h="${k}" class="${r === null ? '' : r === -1 ? 'bl' : 'si'} ${k === T.i ? 'aqui' : ''}">${k + 1}</button>`).join('')}</div>
+    <button class="btn primary" id="hEntregar" style="margin-top:14px">Entregar examen${libres ? ` (${libres} sin contestar van en blanco)` : ''}</button></div>`;
+  document.body.appendChild(z);
+  z.onclick = e => { if (e.target === z) z.remove(); };
+  z.querySelector('#hCerrar').onclick = () => z.remove();
+  z.querySelectorAll('[data-h]').forEach(b => b.onclick = () => { z.remove(); T.i = +b.dataset.h; guardarCurso(); pantallaPregunta(); });
+  z.querySelector('#hEntregar').onclick = () => {
+    if (!confirm('¿Entregar y ver la nota?')) return;
+    z.remove(); T.resp = T.resp.map(r => r === null ? -1 : r); terminar();
+  };
 }
 
 function pantallaPregunta() {
   const q = T.qs[T.i], r = T.resp[T.i], corr = T.alMomento && T.visto;
   const ex = B.examenes.find(e => e.id === q.ex) || {};
+  pararReloj();
   render(`<div>
-    <div class="top"><button class="back" id="salir">✕ Salir</button><span class="muted small">${T.i + 1} / ${T.qs.length}</span></div>
-    <div class="prog"><i style="width:${(T.i) / T.qs.length * 100}%"></i></div>
+    <div class="top"><button class="back" id="salir">✕ Salir</button>
+      <span class="row" style="gap:12px">${T.alMomento ? '' : `<span class="muted small" id="reloj">⏱ ${reloj(tiempoTest())}</span>`}
+      ${T.alMomento ? `<span class="muted small">${T.i + 1} / ${T.qs.length}</span>` : `<button class="back small" id="hoja">${T.i + 1} / ${T.qs.length} ▦</button>`}</span></div>
+    <div class="prog"><i style="width:${(T.alMomento ? T.i : T.resp.filter(x => x !== null).length) / T.qs.length * 100}%"></i></div>
     <div class="row between" style="align-items:flex-start"><div class="qmeta"><span class="tag">${esc(q.t)}</span><span class="tag">${esc(opNombre(q.op))}</span><span class="tag">${q.of ? 'Oficial ' + esc((ex.fecha || '').slice(0, 4)) : 'Nueva · no oficial'}</span></div>
       <button class="marca ${S.marcadas.includes(q.id) ? 'on' : ''}" id="marca">${S.marcadas.includes(q.id) ? '★ Marcada' : '☆ Marcar'}</button></div>
     ${bloqueSupuesto(q, T.supAbierto !== q.s)}
@@ -422,7 +484,9 @@ function pantallaPregunta() {
       : `<div class="row"><button class="btn" id="blanco" style="flex:1">No lo sé</button>${T.alMomento ? '' : `<button class="btn primary" id="sig" style="flex:2;${r === null ? 'opacity:.45' : ''}" ${r === null ? 'disabled' : ''}>${T.i + 1 < T.qs.length ? 'Siguiente →' : 'Terminar'}</button>`}</div>
          ${!T.alMomento && T.i > 0 ? '<button class="btn ghost small" id="ant" style="margin:6px auto 0">‹ Anterior</button>' : ''}`}
     </div></div>`);
-  document.getElementById('salir').onclick = () => { if (confirm('¿Salir del test? No se guardará.')) pantallaInicio(); };
+  document.getElementById('salir').onclick = () => { T.ms = tiempoTest(); T.desde = Date.now(); guardarCurso(); pararReloj(); toast('Test guardado: lo puedes seguir desde el inicio'); pantallaInicio(); };
+  const hj = document.getElementById('hoja'); if (hj) hj.onclick = hojaRespuestas;
+  if (!T.alMomento) relojTimer = setInterval(() => { const e = document.getElementById('reloj'); if (e) e.textContent = '⏱ ' + reloj(tiempoTest()); else pararReloj(); }, 1000);
   document.getElementById('marca').onclick = () => { marcar(q.id); pantallaPregunta(); };
   // el enunciado del supuesto se muestra desplegado la primera vez; luego recuerda si lo has plegado
   const det = $app.querySelector('details.sup'); if (det) det.ontoggle = () => { T.supAbierto = det.open ? null : q.s; };
@@ -430,21 +494,24 @@ function pantallaPregunta() {
   if (!corr) $app.querySelectorAll('.opt').forEach(b => b.onclick = () => responder(+b.dataset.k));
   const bl = document.getElementById('blanco'); if (bl) bl.onclick = () => responder(-1);
   const sg = document.getElementById('sig'); if (sg) sg.onclick = siguiente;
-  const an = document.getElementById('ant'); if (an) an.onclick = () => { T.i--; pantallaPregunta(); };
+  const an = document.getElementById('ant'); if (an) an.onclick = () => { T.i--; guardarCurso(); pantallaPregunta(); };
 }
 function responder(k) {
   T.resp[T.i] = k;
-  if (T.alMomento) { T.visto = true; if (navigator.vibrate) navigator.vibrate(k === T.qs[T.i].c ? 15 : [30, 40, 30]); pantallaPregunta(); }
-  else if (k === -1) siguiente(); else pantallaPregunta();
+  if (T.alMomento) { T.visto = true; guardarCurso(); if (navigator.vibrate) navigator.vibrate(k === T.qs[T.i].c ? 15 : [30, 40, 30]); pantallaPregunta(); }
+  else if (k === -1) siguiente(); else { guardarCurso(); pantallaPregunta(); }
 }
 function siguiente() {
   if (!T.alMomento && T.resp[T.i] === null) return;
   T.visto = false;
-  if (T.i + 1 < T.qs.length) { T.i++; pantallaPregunta(); } else terminar();
+  if (T.i + 1 < T.qs.length) { T.i++; guardarCurso(); pantallaPregunta(); }
+  else if (!T.alMomento && T.resp.includes(null)) { toast(`Te quedan ${T.resp.filter(r => r === null).length} sin contestar`); hojaRespuestas(); }
+  else terminar();
 }
 
 // ---------- corrección ----------
 function terminar() {
+  pararReloj(); T.dur = tiempoTest(); delete S.enCurso;
   const h = hoy(); let ok = 0, ko = 0, bl = 0, xp = 0;
   T.qs.forEach((q, i) => {
     const r = T.resp[i], s = S.q[q.id] || { b: 0, d: h, f: 0, a: 0 };
@@ -461,7 +528,7 @@ function terminar() {
   if (T.modo === 'diario' && S.diario !== h) { S.diario = h; xp += 40; bonus.push('Examen del día +40 XP'); }
   if (n >= 10 && apuntarRacha()) bonus.push(S.racha.n > 1 ? `🔥 Racha de ${S.racha.n} días` : '🔥 Empiezas racha');
   const nivelAntes = nivelDe(S.xp).n; S.xp += xp; const subido = nivelDe(S.xp).n > nivelAntes;
-  S.hist.push({ f: h, m: T.modo, n, ok, ko, bl, xp, nota: +nota.toFixed(2), op: S.op, ...(T.modo === 'oficial' || T.modo === 'supuesto' ? { ex: T.extra } : {}) });
+  S.hist.push({ f: h, m: T.modo, n, ok, ko, bl, xp, nota: +nota.toFixed(2), op: S.op, s: Math.round(T.dur / 1000), ...(T.modo === 'oficial' || T.modo === 'supuesto' ? { ex: T.extra } : {}) });
   if (S.hist.length > 400) S.hist = S.hist.slice(-400);
   guardar();
   pantallaResultado({ ok, ko, bl, n, xp, nota, bonus, subido });
@@ -479,6 +546,7 @@ function pantallaResultado(R) {
       <h2 style="margin:4px 0">${msg}</h2>
       <p class="muted small">✅ ${R.ok} · ❌ ${R.ko} · 🤷 ${R.bl} en blanco</p>
       <p class="small">Nota con penalización (los fallos restan, el blanco no): <b>${R.nota.toFixed(2)}</b> / 10</p>
+      <p class="muted small">⏱ ${reloj(T.dur)} en total · ${Math.round(T.dur / 1000 / R.n)} s por pregunta</p>
       <p style="font-weight:700;margin-top:10px">+${R.xp} XP ${R.subido ? '· 🎉 ¡Subes de nivel!' : ''}</p>
       ${R.bonus.map(b => `<p class="small muted">${esc(b)}</p>`).join('')}
     </div>
@@ -561,7 +629,7 @@ function pantallaAjustes() {
       <textarea id="copia" readonly>${esc(JSON.stringify({ perfil: P.id, estado: S }))}</textarea>
       <div class="row"><button class="btn small" id="copiar">Copiar</button><button class="btn small" id="restaurar">Pegar y restaurar</button></div></div>
     <div class="card stack"><b>Borrar progreso de ${esc(P.nombre)}</b><button class="btn small" id="borrar" style="color:var(--ko)">Empezar de cero</button></div>
-    <p class="muted small">Preguntas de exámenes oficiales del Ayuntamiento de Zaragoza. Las explicaciones las ha escrito Claude y pueden contener errores: ante la duda, manda la norma.</p>
+    <p class="muted small">Preguntas de exámenes oficiales (Ayuntamiento de Zaragoza${P.ops.includes('AUX') ? ', Gobierno de Aragón y Estado' : ''}) y preguntas nuevas creadas por Claude. Las explicaciones las ha escrito Claude y pueden contener errores: ante la duda, manda la norma.</p>
   </div>`);
   document.getElementById('volver').onclick = pantallaInicio;
   const TXT = { auto: 'Exámenes (del día, más falladas, simulacro) corregidos al final, como el día del examen. Prácticas (fallos, temas, supuestos, marcadas, rápido) al instante, con la explicación. Es lo que recomendamos.', instante: 'Tras cada respuesta ves si has acertado y por qué, en todos los modos. Ideal para aprender temario nuevo.', final: 'Contestas todo y al terminar ves la nota y tus fallos explicados, en todos los modos. Ideal para entrenar el examen real.' };
