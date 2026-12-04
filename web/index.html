@@ -154,29 +154,29 @@ function cargarPerfil(id) {
 }
 
 // ---------- acceso con usuario y contraseña ----------
-// La contraseña nunca se guarda: solo una huella (PBKDF2 con sal) en este dispositivo.
-const credDe = id => store.get('opotest:cred:' + id, null);
+// Usuario y contraseña FIJOS por perfil: solo los pone Adrián con `node herramientas/poner_clave.mjs <perfil> <usuario>`.
+// Aquí solo va la huella (PBKDF2-SHA256 con sal); la contraseña no aparece en ningún sitio. Perfil sin huella = cerrado.
+const ACCESO = {"adrian":{"u":"adrian","sal":"7df5842f0a1dde6ad9361ebc91a226f6","it":600000,"h":"9896da27f0db528b5a83962c641d323632a457ad274597fe0ab65827ee1c8ac9"},"vero":{"u":"vero","sal":"1af52760ab0c39bbc696935e5115fe44","it":600000,"h":"d0e4bb0f40a6e7947bdd10a724ac86a27c44a45de659d20dbfbe2a68415e1008"}}; // fin ACCESO
+const credDe = id => ACCESO[id] || null;
 const bytesAHex = b => [...new Uint8Array(b)].map(x => x.toString(16).padStart(2, '0')).join('');
 async function huella(pass, salHex, it) {
   const sal = new Uint8Array(salHex.match(/../g).map(h => parseInt(h, 16)));
   const k = await crypto.subtle.importKey('raw', new TextEncoder().encode(pass), 'PBKDF2', false, ['deriveBits']);
   return bytesAHex(await crypto.subtle.deriveBits({ name: 'PBKDF2', salt: sal, iterations: it, hash: 'SHA-256' }, k, 256));
 }
-async function guardarCred(id, usuario, pass) {
-  const sal = bytesAHex(crypto.getRandomValues(new Uint8Array(16))), it = 150000;
-  store.set('opotest:cred:' + id, { u: usuario.trim().toLowerCase(), sal, it, h: await huella(pass, sal, it) });
-}
 async function comprobarCred(id, usuario, pass) {
   const c = credDe(id); if (!c) return false;
   return c.u === usuario.trim().toLowerCase() && c.h === await huella(pass, c.sal, c.it);
 }
+// la sesión recuerda con qué huella se entró: si la contraseña cambia, hay que volver a entrar
 function abrirSesion(id, recordar) {
-  try { sessionStorage.setItem('opotest:sesion', id); } catch {}
-  if (recordar) store.set('opotest:sesion', id); else { try { localStorage.removeItem('opotest:sesion'); } catch {} }
+  const v = JSON.stringify({ id, h: credDe(id).h });
+  try { sessionStorage.setItem('opotest:sesion', v); } catch {}
+  try { if (recordar) localStorage.setItem('opotest:sesion', v); else localStorage.removeItem('opotest:sesion'); } catch {}
 }
 function sesionActiva() {
-  let s = null; try { s = sessionStorage.getItem('opotest:sesion'); } catch {}
-  return s || store.get('opotest:sesion', null);
+  let s = null; try { s = sessionStorage.getItem('opotest:sesion') || localStorage.getItem('opotest:sesion'); } catch {}
+  try { const o = JSON.parse(s); const c = o && credDe(o.id); return c && c.h === o.h ? o.id : null; } catch { return null; }
 }
 function cerrarSesion() {
   try { sessionStorage.removeItem('opotest:sesion'); localStorage.removeItem('opotest:sesion'); } catch {}
@@ -273,43 +273,40 @@ function pantallaPerfiles() {
 }
 
 function pantallaAcceso(id) {
-  const p = B.perfiles.find(x => x.id === id), c = credDe(id), nuevo = !c;
-  render(`<div class="stack">
-    <div class="top"><button class="back" id="volver">‹ Perfiles</button></div>
-    <div style="text-align:center;margin:10px 0 4px"><span class="perfil" style="display:inline-flex;width:auto;padding:0"><span class="av">${p.emoji}</span></span><h1>${esc(p.nombre)}</h1>
-      <p class="muted">${nuevo ? 'Primera vez en este dispositivo: crea tu usuario y contraseña.' : 'Introduce tu usuario y contraseña.'}</p></div>
+  const p = B.perfiles.find(x => x.id === id), c = credDe(id);
+  const cab = `<div class="top"><button class="back" id="volver">‹ Perfiles</button></div>
+    <div style="text-align:center;margin:10px 0 4px"><span class="perfil" style="display:inline-flex;width:auto;padding:0"><span class="av">${p.emoji}</span></span><h1>${esc(p.nombre)}</h1>`;
+  if (!c) {
+    render(`<div class="stack">${cab}<p class="muted">Este perfil todavía no tiene acceso. Pídeselo a Adrián.</p></div></div>`);
+    document.getElementById('volver').onclick = pantallaPerfiles; return;
+  }
+  render(`<div class="stack">${cab}
+      <p class="muted">Introduce tu usuario y contraseña.</p></div>
     <form class="card" id="f" autocomplete="on">
       <label class="lab" for="u">Usuario</label>
-      <input class="campo" id="u" name="username" autocomplete="username" autocapitalize="none" autocorrect="off" spellcheck="false" value="${nuevo ? esc(p.id) : ''}" required>
+      <input class="campo" id="u" name="username" autocomplete="username" autocapitalize="none" autocorrect="off" spellcheck="false" required>
       <label class="lab" for="pw">Contraseña</label>
-      <input class="campo" id="pw" type="password" name="password" autocomplete="${nuevo ? 'new-password' : 'current-password'}" required minlength="4">
-      ${nuevo ? `<label class="lab" for="pw2">Repite la contraseña</label><input class="campo" id="pw2" type="password" autocomplete="new-password" required minlength="4">` : ''}
+      <input class="campo" id="pw" type="password" name="password" autocomplete="current-password" required>
       <label class="row" style="margin:14px 0 4px"><input type="checkbox" id="rec" checked style="width:22px;height:22px"><span class="small">Mantener la sesión abierta en este dispositivo</span></label>
-      <button class="btn primary" type="submit" style="margin-top:12px">${nuevo ? 'Crear acceso y entrar' : 'Entrar'}</button>
+      <button class="btn primary" type="submit" style="margin-top:12px">Entrar</button>
       <p class="muted small" id="err" style="color:var(--ko);min-height:1.4em"></p>
     </form>
-    ${nuevo ? '<p class="muted small">La contraseña no se guarda en ningún sitio: solo una huella cifrada en este dispositivo. Tu progreso también vive aquí; nadie que use otro móvil puede verlo.</p>'
-      : '<button class="btn ghost small" id="olvido" style="margin:0 auto">He olvidado la contraseña</button>'}
+    <p class="muted small" style="text-align:center">¿Has olvidado la contraseña? Pídesela a Adrián.</p>
   </div>`);
   document.getElementById('volver').onclick = pantallaPerfiles;
   const err = t => document.getElementById('err').textContent = t;
+  let fallos = 0;
   document.getElementById('f').onsubmit = async e => {
     e.preventDefault();
     const u = document.getElementById('u').value, pw = document.getElementById('pw').value, rec = document.getElementById('rec').checked;
     if (!crypto.subtle) return err('Este navegador no permite contraseñas aquí (abre la app desde https).');
-    if (nuevo) {
-      if (u.trim().length < 2) return err('El usuario debe tener al menos 2 letras.');
-      if (pw.length < 4) return err('La contraseña debe tener al menos 4 caracteres.');
-      if (pw !== document.getElementById('pw2').value) return err('Las contraseñas no coinciden.');
-      await guardarCred(id, u, pw);
-    } else if (!(await comprobarCred(id, u, pw))) { document.getElementById('pw').value = ''; return err('Usuario o contraseña incorrectos.'); }
+    err('Comprobando…');
+    if (!(await comprobarCred(id, u, pw))) {
+      document.getElementById('pw').value = ''; fallos++;
+      if (fallos >= 3) await new Promise(r => setTimeout(r, 1500 * fallos));
+      return err('Usuario o contraseña incorrectos.');
+    }
     abrirSesion(id, rec); cargarPerfil(id); pantallaInicio();
-  };
-  const ol = document.getElementById('olvido');
-  if (ol) ol.onclick = () => {
-    if (!confirm('Sin la contraseña no se puede entrar. Puedes crear una nueva, pero se BORRARÁ el progreso de este perfil en este dispositivo (luego podrás recuperarlo si tienes una copia de seguridad). ¿Continuar?')) return;
-    try { localStorage.removeItem('opotest:cred:' + id); localStorage.removeItem('opotest:' + id); } catch {}
-    pantallaAcceso(id);
   };
 }
 
@@ -553,8 +550,8 @@ function pantallaAjustes() {
       <div class="seg" id="corr">${[['auto', 'Automático'], ['instante', 'Al instante'], ['final', 'Al final']].map(([v, t]) => `<button data-c="${v}" class="${S.corr === v ? 'on' : ''}">${t}</button>`).join('')}</div>
       <p class="muted small" id="corrTxt"></p></div>
     <div class="card stack"><b>🔒 Tu cuenta</b>
-      <p class="muted small">Usuario: <b>${esc((credDe(P.id) || {}).u || '—')}</b>. La contraseña protege tu perfil en este dispositivo.</p>
-      <div class="row"><button class="btn small" id="cambiarPw">Cambiar contraseña</button><button class="btn small" id="salirCuenta">Cerrar sesión</button></div></div>
+      <p class="muted small">Usuario: <b>${esc((credDe(P.id) || {}).u || '—')}</b>. La contraseña es la misma en todos los móviles; para cambiarla, pídeselo a Adrián.</p>
+      <div class="row"><button class="btn small" id="salirCuenta">Cerrar sesión</button></div></div>
     <div class="card stack"><b>⏰ Recordatorio diario</b>
       <p class="muted small">Añade a tu Calendario un aviso todos los días a las 20:00 con el enlace a la app. Después puedes cambiar la hora en el propio Calendario.</p>
       <a class="btn" href="recordatorio.ics">Añadir recordatorio al Calendario</a></div>
@@ -572,14 +569,6 @@ function pantallaAjustes() {
   $app.querySelectorAll('[data-c]').forEach(b => b.onclick = () => { S.corr = b.dataset.c; guardar(); pintaCorr(); });
   pintaCorr();
   document.getElementById('salirCuenta').onclick = cerrarSesion;
-  document.getElementById('cambiarPw').onclick = async () => {
-    const c = credDe(P.id); const act = prompt('Contraseña actual:'); if (act === null) return;
-    if (!c || !(await comprobarCred(P.id, c.u, act))) return alert('La contraseña actual no es correcta.');
-    const n1 = prompt('Nueva contraseña (mínimo 4 caracteres):'); if (!n1) return;
-    if (n1.length < 4) return alert('Debe tener al menos 4 caracteres.');
-    if (prompt('Repite la nueva contraseña:') !== n1) return alert('No coinciden. No se ha cambiado.');
-    await guardarCred(P.id, c.u, n1); toast('Contraseña cambiada');
-  };
   activarOrigen(pantallaAjustes);
   document.getElementById('copiar').onclick = async () => { const t = document.getElementById('copia'); try { await navigator.clipboard.writeText(t.value); toast('Copiado'); } catch { t.select(); document.execCommand('copy'); toast('Copiado'); } };
   document.getElementById('restaurar').onclick = () => {
@@ -596,9 +585,10 @@ function pantallaAjustes() {
     const r = await fetch('datos/banco.json', { cache: 'no-cache' });
     B = await r.json();
   } catch (e) { render('<div class="card" style="margin-top:30vh"><b>No se pudo cargar el banco de preguntas.</b><p class="muted">Abre la app con conexión una vez para que se guarde en el móvil.</p></div>'); return; }
-  // solo se entra directo si hay una sesión abierta y ese perfil tiene contraseña creada en este dispositivo
+  // solo se entra directo si hay una sesión abierta con la contraseña vigente de ese perfil
+  try { Object.keys(localStorage).filter(k => k.startsWith('opotest:cred:')).forEach(k => localStorage.removeItem(k)); } catch {}   // restos del sistema antiguo
   const ses = sesionActiva();
-  if (ses && B.perfiles.some(p => p.id === ses) && credDe(ses)) { cargarPerfil(ses); pantallaInicio(); } else pantallaPerfiles();
+  if (ses && B.perfiles.some(p => p.id === ses)) { cargarPerfil(ses); pantallaInicio(); } else pantallaPerfiles();
   if ('serviceWorker' in navigator && location.protocol !== 'file:') navigator.serviceWorker.register('sw.js').catch(() => {});
 })();
 </script>
