@@ -1,0 +1,20 @@
+1|c|Es la incorrecta: el art. 53.1.a) LPAC da derecho a conocer el ÓRGANO competente para la instrucción y resolución, no la identidad de los funcionarios encargados. Las demás son literales.
+2|b|Art. 53.1.a) LPAC: derecho a acceder y a obtener copia de los documentos contenidos en los procedimientos.
+3|d|Art. 53.1.a) LPAC: en el Punto de Acceso General electrónico de la Administración, que funcionará como un portal de acceso.
+4|b|Art. 53.1.a) LPAC: con la puesta a disposición en el Punto de Acceso General electrónico o en las sedes electrónicas que correspondan.
+5|d|Art. 53.1.b) y c) LPAC. La c) falla: el derecho es a NO presentar datos y documentos no exigidos que ya tenga la Administración o que haya elaborado ella (53.1.d).
+6|d|Es la incorrecta: no existe derecho a una resolución favorable por el transcurso del plazo. Las demás son las letras e), f) y g) del art. 53.1 LPAC.
+7|d|Art. 53.2.a) y b) LPAC. No hay archivo automático: si vence el plazo en un sancionador se produce la caducidad (art. 25.1.b).
+8|d|Art. 54 LPAC: de oficio o a solicitud del interesado. La denuncia es una forma de iniciación de oficio (art. 58).
+9|c|Art. 55.1 LPAC: podrá abrir un período de información o actuaciones previas para conocer las circunstancias y la conveniencia de iniciar.
+10|d|Art. 55.2 LPAC: los hechos, la identificación de los posibles responsables y las circunstancias relevantes.
+11|b|Art. 55.2 LPAC: por los órganos con funciones de investigación, averiguación e inspección y, en su defecto, por quien determine el órgano competente.
+12|c|Art. 56.1 LPAC: proporcionalidad, efectividad y menor onerosidad.
+13|a|Art. 56.2 LPAC: podrá adoptar de forma motivada las medidas provisionales necesarias y proporcionadas.
+14|d|Art. 56.2 LPAC: dentro de los quince días siguientes a su adopción, y el acuerdo podrá ser objeto del recurso que proceda.
+15|c|Art. 56.2 LPAC: quedarán sin efecto.
+16|c|Es la incorrecta: el art. 56.3.d) LPAC habla de embargo PREVENTIVO, no definitivo.
+17|c|Art. 56.3.g) LPAC. La a) falla porque es cosa MUEBLE (56.3.e) y la b) porque son ingresos de una actividad que se considere ILÍCITA (56.3.f).
+18|d|Art. 56.3.h) e i) LPAC. La c) no es una medida provisional (retirada definitiva, cierre permanente).
+19|b|Art. 56.4 LPAC: perjuicio de difícil o imposible reparación, o violación de derechos amparados por las leyes.
+20|d|Art. 56.5 LPAC: de oficio o a instancia de parte, por circunstancias sobrevenidas o que no pudieron tenerse en cuenta al adoptarlas.

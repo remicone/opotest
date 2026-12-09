@@ -1,0 +1,272 @@
+{
+ "ex": "acad-lpac-tiii-3",
+ "op": "AUX",
+ "academia": true,
+ "bloque": "Ley 39/2015 (LPAC)",
+ "titulo": "LPAC (Título III) · test 3",
+ "fecha": "2026-12-09",
+ "plantilla": "sin plantilla (respuestas de Claude)",
+ "nota": "Test de academia",
+ "preg": [
+  {
+   "n": "1",
+   "t": "Procedimiento administrativo",
+   "p": "De acuerdo con lo establecido en el art. 41.6 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas (en adelante “LPAC”), con independencia de que la notificación se realice en papel o por medios electrónicos, las Administraciones Públicas enviarán un aviso. La falta de práctica de este aviso:",
+   "o": [
+    "suspenderá la validez de la notificación hasta que se cumplan todos los requisitos previos",
+    "no impedirá que la notificación sea considerada plenamente válida",
+    "requerirá que el interesado confirme la notificación para que sea considerada plenamente válida",
+    "retrasará el inicio del cómputo del plazo de notificación hasta que se complete el procedimiento"
+   ],
+   "c": 1,
+   "e": "Art. 41.6 LPAC: la falta de práctica del aviso no impedirá que la notificación sea considerada plenamente válida."
+  },
+  {
+   "n": "2",
+   "t": "Procedimiento administrativo",
+   "p": "Según el art. 41.7 de la LPAC, cuando el interesado fuera notificado por distintos cauces:",
+   "o": [
+    "se tomará como fecha de notificación la de aquélla que se hubiera producido por comunicación electrónica",
+    "se tomará como fecha de notificación la indicada por el funcionario responsable",
+    "se tomará como fecha de notificación la de aquélla que se hubiera producido en último lugar",
+    "se tomará como fecha de notificación la de aquélla que se hubiera producido en primer lugar"
+   ],
+   "c": 3,
+   "e": "Art. 41.7 LPAC: la que se hubiera producido en primer lugar."
+  },
+  {
+   "n": "3",
+   "t": "Procedimiento administrativo",
+   "p": "De conformidad con el art. 42.1 de la LPAC, todas las notificaciones que se practiquen en papel:",
+   "o": [
+    "deberán ser puestas a disposición del interesado en la sede electrónica de la Administración u Organismo actuante para que pueda acceder obligatoriamente al contenido de las mismas",
+    "podrán ser puestas a disposición del interesado en la sede electrónica de la Administración u Organismo actuante para que pueda acceder al contenido de las mismas de forma voluntaria",
+    "deberán ser puestas a disposición del interesado en la sede electrónica de la Administración u Organismo actuante para que pueda acceder al contenido de las mismas de forma voluntaria",
+    "podrán ser puestas a disposición del interesado en la sede electrónica de la Administración u Organismo actuante para que pueda acceder obligatoriamente al contenido de las mismas"
+   ],
+   "c": 2,
+   "e": "Art. 42.1 LPAC: deberán ponerse a disposición en la sede electrónica para que el interesado pueda acceder de forma voluntaria."
+  },
+  {
+   "n": "4",
+   "t": "Procedimiento administrativo",
+   "p": "A tenor de lo dispuesto en el art. 42.2 de la LPAC, cuando la notificación se practique en el domicilio del interesado, de no hallarse presente éste en el momento de entregarse la notificación:",
+   "o": [
+    "deberá hacerse cargo de la misma cualquier persona mayor de catorce años que se encuentre en el domicilio y haga constar su identidad",
+    "podrá hacerse cargo de la misma cualquier persona mayor de catorce años que se encuentre en el domicilio y haga constar su identidad",
+    "deberá hacerse cargo de la misma cualquier persona mayor de dieciocho años que se encuentre en el domicilio y haga constar su identidad",
+    "podrá hacerse cargo de la misma cualquier persona mayor de dieciocho años que se encuentre en el domicilio y haga constar su identidad"
+   ],
+   "c": 1,
+   "e": "Art. 42.2 LPAC: podrá hacerse cargo cualquier persona mayor de catorce años que esté en el domicilio y haga constar su identidad."
+  },
+  {
+   "n": "5",
+   "t": "Procedimiento administrativo",
+   "p": "Respecto a lo que establece el art. 42.3 de la LPAC, si nadie se hiciera cargo de la notificación, se hará constar esta circunstancia en el expediente:",
+   "o": [
+    "junto con el día y la hora en que se intentó la notificación, intento que se repetirá en dos horarios distintos dentro de los cinco días posteriores",
+    "junto con el día y el lugar en que se intentó la notificación, intento que se repetirá por dos ocasiones adicionales dentro de las próximas veinticuatro horas",
+    "junto con el día y el lugar donde se intentó la notificación, intento que se repetirá tantas veces como sea necesario dentro de los cinco días siguientes",
+    "junto con el día y la hora en que se intentó la notificación, intento que se repetirá por una sola vez y en una hora distinta dentro de los tres días siguientes"
+   ],
+   "c": 3,
+   "e": "Art. 42.2 LPAC: el intento se repetirá por una sola vez y en una hora distinta dentro de los tres días siguientes."
+  },
+  {
+   "n": "6",
+   "t": "Procedimiento administrativo",
+   "p": "De acuerdo con lo establecido en el art. 42.2 de la LPAC, en caso de que el primer intento de notificación se haya realizado antes de las quince horas, el segundo intento:",
+   "o": [
+    "deberá realizarse después de las catorce horas y viceversa, dejando en todo caso al menos un margen de diferencia de tres horas entre ambos intentos de notificación",
+    "podrá realizarse después de las catorce horas y viceversa, dejando en todo caso al menos un margen de diferencia de cuatro horas entre ambos intentos de notificación",
+    "deberá realizarse después de las quince horas y viceversa, dejando en todo caso al menos un margen de diferencia de tres horas entre ambos intentos de notificación",
+    "podrá realizarse después de las quince horas y viceversa, dejando en todo caso al menos un margen de diferencia de cuatro horas entre ambos intentos de notificación"
+   ],
+   "c": 2,
+   "e": "Art. 42.2 LPAC: si el primero fue antes de las quince horas, el segundo deberá ser después de las quince (y viceversa), con al menos tres horas de diferencia."
+  },
+  {
+   "n": "7",
+   "t": "Procedimiento administrativo",
+   "p": "Según el art. 42.3 de la LPAC, cuando el interesado accediera al contenido de la notificación en sede electrónica:",
+   "o": [
+    "se le ofrecerá la posibilidad de que el resto de notificaciones se puedan realizar a través de medios electrónicos",
+    "se le exigirá que el resto de notificaciones se puedan realizar a través de medios electrónicos",
+    "se le comunicará que únicamente puede realizar el resto de notificaciones a través de medios electrónicos",
+    "se le informará de que las notificaciones deberán realizarse obligatoriamente a través de medios electrónicos"
+   ],
+   "c": 0,
+   "e": "Art. 42.3 LPAC: se le ofrecerá la posibilidad de recibir el resto de notificaciones por medios electrónicos."
+  },
+  {
+   "n": "8",
+   "t": "Procedimiento administrativo",
+   "p": "De conformidad con el art. 43.1 de la LPAC, las notificaciones por medios electrónicos se practicarán mediante:",
+   "o": [
+    "comparecencia en la sede electrónica de la Administración u Organismo actuante",
+    "la dirección electrónica habilitada única",
+    "mediante ambos sistemas, según disponga cada Administración u Organismo",
+    "todas son correctas"
+   ],
+   "c": 3,
+   "e": "Art. 43.1 LPAC: comparecencia en la sede electrónica, dirección electrónica habilitada única o ambos sistemas, según disponga cada Administración."
+  },
+  {
+   "n": "9",
+   "t": "Procedimiento administrativo",
+   "p": "A tenor de lo dispuesto en el art. 43.1 de la LPAC, se entiende por comparecencia en la sede electrónica:",
+   "o": [
+    "la recepción de un aviso por correo electrónico, con independencia de si se accede o no al contenido de la notificación",
+    "el acceso por el interesado o su representante debidamente identificado al contenido de la notificación",
+    "la consulta por el interesado de los avisos electrónicos, sin acceder al contenido de la notificación",
+    "la presencia física del interesado o su representante en las dependencias administrativas para recibir la notificación"
+   ],
+   "c": 1,
+   "e": "Art. 43.1 LPAC: el acceso por el interesado o su representante debidamente identificado al contenido de la notificación."
+  },
+  {
+   "n": "10",
+   "t": "Procedimiento administrativo",
+   "p": "Respecto a lo que establece el art. 43.2 de la LPAC, las notificaciones por medios electrónicos se entenderán practicadas:",
+   "o": [
+    "en el momento en que se produzca el acceso a su contenido",
+    "en el momento en que se reciba el aviso de notificación",
+    "en el momento en que el interesado acceda únicamente a la sede electrónica, sin abrir la notificación",
+    "en el momento en que se produzca el envío de su contenido al interesado"
+   ],
+   "c": 0,
+   "e": "Art. 43.2 LPAC: en el momento en que se produzca el acceso a su contenido."
+  },
+  {
+   "n": "11",
+   "t": "Procedimiento administrativo",
+   "p": "De acuerdo con lo establecido en el art. 43.2 de la LPAC, cuando la notificación por medios electrónicos sea de carácter obligatorio, o haya sido expresamente elegida por el interesado, se entenderá rechazada:",
+   "o": [
+    "cuando hayan transcurrido quince días naturales desde la puesta a disposición de la notificación sin que se acceda a su contenido",
+    "cuando hayan transcurrido diez quince días hábiles desde la puesta a disposición de la notificación sin que se acceda a su contenido",
+    "cuando hayan transcurrido diez días naturales desde la puesta a disposición de la notificación sin que se acceda a su contenido",
+    "cuando hayan transcurrido diez días hábiles desde la puesta a disposición de la notificación sin que se acceda a su contenido"
+   ],
+   "c": 2,
+   "e": "Art. 43.2 LPAC: diez días naturales desde la puesta a disposición sin acceder al contenido."
+  },
+  {
+   "n": "12",
+   "t": "Procedimiento administrativo",
+   "p": "Según el art. 43.3 de la LPAC, se entenderá cumplida la obligación a la que se refiere el artículo 40.4 con:",
+   "o": [
+    "la publicación de la notificación en el tablón de anuncios electrónico",
+    "la puesta a disposición de la notificación en la sede electrónica de la Administración u Organismo correspondiente",
+    "la puesta a disposición de la notificación en cualquier dirección electrónica habilitada única",
+    "la puesta a disposición de la notificación en la sede electrónica de la Administración u Organismo actuante o en la dirección electrónica habilitada única"
+   ],
+   "c": 3,
+   "e": "Art. 43.3 LPAC: con la puesta a disposición en la sede electrónica de la Administración actuante o en la dirección electrónica habilitada única."
+  },
+  {
+   "n": "13",
+   "t": "Procedimiento administrativo",
+   "p": "De conformidad con el art. 43.4 de la LPAC, los interesados podrán acceder a las notificaciones:",
+   "o": [
+    "desde la Carpeta Ciudadana de la Agencia Tributaria como único punto habilitado para el acceso a las notificaciones",
+    "desde el Punto de Acceso General electrónico de la Administración, que funcionará como un portal de acceso",
+    "desde la Sede Electrónica de cada ministerio, con carácter obligatorio y exclusivo para todas las notificaciones",
+    "desde el Portal de Transparencia, donde se publicarán las notificaciones de carácter individual"
+   ],
+   "c": 1,
+   "e": "Art. 43.4 LPAC: desde el Punto de Acceso General electrónico, que funciona como portal de acceso."
+  },
+  {
+   "n": "14",
+   "t": "Procedimiento administrativo",
+   "p": "A tenor de lo dispuesto en el art. 44 de la LPAC, cuando los interesados en un procedimiento sean desconocidos, se ignore el lugar de la notificación o bien, intentada ésta, no se hubiese podido practicar, la notificación se hará:",
+   "o": [
+    "por medio de un anuncio publicado en el «Boletín Oficial del Estado»",
+    "por medio de un anuncio publicado en el Diario Oficial de la comunidad autónoma competente",
+    "por medio de una publicación en el Punto de Acceso General electrónico como forma única de notificación supletoria",
+    "por medio de un anuncio en el tablón de edictos del ayuntamiento del último domicilio conocido del interesado"
+   ],
+   "c": 0,
+   "e": "Art. 44 LPAC: por anuncio publicado en el «Boletín Oficial del Estado»."
+  },
+  {
+   "n": "15",
+   "t": "Procedimiento administrativo",
+   "p": "Respecto a lo que establece el art. 44 de la LPAC, asimismo, las Administraciones podrán publicar un anuncio en el boletín oficial de la Comunidad Autónoma o de la Provincia, en el tablón de edictos del Ayuntamiento del último domicilio del interesado o del Consulado o Sección Consular de la Embajada correspondiente:",
+   "o": [
+    "previamente y con carácter preceptivo",
+    "posteriormente y con carácter obligatorio",
+    "previamente y con carácter facultativo",
+    "posteriormente y con carácter preceptivo"
+   ],
+   "c": 2,
+   "e": "Art. 44 LPAC: previamente y con carácter facultativo."
+  },
+  {
+   "n": "16",
+   "t": "Procedimiento administrativo",
+   "p": "De acuerdo con lo establecido en el art. 44 de la LPAC, las Administraciones Públicas podrán establecer otras formas de notificación complementarias:",
+   "o": [
+    "a través de los restantes medios de difusión, que no excluirán la obligación de publicar el correspondiente anuncio en el «Boletín Oficial del Estado»",
+    "a través de los restantes medios de difusión, que no excluirán la obligación de publicar el correspondiente anuncio en el Diario Oficial de la comunidad autónoma competente",
+    "a través de los restantes medios de difusión, que no excluirán la obligación de publicar el correspondiente anuncio en el Punto de Acceso General electrónico como vía supletoria",
+    "a través de los restantes medios de difusión, que no excluirán la obligación de publicar el correspondiente anuncio en el tablón de edictos del ayuntamiento del último domicilio conocido del interesado"
+   ],
+   "c": 0,
+   "e": "Art. 44 LPAC: no excluyen la obligación de publicar el anuncio en el BOE."
+  },
+  {
+   "n": "17",
+   "t": "Procedimiento administrativo",
+   "p": "Según el art. 45.1 de la LPAC, los actos administrativos serán objeto de publicación cuando:",
+   "o": [
+    "así lo establezcan las normas reguladoras de cada procedimiento",
+    "lo aconsejen razones de interés público apreciadas por el órgano competente",
+    "el interesado lo solicite expresamente en cualquier fase del procedimiento",
+    "a y b son correctas"
+   ],
+   "c": 3,
+   "e": "Art. 45.1 LPAC: cuando lo establezcan las normas del procedimiento o lo aconsejen razones de interés público."
+  },
+  {
+   "n": "18",
+   "t": "Procedimiento administrativo",
+   "p": "De conformidad con el art. 45.1 de la LPAC, en todo caso, los actos administrativos serán objeto de publicación, surtiendo ésta los efectos de la notificación, en los siguientes casos:",
+   "o": [
+    "cuando se trate de actos integrantes de un procedimiento selectivo o de concurrencia competitiva de cualquier tipo. En este caso, la convocatoria del procedimiento podrá indicar el medio donde se efectuarán las sucesivas publicaciones, considerándose igualmente válidas",
+    "cuando el acto produzca efectos exclusivamente internos dentro de la Administración, afectando únicamente a procedimientos o actuaciones administrativas internas",
+    "cuando el acto tenga por destinatario a una pluralidad indeterminada de personas o cuando la Administración estime que la notificación efectuada a un solo interesado es insuficiente para garantizar la notificación a todos, siendo, en este último caso, adicional a la individualmente realizada",
+    "a y c son correctas"
+   ],
+   "c": 2,
+   "e": "Art. 45.1.a) LPAC, literal. La a) falla: en los procesos selectivos la convocatoria DEBERÁ indicar el medio, y las publicaciones en otros lugares carecen de validez (45.1.b)."
+  },
+  {
+   "n": "19",
+   "t": "Procedimiento administrativo",
+   "p": "A tenor de lo dispuesto en el art. 45.2 de la LPAC, la publicación de actos que contengan elementos comunes:",
+   "o": [
+    "deberán publicarse de forma conjunta los aspectos coincidentes, resaltando solo los aspectos generales de cada acto",
+    "podrán publicarse de forma conjunta los aspectos coincidentes, especificándose solamente los aspectos individuales de cada acto",
+    "deberán publicarse de forma conjunta los aspectos coincidentes, omitiendo los aspectos individuales de cada acto",
+    "podrán publicarse de forma conjunta los aspectos coincidentes, haciendo constar los aspectos individuales de cada acto de forma simplificada"
+   ],
+   "c": 1,
+   "e": "Art. 45.2 LPAC: podrán publicarse de forma conjunta los aspectos coincidentes, especificándose solamente los individuales."
+  },
+  {
+   "n": "20",
+   "t": "Procedimiento administrativo",
+   "p": "Respecto a lo que establece el art. 45.3 de la LPAC, la publicación de los actos se realizará en:",
+   "o": [
+    "los tablones de anuncios oficiales de la Administración, sin necesidad de publicar en el diario oficial correspondiente",
+    "el diario oficial de la comunidad autónoma de residencia del interesado, aunque el acto provenga de otra Administración",
+    "el diario oficial que corresponda, según cual sea la Administración de la que proceda el acto a notificar",
+    "el Boletín Oficial del Estado, independientemente de la Administración de la que proceda el acto a notificar"
+   ],
+   "c": 2,
+   "e": "Art. 45.3 LPAC: en el diario oficial que corresponda según la Administración de la que proceda el acto."
+  }
+ ]
+}

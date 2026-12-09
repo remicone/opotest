@@ -1,0 +1,20 @@
+1|b|Art. 26.2.a) LPAC: información de cualquier naturaleza archivada en un soporte electrónico según un formato determinado susceptible de identificación y tratamiento diferenciado.
+2|d|Art. 26.2.e) LPAC, literal. Las otras cambian el verbo: la ley dice «disponer» de los datos de identificación e «incorporar» la referencia temporal y los metadatos mínimos.
+3|d|Art. 26.3 LPAC: los que se publiquen con carácter meramente informativo y los que no formen parte de un expediente administrativo (siempre identificando su origen).
+4|a|Art. 27.1 LPAC: cada Administración Pública determinará los órganos competentes para expedir copias auténticas.
+5|d|Art. 27.1 LPAC: las copias auténticas de documentos privados surten únicamente efectos administrativos, y las copias auténticas de una Administración tienen validez en las restantes.
+6|b|Art. 27.1 LPAC: «podrán realizar copias auténticas mediante funcionario habilitado o mediante actuación administrativa automatizada».
+7|a|Art. 27.1 LPAC: los registros de funcionarios habilitados «deberán» ser plenamente interoperables e interconectados.
+8|c|Art. 27.2 LPAC: las realizadas, cualquiera que sea su soporte, por los órganos competentes, garantizando la identidad del órgano y el contenido.
+9|c|Art. 27.2 LPAC: las copias auténticas tienen la misma validez y eficacia que los documentos originales.
+10|a|Es la incorrecta: el art. 27.3.a) LPAC dice «con o sin cambio de formato, DEBERÁN incluir los metadatos». Las demás son literales.
+11|b|Art. 27.3 LPAC (último párrafo): a través de la sede electrónica correspondiente.
+12|c|Art. 27.4 LPAC: en cualquier momento (se expiden en quince días).
+13|b|Art. 27.4 LPAC: estarán obligadas a expedir copias auténticas electrónicas de cualquier documento en papel que se vaya a incorporar a un expediente.
+14|d|Art. 27.6 LPAC: por su legislación específica.
+15|a|Art. 28.1 LPAC: los datos y documentos «exigidos» por las Administraciones; además pueden aportar cualquier otro que estimen conveniente.
+16|c|Art. 28.2 LPAC: derecho a no aportar documentos que ya tenga la Administración actuante o que haya elaborado cualquier otra Administración.
+17|b|Art. 28.2 LPAC: en el plazo de diez días desde su solicitud.
+18|b|Art. 28.3 LPAC: no exigirán documentos originales, salvo que excepcionalmente la normativa establezca lo contrario.
+19|a|Art. 28.4 LPAC: el interesado deberá obtener una copia auténtica (art. 27) con carácter previo a su presentación electrónica.
+20|c|Art. 28.5 LPAC: de manera motivada el cotejo, para lo que podrán requerir la exhibición del original.

@@ -1,0 +1,20 @@
+1|b|Art. 81.2 LPAC: el dictamen se emitirá en el plazo de dos meses.
+2|d|Art. 81.2 LPAC: sobre la relación de causalidad y, en su caso, sobre la valoración del daño y la cuantía y modo de la indemnización.
+3|d|Art. 81.3 LPAC: informe preceptivo del Consejo General del Poder Judicial, en un plazo máximo de dos meses.
+4|b|Art. 81.3 LPAC: la suspensión no puede exceder de dos meses.
+5|d|Art. 82.1 LPAC: instruidos los procedimientos, e inmediatamente antes de redactar la propuesta de resolución.
+6|b|Art. 82.1 LPAC: la audiencia es anterior a la solicitud del informe jurídico o del dictamen del Consejo de Estado u órgano consultivo autonómico.
+7|a|Art. 82.2 LPAC: no inferior a diez días ni superior a quince.
+8|d|Art. 82.3 LPAC: se tendrá por realizado el trámite.
+9|b|Art. 82.4 LPAC: cuando no haya otros hechos, alegaciones ni pruebas que las aducidas por el interesado.
+10|d|Es la incorrecta: el art. 82.5 LPAC obliga a notificar al contratista CUANTAS ACTUACIONES se realicen en el procedimiento, no solo la resolución final.
+11|c|Art. 83.1 LPAC: podrá acordar un período de información pública.
+12|c|Art. 83.2 LPAC: se publicará un anuncio en el Diario oficial correspondiente.
+13|d|Art. 83.2 LPAC: el plazo de alegaciones en ningún caso podrá ser inferior a veinte días.
+14|a|Art. 83.3 LPAC: la incomparecencia no impide recurrir la resolución definitiva.
+15|c|Art. 83.3 LPAC: no otorga, por sí misma, la condición de interesado.
+16|c|Art. 83.3 LPAC: derecho a una respuesta razonada, que puede ser común para alegaciones sustancialmente iguales.
+17|b|Art. 83.4 LPAC: otras formas de participación de las personas, directamente o a través de organizaciones y asociaciones reconocidas por la ley.
+18|b|Es la incorrecta: la suspensión no pone fin al procedimiento. Según el art. 84.1 LPAC lo terminan la resolución, el desistimiento, la renuncia y la declaración de caducidad.
+19|c|Art. 84.2 LPAC: imposibilidad material de continuarlo por causas sobrevenidas, con resolución motivada en todo caso.
+20|d|Art. 85.1 LPAC: se podrá resolver con la imposición de la sanción que proceda.

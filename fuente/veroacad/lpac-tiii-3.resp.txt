@@ -1,0 +1,20 @@
+1|b|Art. 41.6 LPAC: la falta de práctica del aviso no impedirá que la notificación sea considerada plenamente válida.
+2|d|Art. 41.7 LPAC: la que se hubiera producido en primer lugar.
+3|c|Art. 42.1 LPAC: deberán ponerse a disposición en la sede electrónica para que el interesado pueda acceder de forma voluntaria.
+4|b|Art. 42.2 LPAC: podrá hacerse cargo cualquier persona mayor de catorce años que esté en el domicilio y haga constar su identidad.
+5|d|Art. 42.2 LPAC: el intento se repetirá por una sola vez y en una hora distinta dentro de los tres días siguientes.
+6|c|Art. 42.2 LPAC: si el primero fue antes de las quince horas, el segundo deberá ser después de las quince (y viceversa), con al menos tres horas de diferencia.
+7|a|Art. 42.3 LPAC: se le ofrecerá la posibilidad de recibir el resto de notificaciones por medios electrónicos.
+8|d|Art. 43.1 LPAC: comparecencia en la sede electrónica, dirección electrónica habilitada única o ambos sistemas, según disponga cada Administración.
+9|b|Art. 43.1 LPAC: el acceso por el interesado o su representante debidamente identificado al contenido de la notificación.
+10|a|Art. 43.2 LPAC: en el momento en que se produzca el acceso a su contenido.
+11|c|Art. 43.2 LPAC: diez días naturales desde la puesta a disposición sin acceder al contenido.
+12|d|Art. 43.3 LPAC: con la puesta a disposición en la sede electrónica de la Administración actuante o en la dirección electrónica habilitada única.
+13|b|Art. 43.4 LPAC: desde el Punto de Acceso General electrónico, que funciona como portal de acceso.
+14|a|Art. 44 LPAC: por anuncio publicado en el «Boletín Oficial del Estado».
+15|c|Art. 44 LPAC: previamente y con carácter facultativo.
+16|a|Art. 44 LPAC: no excluyen la obligación de publicar el anuncio en el BOE.
+17|d|Art. 45.1 LPAC: cuando lo establezcan las normas del procedimiento o lo aconsejen razones de interés público.
+18|c|Art. 45.1.a) LPAC, literal. La a) falla: en los procesos selectivos la convocatoria DEBERÁ indicar el medio, y las publicaciones en otros lugares carecen de validez (45.1.b).
+19|b|Art. 45.2 LPAC: podrán publicarse de forma conjunta los aspectos coincidentes, especificándose solamente los individuales.
+20|c|Art. 45.3 LPAC: en el diario oficial que corresponda según la Administración de la que proceda el acto.

@@ -1,0 +1,272 @@
+{
+ "ex": "acad-lpac-tiv-6",
+ "op": "AUX",
+ "academia": true,
+ "bloque": "Ley 39/2015 (LPAC)",
+ "titulo": "LPAC (Título IV) · test 6",
+ "fecha": "2026-12-09",
+ "plantilla": "sin plantilla (respuestas de Claude)",
+ "nota": "Test de academia",
+ "preg": [
+  {
+   "n": "1",
+   "t": "Procedimiento administrativo",
+   "p": "De acuerdo con lo establecido en el art. 77.2 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas (en adelante “LPAC”), cuando lo considere necesario, el instructor, a petición de los interesados, podrá decidir la apertura de un período extraordinario de prueba por un plazo:",
+   "o": [
+    "no superior a diez días",
+    "no superior a veinte ni inferior a diez días",
+    "no superior a quince días",
+    "no superior a treinta días ni inferior a diez días"
+   ],
+   "c": 0,
+   "e": "Art. 77.2 LPAC: período extraordinario de prueba no superior a diez días."
+  },
+  {
+   "n": "2",
+   "t": "Procedimiento administrativo",
+   "p": "De conformidad con el art. 77.3 de la LPAC, el instructor del procedimiento sólo podrá rechazar las pruebas propuestas por los interesados cuando:",
+   "o": [
+    "impliquen gastos que no deba soportar la Administración, mediante resolución motivada",
+    "su magnitud impida seguir el curso normal del procedimiento",
+    "sean manifiestamente improcedentes o innecesarias, mediante resolución motivada",
+    "no vengan exigidas por la normativa aplicable"
+   ],
+   "c": 2,
+   "e": "Art. 77.3 LPAC: solo si son manifiestamente improcedentes o innecesarias, mediante resolución motivada."
+  },
+  {
+   "n": "3",
+   "t": "Procedimiento administrativo",
+   "p": "A tenor de lo dispuesto en el art. 77.3 bis de la LPAC, cuando el interesado alegue discriminación y aporte indicios fundados sobre su existencia:",
+   "o": [
+    "corresponderá al órgano instructor recabar informe de los organismos públicos competentes en materia de igualdad",
+    "corresponderá al instructor del procedimiento probar que no ha existido discriminación",
+    "corresponderá al órgano administrativo estime que la medida adoptada fue proporcionada, sin aportar justificación probada",
+    "corresponderá a la persona a quien se impute la situación discriminatoria la aportación de una justificación objetiva y razonable, suficientemente probada, de las medidas adoptadas y de su proporcionalidad"
+   ],
+   "c": 3,
+   "e": "Art. 77.3 bis LPAC (añadido por la Ley 15/2022): se invierte la carga de la prueba hacia quien se impute la discriminación."
+  },
+  {
+   "n": "4",
+   "t": "Procedimiento administrativo",
+   "p": "Respecto a lo que establece el art. 77.4 de la LPAC, en los procedimientos de carácter sancionador:",
+   "o": [
+    "los hechos declarados probados por resoluciones judiciales penales firmes vincularán a las Administraciones Públicas en todos los procedimientos administrativos",
+    "los hechos declarados probados por resoluciones judiciales penales firmes podrán ser revisados libremente por la Administración",
+    "los hechos declarados probados por resoluciones judiciales penales firmes vincularán a las Administraciones Públicas respecto de los procedimientos sancionadores que substancien",
+    "los hechos declarados probados por resoluciones judiciales penales firmes no vincularán a las Administraciones Públicas respecto de los procedimientos sancionadores que substancien"
+   ],
+   "c": 2,
+   "e": "Art. 77.4 LPAC: los hechos probados por resoluciones judiciales penales firmes vinculan a las Administraciones en los procedimientos sancionadores que tramiten."
+  },
+  {
+   "n": "5",
+   "t": "Procedimiento administrativo",
+   "p": "Según el art. 77.5 de la LPAC, los documentos formalizados por los funcionarios a los que se reconoce la condición de autoridad y en los que, observándose los requisitos legales correspondientes se recojan los hechos constatados por aquéllos:",
+   "o": [
+    "harán prueba de éstos si son ratificados ante un órgano judicial",
+    "harán prueba de éstos salvo que se acredite lo contrario",
+    "tendrán valor meramente informativo por los funcionarios con autoridad",
+    "harán prueba de éstos únicamente si lo solicita el interesado"
+   ],
+   "c": 1,
+   "e": "Art. 77.5 LPAC: harán prueba de éstos salvo que se acredite lo contrario."
+  },
+  {
+   "n": "6",
+   "t": "Procedimiento administrativo",
+   "p": "De acuerdo con lo establecido en el art. 77.6 de la LPAC, cuando la prueba consista en la emisión de un informe de un órgano administrativo, organismo público o Entidad de derecho público, se entenderá que éste tiene carácter:",
+   "o": [
+    "facultativo",
+    "consultivo",
+    "vinculante",
+    "preceptivo"
+   ],
+   "c": 3,
+   "e": "Art. 77.6 LPAC: se entenderá que tiene carácter preceptivo."
+  },
+  {
+   "n": "7",
+   "t": "Procedimiento administrativo",
+   "p": "De conformidad con el art. 77.7 de la LPAC, cuando la valoración de las pruebas practicadas pueda constituir el fundamento básico de la decisión que se adopte en el procedimiento, por ser pieza imprescindible para la correcta evaluación de los hechos, deberá:",
+   "o": [
+    "guardarse en el expediente sin formar parte de la propuesta de resolución",
+    "remitirse al órgano superior para su ratificación",
+    "incluirse en la propuesta de resolución",
+    "ser comunicada previamente a los interesados antes de incluirla en la resolución"
+   ],
+   "c": 2,
+   "e": "Art. 77.7 LPAC: deberá incluirse en la propuesta de resolución."
+  },
+  {
+   "n": "8",
+   "t": "Procedimiento administrativo",
+   "p": "A tenor de lo dispuesto en el art. 78.1 de la LPAC, la Administración, respecto de las pruebas que hayan sido admitidas:",
+   "o": [
+    "comunicará a los interesados, con antelación suficiente, el inicio de las actuaciones necesarias para la realización",
+    "informarán a los interesados una vez finalizadas las pruebas",
+    "comunicará a los interesados el plazo máximo de cinco días antes de la realización de la prueba",
+    "comunicará a los interesados, solo cuando el órgano instructor lo considere necesario"
+   ],
+   "c": 0,
+   "e": "Art. 78.1 LPAC: comunicará con antelación suficiente el inicio de las actuaciones para practicar las pruebas admitidas."
+  },
+  {
+   "n": "9",
+   "t": "Procedimiento administrativo",
+   "p": "Respecto a lo que establece el art. 78.2 de la LPAC, en la notificación se consignará:",
+   "o": [
+    "el lugar, fecha y hora en que se practicará la prueba, y además exija al interesado que confirme su asistencia antes de practicar la prueba",
+    "exclusivamente la advertencia, en su caso, de que el interesado puede nombrar técnicos para que le asistan",
+    "el lugar, fecha y hora en que se practicará la prueba, con la advertencia, en su caso, de que el interesado puede nombrar técnicos para que le asistan",
+    "el lugar, fecha y hora en que se practicará la prueba"
+   ],
+   "c": 2,
+   "e": "Art. 78.2 LPAC: lugar, fecha y hora, con la advertencia de que puede nombrar técnicos que le asistan."
+  },
+  {
+   "n": "10",
+   "t": "Procedimiento administrativo",
+   "p": "Según el art. 78.3 de la LPAC, en los casos en que, a petición del interesado, deban efectuarse pruebas cuya realización implique gastos que no deba soportar la Administración:",
+   "o": [
+    "con personas de derecho público exclusivamente",
+    "ésta podrá exigir el anticipo de los mismos, a reserva de la liquidación definitiva, una vez practicada la prueba",
+    "con personas personas físicas y jurídica",
+    "b y c son correctas"
+   ],
+   "c": 1,
+   "e": "Art. 78.3 LPAC: podrá exigir el anticipo de los gastos, a reserva de la liquidación definitiva."
+  },
+  {
+   "n": "11",
+   "t": "Procedimiento administrativo",
+   "p": "De acuerdo con lo establecido en el art. 79.1 de la LPAC, a efectos de la resolución del procedimiento, se solicitarán aquellos informes que:",
+   "o": [
+    "sean preceptivos por las disposiciones legales, siempre que sean vinculantes para la resolución",
+    "sean preceptivos por las disposiciones legales, y los que se juzguen necesarios para resolver, citándose el precepto que los exija o fundamentando, en su caso, la conveniencia de reclamarlos",
+    "los interesados consideren relevantes para la decisión que se tome, mediante petición motivada al órgano instructor",
+    "el órgano instructor lo estime conveniente, sin necesidad de justificar la petición"
+   ],
+   "c": 1,
+   "e": "Art. 79.1 LPAC: los preceptivos y los que se juzguen necesarios, citando el precepto o fundamentando la conveniencia."
+  },
+  {
+   "n": "12",
+   "t": "Procedimiento administrativo",
+   "p": "De conformidad con el art. 79.2 de la LPAC, en la petición de informe:",
+   "o": [
+    "se indicará únicamente el órgano al que se solicita el informe",
+    "se señalará el plazo en el que debe emitirse el informe",
+    "se deberá acompañar siempre una propuesta de resolución motivada",
+    "se concretará el extremo o extremos acerca de los que se solicita"
+   ],
+   "c": 3,
+   "e": "Art. 79.2 LPAC: se concretará el extremo o extremos acerca de los que se solicita."
+  },
+  {
+   "n": "13",
+   "t": "Procedimiento administrativo",
+   "p": "A tenor de lo dispuesto en el art. 80.1 de la LPAC, salvo disposición expresa en contrario, los informes serán:",
+   "o": [
+    "preceptivos y no vinculantes",
+    "vinculantes y facultativos",
+    "facultativos y no vinculantes",
+    "preceptivos y vinculantes"
+   ],
+   "c": 2,
+   "e": "Art. 80.1 LPAC: salvo disposición en contrario, facultativos y no vinculantes."
+  },
+  {
+   "n": "14",
+   "t": "Procedimiento administrativo",
+   "p": "Respecto a lo que establece el art. 80.2 de la LPAC, los informes serán emitidos a través de medios electrónicos y de acuerdo con los requisitos que señala el artículo 26 en el plazo de:",
+   "o": [
+    "siete días, salvo que una disposición o el cumplimiento del resto de los plazos del procedimiento permita o exija otro plazo mayor o menor",
+    "diez días, salvo que una disposición o el cumplimiento del resto de los plazos del procedimiento permita o exija otro plazo mayor o menor",
+    "quince días, salvo que una disposición o el cumplimiento del resto de los plazos del procedimiento permita o exija otro plazo mayor o menor",
+    "veinte días, salvo que una disposición o el cumplimiento del resto de los plazos del procedimiento permita o exija otro plazo mayor o menor"
+   ],
+   "c": 1,
+   "e": "Art. 80.2 LPAC: en el plazo de diez días."
+  },
+  {
+   "n": "15",
+   "t": "Procedimiento administrativo",
+   "p": "Según el art. 80.3 de la LPAC, de no emitirse el informe en el plazo señalado, y sin perjuicio de la responsabilidad en que incurra el responsable de la demora:",
+   "o": [
+    "se suspenderá el plazo máximo legal para resolver el procedimiento hasta que se emita el informe",
+    "se considerará el informe emitido favorablemente, permitiendo continuar con el procedimiento",
+    "se podrán proseguir las actuaciones salvo cuando se trate de un informe preceptivo, en cuyo caso se podrá suspender el transcurso del plazo máximo legal para resolver el procedimiento",
+    "se deberán proseguir las actuaciones sin excepción, incluso cuando se trate de un informe preceptivo"
+   ],
+   "c": 2,
+   "e": "Art. 80.3 LPAC: se puede seguir, salvo informe preceptivo, en cuyo caso se puede suspender el plazo máximo para resolver (art. 22.1.d)."
+  },
+  {
+   "n": "16",
+   "t": "Procedimiento administrativo",
+   "p": "De acuerdo con lo establecido en el art. 80.4 de la LPAC, si el informe debiera ser emitido por una Administración Pública distinta de la que tramita el procedimiento en orden a expresar el punto de vista correspondiente a sus competencias respectivas, y transcurriera el plazo sin que aquél se hubiera emitido:",
+   "o": [
+    "se podrán proseguir las actuaciones",
+    "se suspenderán las actuaciones",
+    "se deberán proseguir las actuaciones sin excepción",
+    "se suspenderá definitivamente el procedimiento"
+   ],
+   "c": 0,
+   "e": "Art. 80.4 LPAC: se podrán proseguir las actuaciones."
+  },
+  {
+   "n": "17",
+   "t": "Procedimiento administrativo",
+   "p": "De conformidad con el art. 80.4 de la LPAC, el informe emitido fuera de plazo:",
+   "o": [
+    "deberá ser tenido en cuenta al adoptar la correspondiente resolución",
+    "podrá no ser tenido en cuenta al adoptar la correspondiente resolución",
+    "será considerado automáticamente desfavorable para el interesado",
+    "no podrá no ser tenido en cuenta al adoptar la correspondiente resolución"
+   ],
+   "c": 1,
+   "e": "Art. 80.4 LPAC: el informe emitido fuera de plazo podrá no ser tenido en cuenta."
+  },
+  {
+   "n": "18",
+   "t": "Procedimiento administrativo",
+   "p": "A tenor de lo dispuesto en el art. 81.1 de la LPAC, en el caso de los procedimientos de responsabilidad patrimonial:",
+   "o": [
+    "será preceptivo solicitar informe al servicio cuyo funcionamiento haya ocasionado la presunta lesión indemnizable, no pudiendo exceder de quince días el plazo de su emisión",
+    "no será preceptivo solicitar informe al servicio cuyo funcionamiento haya ocasionado la presunta lesión indemnizable",
+    "será preceptivo solicitar informe al servicio cuyo funcionamiento haya ocasionado la presunta lesión indemnizable, no pudiendo exceder de diez días el plazo de su emisión",
+    "será facultativo solicitar informe al servicio cuyo funcionamiento haya ocasionado la presunta lesión indemnizable, no pudiendo exceder de diez días el plazo de su emisión"
+   ],
+   "c": 2,
+   "e": "Art. 81.1 LPAC: preceptivo, y en un plazo no superior a diez días."
+  },
+  {
+   "n": "19",
+   "t": "Procedimiento administrativo",
+   "p": "Respecto a lo que establece el art. 81.2 de la LPAC, en los procedimientos de responsabilidad patrimonial será preceptivo solicitar dictamen del Consejo de Estado o, en su caso, del órgano consultivo de la Comunidad Autónoma, cuando las indemnizaciones reclamadas sean de cuantía:",
+   "o": [
+    "igual o superior a 20.000 euros o a la que se establezca en la correspondiente legislación autonómica",
+    "igual o superior a 40.000 euros o a la que se establezca en la correspondiente legislación autonómica",
+    "igual o superior a 50.000 euros o a la que se establezca en la correspondiente legislación autonómica",
+    "igual o superior a 80.000 euros o a la que se establezca en la correspondiente legislación autonómica"
+   ],
+   "c": 2,
+   "e": "Art. 81.2 LPAC: 50.000 euros o la cuantía que fije la legislación autonómica."
+  },
+  {
+   "n": "20",
+   "t": "Procedimiento administrativo",
+   "p": "Según el art. 81.2 de la LPAC, a estos efectos, el órgano instructor, remitirá al órgano competente para solicitar el dictamen una propuesta de resolución, que se ajustará a lo previsto en el artículo 91, o, en su caso, la propuesta de acuerdo por el que se podría terminar convencionalmente el procedimiento, en el plazo de:",
+   "o": [
+    "cinco días a contar desde la finalización del trámite de audiencia",
+    "diez días a contar desde la finalización del trámite de audiencia",
+    "quince días a contar desde la finalización del trámite de audiencia",
+    "veinte días a contar desde la finalización del trámite de audiencia"
+   ],
+   "c": 1,
+   "e": "Art. 81.2 LPAC: diez días desde la finalización del trámite de audiencia."
+  }
+ ]
+}

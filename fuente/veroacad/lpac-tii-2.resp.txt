@@ -1,0 +1,20 @@
+1|c|Art. 16.7 LPAC: una relación de las oficinas en las que se prestará asistencia para la presentación electrónica de documentos.
+2|b|Art. 16.8 LPAC: no se tendrán por presentados en el registro.
+3|d|Art. 17.1 LPAC: deberá mantener un archivo electrónico único de los documentos de procedimientos finalizados.
+4|a|Art. 17.2 LPAC: autenticidad, integridad y conservación, y su consulta con independencia del tiempo transcurrido.
+5|d|Art. 17.3 LPAC: «de acuerdo con lo previsto en el Esquema Nacional de Seguridad… integridad, autenticidad, confidencialidad, calidad, protección y conservación». La a) cambia «de acuerdo con» por «conforme con».
+6|c|Art. 18.1 LPAC, literal. La a) cambia la redacción («autorizan», «por la realización de») y el blanqueo de capitales no es una excepción al deber de colaborar, sino una salvedad («sin perjuicio de»).
+7|b|Art. 18.2 LPAC: tienen el deber de proporcionárselos a la Administración actuante.
+8|d|El art. 18.3 remite al art. 100.3 LPAC: las Administraciones deberán obtener el consentimiento del titular o, en su defecto, la oportuna autorización judicial.
+9|b|Art. 19.1 LPAC: solo será obligatoria cuando así esté previsto en una norma con rango de ley.
+10|a|Art. 19.2 LPAC: lugar, fecha, hora, medios disponibles y objeto de la comparecencia, así como los efectos de no atenderla.
+11|c|Art. 19.3 LPAC: cuando así lo solicite el interesado.
+12|d|Art. 20.1 LPAC: los titulares de las unidades administrativas y el personal que tuviese a su cargo la resolución o el despacho de los asuntos.
+13|a|Art. 20.2 LPAC: los interesados.
+14|d|Art. 21.1 LPAC: resolución expresa y notificación en todos los procedimientos, cualquiera que sea su forma de iniciación.
+15|a|Art. 21.1 LPAC: prescripción, renuncia del derecho, caducidad del procedimiento o desistimiento, y desaparición sobrevenida del objeto.
+16|d|Art. 21.1 LPAC: terminación por pacto o convenio y procedimientos sometidos solo a declaración responsable o comunicación.
+17|d|Art. 21.2 LPAC: no podrá exceder de seis meses salvo norma con rango de ley o Derecho de la UE.
+18|c|Art. 21.3 LPAC: si la norma no fija plazo, será de tres meses.
+19|d|Art. 21.3 LPAC: de oficio, desde el acuerdo de iniciación (a); a solicitud del interesado, desde la entrada en el registro electrónico del órgano competente (b).
+20|b|Art. 21.4 LPAC: «a efectos informativos… con indicación de los plazos máximos de duración». No se publican plazos mínimos.

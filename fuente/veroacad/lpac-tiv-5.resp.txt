@@ -1,0 +1,20 @@
+1|d|Art. 70.4 LPAC: no forman parte la información auxiliar o de apoyo ni los juicios de valor, salvo los informes preceptivos y facultativos solicitados antes de la resolución. La resolución sí forma parte (art. 70.2).
+2|b|Art. 71.1 LPAC: respetando los principios de transparencia y publicidad.
+3|d|Art. 71.2 LPAC: orden riguroso de incoación en asuntos de homogénea naturaleza, salvo orden motivada del titular de la unidad, de la que quede constancia.
+4|b|Art. 71.2 LPAC: responsabilidad disciplinaria y, en su caso, remoción del puesto de trabajo.
+5|a|Art. 71.3 LPAC: responsables directos de la tramitación y, en especial, del cumplimiento de los plazos.
+6|c|Art. 72.1 LPAC: principio de simplificación administrativa.
+7|c|Art. 72.2 LPAC: «deberá consignarse en la comunicación cursada el plazo legal».
+8|a|Art. 73.1 LPAC: diez días desde el siguiente al de la notificación, salvo plazo distinto.
+9|b|Art. 73.2 LPAC: diez días para cumplimentarlo.
+10|d|Art. 73.3 LPAC: decaídos en su derecho al trámite, pero se admite la actuación si se produce antes o dentro del día en que se notifique la resolución que tenga por transcurrido el plazo.
+11|d|Art. 74 LPAC: solo suspende la tramitación la recusación.
+12|b|Art. 75.1 LPAC, literal: de oficio, por medios electrónicos y por el órgano que tramite el procedimiento.
+13|d|Art. 75.2 LPAC: control de tiempos y plazos, identificación de órganos responsables, tramitación ordenada, y simplificación y publicidad.
+14|c|Art. 75.3 LPAC: en la forma más conveniente para los interesados y compatible, en lo posible, con sus obligaciones laborales o profesionales.
+15|b|Art. 75.4 LPAC: contradicción e igualdad de los interesados.
+16|c|Art. 76.1 LPAC: en cualquier momento anterior al trámite de audiencia.
+17|a|Art. 76.2 LPAC: en todo momento.
+18|d|Art. 76.2 LPAC: a la exigencia de la correspondiente responsabilidad disciplinaria.
+19|c|Art. 77.1 LPAC: cualquier medio admisible en Derecho, valorado según la Ley de Enjuiciamiento Civil.
+20|d|Art. 77.2 LPAC: no superior a treinta días ni inferior a diez (el extraordinario, hasta diez días).

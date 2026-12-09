@@ -1,0 +1,20 @@
+1|c|Art. 34.1 LPAC: por el órgano competente ajustándose a los requisitos y al procedimiento establecido.
+2|b|Art. 34.2 LPAC: a lo dispuesto por el ordenamiento jurídico y será determinado y adecuado a los fines de aquéllos.
+3|c|Es la incorrecta: dictar actos en ejercicio de la propia competencia no obliga por sí a motivar. Las demás son las letras a), b) y c) del art. 35.1 LPAC.
+4|a|Art. 35.1.d) LPAC. La b) falla porque es la tramitación de URGENCIA (35.1.e), y la c) porque habla de procedimientos «de carácter administrativo» en lugar de las propuestas de resolución sancionadoras (35.1.h).
+5|d|Art. 35.1.g) e i) LPAC. La c) falla: se motivan los actos que RECHACEN pruebas propuestas por los interesados (35.1.f).
+6|b|Art. 35.2 LPAC: «…debiendo, en todo caso, quedar acreditados en el procedimiento los fundamentos de la resolución».
+7|c|Art. 36.1 LPAC: «…otra forma más adecuada de expresión y constancia».
+8|c|Art. 36.2 LPAC: la efectúa y firma el titular del órgano inferior o el funcionario que la reciba oralmente, expresando la autoridad de la que procede.
+9|a|Art. 36.2 LPAC: el titular de la competencia deberá autorizar una relación de las que haya dictado de forma verbal.
+10|a|Art. 36.3 LPAC: podrán refundirse en un único acto, acordado por el órgano competente, que especificará las personas o circunstancias.
+11|c|Art. 37.1 LPAC (inderogabilidad singular): no pueden vulnerarla aunque procedan de un órgano de igual o superior jerarquía.
+12|a|Art. 37.2 LPAC: son nulas.
+13|b|Art. 38 LPAC: serán ejecutivos.
+14|d|Art. 39.1 LPAC: se presumen válidos y producen efectos desde la fecha en que se dicten, salvo que se disponga otra cosa.
+15|b|Art. 39.2 LPAC: supeditada a su notificación, publicación o aprobación superior.
+16|d|Art. 39.3 LPAC: en sustitución de actos anulados, o si producen efectos favorables (con los hechos ya existentes) y no lesionan derechos o intereses de terceros.
+17|b|Art. 39.4 LPAC: deberán ser observadas por el resto de órganos, aunque no dependan jerárquicamente o pertenezcan a otra Administración.
+18|a|Art. 39.5 LPAC: podrá requerir previamente para que anule o revise el acto (art. 44 de la Ley 29/1998).
+19|d|Art. 39.5 LPAC: si se rechaza el requerimiento, podrá interponer recurso contencioso-administrativo.
+20|c|Art. 40.1 LPAC: a los interesados cuyos derechos e intereses sean afectados.

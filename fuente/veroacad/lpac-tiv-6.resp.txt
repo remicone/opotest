@@ -1,0 +1,20 @@
+1|a|Art. 77.2 LPAC: período extraordinario de prueba no superior a diez días.
+2|c|Art. 77.3 LPAC: solo si son manifiestamente improcedentes o innecesarias, mediante resolución motivada.
+3|d|Art. 77.3 bis LPAC (añadido por la Ley 15/2022): se invierte la carga de la prueba hacia quien se impute la discriminación.
+4|c|Art. 77.4 LPAC: los hechos probados por resoluciones judiciales penales firmes vinculan a las Administraciones en los procedimientos sancionadores que tramiten.
+5|b|Art. 77.5 LPAC: harán prueba de éstos salvo que se acredite lo contrario.
+6|d|Art. 77.6 LPAC: se entenderá que tiene carácter preceptivo.
+7|c|Art. 77.7 LPAC: deberá incluirse en la propuesta de resolución.
+8|a|Art. 78.1 LPAC: comunicará con antelación suficiente el inicio de las actuaciones para practicar las pruebas admitidas.
+9|c|Art. 78.2 LPAC: lugar, fecha y hora, con la advertencia de que puede nombrar técnicos que le asistan.
+10|b|Art. 78.3 LPAC: podrá exigir el anticipo de los gastos, a reserva de la liquidación definitiva.
+11|b|Art. 79.1 LPAC: los preceptivos y los que se juzguen necesarios, citando el precepto o fundamentando la conveniencia.
+12|d|Art. 79.2 LPAC: se concretará el extremo o extremos acerca de los que se solicita.
+13|c|Art. 80.1 LPAC: salvo disposición en contrario, facultativos y no vinculantes.
+14|b|Art. 80.2 LPAC: en el plazo de diez días.
+15|c|Art. 80.3 LPAC: se puede seguir, salvo informe preceptivo, en cuyo caso se puede suspender el plazo máximo para resolver (art. 22.1.d).
+16|a|Art. 80.4 LPAC: se podrán proseguir las actuaciones.
+17|b|Art. 80.4 LPAC: el informe emitido fuera de plazo podrá no ser tenido en cuenta.
+18|c|Art. 81.1 LPAC: preceptivo, y en un plazo no superior a diez días.
+19|c|Art. 81.2 LPAC: 50.000 euros o la cuantía que fije la legislación autonómica.
+20|b|Art. 81.2 LPAC: diez días desde la finalización del trámite de audiencia.

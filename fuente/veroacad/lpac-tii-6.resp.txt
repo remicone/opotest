@@ -1,0 +1,20 @@
+1|b|Art. 25.1 LPAC: no exime a la Administración de la obligación legal de resolver (y produce desestimación o caducidad según el caso).
+2|d|Art. 26.1 LPAC: por escrito, a través de medios electrónicos, a menos que su naturaleza exija otra forma más adecuada de expresión y constancia.
+3|a|Es la incorrecta: el art. 26.2.a) LPAC dice «CONTENER información…», no «incorporar». Las demás sí son literales (letras c, d y e).
+4|b|Art. 26.2 LPAC (último párrafo): son válidos los que, cumpliendo los requisitos, sean trasladados a un tercero a través de medios electrónicos.
+5|a|Art. 27.3.b) LPAC: definición literal de digitalización.
+6|c|Art. 28.3 LPAC: excepcionalmente «podrán solicitar nuevamente al interesado su aportación».
+7|a|Art. 29 LPAC: obligan a las autoridades y personal competentes y a los interesados.
+8|d|Art. 30.2 LPAC: en las correspondientes notificaciones.
+9|c|Art. 30.4 LPAC: el plazo expira el último día del mes.
+10|b|Art. 30.7 LPAC: antes del comienzo de cada año en el diario oficial y en otros medios de difusión.
+11|d|Art. 31.2.b) LPAC: los presentados en día inhábil se reputan anteriores a los del primer día hábil posterior.
+12|b|Art. 31.2.a) LPAC: todos los días del año durante las veinticuatro horas.
+13|c|Art. 31.3 LPAC: será el único calendario de días inhábiles que se aplique al cómputo de plazos en los registros electrónicos.
+14|b|Art. 32.1 LPAC: ampliación que no exceda de la mitad de los plazos, si lo aconsejan las circunstancias y no se perjudican derechos de tercero.
+15|d|Art. 32.2 LPAC: misiones diplomáticas y consulares, trámites en el extranjero o interesados residentes FUERA de España.
+16|a|Art. 32.3 LPAC: antes del vencimiento del plazo; un plazo ya vencido nunca se puede ampliar.
+17|a|Art. 32.4 LPAC: «podrá determinar una ampliación… debiendo publicar en la sede electrónica…».
+18|c|Art. 32.5 LPAC (añadido por el RDL 6/2022): podrá acordar la ampliación general de plazos.
+19|c|Art. 33.1 LPAC: se reducen a la mitad los plazos, salvo los de presentación de solicitudes y recursos.
+20|d|Art. 33.2 LPAC: no cabe recurso alguno, sin perjuicio del que proceda contra la resolución final.

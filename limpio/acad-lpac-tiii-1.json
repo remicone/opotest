@@ -1,0 +1,272 @@
+{
+ "ex": "acad-lpac-tiii-1",
+ "op": "AUX",
+ "academia": true,
+ "bloque": "Ley 39/2015 (LPAC)",
+ "titulo": "LPAC (Título III) · test 1",
+ "fecha": "2026-12-09",
+ "plantilla": "sin plantilla (respuestas de Claude)",
+ "nota": "Test de academia",
+ "preg": [
+  {
+   "n": "1",
+   "t": "Procedimiento administrativo",
+   "p": "De acuerdo con lo establecido en el art. 34.1 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas (en adelante “LPAC”), los actos administrativos que dicten las Administraciones Públicas, bien de oficio o a instancia del interesado, se producirán por:",
+   "o": [
+    "el órgano competente ajustándose a los requisitos y al proceso establecido",
+    "el órgano competente respetando las normas y al procedimiento establecido",
+    "el órgano competente ajustándose a los requisitos y al procedimiento establecido",
+    "el órgano competente respetando las normas y al proceso establecido"
+   ],
+   "c": 2,
+   "e": "Art. 34.1 LPAC: por el órgano competente ajustándose a los requisitos y al procedimiento establecido."
+  },
+  {
+   "n": "2",
+   "t": "Procedimiento administrativo",
+   "p": "Según el art. 34.2 de la LPAC, el contenido de los actos se ajustará:",
+   "o": [
+    "a lo dispuesto por el normativa vigente y será determinado y conforme los fines de aquéllos",
+    "a lo dispuesto por el ordenamiento jurídico y será determinado y adecuado a los fines de aquéllos",
+    "a lo dispuesto por el normativa vigente y será definido y adecuado a los fines de aquéllos",
+    "a lo dispuesto por el ordenamiento jurídico y será determinado y adecuado a los intereses de aquéllos"
+   ],
+   "c": 1,
+   "e": "Art. 34.2 LPAC: a lo dispuesto por el ordenamiento jurídico y será determinado y adecuado a los fines de aquéllos."
+  },
+  {
+   "n": "3",
+   "t": "Procedimiento administrativo",
+   "p": "De conformidad con el art. 35.1 de la LPAC, serán motivados, con sucinta referencia de hechos y fundamentos de derecho: (SEÑALA LA INCORRECTA)",
+   "o": [
+    "los actos que limiten derechos subjetivos o intereses legítimos",
+    "los actos que resuelvan procedimientos de revisión de oficio de disposiciones o actos administrativos, recursos administrativos y procedimientos de arbitraje y los que declaren su inadmisión",
+    "los actos dictados por los órganos de las Administraciones Públicas en el ejercicio de su propia competencia",
+    "los actos que se separen del criterio seguido en actuaciones precedentes o del dictamen de órganos consultivos"
+   ],
+   "c": 2,
+   "e": "Es la incorrecta: dictar actos en ejercicio de la propia competencia no obliga por sí a motivar. Las demás son las letras a), b) y c) del art. 35.1 LPAC."
+  },
+  {
+   "n": "4",
+   "t": "Procedimiento administrativo",
+   "p": "A tenor de lo dispuesto en el art. 35.1 de la LPAC, serán motivados, con sucinta referencia de hechos y fundamentos de derecho:",
+   "o": [
+    "los acuerdos de suspensión de actos, cualquiera que sea el motivo de ésta, así como la adopción de medidas provisionales previstas en el artículo 56",
+    "los acuerdos de aplicación de la tramitación ordinaria, de ampliación de plazos y de realización de actuaciones complementarias",
+    "los acuerdos de resolución en los procedimientos de carácter administrativo, así como los actos que resuelvan procedimientos de carácter sancionador o de responsabilidad patrimonial",
+    "todas son correctas"
+   ],
+   "c": 0,
+   "e": "Art. 35.1.d) LPAC. La b) falla porque es la tramitación de URGENCIA (35.1.e), y la c) porque habla de procedimientos «de carácter administrativo» en lugar de las propuestas de resolución sancionadoras (35.1.h)."
+  },
+  {
+   "n": "5",
+   "t": "Procedimiento administrativo",
+   "p": "Respecto a lo que establece el art. 35.1 de la LPAC, serán motivados, con sucinta referencia de hechos y fundamentos de derecho:",
+   "o": [
+    "los actos que acuerden la terminación del procedimiento por la imposibilidad material de continuarlo por causas sobrevenidas, así como los que acuerden el desistimiento por la Administración en procedimientos iniciados de oficio",
+    "los actos que se dicten en el ejercicio de potestades discrecionales, así como los que deban serlo en virtud de disposición legal o reglamentaria expresa",
+    "los actos que soliciten pruebas propuestas por los interesados",
+    "a y b son correctas"
+   ],
+   "c": 3,
+   "e": "Art. 35.1.g) e i) LPAC. La c) falla: se motivan los actos que RECHACEN pruebas propuestas por los interesados (35.1.f)."
+  },
+  {
+   "n": "6",
+   "t": "Procedimiento administrativo",
+   "p": "De acuerdo con lo establecido en el art. 35.2 de la LPAC, la motivación de los actos que pongan fin a los procedimientos selectivos y de concurrencia competitiva se realizará de conformidad con lo que dispongan:",
+   "o": [
+    "las normas que regulen sus convocatorias, pudiendo, en todo caso, quedar registrados en el procedimiento los fundamentos de la resolución que se adopte",
+    "las normas que regulen sus convocatorias, debiendo, en todo caso, quedar acreditados en el procedimiento los fundamentos de la resolución que se adopte",
+    "las normas que regulen sus convocatorias, pudiendo, en todo caso, quedar documentados en el procedimiento los fundamentos de la resolución que se adopte",
+    "las normas que regulen sus convocatorias, debiendo, en todo caso, quedar registrados en el procedimiento algunos fundamentos de la resolución que se adopte"
+   ],
+   "c": 1,
+   "e": "Art. 35.2 LPAC: «…debiendo, en todo caso, quedar acreditados en el procedimiento los fundamentos de la resolución»."
+  },
+  {
+   "n": "7",
+   "t": "Procedimiento administrativo",
+   "p": "Según el art. 36.1 de la LPAC, los actos administrativos se producirán:",
+   "o": [
+    "por escrito a través de medios electrónicos, a menos que su naturaleza exija otra forma más adecuada de expresión y registro",
+    "por escrito a través de medios electrónicos, a menos que su naturaleza exija otra forma más adecuada de declaración y constancia",
+    "por escrito a través de medios electrónicos, a menos que su naturaleza exija otra forma más adecuada de expresión y constancia",
+    "por escrito a través de medios electrónicos, a menos que su naturaleza exija otra forma más adecuada de comunicación y constancia"
+   ],
+   "c": 2,
+   "e": "Art. 36.1 LPAC: «…otra forma más adecuada de expresión y constancia»."
+  },
+  {
+   "n": "8",
+   "t": "Procedimiento administrativo",
+   "p": "De conformidad con el art. 36.2 de la LPAC, en los casos en que los órganos administrativos ejerzan su competencia de forma verbal, la constancia escrita del acto, cuando sea necesaria:",
+   "o": [
+    "se efectuará y firmará por el titular del órgano inferior o funcionario que la reciba oralmente, indicando en la comunicación del mismo la autoridad de quien procede",
+    "se redactará y firmará por el titular del órgano superior o funcionario que la reciba oralmente, expresando en la comunicación del mismo la autoridad de la que procede",
+    "se efectuará y firmará por el titular del órgano inferior o funcionario que la reciba oralmente, expresando en la comunicación del mismo la autoridad de la que procede",
+    "se efectuará y firmará por el titular del órgano superior o funcionario que la reciba oralmente, expresando en la comunicación del mismo la autoridad de quien procede"
+   ],
+   "c": 2,
+   "e": "Art. 36.2 LPAC: la efectúa y firma el titular del órgano inferior o el funcionario que la reciba oralmente, expresando la autoridad de la que procede."
+  },
+  {
+   "n": "9",
+   "t": "Procedimiento administrativo",
+   "p": "A tenor de lo dispuesto en el art. 36.2 de la LPAC, si se tratara de resoluciones, el titular de la competencia:",
+   "o": [
+    "deberá autorizar una relación de las que haya dictado de forma verbal, con expresión de su contenido",
+    "podrá autorizar una relación de las que haya dictado de forma verbal, con expresión de su contenido",
+    "deberá dejar constancia de la relación de las que haya dictado de forma verbal, con expresión de su contenido",
+    "podrá dejar constancia de la relación de las que haya dictado de forma verbal, con expresión de su contenido"
+   ],
+   "c": 0,
+   "e": "Art. 36.2 LPAC: el titular de la competencia deberá autorizar una relación de las que haya dictado de forma verbal."
+  },
+  {
+   "n": "10",
+   "t": "Procedimiento administrativo",
+   "p": "Respecto a lo que establece el art. 36.3 de la LPAC, cuando deba dictarse una serie de actos administrativos de la misma naturaleza, tales como nombramientos, concesiones o licencias:",
+   "o": [
+    "podrán refundirse en un único acto, acordado por el órgano competente, que especificará las personas u otras circunstancias que individualicen los efectos del acto para cada interesado",
+    "deberán refundirse en un único acto, acordado por el órgano correspondiente, que especificará las personas u otras circunstancias que individualicen los efectos del acto para cada interesado",
+    "podrán refundirse en un único acto, acordado por el órgano correspondiente, que determinará las personas u otras circunstancias que individualicen los efectos del acto para cada interesado",
+    "deberán refundirse en un único acto, acordado por el órgano competente, que determinará las personas u otras circunstancias que individualicen los efectos del acto para cada interesado"
+   ],
+   "c": 0,
+   "e": "Art. 36.3 LPAC: podrán refundirse en un único acto, acordado por el órgano competente, que especificará las personas o circunstancias."
+  },
+  {
+   "n": "11",
+   "t": "Procedimiento administrativo",
+   "p": "De acuerdo con lo establecido en el art. 37.1 de la LPAC, las resoluciones administrativas de carácter particular:",
+   "o": [
+    "no podrán vulnerar lo establecido en una disposición de carácter general, solo si proceden de un órgano inferior jerarquía al que dictó la disposición general",
+    "podrán vulnerar lo establecido en una disposición de carácter general, aunque aquéllas procedan de un órgano de igual o superior jerarquía al que dictó la disposición general",
+    "no podrán vulnerar lo establecido en una disposición de carácter general, aunque aquéllas procedan de un órgano de igual o superior jerarquía al que dictó la disposición general",
+    "podrán vulnerar lo establecido en una disposición de carácter general, solo si proceden de un órgano superior jerarquía al que dictó la disposición general"
+   ],
+   "c": 2,
+   "e": "Art. 37.1 LPAC (inderogabilidad singular): no pueden vulnerarla aunque procedan de un órgano de igual o superior jerarquía."
+  },
+  {
+   "n": "12",
+   "t": "Procedimiento administrativo",
+   "p": "Según el art. 37.2 de la LPAC, las resoluciones administrativas que vulneren lo establecido en una disposición reglamentaria, así como aquellas que incurran en alguna de las causas recogidas en el artículo 47:",
+   "o": [
+    "son nulas",
+    "son anulables",
+    "son nulas o anulables",
+    "carecen de validez"
+   ],
+   "c": 0,
+   "e": "Art. 37.2 LPAC: son nulas."
+  },
+  {
+   "n": "13",
+   "t": "Procedimiento administrativo",
+   "p": "De conformidad con el art. 38 de la LPAC, los actos de las Administraciones Públicas sujetos al Derecho Administrativo serán:",
+   "o": [
+    "obligatorios con arreglo a lo dispuesto en esta Ley",
+    "ejecutivos con arreglo a lo dispuesto en esta Ley",
+    "vinculantes con arreglo a lo dispuesto en esta Ley",
+    "eficaces con arreglo a lo dispuesto en esta Ley"
+   ],
+   "c": 1,
+   "e": "Art. 38 LPAC: serán ejecutivos."
+  },
+  {
+   "n": "14",
+   "t": "Procedimiento administrativo",
+   "p": "A tenor de lo dispuesto en el art. 39.1 de la LPAC, los actos de las Administraciones Públicas sujetos al Derecho Administrativo:",
+   "o": [
+    "se presumirán eficaces y producirán efectos una vez notificados a los interesados, salvo que en ellos se disponga otra cosa",
+    "se presumirán válidos y producirán efectos desde que sean firmes, salvo que en ellos se disponga otra cosa",
+    "se presumirán válidos y producirán efectos desde su notificación, excepto que en ellos se disponga otra cosa",
+    "se presumirán válidos y producirán efectos desde la fecha en que se dicten, salvo que en ellos se disponga otra cosa"
+   ],
+   "c": 3,
+   "e": "Art. 39.1 LPAC: se presumen válidos y producen efectos desde la fecha en que se dicten, salvo que se disponga otra cosa."
+  },
+  {
+   "n": "15",
+   "t": "Procedimiento administrativo",
+   "p": "Respecto a lo que establece el art. 39.2 de la LPAC, la eficacia quedará demorada cuando así lo exija el contenido del acto o esté supeditada a:",
+   "o": [
+    "su comunicación, publicación o autorización previa",
+    "su notificación, publicación o aprobación superior",
+    "su publicación, comunicación o aprobación superior",
+    "su notificación, publicación o autorización previa"
+   ],
+   "c": 1,
+   "e": "Art. 39.2 LPAC: supeditada a su notificación, publicación o aprobación superior."
+  },
+  {
+   "n": "16",
+   "t": "Procedimiento administrativo",
+   "p": "De acuerdo con lo establecido en el art. 39.3 de la LPAC, excepcionalmente, podrá otorgarse eficacia retroactiva a los actos cuando:",
+   "o": [
+    "se dicten en sustitución de actos anulados",
+    "produzcan efectos favorables al interesado, siempre que los supuestos de hecho necesarios existieran ya en la fecha a que se retrotraiga la eficacia del acto",
+    "ésta no lesione derechos o intereses legítimos de otras personas",
+    "todas son correctas"
+   ],
+   "c": 3,
+   "e": "Art. 39.3 LPAC: en sustitución de actos anulados, o si producen efectos favorables (con los hechos ya existentes) y no lesionan derechos o intereses de terceros."
+  },
+  {
+   "n": "17",
+   "t": "Procedimiento administrativo",
+   "p": "Según el art. 39.4 de la LPAC, las normas y actos dictados por los órganos de las Administraciones Públicas en el ejercicio de su propia competencia:",
+   "o": [
+    "podrán ser observadas por el resto de los órganos administrativos que dependan jerárquicamente entre sí o pertenezcan a otra Administración",
+    "deberán ser observadas por el resto de los órganos administrativos, aunque no dependan jerárquicamente entre sí o pertenezcan a otra Administración",
+    "podrán ser observadas por el resto de los órganos administrativos, aunque no dependan jerárquicamente entre sí o pertenezcan a otra Administración",
+    "deberán ser observadas por el resto de los órganos administrativos que dependan jerárquicamente entre sí o pertenezcan a otra Administración"
+   ],
+   "c": 1,
+   "e": "Art. 39.4 LPAC: deberán ser observadas por el resto de órganos, aunque no dependan jerárquicamente o pertenezcan a otra Administración."
+  },
+  {
+   "n": "18",
+   "t": "Procedimiento administrativo",
+   "p": "De conformidad con el art. 39.5 de la LPAC, cuando una Administración Pública tenga que dictar, en el ámbito de sus competencias, un acto que necesariamente tenga por base otro dictado por una Administración Pública distinta y aquélla entienda que es ilegal:",
+   "o": [
+    "podrá requerir a ésta previamente para que anule o revise el acto",
+    "deberá requerir a ésta previamente para que anule o revise el acto",
+    "podrá requerir a ésta previamente para que suspenda el acto",
+    "deberá requerir a ésta previamente para que suspenda el acto"
+   ],
+   "c": 0,
+   "e": "Art. 39.5 LPAC: podrá requerir previamente para que anule o revise el acto (art. 44 de la Ley 29/1998)."
+  },
+  {
+   "n": "19",
+   "t": "Procedimiento administrativo",
+   "p": "A tenor de lo dispuesto en el art. 39.5 de la LPAC, cuando una Administración Pública rechace el requerimiento, podrá interponer:",
+   "o": [
+    "recurso de alzada",
+    "recurso potestativo de reposición",
+    "recurso extraordinario de revisión",
+    "recurso contencioso-administrativo"
+   ],
+   "c": 3,
+   "e": "Art. 39.5 LPAC: si se rechaza el requerimiento, podrá interponer recurso contencioso-administrativo."
+  },
+  {
+   "n": "20",
+   "t": "Procedimiento administrativo",
+   "p": "Respecto a lo que establece el art. 40.1 de la LPAC, el órgano que dicte las resoluciones y actos administrativos:",
+   "o": [
+    "los notificará a los interesados que lo hayan solicitado expresamente",
+    "los notificará exclusivamente a los órganos superiores de la Administración",
+    "los notificará a los interesados cuyos derechos e intereses sean afectados por aquéllos",
+    "los notificará únicamente a los interesados cuyos derechos sean afectados por aquéllos"
+   ],
+   "c": 2,
+   "e": "Art. 40.1 LPAC: a los interesados cuyos derechos e intereses sean afectados."
+  }
+ ]
+}

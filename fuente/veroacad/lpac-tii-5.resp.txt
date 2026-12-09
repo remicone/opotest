@@ -1,0 +1,20 @@
+1|c|Art. 28.6 LPAC: tendrán eficacia, exclusivamente en el ámbito de la actividad de las Administraciones Públicas.
+2|b|Art. 28.7 LPAC: de la veracidad de los documentos que presenten.
+3|c|Art. 29 LPAC: los términos y plazos obligan a las autoridades y personal competentes para la tramitación y a los interesados.
+4|a|Art. 30.1 LPAC: las horas son hábiles; son hábiles todas las horas del día que formen parte de un día hábil.
+5|d|Art. 30.1 LPAC: de hora en hora y de minuto en minuto desde la notificación o publicación.
+6|b|Art. 30.1 LPAC: no pueden superar veinticuatro horas; si es más, se expresarán en días.
+7|c|Art. 30.2 LPAC: hábiles, excluyendo sábados, domingos y festivos.
+8|b|Art. 30.2 LPAC: se hará constar en las correspondientes notificaciones.
+9|b|Art. 30.3 LPAC: a partir del día siguiente a la notificación o publicación (o al silencio).
+10|a|Art. 30.4 LPAC: desde el día siguiente a la notificación o publicación, o al silencio administrativo.
+11|b|Art. 30.5 LPAC: se entenderá prorrogado al primer día hábil siguiente.
+12|c|Art. 30.6 LPAC: se considerará inhábil en todo caso.
+13|a|Art. 30.7 LPAC: el calendario de días inhábiles a efectos de cómputos de plazos.
+14|d|Art. 30.7 LPAC: comprenderá los días inhábiles de las Entidades Locales de su ámbito, a las que será de aplicación.
+15|b|Art. 30.7 LPAC: antes del comienzo de cada año en el diario oficial y en otros medios de difusión.
+16|c|Art. 30.8 LPAC: no determina por sí sola el funcionamiento de los centros de trabajo ni la jornada y horarios.
+17|b|Art. 31.1 LPAC: días y horario en que deben abrir las oficinas de asistencia para la presentación electrónica.
+18|b|Art. 31.2 LPAC: por la fecha y hora oficial de la sede electrónica de acceso.
+19|d|Es la incorrecta: según el art. 31.2.b) LPAC, los presentados en día INHÁBIL se reputan ANTERIORES a los presentados el primer día hábil posterior.
+20|d|Art. 31.2.c) LPAC: el cómputo para la Administración empieza con la fecha y hora de presentación en su registro, y esa fecha y hora se debe comunicar a quien presentó el documento.

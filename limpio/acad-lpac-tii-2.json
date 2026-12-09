@@ -1,0 +1,272 @@
+{
+ "ex": "acad-lpac-tii-2",
+ "op": "AUX",
+ "academia": true,
+ "bloque": "Ley 39/2015 (LPAC)",
+ "titulo": "LPAC (Título II) · test 2",
+ "fecha": "2026-12-09",
+ "plantilla": "sin plantilla (respuestas de Claude)",
+ "nota": "Test de academia",
+ "preg": [
+  {
+   "n": "1",
+   "t": "Procedimiento administrativo",
+   "p": "De acuerdo con lo establecido en el art. 16.7 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas (en adelante “LPAC”), las Administraciones Públicas deberán hacer pública y mantener actualizada:",
+   "o": [
+    "una relación de las oficinas en las que se podrá solicitar asistencia para la presentación electrónica de documentos",
+    "una relación de las oficinas en las que se solicitara asistencia para la presentación electrónica de documentos",
+    "una relación de las oficinas en las que se prestará asistencia para la presentación electrónica de documentos",
+    "un listado provisional de oficinas en las que se prestará asistencia para la presentación electrónica de documentos"
+   ],
+   "c": 2,
+   "e": "Art. 16.7 LPAC: una relación de las oficinas en las que se prestará asistencia para la presentación electrónica de documentos."
+  },
+  {
+   "n": "2",
+   "t": "Procedimiento administrativo",
+   "p": "Según el art. 16.8 de la LPAC, que ocurre con aquellos documentos e información cuyo régimen especial establezca otra forma de presentación:",
+   "o": [
+    "se tendrán por presentados en el registro",
+    "no se tendrán por presentados en el registro",
+    "se trasladarán automáticamente al órgano competente para su validación",
+    "se tendrán por presentados en el registro, siempre que se haga dentro del plazo"
+   ],
+   "c": 1,
+   "e": "Art. 16.8 LPAC: no se tendrán por presentados en el registro."
+  },
+  {
+   "n": "3",
+   "t": "Procedimiento administrativo",
+   "p": "Respecto a lo que establece el art. 17.1 de la LPAC, cada Administración:",
+   "o": [
+    "deberá mantener un archivo electrónico único de los documentos electrónicos que correspondan a procedimientos iniciados, en los términos establecidos en la normativa reguladora aplicable",
+    "tendrá que mantener un archivo electrónico único de los documentos electrónicos que correspondan a procedimientos finalizados, en los términos establecidos en la normativa reguladora aplicable",
+    "podrá mantener un archivo electrónico único de los documentos electrónicos que correspondan a procedimientos finalizados, en los términos establecidos en la normativa reguladora aplicable",
+    "deberá mantener un archivo electrónico único de los documentos electrónicos que correspondan a procedimientos finalizados, en los términos establecidos en la normativa reguladora aplicable"
+   ],
+   "c": 3,
+   "e": "Art. 17.1 LPAC: deberá mantener un archivo electrónico único de los documentos de procedimientos finalizados."
+  },
+  {
+   "n": "4",
+   "t": "Procedimiento administrativo",
+   "p": "A tenor de lo dispuesto en el art. 17.2 de la LPAC, los documentos electrónicos deberán conservarse:",
+   "o": [
+    "en un formato que permita garantizar la autenticidad, integridad y conservación del documento, así como su consulta con independencia del tiempo transcurrido desde su emisión",
+    "en un formato que permita asegurar la validez, confidencialidad y la conservación del documento, así como su modificación posterior por parte del órgano emisor, en caso de errores materiales",
+    "en un formato que permita garantizar la autenticidad, integridad y conservación del documento, y su consulta dependerá del soporte físico en el que se conserve",
+    "en un formato que permita garantizar la autenticidad, protección y conservación del documento, así como el acceso desde diferentes aplicaciones"
+   ],
+   "c": 0,
+   "e": "Art. 17.2 LPAC: autenticidad, integridad y conservación, y su consulta con independencia del tiempo transcurrido."
+  },
+  {
+   "n": "5",
+   "t": "Procedimiento administrativo",
+   "p": "De conformidad con el art. 17.3 de la LPAC, los medios o soportes en que se almacenen documentos, deberán contar con:",
+   "o": [
+    "medidas de seguridad, conforme con lo previsto en el Esquema Nacional de Seguridad, que garanticen la integridad, autenticidad, confidencialidad, calidad, protección y conservación de los documentos almacenados",
+    "medidas de seguridad, de acuerdo con lo previsto en el Esquema Nacional de Seguridad, que garanticen la autenticidad, confidencialidad, validez, calidad, protección y conservación de los documentos almacenados",
+    "medidas de seguridad, conforme con lo previsto en el Esquema Nacional de Seguridad, que garanticen la integridad, autenticidad, confidencialidad, permanencia, protección y conservación de los documentos almacenados",
+    "medidas de seguridad, de acuerdo con lo previsto en el Esquema Nacional de Seguridad, que garanticen la integridad, autenticidad, confidencialidad, calidad, protección y conservación de los documentos almacenados"
+   ],
+   "c": 3,
+   "e": "Art. 17.3 LPAC: «de acuerdo con lo previsto en el Esquema Nacional de Seguridad… integridad, autenticidad, confidencialidad, calidad, protección y conservación». La a) cambia «de acuerdo con» por «conforme con»."
+  },
+  {
+   "n": "6",
+   "t": "Procedimiento administrativo",
+   "p": "De acuerdo con lo establecido en el art. 18.1 de la LPAC, las personas colaborarán con la Administración en los términos previstos en la Ley que en cada caso resulte aplicable, y a falta de previsión expresa, facilitarán a la Administración los informes, inspecciones y otros actos de investigación que requieran para el ejercicio de sus competencias, salvo que la revelación de la información solicitada por la Administración atentara contra:",
+   "o": [
+    "el honor, la intimidad personal o familiar, o autorizan la comunicación de datos confidenciales de terceros de los que hayan tenido conocimiento por la realización de servicios profesionales de diagnóstico, asesoramiento o defensa",
+    "lo establecido en la legislación en materia de blanqueo de dinero y financiación de actividades terroristas",
+    "el honor, la intimidad personal o familiar o supusieran la comunicación de datos confidenciales de terceros de los que tengan conocimiento por la prestación de servicios profesionales de diagnóstico, asesoramiento o defensa",
+    "a y b son correctas"
+   ],
+   "c": 2,
+   "e": "Art. 18.1 LPAC, literal. La a) cambia la redacción («autorizan», «por la realización de») y el blanqueo de capitales no es una excepción al deber de colaborar, sino una salvedad («sin perjuicio de»)."
+  },
+  {
+   "n": "7",
+   "t": "Procedimiento administrativo",
+   "p": "Según el art. 18.2 de la LPAC, los interesados en un procedimiento que conozcan datos que permitan identificar a otros interesados que no hayan comparecido en él tienen:",
+   "o": [
+    "la obligación de proporcionárselos a la Administración actuante",
+    "el deber de proporcionárselos a la Administración actuante",
+    "la responsabilidad de proporcionárselos a la Administración actuante",
+    "la posibilidad de proporcionárselos a la Administración actuante"
+   ],
+   "c": 1,
+   "e": "Art. 18.2 LPAC: tienen el deber de proporcionárselos a la Administración actuante."
+  },
+  {
+   "n": "8",
+   "t": "Procedimiento administrativo",
+   "p": "Respecto a lo que establece el art. 18.3 de la LPAC, cuando las inspecciones requieran la entrada en el domicilio del afectado o en los restantes lugares que requieran autorización del titular:",
+   "o": [
+    "podrán obtener el consentimiento del mismo o, en su defecto, la oportuna autorización judicial",
+    "será necesario obtener el consentimiento del mismo o, en su defecto, la oportuna autorización judicial",
+    "tendrán que obtener el consentimiento del mismo o, en su defecto, la oportuna autorización judicial",
+    "deberán obtener el consentimiento del mismo o, en su defecto, la oportuna autorización judicial"
+   ],
+   "c": 3,
+   "e": "El art. 18.3 remite al art. 100.3 LPAC: las Administraciones deberán obtener el consentimiento del titular o, en su defecto, la oportuna autorización judicial."
+  },
+  {
+   "n": "9",
+   "t": "Procedimiento administrativo",
+   "p": "A tenor de lo dispuesto en el art. 19.1 de la LPAC, la comparecencia de las personas ante las oficinas públicas, ya sea presencialmente o por medios electrónicos, sólo será obligatoria:",
+   "o": [
+    "cuando el ciudadano decida hacerlo voluntariamente",
+    "cuando así esté previsto en una norma con rango de ley",
+    "cuando la Administración lo requiera",
+    "cuando se trate de trámites relacionados con asuntos fiscales"
+   ],
+   "c": 1,
+   "e": "Art. 19.1 LPAC: solo será obligatoria cuando así esté previsto en una norma con rango de ley."
+  },
+  {
+   "n": "10",
+   "t": "Procedimiento administrativo",
+   "p": "De conformidad con el art. 19.2 de la LPAC, en los casos en que proceda la comparecencia, la correspondiente citación hará constar expresamente:",
+   "o": [
+    "el lugar, fecha, hora, los medios disponibles y objeto de la comparecencia, así como los efectos de no atenderla",
+    "el lugar, fecha y el objeto de la comparecencia, así como los efectos de no atenderla",
+    "el lugar, fecha, hora, los medios disponibles y objeto de la comparecencia, así como las repercusiones del incumplimiento de la comparecencia",
+    "el lugar, fecha y el objeto de la comparecencia, así como las sanciones o efectos derivados de la incomparecencia"
+   ],
+   "c": 0,
+   "e": "Art. 19.2 LPAC: lugar, fecha, hora, medios disponibles y objeto de la comparecencia, así como los efectos de no atenderla."
+  },
+  {
+   "n": "11",
+   "t": "Procedimiento administrativo",
+   "p": "De acuerdo con lo establecido en el art. 19.3 de la LPAC, las Administraciones Públicas entregarán al interesado certificación acreditativa de la comparecencia cuando:",
+   "o": [
+    "la comparecencia sea presencial",
+    "ésta considere que es necesario dejar constancia",
+    "así lo solicite",
+    "todas son correctas"
+   ],
+   "c": 2,
+   "e": "Art. 19.3 LPAC: cuando así lo solicite el interesado."
+  },
+  {
+   "n": "12",
+   "t": "Procedimiento administrativo",
+   "p": "Según el art. 20.1 de la LPAC, los responsables directos de su tramitación y adoptarán las medidas oportunas para remover los obstáculos que impidan, dificulten o retrasen el ejercicio pleno de los derechos de los interesados o el respeto a sus intereses legítimos, disponiendo lo necesario para evitar y eliminar toda anormalidad en la tramitación de procedimientos serán:",
+   "o": [
+    "exclusivamente los superiores jerárquicos de cada unidad",
+    "los órganos colegiados de la Administración General del Estado",
+    "el personal funcionario con habilitación nacional",
+    "los titulares de las unidades administrativas y el personal al servicio de las Administraciones Públicas que tuviesen a su cargo la resolución o el despacho de los asuntos"
+   ],
+   "c": 3,
+   "e": "Art. 20.1 LPAC: los titulares de las unidades administrativas y el personal que tuviese a su cargo la resolución o el despacho de los asuntos."
+  },
+  {
+   "n": "13",
+   "t": "Procedimiento administrativo",
+   "p": "Respecto a lo que establece el art. 20.2 de la LPAC, podrán solicitar la exigencia de esa responsabilidad a la Administración Pública de que dependa el personal afectado:",
+   "o": [
+    "los interesados",
+    "cualquier ciudadano",
+    "los superiores jerárquicos del personal afectado",
+    "todas son correctas"
+   ],
+   "c": 0,
+   "e": "Art. 20.2 LPAC: los interesados."
+  },
+  {
+   "n": "14",
+   "t": "Procedimiento administrativo",
+   "p": "A tenor de lo dispuesto en el art. 21.1 de la LPAC, la Administración está obligada:",
+   "o": [
+    "a dictar resolución tácita y a notificarla en la mayoría de los procedimientos cualquiera que sea su forma de finalización",
+    "a dictar resolución expresa y a notificarla en todos los procedimientos cualquiera que sea su forma de tramitación",
+    "a dictar resolución provisional y a notificarla en la mayoría de los procedimientos cualquiera que sea su forma de resolución",
+    "a dictar resolución expresa y a notificarla en todos los procedimientos cualquiera que sea su forma de iniciación"
+   ],
+   "c": 3,
+   "e": "Art. 21.1 LPAC: resolución expresa y notificación en todos los procedimientos, cualquiera que sea su forma de iniciación."
+  },
+  {
+   "n": "15",
+   "t": "Procedimiento administrativo",
+   "p": "De conformidad con el art. 21.1 de la LPAC, la resolución consistirá en la declaración de la circunstancia que concurra en cada caso, con indicación de los hechos producidos y las normas aplicables en los casos de:",
+   "o": [
+    "prescripción, renuncia del derecho, caducidad del procedimiento o desistimiento de la solicitud, así como de desaparición sobrevenida del objeto del procedimiento",
+    "prescripción, renuncia del derecho, suspensión del procedimiento o ampliación de la solicitud, así como de desaparición sobrevenida del objeto del procedimiento",
+    "prescripción, renuncia del derecho, caducidad del procedimiento o desistimiento de la solicitud, excepto la desaparición sobrevenida del objeto del procedimiento",
+    "prescripción, renuncia del derecho, caducidad del procedimiento o continuación de la solicitud, así como de desaparición sobrevenida del objeto del procedimiento"
+   ],
+   "c": 0,
+   "e": "Art. 21.1 LPAC: prescripción, renuncia del derecho, caducidad del procedimiento o desistimiento, y desaparición sobrevenida del objeto."
+  },
+  {
+   "n": "16",
+   "t": "Procedimiento administrativo",
+   "p": "De acuerdo con lo establecido en el art. 21.1 de la LPAC, se exceptúan de la obligación en los supuestos de:",
+   "o": [
+    "pacto",
+    "convenio",
+    "declaración responsable o comunicación",
+    "todas son correctas"
+   ],
+   "c": 3,
+   "e": "Art. 21.1 LPAC: terminación por pacto o convenio y procedimientos sometidos solo a declaración responsable o comunicación."
+  },
+  {
+   "n": "17",
+   "t": "Procedimiento administrativo",
+   "p": "Según el art. 21.2 de la LPAC, el plazo máximo en el que debe notificarse la resolución expresa será el fijado por la norma reguladora del correspondiente procedimiento. Este plazo no podrá exceder de:",
+   "o": [
+    "un mes salvo que una norma con rango de Ley establezca uno mayor o así venga previsto en el Derecho de la Unión Europea",
+    "dos meses salvo que una norma con rango de Ley establezca uno mayor o así venga previsto en el Derecho de la Unión Europea",
+    "tres meses salvo que una norma con rango de Ley establezca uno mayor o así venga previsto en el Derecho de la Unión Europea",
+    "seis meses salvo que una norma con rango de Ley establezca uno mayor o así venga previsto en el Derecho de la Unión Europea"
+   ],
+   "c": 3,
+   "e": "Art. 21.2 LPAC: no podrá exceder de seis meses salvo norma con rango de ley o Derecho de la UE."
+  },
+  {
+   "n": "18",
+   "t": "Procedimiento administrativo",
+   "p": "Respecto a lo que establece el art. 21.3 de la LPAC, cuando las normas reguladoras de los procedimientos no fijen el plazo máximo, éste será de:",
+   "o": [
+    "un mes",
+    "dos meses",
+    "tres meses",
+    "seis meses"
+   ],
+   "c": 2,
+   "e": "Art. 21.3 LPAC: si la norma no fija plazo, será de tres meses."
+  },
+  {
+   "n": "19",
+   "t": "Procedimiento administrativo",
+   "p": "A tenor de lo dispuesto en el art. 21.3 de la LPAC, este plazo y los previstos en el apartado anterior se contarán:",
+   "o": [
+    "en los procedimientos iniciados de oficio, desde la fecha del acuerdo de iniciación",
+    "en los iniciados a solicitud del interesado, desde la fecha en que la solicitud haya tenido entrada en el registro electrónico de la Administración u Organismo competente para su tramitación",
+    "en los procedimientos iniciados a instancia de parte, desde la fecha de presentación de la solicitud",
+    "a y b son correctas"
+   ],
+   "c": 3,
+   "e": "Art. 21.3 LPAC: de oficio, desde el acuerdo de iniciación (a); a solicitud del interesado, desde la entrada en el registro electrónico del órgano competente (b)."
+  },
+  {
+   "n": "20",
+   "t": "Procedimiento administrativo",
+   "p": "De conformidad con el art. 21.4 de la LPAC, las Administraciones Públicas deben:",
+   "o": [
+    "publicar y mantener actualizadas en el portal web, a título informativo, las relaciones de procedimientos de su competencia, con indicación de los plazos mínimos y máximos de duración de los mismos, así como de los efectos que produzca el silencio administrativo",
+    "publicar y mantener actualizadas en el portal web, a efectos informativos, las relaciones de procedimientos de su competencia, con indicación de los plazos máximos de duración de los mismos, así como de los efectos que produzca el silencio administrativo",
+    "publicar y actualizar en el portal web, a efectos informativos, las relaciones de procedimientos de su competencia, con indicación de los plazos mínimos de duración de los mismos, así como de los efectos que produzca el silencio administrativo",
+    "conservar y mantener actualizadas en el portal web, a efectos informativos, las relaciones de procedimientos de su competencia, con indicación de los plazos máximos de duración de los mismos, así como de los efectos que produzca el silencio administrativo"
+   ],
+   "c": 1,
+   "e": "Art. 21.4 LPAC: «a efectos informativos… con indicación de los plazos máximos de duración». No se publican plazos mínimos."
+  }
+ ]
+}

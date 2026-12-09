@@ -1,0 +1,272 @@
+{
+ "ex": "acad-lpac-tiv-4",
+ "op": "AUX",
+ "academia": true,
+ "bloque": "Ley 39/2015 (LPAC)",
+ "titulo": "LPAC (Título IV) · test 4",
+ "fecha": "2026-12-09",
+ "plantilla": "sin plantilla (respuestas de Claude)",
+ "nota": "Test de academia",
+ "preg": [
+  {
+   "n": "1",
+   "t": "Procedimiento administrativo",
+   "p": "De acuerdo con lo establecido en el art. 67.1 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas (en adelante “LPAC”), en los casos de responsabilidad patrimonial a que se refiere el artículo 32, apartados 4 y 5, de la Ley de Régimen Jurídico del Sector Público, cuando deriven de una sentencia que declare la inconstitucionalidad de la norma o su carácter contrario al Derecho de la Unión Europea, el derecho a reclamar prescribirá:",
+   "o": [
+    "al año desde la publicación exclusivamente en el «Boletín Oficial del Estado»",
+    "a los dos años desde la publicación en el «Diario Oficial de la Unión Europea»",
+    "al año de la publicación en el «Boletín Oficial del Estado» o en el «Diario Oficial de la Unión Europea»",
+    "a los dos años desde la publicación en el «Boletín Oficial del Estado» o en el «Diario Oficial de la Unión Europea»"
+   ],
+   "c": 2,
+   "e": "Art. 67.1 LPAC: al año de la publicación en el BOE o en el Diario Oficial de la Unión Europea, según el caso, de la sentencia."
+  },
+  {
+   "n": "2",
+   "t": "Procedimiento administrativo",
+   "p": "De conformidad con el art. 67.2 de la LPAC, en la solicitud de un procedimiento de responsabilidad patrimonial que realicen los interesados se deberán especificar: (SEÑALA LA INCORRECTA)",
+   "o": [
+    "la presunta relación de causalidad entre las lesiones y el funcionamiento del servicio público",
+    "la evaluación económica de la responsabilidad patrimonial, si fuera posible",
+    "las lesiones producidas",
+    "la fecha en que se produjo la curación o se determinó el alcance de las secuelas"
+   ],
+   "c": 3,
+   "e": "Es la incorrecta: el art. 67.2 LPAC exige el momento en que la lesión efectivamente se produjo. La curación o las secuelas solo marcan el inicio del plazo de prescripción en daños físicos o psíquicos (67.1)."
+  },
+  {
+   "n": "3",
+   "t": "Procedimiento administrativo",
+   "p": "A tenor de lo dispuesto en el art. 68.1 de la LPAC, si la solicitud de iniciación no reúne los requisitos que señala el artículo 66, y, en su caso, los que señala el artículo 67 u otros exigidos por la legislación específica aplicable, se requerirá al interesado para que subsane la falta o acompañe los documentos preceptivos, con indicación de que, si así no lo hiciera, se le tendrá por desistido de su petición, , en un plazo de:",
+   "o": [
+    "cinco días",
+    "diez días",
+    "quince días",
+    "veinte días"
+   ],
+   "c": 1,
+   "e": "Art. 68.1 LPAC: diez días."
+  },
+  {
+   "n": "4",
+   "t": "Procedimiento administrativo",
+   "p": "Respecto a lo que establece el art. 68.2 de la LPAC, siempre que no se trate de procedimientos selectivos o de concurrencia competitiva, a petición del interesado o a iniciativa del órgano, cuando la aportación de los documentos requeridos presente dificultades especiales, este plazo podrá ser ampliado prudencialmente, hasta:",
+   "o": [
+    "cinco días",
+    "diez días",
+    "quince días",
+    "veinte días"
+   ],
+   "c": 0,
+   "e": "Art. 68.2 LPAC: ampliable prudencialmente hasta cinco días."
+  },
+  {
+   "n": "5",
+   "t": "Procedimiento administrativo",
+   "p": "Según el art. 68.3 de la LPAC, en los procedimientos iniciados a solicitud de los interesados, el órgano competente podrá recabar del solicitante la modificación o mejora voluntarias de los términos de aquélla y de ello:",
+   "o": [
+    "se procederá al archivo provisional de la solicitud hasta la recepción de la modificación o mejora voluntaria",
+    "se levantará acta sucinta, que se incorporará al procedimiento",
+    "se notificará al interesado para que ratifique la modificación o mejora voluntaria",
+    "el solicitante quedará obligado a modificar la solicitud o mejora voluntaria"
+   ],
+   "c": 1,
+   "e": "Art. 68.3 LPAC: se levantará acta sucinta, que se incorporará al procedimiento."
+  },
+  {
+   "n": "6",
+   "t": "Procedimiento administrativo",
+   "p": "De acuerdo con lo establecido en el art. 68.4 de la LPAC, si alguno de los sujetos a los que hace referencia el artículo 14.2 y 14.3 presenta su solicitud presencialmente, las Administraciones Públicas requerirán al interesado para que:",
+   "o": [
+    "la subsane a través de su presentación presencial, y a estos efectos, se considerará como fecha de presentación de la solicitud aquella en la que haya sido realizada en primer lugar",
+    "la subsane a través de su presentación electrónica, y a estos efectos, se considerará como fecha de presentación de la solicitud aquella en la que haya sido realizada en primer lugar",
+    "la subsane a través de su presentación presencial, y a estos efectos, se considerará como fecha de presentación de la solicitud aquella en la que haya sido realizada la subsanación",
+    "la subsane a través de su presentación electrónica, y a estos efectos, se considerará como fecha de presentación de la solicitud aquella en la que haya sido realizada la subsanación"
+   ],
+   "c": 3,
+   "e": "Art. 68.4 LPAC: se les requiere para que subsanen presentándola electrónicamente, y cuenta como fecha de presentación la de la subsanación."
+  },
+  {
+   "n": "7",
+   "t": "Procedimiento administrativo",
+   "p": "De conformidad con el art. 69.1 de la LPAC, el documento suscrito por un interesado en el que éste manifiesta, bajo su responsabilidad, que cumple con los requisitos establecidos en la normativa vigente para obtener el reconocimiento de un derecho o facultad o para su ejercicio, que dispone de la documentación que así lo acredita, que la pondrá a disposición de la Administración cuando le sea requerida, y que se compromete a mantener el cumplimiento de las anteriores obligaciones durante el período de tiempo inherente a dicho reconocimiento o ejercicio, es:",
+   "o": [
+    "un certificado administrativo",
+    "una declaración responsable",
+    "una autorización administrativa",
+    "una declaración administrativa"
+   ],
+   "c": 1,
+   "e": "Art. 69.1 LPAC: definición de declaración responsable."
+  },
+  {
+   "n": "8",
+   "t": "Procedimiento administrativo",
+   "p": "A tenor de lo dispuesto en el art. 69.1 de la LPAC, las Administraciones podrán requerir en cualquier momento que se aporte la documentación que acredite el cumplimiento de los mencionados requisitos y el interesado:",
+   "o": [
+    "podrá aportarla",
+    "deberá aportarla si hay error de forma",
+    "deberá aportarla",
+    "no está obligado a aportarla"
+   ],
+   "c": 2,
+   "e": "Art. 69.1 LPAC: «…y el interesado deberá aportarla»."
+  },
+  {
+   "n": "9",
+   "t": "Procedimiento administrativo",
+   "p": "Respecto a lo que establece el art. 69.2 de la LPAC, aquel documento mediante el que los interesados ponen en conocimiento de la Administración Pública competente sus datos identificativos o cualquier otro dato relevante para el inicio de una actividad o el ejercicio de un derecho, se entenderá por:",
+   "o": [
+    "declaración responsable",
+    "autorización administrativa",
+    "declaración administrativa",
+    "comunicación"
+   ],
+   "c": 3,
+   "e": "Art. 69.2 LPAC: definición de comunicación."
+  },
+  {
+   "n": "10",
+   "t": "Procedimiento administrativo",
+   "p": "Según el art. 69.3 de la LPAC, las declaraciones responsables y las comunicaciones permitirán:",
+   "o": [
+    "el reconocimiento o ejercicio de un derecho o bien el inicio de una actividad, desde el día siguiente al de su presentación, sin perjuicio de las facultades de comprobación, control e inspección que tengan atribuidas las Administraciones Públicas",
+    "el reconocimiento o ejercicio de un derecho o bien el inicio de una actividad, desde el día de su presentación, sin perjuicio de las facultades de comprobación, control e inspección que tengan atribuidas las Administraciones Públicas",
+    "el reconocimiento o ejercicio de un derecho o bien el inicio de una actividad, desde que la Administración verifica la documentación aportada, sin perjuicio de las facultades de comprobación, control e inspección",
+    "el reconocimiento o ejercicio de un derecho o bien el inicio de una actividad, desde que la Administración dicte resolución expresa o se produzca el silencio administrativo, con independencia de las facultades de comprobación, control e inspección"
+   ],
+   "c": 1,
+   "e": "Art. 69.3 LPAC: desde el día de su presentación, sin perjuicio de comprobación, control e inspección."
+  },
+  {
+   "n": "11",
+   "t": "Procedimiento administrativo",
+   "p": "De acuerdo con lo establecido en el art. 69.3 de la LPAC, la comunicación podrá presentarse:",
+   "o": [
+    "en cualquier momento al inicio de la actividad",
+    "después de que la Administración compruebe todos los requisitos previos",
+    "siempre antes del inicio de la actividad, sin excepción",
+    "dentro de un plazo posterior al inicio de la actividad cuando la legislación correspondiente lo prevea expresamente"
+   ],
+   "c": 3,
+   "e": "Art. 69.3 LPAC: en un plazo posterior al inicio de la actividad cuando la legislación lo prevea expresamente."
+  },
+  {
+   "n": "12",
+   "t": "Procedimiento administrativo",
+   "p": "De conformidad con el art. 69.4 de la LPAC, la inexactitud, falsedad u omisión, de carácter esencial, de cualquier dato o información que se incorpore a una declaración responsable o a una comunicación, o la no presentación ante la Administración competente, la documentación que sea en su caso requerida para acreditar el cumplimiento de lo declarado, o la comunicación:",
+   "o": [
+    "determinará la imposibilidad de continuar con el ejercicio del derecho o actividad afectada desde el momento en que se tenga constancia de tales hechos, sin perjuicio de las responsabilidades penales, civiles o administrativas a que hubiera lugar",
+    "deberá esperar a la finalización del procedimiento para declarar la imposibilidad de continuar con el ejercicio del derecho o actividad afectada desde el momento en que se tenga constancia de tales hechos",
+    "determinará la imposibilidad de continuar con el ejercicio del derecho o actividad afectada tras dictar la resolución administrativa correspondiente",
+    "se permitirá continuar con el ejercicio del derecho o actividad afectada mientras se subsanen los errores"
+   ],
+   "c": 0,
+   "e": "Art. 69.4 LPAC: impide continuar con la actividad desde que se tenga constancia, sin perjuicio de responsabilidades penales, civiles o administrativas."
+  },
+  {
+   "n": "13",
+   "t": "Procedimiento administrativo",
+   "p": "A tenor de lo dispuesto en el art. 69.4 de la LPAC, la resolución de la Administración Pública que declare tales circunstancias podrá determinar:",
+   "o": [
+    "la obligación del interesado de restituir la situación jurídica al momento previo al reconocimiento o al ejercicio del derecho o al inicio de la actividad correspondiente",
+    "la prohibición de iniciar un nuevo procedimiento con el mismo objeto mientras no se subsanen las irregularidades apreciadas",
+    "la imposibilidad de instar un nuevo procedimiento con el mismo objeto durante un período de tiempo determinado por la ley",
+    "a y c son correctas"
+   ],
+   "c": 3,
+   "e": "Art. 69.4 LPAC: restituir la situación jurídica previa e imposibilidad de instar un nuevo procedimiento con el mismo objeto durante el tiempo que fije la ley."
+  },
+  {
+   "n": "14",
+   "t": "Procedimiento administrativo",
+   "p": "Respecto a lo que establece el art. 69.5 de la LPAC, las Administraciones Públicas tendrán permanentemente publicados y actualizados:",
+   "o": [
+    "modelos de declaración responsable y de comunicación, cuya utilización será obligatoria para todos los interesados",
+    "modelos de declaración responsable y de comunicación, accesibles únicamente a través de la sede electrónica de la Administración competente",
+    "modelos de declaración responsable y de comunicación, fácilmente accesibles a los interesados",
+    "modelos de declaración responsable y de comunicación, que deberán publicarse exclusivamente en el diario oficial correspondiente"
+   ],
+   "c": 2,
+   "e": "Art. 69.5 LPAC: modelos fácilmente accesibles a los interesados."
+  },
+  {
+   "n": "15",
+   "t": "Procedimiento administrativo",
+   "p": "Según el art. 69.6 de la LPAC, para iniciar una misma actividad u obtener el reconocimiento de un mismo derecho o facultad para su ejercicio, únicamente será exigible:",
+   "o": [
+    "una declaración responsable",
+    "una comunicación",
+    "una autorización administrativa expresa",
+    "bien una declaración responsable, bien una comunicación, sin que sea posible la exigencia de ambas acumulativamente"
+   ],
+   "c": 3,
+   "e": "Art. 69.6 LPAC: o declaración responsable o comunicación, sin poder exigir ambas acumulativamente."
+  },
+  {
+   "n": "16",
+   "t": "Procedimiento administrativo",
+   "p": "De acuerdo con lo establecido en el art. 70.1 de la LPAC, se entiende por expediente administrativo:",
+   "o": [
+    "el conjunto de documentos administrativos aportados por el interesado y los informes emitidos durante la tramitación",
+    "el conjunto ordenado de documentos y actuaciones que sirven de antecedente y fundamento a la resolución administrativa, así como las diligencias encaminadas a ejecutarla",
+    "el conjunto de documentos y actuaciones que sirven de antecedente a la incoación del procedimiento administrativo",
+    "el conjunto ordenado de documentos y actuaciones que integran el procedimiento administrativo, una vez notificada la resolución"
+   ],
+   "c": 1,
+   "e": "Art. 70.1 LPAC: definición de expediente administrativo."
+  },
+  {
+   "n": "17",
+   "t": "Procedimiento administrativo",
+   "p": "De conformidad con el art. 70.2 de la LPAC, los expedientes tendrán formato electrónico y se formarán mediante:",
+   "o": [
+    "la agregación ordenada de cuantos documentos, pruebas, dictámenes, informes, acuerdos, notificaciones y demás diligencias deban integrarlos, así como un índice numerado de todos los documentos que contenga cuando se remita",
+    "la formación del expediente mediante documentos y diligencias en formato electrónico, reservándose a la Administración decidir el índice numerado de todos los documentos que contenga cuando se remita",
+    "la agregación ordenada de documentos electrónicos con índice numerado solo si el expediente se remite a otro órgano",
+    "la acumulación de documentos, pruebas, informes y acuerdos en formato electrónico, aunque no es obligatorio incluir notificaciones ni dictámenes"
+   ],
+   "c": 0,
+   "e": "Art. 70.2 LPAC, literal."
+  },
+  {
+   "n": "18",
+   "t": "Procedimiento administrativo",
+   "p": "A tenor de lo dispuesto en el art. 70.2 de la LPAC, deberá constar en el expediente:",
+   "o": [
+    "copia digitalizada de la resolución adoptada, preferentemente certificada",
+    "copia electrónica certificada de la resolución adoptada, así como copia material de la misma",
+    "copia electrónica certificada de la resolución adoptada",
+    "copia en papel de la resolución adoptada, siempre que conste en un índice numerado"
+   ],
+   "c": 2,
+   "e": "Art. 70.2 LPAC: copia electrónica certificada de la resolución adoptada."
+  },
+  {
+   "n": "19",
+   "t": "Procedimiento administrativo",
+   "p": "Respecto a lo que establece el art. 70.3 de la LPAC, cuando en virtud de una norma sea preciso remitir el expediente electrónico, se hará de acuerdo con lo previsto:",
+   "o": [
+    "en el Esquema Nacional de Interoperabilidad y en el Esquema Nacional de Seguridad, y se enviará completo, foliado, autentificado y acompañado de un índice, asimismo autentificado, de los documentos que contenga",
+    "en el Esquema Nacional de Interoperabilidad y en las correspondientes Normas Técnicas de Interoperabilidad, y se enviará completo, foliado, autentificado y acompañado de un índice, asimismo autentificado, de los documentos que contenga",
+    "en el Esquema Nacional de Interoperabilidad y en el Esquema Nacional de Seguridad, y se enviará con los documentos más relevantes, foliado, autentificado y acompañado de un índice, asimismo autentificado, de los documentos que contenga",
+    "en el Esquema Nacional de Interoperabilidad y en las correspondientes Normas Técnicas de Interoperabilidad, y se enviará completo, foliado, autentificado y acompañado de un índice, cuando se trate de expedientes con más de 20 documentos"
+   ],
+   "c": 1,
+   "e": "Art. 70.3 LPAC: según el Esquema Nacional de Interoperabilidad y sus Normas Técnicas; completo, foliado, autentificado y con índice autentificado."
+  },
+  {
+   "n": "20",
+   "t": "Procedimiento administrativo",
+   "p": "Según el art. 70.3 de la LPAC, la autenticación del citado índice garantizará la integridad e inmutabilidad del expediente electrónico generado desde el momento de su firma y:",
+   "o": [
+    "permitirá su recuperación siempre que sea preciso, no será admisible que un mismo documento forme parte de distintos expedientes electrónicos",
+    "permitirá su recuperación siempre que sea preciso, siendo admisible que un mismo documento forme parte de distintos expedientes electrónicos",
+    "garantizará únicamente la integridad del expediente electrónico, sin afectar a la recuperación ni a la reutilización de documentos en otros expedientes",
+    "garantizará la integridad y la inmutabilidad, pero la reutilización de documentos en otros expedientes requiere autorización expresa"
+   ],
+   "c": 1,
+   "e": "Art. 70.3 LPAC: permitirá su recuperación, siendo admisible que un mismo documento forme parte de distintos expedientes."
+  }
+ ]
+}

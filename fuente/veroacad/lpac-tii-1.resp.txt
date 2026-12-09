@@ -1,0 +1,20 @@
+1|d|Art. 13.a), b) y c) LPAC: los tres son derechos de las personas en sus relaciones con las Administraciones.
+2|c|Es la incorrecta: el art. 13 LPAC no reconoce ningún derecho a abogado de oficio. Las demás son las letras d), f) y g) del art. 13.
+3|a|Art. 14.1 LPAC: las personas físicas pueden elegir (salvo que estén obligadas). Las personas jurídicas y las entidades sin personalidad están obligadas siempre (art. 14.2).
+4|a|Art. 14.2.a) LPAC. La b) falla (son las entidades SIN personalidad jurídica) y la c) también (es para profesiones con colegiación obligatoria).
+5|b|Art. 14.3 LPAC: «Reglamentariamente, las Administraciones podrán establecer la obligación…».
+6|c|Art. 15.1 LPAC: será el castellano (aunque ante órganos con sede en una comunidad con lengua cooficial se puede usar también esta).
+7|c|Art. 15.2 LPAC: en los procedimientos de las Administraciones de las Comunidades Autónomas y de las Entidades Locales se aplica la legislación autonómica.
+8|d|Art. 15.3 LPAC: al castellano los documentos que deban surtir efecto FUERA del territorio de la Comunidad Autónoma y los que pidan expresamente los interesados.
+9|c|Art. 15.3 LPAC: no hace falta traducir si deben surtir efectos en el territorio de una comunidad donde sea cooficial esa misma lengua.
+10|a|Art. 16.1 LPAC: asiento de todo documento que sea presentado o que se reciba en cualquier órgano, organismo público o entidad vinculado o dependiente.
+11|c|Art. 16.1 LPAC: «También se podrán anotar en el mismo la salida de los documentos oficiales dirigidos a otros órganos o particulares».
+12|d|Art. 16.1 LPAC: «podrán disponer de su propio registro electrónico plenamente interoperable e interconectado…».
+13|a|Art. 16.1 LPAC: funcionará como un portal que facilitará el acceso a los registros electrónicos de cada Organismo.
+14|b|Art. 16.1 LPAC: las garantías y medidas de seguridad «previstas» en la legislación de protección de datos.
+15|c|Art. 16.2 LPAC: respetando el orden temporal de recepción o salida, e indicarán la fecha del día en que se produzcan.
+16|a|Art. 16.3 LPAC, literal. La c) añade «oficial» a la hora, la b) cambia el final y la d) dice «instructor» en lugar de «interesado».
+17|b|Art. 16.4.c) LPAC. La a) mezcla Correos con las oficinas de asistencia, y la c) no está: lo de «en la forma que reglamentariamente se establezca» es de Correos (16.4.b).
+18|d|Art. 16.4 LPAC (último párrafo): deberán ser plenamente interoperables… incluida la transmisión telemática de asientos y documentos.
+19|b|Art. 16.5 LPAC: digitalizados por la oficina de asistencia en materia de registros y devolviéndose los originales al interesado (salvo excepciones).
+20|d|Art. 16.6 LPAC: «Podrán hacerse efectivos mediante transferencia dirigida a la oficina pública correspondiente».

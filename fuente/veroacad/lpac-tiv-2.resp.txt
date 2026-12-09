@@ -1,0 +1,20 @@
+1|a|Art. 56.5 LPAC: se extinguen cuando surta efectos la resolución que ponga fin al procedimiento.
+2|c|Art. 57 LPAC: identidad sustancial o íntima conexión, siempre que sea el mismo órgano quien deba tramitar y resolver.
+3|d|Art. 57 LPAC: contra el acuerdo de acumulación no procede recurso alguno.
+4|c|Es la incorrecta: la solicitud del interesado no es iniciación de oficio. El art. 58 LPAC enumera propia iniciativa u orden superior, petición razonada de otros órganos y denuncia.
+5|c|Art. 59 LPAC: definición de propia iniciativa. La a) es la orden superior, la b) la denuncia y la d) la petición razonada.
+6|d|Art. 60.1 LPAC: la emitida por un órgano superior jerárquico del competente para iniciar.
+7|d|Art. 60.2 LPAC: responsables, hechos y su tipificación, y lugar y fechas.
+8|b|Art. 61.1 LPAC: la propuesta de iniciación formulada por un órgano sin competencia para iniciar.
+9|a|Art. 61.2 LPAC: no vincula, pero hay que comunicar al órgano que la formuló los motivos por los que no procede iniciar.
+10|c|Art. 61.3 LPAC: lugar, fecha o período de los hechos. La a) habla de «personas interesadas» y la b) de la «posible resolución sancionadora», que no están en el artículo.
+11|b|Art. 61.4 LPAC: lesión, relación de causalidad con el servicio público, evaluación económica si es posible y momento de la lesión.
+12|a|Art. 62.1 LPAC: definición de denuncia.
+13|d|Art. 62.2 LPAC: la identidad de quien la presenta y el relato de los hechos.
+14|b|Art. 62.2 LPAC: fecha de comisión y, cuando sea posible, identificación de los presuntos responsables.
+15|d|Art. 62.3 LPAC: la no iniciación deberá ser motivada y se notificará a los denunciantes si se ha iniciado o no.
+16|c|Art. 62.4 LPAC: exención si es el PRIMERO en aportar pruebas que permitan iniciar o comprobar la infracción, sin haber pruebas suficientes y reparando el perjuicio.
+17|d|Art. 62.4 LPAC: reducción si aporta pruebas de valor añadido significativo.
+18|a|Art. 62.4 LPAC: que cese en la participación y no haya destruido pruebas.
+19|d|Art. 62.5 LPAC: no confiere, por sí sola, la condición de interesado.
+20|c|Art. 63.1 LPAC: siempre de oficio, con separación entre la fase instructora y la sancionadora en órganos distintos.

@@ -1,0 +1,272 @@
+{
+ "ex": "acad-lpac-tiv-5",
+ "op": "AUX",
+ "academia": true,
+ "bloque": "Ley 39/2015 (LPAC)",
+ "titulo": "LPAC (Título IV) · test 5",
+ "fecha": "2026-12-09",
+ "plantilla": "sin plantilla (respuestas de Claude)",
+ "nota": "Test de academia",
+ "preg": [
+  {
+   "n": "1",
+   "t": "Procedimiento administrativo",
+   "p": "De acuerdo con lo establecido en el art. 70.4 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas (en adelante “LPAC”), no formará parte del expediente administrativo:",
+   "o": [
+    "la información que tenga carácter auxiliar o de apoyo, como la contenida en aplicaciones, ficheros y bases de datos informáticas, notas, borradores, opiniones, resúmenes, comunicaciones e informes internos o entre órganos o entidades administrativas",
+    "los juicios de valor emitidos por las Administraciones Públicas, salvo que se trate de informes, preceptivos y facultativos, solicitados antes de la resolución administrativa que ponga fin al procedimiento",
+    "la resolución que pone fin al procedimiento",
+    "a y b son correctas"
+   ],
+   "c": 3,
+   "e": "Art. 70.4 LPAC: no forman parte la información auxiliar o de apoyo ni los juicios de valor, salvo los informes preceptivos y facultativos solicitados antes de la resolución. La resolución sí forma parte (art. 70.2)."
+  },
+  {
+   "n": "2",
+   "t": "Procedimiento administrativo",
+   "p": "De conformidad con el art. 71.1 de la LPAC, el procedimiento, sometido al principio de celeridad, se impulsará de oficio en todos sus trámites y a través de medios electrónicos, respetando los principios de:",
+   "o": [
+    "discrecionalidad y confidencialidad",
+    "transparencia y publicidad",
+    "jerarquía y publicidad",
+    "jerarquía y coordinación administrativa"
+   ],
+   "c": 1,
+   "e": "Art. 71.1 LPAC: respetando los principios de transparencia y publicidad."
+  },
+  {
+   "n": "3",
+   "t": "Procedimiento administrativo",
+   "p": "A tenor de lo dispuesto en el art. 71.2 de la LPAC, en el despacho de los expedientes:",
+   "o": [
+    "se guardará el orden riguroso de incoación salvo que el titular encargado de la tramitación estime la urgencia motivada del expediente",
+    "se guardará el orden riguroso de incoación en todos los asuntos, independientemente de su naturaleza",
+    "se podrá cambiar el orden de incoación en cualquier momento sin necesidad de motivación ni constancia escrita",
+    "se guardará el orden riguroso de incoación en asuntos de homogénea naturaleza, salvo que por el titular de la unidad administrativa se dé orden motivada en contrario, de la que quede constancia"
+   ],
+   "c": 3,
+   "e": "Art. 71.2 LPAC: orden riguroso de incoación en asuntos de homogénea naturaleza, salvo orden motivada del titular de la unidad, de la que quede constancia."
+  },
+  {
+   "n": "4",
+   "t": "Procedimiento administrativo",
+   "p": "Respecto a lo que establece el art. 71.2 de la LPAC, el incumplimiento de lo dispuesto en el párrafo anterior dará lugar a:",
+   "o": [
+    "una amonestación verbal al funcionario responsable, sin más consecuencias",
+    "la exigencia de responsabilidad disciplinaria del infractor y, en su caso, será causa de remoción del puesto de trabajo",
+    "la anulación automática del expediente afectado y se reiniciará su tramitación desde cero",
+    "la imposición de una sanción económica proporcional al retraso o irregularidad detectada"
+   ],
+   "c": 1,
+   "e": "Art. 71.2 LPAC: responsabilidad disciplinaria y, en su caso, remoción del puesto de trabajo."
+  },
+  {
+   "n": "5",
+   "t": "Procedimiento administrativo",
+   "p": "Según el art. 71.3 de la LPAC, las personas designadas como órgano instructor o, en su caso, los titulares de las unidades administrativas que tengan atribuida tal función serán:",
+   "o": [
+    "responsables directos de la tramitación del procedimiento y, en especial, del cumplimiento de los plazos establecidos",
+    "responsables directos de la tramitación del procedimiento, excepto en los supuestos en que los plazos estén fijados por norma específica",
+    "responsables directos únicamente de la fase final del procedimiento y de la aprobación de la resolución",
+    "responsables directos de la tramitación del procedimiento y, en especial, del cumplimiento de los plazos cuando se trate de procedimientos iniciados de oficio"
+   ],
+   "c": 0,
+   "e": "Art. 71.3 LPAC: responsables directos de la tramitación y, en especial, del cumplimiento de los plazos."
+  },
+  {
+   "n": "6",
+   "t": "Procedimiento administrativo",
+   "p": "De acuerdo con lo establecido en el art. 72.1 de la LPAC, se acordarán en un solo acto todos los trámites que, por su naturaleza, admitan un impulso simultáneo y no sea obligado su cumplimiento sucesivo, de acuerdo con el principio de:",
+   "o": [
+    "celeridad",
+    "tramitación conjunta",
+    "simplificación administrativa",
+    "eficiencia procedimental"
+   ],
+   "c": 2,
+   "e": "Art. 72.1 LPAC: principio de simplificación administrativa."
+  },
+  {
+   "n": "7",
+   "t": "Procedimiento administrativo",
+   "p": "De conformidad con el art. 72.2 de la LPAC, al solicitar los trámites que deban ser cumplidos por otros órganos:",
+   "o": [
+    "deberá consignarse en la notificación cursada el plazo legal establecido al efecto",
+    "podrá consignarse en la notificación cursada el plazo legal establecido al efecto",
+    "deberá consignarse en la comunicación cursada el plazo legal establecido al efecto",
+    "podrá consignarse en la comunicación cursada el plazo legal establecido al efecto"
+   ],
+   "c": 2,
+   "e": "Art. 72.2 LPAC: «deberá consignarse en la comunicación cursada el plazo legal»."
+  },
+  {
+   "n": "8",
+   "t": "Procedimiento administrativo",
+   "p": "A tenor de lo dispuesto en el art. 73.1 de la LPAC, los trámites que deban ser cumplimentados por los interesados deberán realizarse en el plazo de:",
+   "o": [
+    "diez días a partir del siguiente al de la notificación del correspondiente acto, salvo en el caso de que en la norma correspondiente se fije plazo distinto",
+    "quince días a partir del siguiente al de la notificación del correspondiente acto, salvo en el caso de que en la norma correspondiente se fije plazo distinto",
+    "diez días a partir del siguiente al de la comunicación del correspondiente acto, salvo en el caso de que en la norma correspondiente se fije plazo distinto",
+    "quince días a partir del siguiente al de la comunicación del correspondiente acto, salvo en el caso de que en la norma correspondiente se fije plazo distinto"
+   ],
+   "c": 0,
+   "e": "Art. 73.1 LPAC: diez días desde el siguiente al de la notificación, salvo plazo distinto."
+  },
+  {
+   "n": "9",
+   "t": "Procedimiento administrativo",
+   "p": "Respecto a lo que establece el art. 73.2 de la LPAC, en cualquier momento del procedimiento, cuando la Administración considere que alguno de los actos de los interesados no reúne los requisitos necesarios, lo pondrá en conocimiento de su autor, concediéndole un plazo de:",
+   "o": [
+    "cinco días para cumplimentarlo",
+    "diez días para cumplimentarlo",
+    "quince días para cumplimentarlo",
+    "veinte días para cumplimentarlo"
+   ],
+   "c": 1,
+   "e": "Art. 73.2 LPAC: diez días para cumplimentarlo."
+  },
+  {
+   "n": "10",
+   "t": "Procedimiento administrativo",
+   "p": "Según el art. 73.3 de la LPAC, a los interesados que no cumplan lo dispuesto en los apartados anteriores, se les podrá declarar:",
+   "o": [
+    "suspendidos en su derecho al trámite correspondiente. No obstante, cualquier actuación posterior carecerá de efectos legales",
+    "decaídos en su derecho al trámite correspondiente. No obstante, se le aplicará automáticamente una sanción económica proporcional al retraso en el cumplimiento del trámite",
+    "suspendidos en su derecho al trámite correspondiente. No obstante, se le prorrogará el plazo de forma automática hasta que finalice el mes natural siguiente",
+    "decaídos en su derecho al trámite correspondiente. No obstante, se admitirá la actuación del interesado y producirá sus efectos legales, si se produjera antes o dentro del día que se notifique la resolución en la que se tenga por transcurrido el plazo"
+   ],
+   "c": 3,
+   "e": "Art. 73.3 LPAC: decaídos en su derecho al trámite, pero se admite la actuación si se produce antes o dentro del día en que se notifique la resolución que tenga por transcurrido el plazo."
+  },
+  {
+   "n": "11",
+   "t": "Procedimiento administrativo",
+   "p": "De acuerdo con lo establecido en el art. 74 de la LPAC, las cuestiones incidentales que se susciten en el procedimiento, incluso las que se refieran a la nulidad de actuaciones, no suspenderán la tramitación del mismo, salvo la:",
+   "o": [
+    "nulidad de actuaciones",
+    "impugnación de actos administrativos",
+    "alegaciones de los interesados",
+    "recusación"
+   ],
+   "c": 3,
+   "e": "Art. 74 LPAC: solo suspende la tramitación la recusación."
+  },
+  {
+   "n": "12",
+   "t": "Procedimiento administrativo",
+   "p": "De conformidad con el art. 75.1 de la LPAC, los actos de instrucción necesarios para la determinación, conocimiento y comprobación de los hechos en virtud de los cuales deba pronunciarse la resolución, se realizarán:",
+   "o": [
+    "a petición de los interesados y por medios electrónicos, por el órgano que tramite el procedimiento, respetando los trámites legalmente establecidos",
+    "de oficio y a través de medios electrónicos, por el órgano que tramite el procedimiento, sin perjuicio del derecho de los interesados a proponer aquellas actuaciones que requieran su intervención o constituyan trámites legal o reglamentariamente establecidos",
+    "de oficio y a través de medios electrónicos, por el órgano que incoe el procedimiento, sin perjuicio del derecho de los interesados a proponer actuaciones",
+    "de oficio y a través de medios electrónicos, por el órgano que resuelve el procedimiento, sin perjuicio del derecho de los interesados a proponer actuaciones"
+   ],
+   "c": 1,
+   "e": "Art. 75.1 LPAC, literal: de oficio, por medios electrónicos y por el órgano que tramite el procedimiento."
+  },
+  {
+   "n": "13",
+   "t": "Procedimiento administrativo",
+   "p": "A tenor de lo dispuesto en el art. 75.2 de la LPAC, las aplicaciones y sistemas de información utilizados para la instrucción de los procedimientos deberán:",
+   "o": [
+    "garantizar el control de los tiempos y plazos",
+    "la identificación de los órganos responsables y la tramitación ordenada de los expedientes",
+    "facilitar la simplificación y la publicidad de los procedimientos",
+    "todas son correctas"
+   ],
+   "c": 3,
+   "e": "Art. 75.2 LPAC: control de tiempos y plazos, identificación de órganos responsables, tramitación ordenada, y simplificación y publicidad."
+  },
+  {
+   "n": "14",
+   "t": "Procedimiento administrativo",
+   "p": "Respecto a lo que establece el art. 75.3 de la LPAC, los actos de instrucción que requieran la intervención de los interesados habrán de practicarse:",
+   "o": [
+    "en la forma que se practique por escrito y a través de medios electrónicos, considerando sus obligaciones laborales o profesionales",
+    "en la forma que decida el órgano que tramite el procedimiento, en la medida de lo posible, compatible con los plazos administrativos",
+    "en la forma que resulte más conveniente para ellos y sea compatible, en la medida de lo posible, con sus obligaciones laborales o profesionales",
+    "en la forma que resulte más conveniente para la Administración y atendiendo al interés público"
+   ],
+   "c": 2,
+   "e": "Art. 75.3 LPAC: en la forma más conveniente para los interesados y compatible, en lo posible, con sus obligaciones laborales o profesionales."
+  },
+  {
+   "n": "15",
+   "t": "Procedimiento administrativo",
+   "p": "Según el art. 75.4 de la LPAC, en cualquier caso, el órgano instructor adoptará las medidas necesarias para lograr el pleno respeto a los principios de:",
+   "o": [
+    "legalidad y celeridad en la tramitación del procedimiento",
+    "contradicción y de igualdad de los interesados en el procedimiento",
+    "transparencia y simplificación administrativa",
+    "igualdad y eficacia administrativa"
+   ],
+   "c": 1,
+   "e": "Art. 75.4 LPAC: contradicción e igualdad de los interesados."
+  },
+  {
+   "n": "16",
+   "t": "Procedimiento administrativo",
+   "p": "De acuerdo con lo establecido en el art. 76.1 de la LPAC, los interesados podrán, aducir alegaciones y aportar documentos u otros elementos de juicio:",
+   "o": [
+    "durante el trámite de audiencia",
+    "al inicio del procedimiento, mediante escrito presentado ante el órgano instructor",
+    "en cualquier momento del procedimiento anterior al trámite de audiencia",
+    "solamente cuando el órgano instructor lo solicite expresamente"
+   ],
+   "c": 2,
+   "e": "Art. 76.1 LPAC: en cualquier momento anterior al trámite de audiencia."
+  },
+  {
+   "n": "17",
+   "t": "Procedimiento administrativo",
+   "p": "De conformidad con el art. 76.2 de la LPAC, los interesados podrán alegar los defectos de tramitación y, en especial, los que supongan paralización, infracción de los plazos preceptivamente señalados o la omisión de trámites que pueden ser subsanados antes de la resolución definitiva del asunto:",
+   "o": [
+    "en todo momento",
+    "durante el trámite de audiencia",
+    "antes de la notificación de la resolución definitiva",
+    "cuando el órgano instructor lo solicite expresamente, y siempre por escrito"
+   ],
+   "c": 0,
+   "e": "Art. 76.2 LPAC: en todo momento."
+  },
+  {
+   "n": "18",
+   "t": "Procedimiento administrativo",
+   "p": "A tenor de lo dispuesto en el art. 76.2 de la LPAC, dichas alegaciones podrán dar lugar, si hubiere razones para ello, a:",
+   "o": [
+    "la anulación automática del procedimiento afectado",
+    "la suspensión inmediata del procedimiento hasta que se resuelva la alegación",
+    "la remisión de las alegaciones al órgano superior para su ratificación",
+    "la exigencia de la correspondiente responsabilidad disciplinaria"
+   ],
+   "c": 3,
+   "e": "Art. 76.2 LPAC: a la exigencia de la correspondiente responsabilidad disciplinaria."
+  },
+  {
+   "n": "19",
+   "t": "Procedimiento administrativo",
+   "p": "Respecto a lo que establece el art. 77.1 de la LPAC, los hechos relevantes para la decisión de un procedimiento podrán acreditarse:",
+   "o": [
+    "por cualquier medio de prueba previsto expresamente en la LPAC, cuya valoración se realizará conforme a los criterios establecidos en la Ley 39/2015",
+    "por cualquier medio de prueba admisible en Derecho, siendo su valoración discrecional del órgano administrativo",
+    "por cualquier medio de prueba admisible en Derecho, cuya valoración se realizará de acuerdo con los criterios establecidos en la Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil",
+    "por cualquier medio de prueba documental o pericial, cuya valoración se efectuará conforme a los criterios de la Ley Orgánica del Poder Judicial"
+   ],
+   "c": 2,
+   "e": "Art. 77.1 LPAC: cualquier medio admisible en Derecho, valorado según la Ley de Enjuiciamiento Civil."
+  },
+  {
+   "n": "20",
+   "t": "Procedimiento administrativo",
+   "p": "Según el art. 77.2 de la LPAC, cuando la Administración no tenga por ciertos los hechos alegados por los interesados o la naturaleza del procedimiento lo exija, el instructor del mismo acordará la apertura de un período de prueba por un plazo:",
+   "o": [
+    "no superior a veinte días ni inferior a cinco, a fin de que puedan practicarse cuantas juzgue pertinentes",
+    "no superior a veinte días ni inferior a diez, a fin de que puedan practicarse cuantas juzgue pertinentes",
+    "no superior a treinta días ni inferior a quince, a fin de que puedan practicarse cuantas juzgue pertinentes",
+    "no superior a treinta días ni inferior a diez, a fin de que puedan practicarse cuantas juzgue pertinentes"
+   ],
+   "c": 3,
+   "e": "Art. 77.2 LPAC: no superior a treinta días ni inferior a diez (el extraordinario, hasta diez días)."
+  }
+ ]
+}
