@@ -102,6 +102,20 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
 .sup:not([open]) summary::after{content:'Ver enunciado'}
 .sup .txt{white-space:pre-wrap;margin-top:8px;line-height:1.5}
 .sup img,.qimg{display:block;max-width:100%;margin-top:10px;border-radius:10px;border:1px solid var(--line);background:#fff;cursor:zoom-in}
+.teo{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.teo a,.teo button{font-size:13.5px;font-weight:650;padding:7px 12px;border-radius:99px;background:var(--card);border:1px solid var(--line);color:inherit;text-decoration:none}
+.ficha{position:fixed;inset:0;background:var(--bg);z-index:10;overflow:auto;-webkit-overflow-scrolling:touch}
+.ficha .in{max-width:560px;margin:0 auto;padding:calc(56px + env(safe-area-inset-top)) 18px 60px}
+.ficha .cerrar{position:fixed;top:calc(10px + env(safe-area-inset-top));right:12px;background:var(--ink);color:var(--bg);border-radius:99px;padding:8px 14px;font-weight:700;z-index:11}
+.ficha h2{border-top:1px solid var(--line);padding-top:16px}
+.ficha .aqui{background:var(--warnbg);border-radius:14px;padding:2px 12px 10px;margin:0 -12px}
+.ficha .aqui>h2{border:0}
+.ficha .aqui .pista{font-size:12.5px;color:var(--warn);font-weight:700;margin:10px 0 -6px}
+.ficha ul{padding-left:20px;margin:6px 0}.ficha li{margin:3px 0}
+.ficha table{border-collapse:collapse;font-size:14px;margin:8px 0;width:100%}
+.ficha td,.ficha th{border:1px solid var(--line);padding:5px 7px;text-align:left;vertical-align:top}
+.ficha th{background:var(--chip)}
+.ficha h3{font-size:16px;margin:14px 0 4px}
 .zoom{position:fixed;inset:0;background:rgba(0,0,0,.92);z-index:10;overflow:auto;-webkit-overflow-scrolling:touch}
 .zoom img{display:block;width:100%;background:#fff;transition:width .2s}
 .zoom.grande img{width:260%}
@@ -241,6 +255,55 @@ function stats() {
 
 // ---------- pantallas ----------
 function render(html) { $app.innerHTML = html; $app.firstElementChild && $app.firstElementChild.classList.add('fade'); window.scrollTo(0, 0); }
+
+// ---------- teoría: «📖 BOE» (artículo exacto) y «📘 Ficha del tema» (hojas de teoría escritas por Claude) ----------
+function teoria(q) {
+  const out = [];
+  if (q.bo && B.leyes) {
+    const [k, art] = q.bo.split(':'), l = B.leyes[k];
+    if (l) out.push(`<a href="https://www.boe.es/buscar/act.php?id=${l.id}${art ? '#a' + art : ''}" target="_blank" rel="noopener">📖 BOE · ${art ? 'art. ' + esc(art) + ' ' : ''}${esc(k === 'EBEP' ? 'TREBEP' : k)}</a>`);
+  }
+  const f = (B.teoria || {})[q.t];
+  if (f) out.push(`<button data-ficha="${esc(f)}" data-q="${esc(q.id)}">📘 Teoría: ${esc(q.t.replace(/^Supuesto · /, ''))}</button>`);
+  return out.length ? `<div class="teo">${out.join('')}</div>` : '';
+}
+let TEORIA = null;
+function mdHTML(md) {
+  const h = []; let lista = false, tabla = null;
+  const inl = t => esc(t).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>');
+  const cerrar = () => {
+    if (lista) { h.push('</ul>'); lista = false; }
+    if (tabla) { h.push('<table>' + tabla.map((r, i) => '<tr>' + r.map(c => i ? `<td>${inl(c)}</td>` : `<th>${inl(c)}</th>`).join('') + '</tr>').join('') + '</table>'); tabla = null; }
+  };
+  for (const l of md.split(/\r?\n/)) {
+    const t = l.trim();
+    if (/^\|.*\|$/.test(t)) { if (/^\|[\s:|-]+\|$/.test(t)) continue; if (lista) cerrar(); (tabla ||= []).push(t.slice(1, -1).split('|').map(c => c.trim())); continue; }
+    if (tabla) cerrar();
+    if (/^[-•] /.test(t)) { if (!lista) { h.push('<ul>'); lista = true; } h.push(`<li>${inl(t.slice(2))}</li>`); continue; }
+    cerrar();
+    if (/^### /.test(t)) h.push(`<h3>${inl(t.slice(4))}</h3>`); else if (t) h.push(`<p>${inl(t)}</p>`);
+  }
+  cerrar(); return h.join('');
+}
+// la sección de la ficha más parecida a la pregunta (palabras del enunciado, la respuesta correcta y la explicación)
+const palabras = s => new Set(s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').match(/[a-z0-9ñ]{4,}/g) || []);
+async function abrirFicha(id, qid) {
+  if (!TEORIA) { try { TEORIA = await (await fetch('datos/teoria.json')).json(); } catch { alert('No se pudo cargar la teoría. Ábrela con conexión una vez.'); return; } }
+  const f = TEORIA.fichas.find(x => x.id === id); if (!f) return;
+  const q = B.preguntas.find(x => x.id === qid);
+  let mejor = -1, best = 0;
+  if (q) {
+    const w = palabras(q.p + ' ' + q.o[q.c] + ' ' + (q.e || ''));
+    f.secciones.forEach((s, i) => { const sw = palabras(s.t + ' ' + s.md); let n = 0; for (const x of w) if (sw.has(x)) n++; const sc = n / Math.sqrt(sw.size + 30); if (n >= 3 && sc > best) { best = sc; mejor = i; } });
+  }
+  const z = document.createElement('div'); z.className = 'ficha';
+  z.innerHTML = `<button class="cerrar">✕ Volver a la pregunta</button><div class="in"><p class="muted small">📘 Ficha de teoría · resumen escrito por Claude. Ante la duda, manda la norma o el temario oficial.</p><h1>${esc(f.titulo)}</h1>${mdHTML(f.intro || '')}
+    ${f.secciones.map((s, i) => `<section id="fs${i}" class="${i === mejor ? 'aqui' : ''}">${i === mejor ? '<p class="pista">👉 Lo de tu pregunta está aquí</p>' : ''}<h2>${esc(s.t)}</h2>${mdHTML(s.md)}</section>`).join('')}</div>`;
+  z.querySelector('.cerrar').onclick = () => z.remove();
+  document.body.appendChild(z);
+  if (mejor >= 0) z.scrollTop = z.querySelector('#fs' + mejor).offsetTop - 60;
+}
+document.addEventListener('click', e => { const b = e.target.closest('[data-ficha]'); if (b) { e.preventDefault(); abrirFicha(b.dataset.ficha, b.dataset.q); } });
 
 // ---------- supuestos prácticos, imágenes y marcadas ----------
 const SUP = () => B.supuestos || {};
@@ -493,7 +556,7 @@ function pantallaPregunta() {
       else if (k === r) cl = 'sel';
       return `<button class="opt ${cl}" data-k="${k}" ${corr ? 'disabled' : ''}><span class="l">${LETRAS[k]}</span><span>${esc(o)}</span></button>`;
     }).join('')}
-    ${corr ? `<div class="expl"><b>${r === q.c ? '✅ ¡Bien!' : r === -1 ? '🤷 En blanco' : '❌ Fallo'} · La correcta es la ${LETRAS[q.c]})</b>${esc(q.e)}${q.aviso ? `<div class="aviso">⚠️ ${esc(q.aviso)}</div>` : ''}</div>` : ''}
+    ${corr ? `<div class="expl"><b>${r === q.c ? '✅ ¡Bien!' : r === -1 ? '🤷 En blanco' : '❌ Fallo'} · La correcta es la ${LETRAS[q.c]})</b>${esc(q.e)}${q.aviso ? `<div class="aviso">⚠️ ${esc(q.aviso)}</div>` : ''}${teoria(q)}</div>` : ''}
     <div class="bar">${corr
       ? `<button class="btn primary" id="sig">${T.i + 1 < T.qs.length ? 'Siguiente →' : 'Ver resultado'}</button>`
       : `<div class="row"><button class="btn" id="blanco" style="flex:1">No lo sé</button>${T.alMomento ? '' : `<button class="btn primary" id="sig" style="flex:2;${r === null ? 'opacity:.45' : ''}" ${r === null ? 'disabled' : ''}>${T.i + 1 < T.qs.length ? 'Siguiente →' : 'Terminar'}</button>`}</div>
@@ -574,7 +637,7 @@ function pantallaResultado(R) {
       ${q.img ? `<img class="qimg" src="datos/${esc(q.img)}" alt="" data-zoom>` : ''}
       ${r === -1 ? '<p class="ans k">Lo dejaste en blanco</p>' : `<p class="ans k">✗ Tú: ${LETRAS[r]}) ${esc(q.o[r])}</p>`}
       <p class="ans o">✓ Correcta: ${LETRAS[q.c]}) ${esc(q.o[q.c])}</p>
-      <div class="expl" style="margin-bottom:0"><b>Por qué</b>${esc(q.e)}${q.aviso ? `<div class="aviso">⚠️ ${esc(q.aviso)}</div>` : ''}</div>
+      <div class="expl" style="margin-bottom:0"><b>Por qué</b>${esc(q.e)}${q.aviso ? `<div class="aviso">⚠️ ${esc(q.aviso)}</div>` : ''}${teoria(q)}</div>
     </div>`).join('')}` : ''}
     <p class="muted small" style="text-align:center">Las explicaciones las ha redactado Claude; la respuesta correcta es siempre la de la plantilla oficial.</p>
   </div>`);
