@@ -103,6 +103,7 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
 .sup .txt{white-space:pre-wrap;margin-top:8px;line-height:1.5}
 .sup img,.qimg{display:block;max-width:100%;margin-top:10px;border-radius:10px;border:1px solid var(--line);background:#fff;cursor:zoom-in}
 .teo{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.consulta{margin:4px 0 12px}.consulta summary{cursor:pointer;font-size:14px;font-weight:650;color:var(--muted,#888);padding:6px 2px;list-style:none}.consulta summary::-webkit-details-marker{display:none}.consulta .teo{margin-top:4px}
 .teo a,.teo button{font-size:13.5px;font-weight:650;padding:7px 12px;border-radius:99px;background:var(--card);border:1px solid var(--line);color:inherit;text-decoration:none}
 .ficha{position:fixed;inset:0;background:var(--bg);z-index:10;overflow:auto;-webkit-overflow-scrolling:touch}
 .ficha .in{max-width:560px;margin:0 auto;padding:calc(56px + env(safe-area-inset-top)) 18px 60px}
@@ -257,14 +258,14 @@ function stats() {
 function render(html) { $app.innerHTML = html; $app.firstElementChild && $app.firstElementChild.classList.add('fade'); window.scrollTo(0, 0); }
 
 // ---------- teoría: «📖 BOE» (artículo exacto) y «📘 Ficha del tema» (hojas de teoría escritas por Claude) ----------
-function teoria(q) {
+function teoria(q, antes = false) {
   const out = [];
   if (q.bo && B.leyes) {
     const [k, art] = q.bo.split(':'), l = B.leyes[k];
     if (l) out.push(`<a href="https://www.boe.es/buscar/act.php?id=${l.id}${art ? '#a' + art : ''}" target="_blank" rel="noopener">📖 BOE · ${art ? 'art. ' + esc(art) + ' ' : ''}${esc(k === 'EBEP' ? 'TREBEP' : k)}</a>`);
   }
   const f = (B.teoria || {})[q.t];
-  if (f) out.push(`<button data-ficha="${esc(f)}" data-q="${esc(q.id)}">📘 Teoría: ${esc(q.t.replace(/^Supuesto · /, ''))}</button>`);
+  if (f) out.push(`<button data-ficha="${esc(f)}" data-q="${esc(q.id)}"${antes ? ' data-antes="1"' : ''}>📘 Teoría: ${esc(q.t.replace(/^Supuesto · /, ''))}</button>`);
   return out.length ? `<div class="teo">${out.join('')}</div>` : '';
 }
 let TEORIA = null;
@@ -287,23 +288,23 @@ function mdHTML(md) {
 }
 // la sección de la ficha más parecida a la pregunta (palabras del enunciado, la respuesta correcta y la explicación)
 const palabras = s => new Set(s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').match(/[a-z0-9ñ]{4,}/g) || []);
-async function abrirFicha(id, qid) {
+async function abrirFicha(id, qid, antes = false) {
   if (!TEORIA) { try { TEORIA = await (await fetch('datos/teoria.json')).json(); } catch { alert('No se pudo cargar la teoría. Ábrela con conexión una vez.'); return; } }
   const f = TEORIA.fichas.find(x => x.id === id); if (!f) return;
   const q = B.preguntas.find(x => x.id === qid);
   let mejor = -1, best = 0;
   if (q) {
-    const w = palabras(q.p + ' ' + q.o[q.c] + ' ' + (q.e || ''));
+    const w = palabras(antes ? q.p + ' ' + q.o.join(' ') : q.p + ' ' + q.o[q.c] + ' ' + (q.e || ''));
     f.secciones.forEach((s, i) => { const sw = palabras(s.t + ' ' + s.md); let n = 0; for (const x of w) if (sw.has(x)) n++; const sc = n / Math.sqrt(sw.size + 30); if (n >= 3 && sc > best) { best = sc; mejor = i; } });
   }
   const z = document.createElement('div'); z.className = 'ficha';
   z.innerHTML = `<button class="cerrar">✕ Volver a la pregunta</button><div class="in"><p class="muted small">📘 Ficha de teoría · resumen escrito por Claude. Ante la duda, manda la norma o el temario oficial.</p><h1>${esc(f.titulo)}</h1>${mdHTML(f.intro || '')}
-    ${f.secciones.map((s, i) => `<section id="fs${i}" class="${i === mejor ? 'aqui' : ''}">${i === mejor ? '<p class="pista">👉 Lo de tu pregunta está aquí</p>' : ''}<h2>${esc(s.t)}</h2>${mdHTML(s.md)}</section>`).join('')}</div>`;
+    ${f.secciones.map((s, i) => `<section id="fs${i}" class="${i === mejor ? 'aqui' : ''}">${i === mejor ? (antes ? '<p class="pista">👉 Empieza a buscar por aquí</p>' : '<p class="pista">👉 Lo de tu pregunta está aquí</p>') : ''}<h2>${esc(s.t)}</h2>${mdHTML(s.md)}</section>`).join('')}</div>`;
   z.querySelector('.cerrar').onclick = () => z.remove();
   document.body.appendChild(z);
   if (mejor >= 0) z.scrollTop = z.querySelector('#fs' + mejor).offsetTop - 60;
 }
-document.addEventListener('click', e => { const b = e.target.closest('[data-ficha]'); if (b) { e.preventDefault(); abrirFicha(b.dataset.ficha, b.dataset.q); } });
+document.addEventListener('click', e => { const b = e.target.closest('[data-ficha]'); if (b) { e.preventDefault(); abrirFicha(b.dataset.ficha, b.dataset.q, !!b.dataset.antes); } });
 
 // ---------- supuestos prácticos, imágenes y marcadas ----------
 const SUP = () => B.supuestos || {};
@@ -557,6 +558,7 @@ function pantallaPregunta() {
       else if (k === r) cl = 'sel';
       return `<button class="opt ${cl}" data-k="${k}" ${corr ? 'disabled' : ''}><span class="l">${LETRAS[k]}</span><span>${esc(o)}</span></button>`;
     }).join('')}
+    ${!corr && teoria(q, true) ? `<details class="consulta"><summary>📚 Consultar la teoría antes de responder ▾</summary>${teoria(q, true)}</details>` : ''}
     ${corr ? `<div class="expl"><b>${r === q.c ? '✅ ¡Bien!' : r === -1 ? '🤷 En blanco' : '❌ Fallo'} · La correcta es la ${LETRAS[q.c]})</b>${esc(q.e)}${q.aviso ? `<div class="aviso">⚠️ ${esc(q.aviso)}</div>` : ''}${teoria(q)}</div>` : ''}
     <div class="bar">${corr
       ? `<div class="row">${ant}<button class="btn primary" id="sig" style="flex:2">${T.i + 1 < T.qs.length ? 'Siguiente →' : 'Ver resultado'}</button></div>`
