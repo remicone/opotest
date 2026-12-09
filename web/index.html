@@ -537,7 +537,8 @@ function hojaRespuestas() {
 }
 
 function pantallaPregunta() {
-  const q = T.qs[T.i], r = T.resp[T.i], corr = T.alMomento && T.visto;
+  const q = T.qs[T.i], r = T.resp[T.i], corr = T.alMomento && (T.visto || r !== null);
+  const ant = T.i > 0 ? (corr ? '<button class="btn" id="ant" style="flex:1;white-space:nowrap">← Anterior</button>' : '<button class="btn" id="ant" style="flex:0 0 52px;padding-left:0;padding-right:0" title="Pregunta anterior" aria-label="Pregunta anterior">←</button>') : '';
   const ex = B.examenes.find(e => e.id === q.ex) || {};
   pararReloj();
   render(`<div>
@@ -558,9 +559,8 @@ function pantallaPregunta() {
     }).join('')}
     ${corr ? `<div class="expl"><b>${r === q.c ? '✅ ¡Bien!' : r === -1 ? '🤷 En blanco' : '❌ Fallo'} · La correcta es la ${LETRAS[q.c]})</b>${esc(q.e)}${q.aviso ? `<div class="aviso">⚠️ ${esc(q.aviso)}</div>` : ''}${teoria(q)}</div>` : ''}
     <div class="bar">${corr
-      ? `<button class="btn primary" id="sig">${T.i + 1 < T.qs.length ? 'Siguiente →' : 'Ver resultado'}</button>`
-      : `<div class="row"><button class="btn" id="blanco" style="flex:1">No lo sé</button>${T.alMomento ? '' : `<button class="btn primary" id="sig" style="flex:2;${r === null ? 'opacity:.45' : ''}" ${r === null ? 'disabled' : ''}>${T.i + 1 < T.qs.length ? 'Siguiente →' : 'Terminar'}</button>`}</div>
-         ${!T.alMomento && T.i > 0 ? '<button class="btn ghost small" id="ant" style="margin:6px auto 0">‹ Anterior</button>' : ''}`}
+      ? `<div class="row">${ant}<button class="btn primary" id="sig" style="flex:2">${T.i + 1 < T.qs.length ? 'Siguiente →' : 'Ver resultado'}</button></div>`
+      : `<div class="row">${ant}<button class="btn" id="blanco" style="flex:1;white-space:nowrap">No lo sé</button>${T.alMomento ? '' : `<button class="btn primary" id="sig" style="flex:2;${r === null ? 'opacity:.45' : ''}" ${r === null ? 'disabled' : ''}>${T.i + 1 < T.qs.length ? 'Siguiente →' : 'Terminar'}</button>`}</div>`}
     </div></div>`);
   document.getElementById('salir').onclick = () => { T.ms = tiempoTest(); T.desde = Date.now(); guardarCurso(); pararReloj(); toast('Test guardado: lo puedes seguir desde el inicio'); pantallaInicio(); };
   const hj = document.getElementById('hoja'); if (hj) hj.onclick = hojaRespuestas;
@@ -572,7 +572,7 @@ function pantallaPregunta() {
   if (!corr) $app.querySelectorAll('.opt').forEach(b => b.onclick = () => responder(+b.dataset.k));
   const bl = document.getElementById('blanco'); if (bl) bl.onclick = () => responder(-1);
   const sg = document.getElementById('sig'); if (sg) sg.onclick = siguiente;
-  const an = document.getElementById('ant'); if (an) an.onclick = () => { T.i--; guardarCurso(); pantallaPregunta(); };
+  const an = document.getElementById('ant'); if (an) an.onclick = () => { T.i--; T.visto = false; guardarCurso(); pantallaPregunta(); scrollTo(0, 0); };
 }
 function responder(k) {
   T.resp[T.i] = k;
