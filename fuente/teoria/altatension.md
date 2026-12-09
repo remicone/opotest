@@ -1,6 +1,6 @@
 ---
 titulo: Alta tensión, ascensores, alarmas y mantenimiento
-temas: Alta tensión; Alarmas y ascensores; Ascensores; Mantenimiento; Herramientas
+temas: Alta tensión; Alarmas y ascensores; Ascensores; Mantenimiento; Herramientas; Transformadores; Seguridad industrial; Equipos a presión y productos químicos; Instalaciones petrolíferas
 ---
 Alta tensión y centros de transformación, ascensores, alarmas, mantenimiento (tipos e indicadores) y herramientas de taller.
 
@@ -15,6 +15,7 @@ Alta tensión y centros de transformación, ascensores, alarmas, mantenimiento (
 ## Transformadores
 - **U1/U2 ≈ N1/N2**. **Ensayo de vacío**: pérdidas en el **hierro**. **Ensayo de cortocircuito**: pérdidas en el **cobre** y tensión de cortocircuito.
 - **Dyn11**: primario en triángulo, secundario en estrella con neutro, desfase 330°.
+- Transformadores **secos**: sin aceite, más ruidosos; los de aceite llevan relé **Buchholz**. Sobrecargas: **termómetros y termostatos**.
 
 ## Ascensores
 - **RD 203/2016** (comercialización, Directiva 2014/33/UE). **ITC AEM 1** (RD 88/2013): mantenimiento e inspección.
@@ -40,3 +41,7 @@ Alta tensión y centros de transformación, ascensores, alarmas, mantenimiento (
 - Abrasivos, de más a menos duros: diamante, **carburo de silicio**, corindón (óxido de aluminio).
 - **Grifa / llave Stillson**: llave de tubo de fontanero. Martillo: **cotillo** = cara ancha de golpeo; peña = el otro extremo.
 - Alicate universal: la **entalladura lateral** corta alambres finos.
+
+## Seguridad industrial
+- **Ley 21/1992 de Industria**: norma básica; **OCA** (organismos de control habilitados, acreditados por ENAC) verifican las instalaciones.
+- **Equipos a presión**: RD 809/2021 (compresores con depósito, calderas). **Frigoríficas**: RD 552/2019. Grúas torre: ITC **MIE-AEM 2**. Petrolíferas para uso propio (gasóleo de calefacción): ITC **MI-IP03**; suministro a vehículos, MI-IP04. **Amianto**: RD 396/2006.

@@ -8,4 +8,4 @@ Para escribir una ficha: `node <scratchpad>/dump.mjs "Tema|Otro tema" 120` vuelc
 comprobar a qué sección iría cada pregunta: `node <scratchpad>/secc.mjs <id>` (ninguna ≤ 10 %).
 
 HECHAS: carpinteria, fontaneria, ofimatica, electricidad, albanileria (+ Pintura), prevencion, incendios, programacion, redes, sistemas, bases-de-datos, seguridad (+ virtualización), climatizacion (RITE, gas, renovables, eficiencia), atencion (+ archivo), medioambiente, iluminacion, hardware, cerrajeria, urbanismo (+ actividades, tráfico, protección civil), audiovisuales, altatension (+ ascensores, alarmas, mantenimiento, herramientas), psicotecnicos.
-PENDIENTES: temas legales sin BOE (Régimen local, Igualdad, Administración electrónica, Protección de datos…) y temas sueltos con pocas preguntas.
+PENDIENTES: ninguna pregunta sin teoría (diciembre 2026). Al añadir exámenes nuevos, revisar temas nuevos.

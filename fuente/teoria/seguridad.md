@@ -1,6 +1,6 @@
 ---
 titulo: Seguridad informática, ENS y virtualización
-temas: Seguridad; Supuesto · Seguridad (ENS); Supuesto · Seguridad; Virtualización y cloud
+temas: Seguridad; Supuesto · Seguridad (ENS); Supuesto · Seguridad; Virtualización y cloud; Sistemas y cloud
 ---
 Amenazas y ataques, criptografía, defensas, el Esquema Nacional de Seguridad (ENS) y virtualización y nube.
 
@@ -37,3 +37,4 @@ Amenazas y ataques, criptografía, defensas, el Esquema Nacional de Seguridad (E
 - VMware: **vCenter** (gestión centralizada), **vMotion** (mover una VM encendida entre hosts), Storage vMotion (discos), **HA** (reinicia VM en otro host si uno cae), DRS (reparto de carga), **datastore** (almacenamiento de las VM). **Snapshot**: estado en un momento (no es una copia de seguridad).
 - **Contenedor**: comparte el núcleo del anfitrión; más ligero que una VM. **VDI**: escritorios virtuales en el servidor.
 - Nube: **IaaS** (infraestructura), **PaaS** (plataforma), **SaaS** (aplicación completa). Modelos: pública, privada, **híbrida** (combinación), multicloud (varios proveedores).
+- La nube ofrece **almacenamiento y cómputo** (y aplicaciones) como servicio.

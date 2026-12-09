@@ -1,6 +1,6 @@
 ---
 titulo: Prevención de riesgos laborales
-temas: Prevención de riesgos; Supuesto · Prevención de riesgos
+temas: Prevención de riesgos; Supuesto · Prevención de riesgos; Seguridad en obras; Primeros auxilios
 ---
 La Ley 31/1995 (LPRL) y sus reglamentos, señalización, EPI, escaleras y andamios, cargas, riesgo eléctrico, amianto, espacios confinados y señalización de obras. Los artículos exactos de la LPRL se abren también con el botón del BOE.
 
@@ -96,3 +96,7 @@ La Ley 31/1995 (LPRL) y sus reglamentos, señalización, EPI, escaleras y andami
 - Se coloca en el **orden en que la verá el conductor** (primero lo más alejado) y se retira en **orden inverso**.
 - Material que no se coloca aún: fuera de la calzada.
 - De noche, o si dura más de un día: **elementos luminosos** aunque haya alumbrado. Se recomienda **tapar las señales permanentes** que contradigan las de obra.
+
+## Obras y primeros auxilios
+- **RD 1627/1997**: estudio de seguridad y salud obligatorio si el presupuesto supera **450.759,08 €**, más de 30 días con más de 20 trabajadores, más de 500 jornadas, o túneles y presas; si no, estudio básico. El **plan de seguridad y salud** lo elabora **cada contratista** y lo aprueba el coordinador.
+- Electrocución: lo primero, **cortar la corriente** sin tocar a la víctima.

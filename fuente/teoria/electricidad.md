@@ -1,6 +1,6 @@
 ---
 titulo: Electricidad y Reglamento de Baja Tensión (REBT)
-temas: Electricidad; Electricidad (REBT); Electrotecnia; Supuesto · Electricidad; Reglamento BT; Protecciones; Supuesto · Redes subterráneas (ITC-BT-07)
+temas: Electricidad; Electricidad (REBT); Electrotecnia; Supuesto · Electricidad; Reglamento BT; Protecciones; Supuesto · Redes subterráneas (ITC-BT-07); Máquinas eléctricas; Líneas aéreas; Electricidad (tarifas); Automatización
 ---
 Fórmulas básicas, aparatos de medida, protecciones, la vivienda (ITC-BT-25), la instalación de enlace, las ITC-BT que más salen, alumbrado y motores. REBT: **RD 842/2002**.
 
@@ -126,3 +126,11 @@ Fórmulas básicas, aparatos de medida, protecciones, la vivienda (ITC-BT-25), l
 - Motor **serie** de continua: gran intensidad en el arranque y se **embala** sin carga. Máquina de continua reversible (motor o generador); la dinamo genera alterna en las espiras.
 - **Transformador**: ensayo de vacío → pérdidas en el **hierro**; de cortocircuito → pérdidas en el cobre. **Buchholz**: detecta gases por defectos internos. El autotransformador no aísla. Nunca abrir el secundario de un transformador de intensidad: puentearlo.
 - **Baterías**: ciclos de vida; el calor acorta su vida; el regulador evita sobrecargas y descargas profundas.
+- **Par motor**: M = F · r (N·m); P = M · ω. Pérdidas que dependen de la carga: en el **cobre** (efecto Joule); las del hierro son casi fijas.
+- **Dinamo serie**: inestable (la tensión depende de la carga). **Motor síncrono**: par de arranque **nulo** (necesita ayuda para arrancar). Expansión polar variable: onda de f.e.m. senoidal.
+
+## Líneas aéreas, tarifas y automatización
+- **Flecha** de un vano: f ≈ p · a² / (8 · T): inversamente proporcional a la **tensión horizontal**. Apoyos con forro **antiescalo** en zonas de pública concurrencia.
+- Cable **RZ 0,6/1 kV 3×95 Al/54,6 Alm**: trenzado en haz, tres fases de aluminio de 95 mm² y neutro fiador de almelec.
+- Peajes de acceso (Circular CNMC 3/2020): 2.0TD hasta 15 kW, **3.0TD** baja tensión de más de 15 kW, 6.xTD alta tensión.
+- Gestión técnica de edificios: protocolos **Modbus, BACnet, LON**, KNX.

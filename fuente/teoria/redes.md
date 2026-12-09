@@ -1,6 +1,6 @@
 ---
 titulo: Redes y comunicaciones
-temas: Redes
+temas: Redes; Servidores web; Servicios de directorio; Supuesto · Soporte a usuarios
 ---
 Modelos OSI y TCP/IP, dispositivos, direccionamiento IPv4 e IPv6, subredes, puertos, protocolos, VLAN, Wi-Fi y cableado.
 
@@ -69,3 +69,12 @@ Modelos OSI y TCP/IP, dispositivos, direccionamiento IPv4 e IPv6, subredes, puer
 - Norma **T568B**: par naranja en los pines 1 y 2 (en T568A, el verde). Cable cruzado: un extremo A y otro B.
 - **Fibra monomodo**: núcleo de unos 9 µm, largas distancias; multimodo: distancias cortas.
 - Cableado estructurado: **ANSI/TIA-568** o ISO/IEC 11801. Comprobación con **tester o certificador**.
+
+## Servidores web y directorio
+- Códigos HTTP: 2xx éxito (200), 3xx redirección, **4xx error del cliente (404 no encontrado)**, **5xx error del servidor (500)**: si sale un 500, el fallo es del servidor; avisar a sistemas.
+- **Apache**: **mod_rewrite** reescribe URL, mod_ssl HTTPS, mod_proxy proxy inverso; **.htaccess**: configuración por directorio. **Tomcat**: contenedor de servlets y JSP.
+- **LDAP**: basado en **X.500**; puerto **389** (LDAPS 636). Nombre distinguido: CN=usuario,OU=unidad,O=organización.
+
+## Diagnóstico en soporte
+- **ipconfig** (/all para ver el DNS) en Windows; en Linux, ip a y /etc/resolv.conf. **ping** al nombre comprueba DNS y alcance; si responde la IP pero no el nombre → **DNS**. **traceroute** (tracert en Windows): saltos hasta el destino.
+- Dos equipos /24 con tercer octeto distinto están en **subredes diferentes**: hace falta un router que las una.

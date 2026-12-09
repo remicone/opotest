@@ -1,6 +1,6 @@
 ---
 titulo: Calefacción, climatización (RITE), gas y energía
-temas: Instalaciones térmicas (RITE); Calefacción y climatización; Calefacción; Gas; Energías renovables; Eficiencia energética
+temas: Instalaciones térmicas (RITE); Calefacción y climatización; Calefacción; Gas; Energías renovables; Eficiencia energética; Supuesto · Instalaciones térmicas; Supuesto · Calefacción y climatización; Supuesto · Calefacción; Supuesto · Energía solar fotovoltaica; Mecánica de fluidos; Termotecnia; Energía y eficiencia
 ---
 El RITE, la calefacción por agua y sus averías, aire acondicionado y bomba de calor, gas (RD 919/2006), solar y autoconsumo, y eficiencia energética.
 
@@ -49,3 +49,11 @@ El RITE, la calefacción por agua y sus averías, aire acondicionado y bomba de 
 - **EECN**: edificio de consumo casi nulo. CTE DB-HE 0: consumo en **kWh/m²·año**. Zaragoza: zona climática **D3**.
 - **Transmitancia U** en **W/m²·K** (conductividad λ en W/m·K). **Puente térmico**: zona donde se reduce el aislamiento (forjados, pilares, cajas de persiana). El ahorro depende sobre todo del **espesor del aislante**.
 - Caudal: Q = P / (c · ΔT) → 10 kW con ΔT 10 °C ≈ 0,24 l/s.
+
+## Termotecnia, fluidos y cálculos de supuestos
+- **1 kWh = 3,6 MJ ≈ 860 kcal**. Calentar agua: Q = m · c · ΔT (c = 4,186 kJ/kg·K): 1.000 l de 10 a 60 °C ≈ **58 kWh**.
+- Depósitos: volumen = superficie × altura (6 m² × 3 m = 18 m³ = 18.000 l); consumo diario = litros gastados / días; autonomía = capacidad / consumo diario.
+- **Rendimiento estacional (SPF)** de una bomba de calor = energía térmica útil / energía eléctrica consumida. **Geotermia**: bomba de calor agua-agua con el terreno (renovable). Componentes del ciclo: **evaporador, condensador, compresor y válvula de expansión**. El **R-22** (HCFC) no se puede recargar desde 2015.
+- **Reynolds**: laminar por debajo de **2.300**, turbulento por encima de unos 4.000. **Darcy-Weisbach**: pérdidas de carga por rozamiento. **Cavitación**: se evita con NPSH disponible **mayor** que el requerido.
+- Fotovoltaica aislada: baterías C (Ah) = consumo diario (Wh) × días de autonomía / (tensión × profundidad de descarga). **Potencia pico**: la máxima en condiciones estándar.
+- Gestión energética: facturas, curvas de carga y contadores de energía térmica. **PVPC**: tarifa regulada de electricidad para potencias de hasta 10 kW.

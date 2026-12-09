@@ -1,6 +1,6 @@
 ---
 titulo: Programación y desarrollo web
-temas: Programación; Supuesto · Python; Supuesto · Java y web; Supuesto · HTML y CSS; Internet y web; Análisis y diseño
+temas: Programación; Supuesto · Python; Supuesto · Java y web; Supuesto · HTML y CSS; Internet y web; Análisis y diseño; Supuesto · Desarrollo de aplicaciones; Supuesto · Git y Docker; Accesibilidad y usabilidad; Software libre y licencias; Sistemas de información
 ---
 Conceptos de programación, POO, Python, Java, JavaScript, HTML y CSS, servicios web, Git y contenedores, y el ciclo de vida del software (Métrica v3, Scrum, UML, pruebas).
 
@@ -71,3 +71,12 @@ Conceptos de programación, POO, Python, Java, JavaScript, HTML y CSS, servicios
 - **Scrum**: **sprints** de 1-4 semanas; **Product Owner** (valor y Product Backlog), **Scrum Master** (facilita), equipo de desarrollo; Daily Scrum, **Sprint Review** (revisar lo construido), Retrospective. **Kanban**: tablero y límite de trabajo en curso.
 - **UML**: diagrama de **clases** (estructura), de **casos de uso** (actores y funciones), de **secuencia** (interacción en el tiempo), de actividad, de estados.
 - **Pruebas**: unitarias (JUnit, pytest), de integración, de sistema, de **aceptación** (el usuario), de **regresión** (que los cambios no rompan lo anterior). **Caja negra**: entradas y salidas; **caja blanca**: estructura interna.
+
+## Desarrollo de aplicaciones, accesibilidad y licencias
+- Fases: análisis → diseño → **implementación** → **pruebas** → despliegue → mantenimiento. **Iterativo**: versiones funcionales en ciclos cortos (la cascada es secuencial).
+- **Tres capas**: **presentación** (interfaz), negocio (reglas), **datos** (acceso a la base de datos, DAO). **Gestión de la configuración**: control de versiones y cambios.
+- App **híbrida**: un solo código (HTML, CSS, JavaScript) para varias plataformas. Probar en dispositivos: **emulador**.
+- Git: **git commit** guarda los cambios en el historial local; **git init --bare**: repositorio de servidor. Docker: **docker volume create** (persistencia), **docker commit** (imagen desde un contenedor).
+- Accesibilidad: **RD 1112/2018** (web y apps del sector público); **WCAG**: perceptible, operable, comprensible y robusto. **Usabilidad**: fácil de aprender y usar (eficacia, eficiencia, satisfacción).
+- Licencias: **GPL** copyleft (las obras derivadas, con la misma licencia); el software libre también tiene licencia y su autor conserva derechos morales; EUPL de la UE.
+- **SIG**: datos **raster** (celdas) y **vectorial** (puntos, líneas, polígonos). Gestor documental: contenido, metadatos y búsquedas.

@@ -1,6 +1,6 @@
 ---
 titulo: Sistemas operativos (Linux y Windows Server)
-temas: Sistemas operativos
+temas: Sistemas operativos; Gestión de servicios TI; Dispositivos móviles
 ---
 Comandos y ficheros de Linux, permisos, servicios, y la administración de Windows y Active Directory.
 
@@ -51,3 +51,8 @@ Comandos y ficheros de Linux, permisos, servicios, y la administración de Windo
 - Grupos: ámbito **local de dominio, global y universal**; tipo de seguridad o de distribución.
 - Autenticación: **Kerberos** (relojes sincronizados); NTLM por compatibilidad. **ADUC**: consola de usuarios y equipos. **LDAP**: protocolo de directorio.
 - Roles: **WSUS** (actualizaciones centralizadas), **WDS** (instalar sistemas por red con PXE).
+
+## Gestión de servicios TI (ITIL) y móviles
+- **Incidente**: interrupción del servicio (restaurar cuanto antes). **Problema**: la causa de uno o varios incidentes. **Gestión de cambios**: evaluar, autorizar y planificar (CAB). **CMDB**: base de datos de configuración.
+- **SLA**: niveles de servicio comprometidos con el cliente (OLA internos, UC con proveedores). **Ticket**: registrar, priorizar y seguir incidencias (GLPI, OTRS). **Base de conocimiento**: soluciones documentadas.
+- Móviles: **Android** sobre el núcleo **Linux**; **MDM** para gestionar móviles corporativos; **PWA**: web instalable que funciona sin conexión; **MTP**: transferencia por ficheros sin bloquear el dispositivo.

@@ -1,6 +1,6 @@
 ---
 titulo: Albañilería, obra civil y pintura
-temas: Albañilería; Supuesto · Albañilería; Albañilería y CTE; Pintura
+temas: Albañilería; Supuesto · Albañilería; Albañilería y CTE; Pintura; Edificación (LOE); CTE · Ruido; Dibujo técnico; Supuesto · Pintura
 ---
 Materiales (cemento, yeso, morteros, hormigón), fábricas de ladrillo, revestimientos y solados, cubiertas, el CTE (SE-F, HS 1, SUA), la urbanización municipal de Zaragoza, cálculos de obra y pintura.
 
@@ -89,3 +89,9 @@ Materiales (cemento, yeso, morteros, hormigón), fábricas de ladrillo, revestim
 - Rodillo de **pelo largo** para superficies rugosas; corto o espuma para lisas. **Descolgados**: capa gruesa o muy diluida. **Piel de naranja** a pistola: poca presión o mala regulación. Pistola de vaso arriba: por **gravedad**.
 - Exterior entre 5 y 35 °C, sin sol fuerte ni heladas. Espesor en **micras**. Norma UNE-EN 1062. Primarios de pigmentos: amarillo, rojo y azul.
 - Rendimiento: kg = m² / rendimiento (86 m² a 10 m²/kg = 8,6 kg). Papel pintado: tiras = ancho / ancho del rollo, sumando el rapport.
+
+## Edificación (LOE), ruido y planos
+- **LOE (Ley 38/1999)**: director de obra y **director de la ejecución** (controla la ejecución material y la calidad). Responsabilidad: **10 años** daños estructurales, 3 años habitabilidad, 1 año acabados.
+- **CTE DB-HR**: recinto de actividad (en residencial, hospitalario o administrativo con nivel medio entre 70 y 80 dBA); recinto ruidoso, más de 80 dBA.
+- Formatos: A0 841×1.189, **A1 594×841**, A2 420×594, A3 297×420, A4 210×297 mm.
+- Superficie a pintar: suma de las paredes (largo × alto) menos los huecos.

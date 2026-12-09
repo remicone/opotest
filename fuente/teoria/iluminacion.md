@@ -1,6 +1,6 @@
 ---
 titulo: Iluminación y alumbrado
-temas: Iluminación
+temas: Iluminación; Supuesto · Alumbrado exterior
 ---
 Magnitudes fotométricas, color y calidad de la luz, lámparas, alumbrado interior (UNE-EN 12464-1, CTE DB-HE 3) y alumbrado exterior (RD 1890/2008).
 
@@ -38,3 +38,4 @@ Magnitudes fotométricas, color y calidad de la luz, lámparas, alumbrado interi
 - Zonas de protección contra la **contaminación luminosa**: **E1** (entornos oscuros: espacios naturales), E2, E3, E4 (centros urbanos). **FHS** (flujo hemisférico superior, luz hacia el cielo): en **E3 < 15 %**.
 - Encendido y apagado con **reloj astronómico** (o célula); **regulación de flujo** a ciertas horas para ahorrar.
 - Inspecciones periódicas: cada **5 años** si P > 5 kW.
+- Supuestos de alumbrado vial: cálculo manual de luminancia con el **método de los nueve puntos**; comprobación en calzada con **luminancímetro**; calzadas anchas para la altura del báculo: disposición **bilateral al tresbolillo** o pareada.
