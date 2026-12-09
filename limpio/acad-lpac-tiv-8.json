@@ -1,0 +1,272 @@
+{
+ "ex": "acad-lpac-tiv-8",
+ "op": "AUX",
+ "academia": true,
+ "bloque": "Ley 39/2015 (LPAC)",
+ "titulo": "LPAC (Título IV) · test 8",
+ "fecha": "2026-12-09",
+ "plantilla": "plantilla de la academia",
+ "nota": "Test de academia · con plantilla",
+ "preg": [
+  {
+   "n": "1",
+   "t": "Procedimiento administrativo",
+   "p": "Respecto de lo establecido en el art. 85.2 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas (en adelante LPAC), el pago voluntario por el presunto responsable, en cualquier momento anterior a la resolución, implicará:",
+   "o": [
+    "la terminación del procedimiento, incluyendo la reposición de la situación alterada y la determinación de la indemnización por los daños y perjuicios causados por la comisión de la infracción",
+    "la terminación absoluta del procedimiento, incluyendo la obligación de reparar los daños causados",
+    "la reducción automática de la sanción, salvo en lo relativo a la reposición de la situación alterada o a la determinación de la indemnización por los daños y perjuicios causados por la comisión de la infracción",
+    "la terminación del procedimiento, salvo en lo relativo a la reposición de la situación alterada o a la determinación de la indemnización por los daños y perjuicios causados por la comisión de la infracción"
+   ],
+   "c": 3,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 85.2 de la LPAC."
+  },
+  {
+   "n": "2",
+   "t": "Procedimiento administrativo",
+   "p": "Según el art. 85.3 de la LPAC, cuando la sanción tenga únicamente carácter pecuniario, el órgano competente para resolver el procedimiento aplicará reducciones de:",
+   "o": [
+    "al menos, el 5 % sobre el importe de la sanción propuesta, siendo éstos acumulables entre sí",
+    "al menos, el 10 % sobre el importe de la sanción propuesta, siendo éstos acumulables entre sí",
+    "al menos, el 15 % sobre el importe de la sanción propuesta, siendo éstos acumulables entre sí",
+    "al menos, el 20 % sobre el importe de la sanción propuesta, siendo éstos acumulables entre sí"
+   ],
+   "c": 3,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 85.3 de la LPAC."
+  },
+  {
+   "n": "3",
+   "t": "Procedimiento administrativo",
+   "p": "De conformidad con el art. 85.3 de la LPAC, las citadas reducciones:",
+   "o": [
+    "deberán estar determinadas en la propuesta de resolución y su efectividad estará condicionada al desistimiento o renuncia de cualquier acción o recurso en vía administrativa contra la sanción",
+    "deberán estar determinadas en la notificación de iniciación del procedimiento y su efectividad estará condicionada al desistimiento o renuncia de cualquier acción o recurso en vía administrativa contra la sanción",
+    "deberán estar determinadas en la notificación de iniciación del procedimiento y su efectividad estará condicionada al desistimiento o renuncia de cualquier acción o recurso en vía judicial contra la sanción",
+    "deberán estar determinadas en la notificación de iniciación del procedimiento y su efectividad estará condicionada al desistimiento de cualquier acción o recurso en vía judicial contra la sanción"
+   ],
+   "c": 1,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 85.3 de la LPAC."
+  },
+  {
+   "n": "4",
+   "t": "Procedimiento administrativo",
+   "p": "De acuerdo con el art. 85.3 de la LPAC, el porcentaje de reducción previsto en este apartado:",
+   "o": [
+    "podrá ser incrementado reglamentariamente",
+    "será incrementado reglamentariamente",
+    "podrá ser incrementado legalmente",
+    "será incrementado legalmente"
+   ],
+   "c": 0,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 85.3 de la LPAC."
+  },
+  {
+   "n": "5",
+   "t": "Procedimiento administrativo",
+   "p": "A tenor de lo dispuesto en el art. 86.1 de la LPAC, las Administraciones Públicas, siempre que no sean contrarios al ordenamiento jurídico ni versen sobre materias no susceptibles de transacción:",
+   "o": [
+    "podrán celebrar acuerdos, pactos y convenios con personas tanto de Derecho público como privado",
+    "podrán celebrar acuerdos, convenios o contratos con personas tanto de Derecho público como privado",
+    "podrán celebrar acuerdos, pactos, convenios o contratos con personas tanto de Derecho público como privado",
+    "podrán celebrar acuerdos, pactos, convenios o contratos administrativos con personas tanto de Derecho público como privado"
+   ],
+   "c": 2,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 86.1 de la LPAC."
+  },
+  {
+   "n": "6",
+   "t": "Procedimiento administrativo",
+   "p": "Respecto de lo establecido en el art. 86.2 de la LPAC, los citados instrumentos deberán establecer como contenido mínimo:",
+   "o": [
+    "la identificación de las partes intervinientes, el ámbito personal, funcional y económico, y el plazo de vigencia, debiendo publicarse cuando afecten a personas de Derecho privado",
+    "la identificación de las partes intervinientes, el ámbito personal, funcional y territorial, y el plazo de vigencia, debiendo publicarse únicamente cuando afecten a personas de Derecho privado",
+    "la identificación de las partes intervinientes, el ámbito personal, funcional y territorial, y el plazo de vigencia, debiendo publicarse o no según su naturaleza y las personas a las que estuvieran destinados",
+    "la identificación de las partes intervinientes, el ámbito personal, funcional y territorial, y el plazo de ejecución, debiendo publicarse cuando tengan carácter vinculante"
+   ],
+   "c": 2,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 86.2 de la LPAC."
+  },
+  {
+   "n": "7",
+   "t": "Procedimiento administrativo",
+   "p": "Según el art. 86.3 de la LPAC, los acuerdos que versen sobre materias de la competencia directa de dicho órganos requerirán:",
+   "o": [
+    "en todo caso la aprobación expresa del Consejo de Ministros u órgano equivalente de las Comunidades Autónomas",
+    "con carácter general la aprobación expresa del Consejo de Ministros u órgano equivalente de las Comunidades Autónomas",
+    "excepcionalmente la aprobación expresa del Consejo de Ministros u órgano equivalente de las Comunidades Autónomas",
+    "cuando proceda la aprobación expresa del Consejo de Ministros u órgano equivalente de las Comunidades Autónomas"
+   ],
+   "c": 0,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 86.3 de la LPAC."
+  },
+  {
+   "n": "8",
+   "t": "Procedimiento administrativo",
+   "p": "De conformidad con el art. 86.4 de la LPAC, los acuerdos que se suscriban:",
+   "o": [
+    "supondrán la alteración de las competencias atribuidas a los órganos administrativos, pero no de las responsabilidades de las autoridades y funcionarios",
+    "no supondrán alteración de las competencias atribuidas a las autoridades y funcionarios, ni de las responsabilidades que correspondan a los órganos administrativos, relativas al funcionamiento de los servicios públicos",
+    "supondrán la alteración de las competencias atribuidas a los órganos administrativos, y de las responsabilidades que correspondan a las autoridades y funcionarios, relativas al funcionamiento de los servicios administrativos",
+    "no supondrán alteración de las competencias atribuidas a los órganos administrativos, ni de las responsabilidades que correspondan a las autoridades y funcionarios, relativas al funcionamiento de los servicios públicos"
+   ],
+   "c": 3,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 86.4 de la LPAC."
+  },
+  {
+   "n": "9",
+   "t": "Procedimiento administrativo",
+   "p": "De acuerdo con el art. 86.5 de la LPAC, en los casos de procedimientos de responsabilidad patrimonial, el acuerdo alcanzado entre las partes:",
+   "o": [
+    "deberá fijar la cuantía y modo de indemnización conforme a los criterios establecidos en la resolución que ponga fin al procedimiento",
+    "deberá fijar la cuantía y modo de indemnización de acuerdo con los criterios que para calcularla y abonarla establece el artículo 34 de la Ley de Régimen Jurídico del Sector Público",
+    "deberá fijar la cuantía y modo de indemnización conforme a los criterios establecidos reglamentariamente",
+    "deberá fijar la cuantía y modo de indemnización, conforme a los criterios que establezca reglamentariamente la Administración competente"
+   ],
+   "c": 1,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 86.5 de la LPAC."
+  },
+  {
+   "n": "10",
+   "t": "Procedimiento administrativo",
+   "p": "A tenor de lo dispuesto en el art. 87 de la LPAC, el órgano competente para resolver podrá decidir, mediante acuerdo motivado, la realización de las actuaciones complementarias indispensables para resolver el procedimiento:",
+   "o": [
+    "antes de iniciar el procedimiento",
+    "antes de la propuesta de resolución",
+    "antes de dictar resolución",
+    "una vez dictada la resolución"
+   ],
+   "c": 2,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 87 de la LPAC."
+  },
+  {
+   "n": "11",
+   "t": "Procedimiento administrativo",
+   "p": "Respecto de lo establecido en el art. 87 de la LPAC, el acuerdo de realización de actuaciones complementarias se notificará a los interesados, concediéndoseles un plazo de:",
+   "o": [
+    "cinco días para formular las alegaciones que tengan por pertinentes tras la finalización de las mismas",
+    "siete días para formular las alegaciones que tengan por pertinentes tras la finalización de las mismas",
+    "diez días para formular las alegaciones que tengan por pertinentes tras la finalización de las mismas",
+    "quince días para formular las alegaciones que tengan por pertinentes tras la finalización de las mismas"
+   ],
+   "c": 1,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 87 de la LPAC."
+  },
+  {
+   "n": "12",
+   "t": "Procedimiento administrativo",
+   "p": "Según el art. 87 de la LPAC, las actuaciones complementarias deberán practicarse en un plazo:",
+   "o": [
+    "no superior a siete días",
+    "no superior a diez días",
+    "no superior a quince días",
+    "no superior a veinte días"
+   ],
+   "c": 2,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 87 de la LPAC."
+  },
+  {
+   "n": "13",
+   "t": "Procedimiento administrativo",
+   "p": "De conformidad con el art. 87 de la LPAC, el plazo para resolver el procedimiento, hasta la terminación de las actuaciones complementarias:",
+   "o": [
+    "quedará suspendido",
+    "quedará ampliado",
+    "quedará prorrogado",
+    "quedará finalizado"
+   ],
+   "c": 0,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 87 de la LPAC."
+  },
+  {
+   "n": "14",
+   "t": "Procedimiento administrativo",
+   "p": "De acuerdo con el art. 88.1 de la LPAC, la resolución que ponga fin al procedimiento:",
+   "o": [
+    "decidirá únicamente las cuestiones planteadas por los interesados y aquellas otras relacionadas con el mismo",
+    "decidirá todas las cuestiones planteadas expresamente por los interesados y aquellas otras planteadas durante el procedimiento",
+    "decidirá todas las cuestiones planteadas por los interesados y aquellas otras que sean consecuencia del mismo",
+    "decidirá todas las cuestiones planteadas por los interesados y aquellas otras derivadas del mismo"
+   ],
+   "c": 3,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 88.1 de la LPAC."
+  },
+  {
+   "n": "15",
+   "t": "Procedimiento administrativo",
+   "p": "A tenor de lo dispuesto en el art. 88.1 de la LPAC, cuando se trate de cuestiones conexas que no hubieran sido planteadas por los interesados, el órgano competente podrá pronunciarse sobre las mismas, poniéndolo antes de manifiesto a aquéllos por un plazo:",
+   "o": [
+    "no superior a diez días, para que formulen las alegaciones que estimen pertinentes y aporten, en su caso, los medios de prueba",
+    "no superior a quince días, para que formulen las alegaciones que estimen pertinentes y aporten, en su caso, los medios de prueba",
+    "no superior a diez días, para que formulen las alegaciones que estimen pertinentes y aporten, en su caso, los documentos que consideren oportunos",
+    "no superior a quince días, para que formulen las alegaciones que estimen pertinentes y aporten, en su caso, los documentos que consideren oportunos"
+   ],
+   "c": 1,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 88.1 de la LPAC."
+  },
+  {
+   "n": "16",
+   "t": "Procedimiento administrativo",
+   "p": "Respecto de lo establecido en el art. 88.2 de la LPAC, en los procedimientos tramitados a solicitud del interesado, la resolución:",
+   "o": [
+    "será congruente con las peticiones formuladas por éste, pudiendo agravar su situación inicial cuando exista causa justificada, y sin perjuicio de la potestad de la Administración de incoar de oficio un nuevo procedimiento, si procede",
+    "será congruente con las peticiones formuladas por éste, sin que la Administración pueda iniciar de oficio un nuevo procedimiento sobre la misma cuestión",
+    "será congruente con las peticiones formuladas por éste, sin que en ningún caso pueda agravar su situación inicial y sin perjuicio de la potestad de la Administración de incoar de oficio un nuevo procedimiento, si procede",
+    "será congruente con las peticiones formuladas por éste, sin que en ningún caso pueda agravar su situación inicial y debiendo incoar de oficio un nuevo procedimiento cuando proceda"
+   ],
+   "c": 2,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 88.2 de la LPAC."
+  },
+  {
+   "n": "17",
+   "t": "Procedimiento administrativo",
+   "p": "Según el art. 88.3 de la LPAC, las resoluciones expresarán, además:",
+   "o": [
+    "los recursos que contra la misma procedan",
+    "órgano administrativo o judicial ante el que hubieran de presentarse",
+    "plazo para interponerlos, sin perjuicio de que los interesados puedan ejercitar cualquier otro que estimen oportuno",
+    "todas son correctas"
+   ],
+   "c": 3,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 88.3 de la LPAC."
+  },
+  {
+   "n": "18",
+   "t": "Procedimiento administrativo",
+   "p": "De conformidad con el art. 88.4 de la LPAC, sin perjuicio de la forma y lugar señalados por el interesado para la práctica de las notificaciones, la resolución del procedimiento:",
+   "o": [
+    "se dictará electrónicamente y garantizará la identidad del órgano competente o, alternativamente, la autenticidad e integridad del documento",
+    "se dictará preferentemente en formato papel y garantizará la autenticidad e integridad del documento mediante la firma manuscrita del órgano competente",
+    "se dictará electrónicamente y garantizará la identidad del órgano competente, así como la autenticidad e integridad del documento que se formalice mediante el empleo de alguno de los instrumentos previstos en esta Ley",
+    "se dictará electrónicamente sin necesidad de garantizar la identidad del órgano competente, bastando con la mera emisión del documento por cualquier medio informático"
+   ],
+   "c": 2,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 88.4 de la LPAC."
+  },
+  {
+   "n": "19",
+   "t": "Procedimiento administrativo",
+   "p": "De acuerdo con el art. 88.5 de la LPAC, podrá acordarse la inadmisión de las solicitudes de reconocimiento de derechos no previstos en el ordenamiento jurídico o manifiestamente carentes de fundamento, aunque:",
+   "o": [
+    "la Administración podrá abstenerse de resolver so pretexto de silencio, oscuridad o insuficiencia de los preceptos legales aplicables al caso",
+    "en ningún caso podrá la Administración abstenerse de resolver so pretexto de silencio, oscuridad o insuficiencia de los preceptos legales aplicables al caso",
+    "la Administración únicamente podrá abstenerse de resolver cuando los preceptos legales aplicables resulten insuficientes",
+    "ninguna es correcta"
+   ],
+   "c": 1,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 88.5 de la LPAC."
+  },
+  {
+   "n": "20",
+   "t": "Procedimiento administrativo",
+   "p": "A tenor de lo dispuesto en el art. 88.6 de la LPAC, servirá de motivación a la resolución cuando se incorporen al texto de la misma:",
+   "o": [
+    "la valoración de informes o dictámenes emitidos durante el procedimiento",
+    "la remisión de informes o dictámenes al órgano competente",
+    "la incorporación de informes o dictámenes al expediente",
+    "la aceptación de informes o dictámenes"
+   ],
+   "c": 3,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 88.6 de la LPAC."
+  }
+ ]
+}

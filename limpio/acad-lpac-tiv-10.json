@@ -1,0 +1,272 @@
+{
+ "ex": "acad-lpac-tiv-10",
+ "op": "AUX",
+ "academia": true,
+ "bloque": "Ley 39/2015 (LPAC)",
+ "titulo": "LPAC (Título IV) · test 10",
+ "fecha": "2026-12-09",
+ "plantilla": "plantilla de la academia",
+ "nota": "Test de academia · con plantilla",
+ "preg": [
+  {
+   "n": "1",
+   "t": "Procedimiento administrativo",
+   "p": "Respecto de lo establecido en el art. 94.5 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas (en adelante LPAC), cuando la cuestión suscitada por la incoación del procedimiento entrañe interés general o sea conveniente sustanciarla para su definición y esclarecimiento, la Administración:",
+   "o": [
+    "podrá limitar los efectos del desistimiento o la renuncia al interesado y seguirá el procedimiento",
+    "deberá limitar los efectos del desistimiento o la renuncia al interesado y seguirá el procedimiento",
+    "podrá limitar los efectos del desistimiento o la renuncia al interesado y deberá iniciar un nuevo procedimiento",
+    "deberá aceptar plenamente el desistimiento o la renuncia y declarar concluso el procedimiento"
+   ],
+   "c": 0,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 94.5 de la LPAC."
+  },
+  {
+   "n": "2",
+   "t": "Procedimiento administrativo",
+   "p": "Según el art. 95.1 de la LPAC, en los procedimientos iniciados a solicitud del interesado, cuando se produzca su paralización por causa imputable al mismo, la Administración:",
+   "o": [
+    "le advertirá que, transcurrido un mes, se producirá la caducidad del procedimiento",
+    "le advertirá que, transcurridos dos meses, se producirá la caducidad del procedimiento",
+    "le advertirá que, transcurridos tres meses, se producirá la caducidad del procedimiento",
+    "le advertirá que, transcurridos seis meses, se producirá la caducidad del procedimiento"
+   ],
+   "c": 2,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 95.1 de la LPAC."
+  },
+  {
+   "n": "3",
+   "t": "Procedimiento administrativo",
+   "p": "De conformidad con el art. 95.1 de la LPAC, contra la resolución que declare la caducidad:",
+   "o": [
+    "procederán los recursos disponibles",
+    "no procederá ningún recurso",
+    "procederán los recursos pertinentes",
+    "se archivará el procedimiento sin posibilidad de recurso"
+   ],
+   "c": 2,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 95.1 de la LPAC."
+  },
+  {
+   "n": "4",
+   "t": "Procedimiento administrativo",
+   "p": "De acuerdo con el art. 95.2 de la LPAC, la caducidad del procedimiento:",
+   "o": [
+    "podrá acordarse por la simple inactividad del interesado en la cumplimentación de cualquier trámite, con independencia de que sea indispensable para dictar resolución",
+    "no podrá acordarse por la simple inactividad del interesado en la cumplimentación de trámites, aunque sean indispensables para dictar resolución",
+    "podrá acordarse por la simple inactividad del interesado en la cumplimentación de trámites, siempre que no sean indispensables para dictar resolución",
+    "no podrá acordarse por la simple inactividad del interesado en la cumplimentación de trámites, siempre que no sean indispensables para dictar resolución"
+   ],
+   "c": 3,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 95.2 de la LPAC."
+  },
+  {
+   "n": "5",
+   "t": "Procedimiento administrativo",
+   "p": "A tenor de lo dispuesto en el art. 95.3 de la LPAC, la caducidad:",
+   "o": [
+    "producirá por sí sola la prescripción de las acciones del particular o de la Administración y los procedimientos caducados interrumpirán el plazo de prescripción",
+    "no producirá por sí sola la prescripción de las acciones del particular o de la Administración, pero los procedimientos caducados no interrumpirán el plazo de prescripción",
+    "producirá por sí sola la prescripción de las acciones del particular o de la Administración, pero los procedimientos caducados no interrumpirán el plazo de prescripción",
+    "no producirá por sí sola la prescripción de las acciones del particular o de la Administración, pero los procedimientos caducados interrumpirán el plazo de prescripción"
+   ],
+   "c": 1,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 95.3 de la LPAC."
+  },
+  {
+   "n": "6",
+   "t": "Procedimiento administrativo",
+   "p": "Respecto de lo establecido en el art. 95.3 de la LPAC, en los casos en los que sea posible la iniciación de un nuevo procedimiento por no haberse producido la prescripción:",
+   "o": [
+    "solo podrán incorporarse al nuevo procedimiento los actos y trámites realizados con posterioridad a la declaración de caducidad",
+    "no podrán incorporarse a éste los actos y trámites cuyo contenido se hubiera mantenido igual de no haberse producido la caducidad",
+    "podrán incorporarse a éste los actos y trámites cuyo contenido se hubiera mantenido igual de no haberse producido la caducidad",
+    "deberán incorporarse a éste los actos y trámites cuyo contenido se hubiera mantenido igual de no haberse producido la caducidad"
+   ],
+   "c": 2,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 95.3 de la LPAC."
+  },
+  {
+   "n": "7",
+   "t": "Procedimiento administrativo",
+   "p": "Según el art. 95.3 de la LPAC, en el nuevo procedimiento deberán cumplimentarse los trámites de:",
+   "o": [
+    "alegaciones",
+    "proposición de prueba",
+    "audiencia al interesado",
+    "todas son correctas"
+   ],
+   "c": 3,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 95.3 de la LPAC."
+  },
+  {
+   "n": "8",
+   "t": "Procedimiento administrativo",
+   "p": "De conformidad con el art. 95.4 de la LPAC, podrá no ser aplicable la caducidad en el supuesto de que la cuestión suscitada afecte:",
+   "o": [
+    "al interés general, o fuera conveniente sustanciarla para su definición y esclarecimiento",
+    "exclusivamente a los intereses particulares del interesado",
+    "al interés general y fuera imprescindible sustanciarla para su resolución",
+    "al interés general, aunque no resulte conveniente sustanciarla para su definición y esclarecimiento"
+   ],
+   "c": 0,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 95.4 de la LPAC."
+  },
+  {
+   "n": "9",
+   "t": "Procedimiento administrativo",
+   "p": "De acuerdo con el art. 96.1 de la LPAC, las Administraciones Públicas podrán acordar la tramitación simplificada:",
+   "o": [
+    "de oficio o a solicitud del interesado, únicamente cuando concurran razones de interés público",
+    "de oficio o a solicitud del interesado, cuando razones de general o la falta de complejidad del procedimiento así lo justifiquen",
+    "de oficio o a solicitud del interesado, cuando razones de interés público o la falta de complejidad del procedimiento así lo aconsejen",
+    "de oficio o a solicitud del interesado, cuando razones de interés público y la falta de complejidad del procedimiento así lo aconsejen"
+   ],
+   "c": 2,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 96.1 de la LPAC."
+  },
+  {
+   "n": "10",
+   "t": "Procedimiento administrativo",
+   "p": "A tenor de lo dispuesto en el art. 96.1 de la LPAC, el órgano competente para su tramitación podrá acordar continuar con arreglo a la tramitación ordinaria:",
+   "o": [
+    "en cualquier momento del procedimiento anterior a su iniciación",
+    "durante la fase de instrucción y antes de su resolución",
+    "al inicio del procedimiento y antes de su resolución",
+    "en cualquier momento del procedimiento anterior a su resolución"
+   ],
+   "c": 3,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 96.1 de la LPAC."
+  },
+  {
+   "n": "11",
+   "t": "Procedimiento administrativo",
+   "p": "Respecto de lo establecido en el art. 96.2 de la LPAC, cuando la Administración acuerde de oficio la tramitación simplificada del procedimiento deberá notificarlo a los interesados y si alguno de ellos manifestara su oposición expresa, la Administración:",
+   "o": [
+    "deberá seguir la tramitación ordinaria",
+    "deberá seguir la tramitación simplificada",
+    "deberá suspenderse la tramitación del procedimiento",
+    "deberá finalizarse el procedimiento sin continuar su tramitación"
+   ],
+   "c": 0,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 96.2 de la LPAC."
+  },
+  {
+   "n": "12",
+   "t": "Procedimiento administrativo",
+   "p": "Según el art. 96.3 de la LPAC, si el órgano competente aprecia que no concurre alguna de las razones previstas para la tramitación simplificada, respecto de la solicitud presentada por el interesado:",
+   "o": [
+    "podrá desestimar dicha solicitud, en el plazo de cinco días desde su presentación, sin que exista posibilidad de recurso por parte del interesado",
+    "podrá desestimar dicha solicitud, en el plazo de diez días desde su presentación, sin que exista posibilidad de recurso por parte del interesado",
+    "deberá desestimar dicha solicitud, en el plazo de cinco días desde su presentación, sin que exista posibilidad de recurso por parte del interesado",
+    "deberá desestimar dicha solicitud, en el plazo de diez días desde su presentación, sin que exista posibilidad de recurso por parte del interesado"
+   ],
+   "c": 0,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 96.3 de la LPAC."
+  },
+  {
+   "n": "13",
+   "t": "Procedimiento administrativo",
+   "p": "De conformidad con el art. 96.4 de la LPAC, en el caso de procedimientos en materia de responsabilidad patrimonial de las Administraciones Públicas, una vez iniciado el procedimiento administrativo, el órgano competente para su tramitación podrá acordar de oficio la suspensión del procedimiento general y la iniciación de un procedimiento simplificado cuando:",
+   "o": [
+    "considera inequívoca la relación de causalidad entre el funcionamiento del servicio público y la lesión, así como la valoración del daño y la estimación de la cuantía de la indemnización",
+    "considera probable la relación de causalidad entre el funcionamiento del servicio público y la lesión, así como la valoración del daño y la estimación de la cuantía de la indemnización",
+    "considera inequívoca la relación de causalidad entre el funcionamiento del servicio público y la lesión, así como la valoración del daño y el cálculo de la cuantía de la indemnización",
+    "considera inequívoca la relación de causalidad entre el funcionamiento del servicio público y la lesión, así como la valoración del daño y la determinación de la cuantía de la indemnización"
+   ],
+   "c": 2,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 96.4 de la LPAC."
+  },
+  {
+   "n": "14",
+   "t": "Procedimiento administrativo",
+   "p": "De acuerdo con el art. 96.5 de la LPAC, en el caso de procedimientos de naturaleza sancionadora, se podrá adoptar la tramitación simplificada del procedimiento cuando el órgano competente para iniciar el procedimiento considere que, de acuerdo con lo previsto en su normativa reguladora:",
+   "o": [
+    "existen elementos de juicio suficientes para calificar la infracción como leve, siempre que el interesado manifieste expresamente su conformidad",
+    "existen elementos de juicio suficientes para calificar la infracción como grave, siempre que el interesado manifieste expresamente su conformidad",
+    "existen elementos de juicio suficientes para calificar la infracción como leve, sin que quepa la oposición expresa por parte del interesado",
+    "existen elementos de juicio suficientes para calificar la infracción como grave, sin que quepa la oposición expresa por parte del interesado"
+   ],
+   "c": 2,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 96.5 de la LPAC."
+  },
+  {
+   "n": "15",
+   "t": "Procedimiento administrativo",
+   "p": "A tenor de lo dispuesto en el art. 96.6 de la LPAC, salvo que reste menos para su tramitación ordinaria, los procedimientos administrativos tramitados de manera simplificada:",
+   "o": [
+    "deberán ser resueltos en quince días, desde el inicio del procedimiento, con independencia de cuándo se notifique al interesado el acuerdo de tramitación simplificada del procedimiento",
+    "deberán ser resueltos en treinta días, desde el inicio del procedimiento, con independencia de cuándo se notifique al interesado el acuerdo de tramitación simplificada del procedimiento",
+    "deberán ser resueltos en quince días, a contar desde el siguiente al que se notifique al interesado el acuerdo de tramitación simplificada del procedimiento",
+    "deberán ser resueltos en treinta días, a contar desde el siguiente al que se notifique al interesado el acuerdo de tramitación simplificada del procedimiento"
+   ],
+   "c": 3,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 96.6 de la LPAC."
+  },
+  {
+   "n": "16",
+   "t": "Procedimiento administrativo",
+   "p": "Respecto de lo establecido en el art. 97.1 de la LPAC, las Administraciones Públicas no iniciarán ninguna actuación material de ejecución de resoluciones:",
+   "o": [
+    "que limite derechos de los particulares siempre que previamente haya sido adoptada la resolución que le sirva de fundamento jurídico",
+    "que limite derechos de los particulares sin que previamente haya sido adoptada la resolución aunque exista una norma de rango legal que lo autorice de forma directa",
+    "que limite derechos de los particulares sin que previamente haya sido adoptada la resolución que le sirva de fundamento jurídico",
+    "que limite derechos de los particulares con carácter provisional hasta que sea adoptada la resolución que le sirva de fundamento jurídico"
+   ],
+   "c": 2,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 97.1 de la LPAC."
+  },
+  {
+   "n": "17",
+   "t": "Procedimiento administrativo",
+   "p": "Según el art. 97.2 de la LPAC, el órgano que ordene un acto de ejecución material de resoluciones estará obligado a:",
+   "o": [
+    "comunicar al particular interesado la resolución que autorice la actuación administrativa",
+    "notificar al particular interesado la resolución que autorice la actuación administrativa",
+    "notificar al particular interesado el acuerdo de inicio de la actuación administrativa",
+    "poner en conocimiento del particular interesado la resolución mediante publicación oficial"
+   ],
+   "c": 1,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 97.2 de la LPAC."
+  },
+  {
+   "n": "18",
+   "t": "Procedimiento administrativo",
+   "p": "De conformidad con el art. 98.1 de la LPAC, los actos de las Administraciones Públicas sujetos al Derecho Administrativo serán inmediatamente ejecutivos, salvo que: (SEÑALA LA INCORRECTA)",
+   "o": [
+    "se produzca la suspensión de la ejecución del acto",
+    "se trate de una resolución que ponga fin a la vía administrativa y contra ella se haya interpuesto recurso administrativo",
+    "una disposición establezca lo contrario",
+    "se necesite aprobación o autorización superior"
+   ],
+   "c": 1,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 98.1 de la LPAC."
+  },
+  {
+   "n": "19",
+   "t": "Procedimiento administrativo",
+   "p": "De acuerdo con el art. 98.2 de la LPAC, las obligaciones de pago a la Hacienda Pública se efectuarán preferentemente mediante: (SEÑALA LA INCORRECTA)",
+   "o": [
+    "transferencia bancaria",
+    "tarjeta de crédito y débito",
+    "cheque bancario",
+    "domiciliación bancaria"
+   ],
+   "c": 2,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 98.2 de la LPAC."
+  },
+  {
+   "n": "20",
+   "t": "Procedimiento administrativo",
+   "p": "A tenor de lo dispuesto en el art. 99 de la LPAC, las Administraciones Públicas, a través de sus órganos competentes en cada caso, podrán procedera la ejecución forzosa de los actos administrativos:",
+   "o": [
+    "previo requerimiento al interesado, excepto en los supuestos en que se suspenda la ejecución de acuerdo con la Ley, o cuando la Constitución o la Ley exijan la intervención de un órgano judicial",
+    "previo apercibimiento, excepto en los supuestos en que se suspenda la ejecución de acuerdo con la Ley, o cuando la Constitución o la Ley exijan la intervención de un órgano judicial",
+    "previo requerimiento al interesado, salvo en los supuestos en que se suspenda la ejecución de acuerdo con la Ley, o cuando la Constitución o la Ley exijan la intervención de un órgano judicial",
+    "previo apercibimiento, salvo en los supuestos en que se suspenda la ejecución de acuerdo con la Ley, o cuando la Constitución o la Ley exijan la intervención de un órgano judicial"
+   ],
+   "c": 3,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 99 de la LPAC."
+  }
+ ]
+}

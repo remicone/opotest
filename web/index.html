@@ -482,7 +482,7 @@ function pantallaPregunta() {
       <span class="row" style="gap:12px">${T.alMomento ? '' : `<span class="muted small" id="reloj">⏱ ${reloj(tiempoTest())}</span>`}
       ${T.alMomento ? `<span class="muted small">${T.i + 1} / ${T.qs.length}</span>` : `<button class="back small" id="hoja">${T.i + 1} / ${T.qs.length} ▦</button>`}</span></div>
     <div class="prog"><i style="width:${(T.alMomento ? T.i : T.resp.filter(x => x !== null).length) / T.qs.length * 100}%"></i></div>
-    <div class="row between" style="align-items:flex-start"><div class="qmeta"><span class="tag">${esc(q.t)}</span><span class="tag">${esc(opNombre(q.op))}</span><span class="tag">${q.of ? 'Oficial ' + esc((ex.fecha || '').slice(0, 4)) : q.ac ? 'Academia · respuesta de Claude' : 'Nueva · no oficial'}</span></div>
+    <div class="row between" style="align-items:flex-start"><div class="qmeta"><span class="tag">${esc(q.t)}</span><span class="tag">${esc(opNombre(q.op))}</span><span class="tag">${q.of ? 'Oficial ' + esc((ex.fecha || '').slice(0, 4)) : q.ac ? (ex.plantilla && !/sin plantilla/.test(ex.plantilla) ? 'Academia · plantilla de la academia' : 'Academia · respuesta de Claude') : 'Nueva · no oficial'}</span></div>
       <button class="marca ${S.marcadas.includes(q.id) ? 'on' : ''}" id="marca">${S.marcadas.includes(q.id) ? '★ Marcada' : '☆ Marcar'}</button></div>
     ${bloqueSupuesto(q, T.supAbierto !== q.s)}
     <div class="qtext">${esc(q.p)}${q.cod ? `<code>${esc(q.cod)}</code>` : ''}</div>
@@ -612,14 +612,15 @@ function pantallaOficiales() {
   $app.querySelectorAll('[data-e]').forEach(b => b.onclick = () => { empezar('oficial', b.dataset.e); });
 }
 
-// tests de academia (sin plantilla: las respuestas y explicaciones son de Claude, comprobadas con el BOE)
+// tests de academia (respuesta: plantilla de la academia, leída de la negrita del PDF; explicaciones de Claude)
 const examenesAcademia = () => B.examenes.filter(e => e.acad && P.ops.includes(e.op) && (S.op === 'ALL' || e.op === S.op));
 function pantallaAcademia() {
-  const exs = examenesAcademia();
+  const ORDEN = ['Constitución y ordenamiento jurídico', 'Estatuto de Autonomía de Aragón', 'Ley 39/2015 (LPAC)', 'TREBEP (Empleado público)'];
+  const exs = examenesAcademia().slice().sort((a, b) => ((ORDEN.indexOf(a.bloque) + 1) || 99) - ((ORDEN.indexOf(b.bloque) + 1) || 99) || a.titulo.localeCompare(b.titulo, 'es', { numeric: true }));
   const mejor = id => { const h = S.hist.filter(x => x.m === 'academia' && x.ex === id); return h.length ? Math.max(...h.map(x => x.nota)) : null; };
   const bloques = [...new Set(exs.map(e => e.bloque || 'Otros'))];
   render(`<div class="stack"><div class="top"><button class="back" id="volver">‹ Inicio</button></div>
-    <h1>Tests de academia</h1><p class="muted">Tests completos de la academia, en su orden. No traen plantilla: la respuesta y la explicación las ha puesto Claude comprobando cada artículo en el BOE. Ante la duda, manda la norma.</p>
+    <h1>Tests de academia</h1><p class="muted">Tests completos de la academia, en su orden. La respuesta correcta es la de la plantilla de la academia. Las explicaciones las ha puesto Claude comprobando el artículo en el BOE (en los tests más nuevos, de momento, solo el artículo en que se basa).</p>
     ${bloques.map(bl => `<h2 style="margin:8px 0 0">${esc(bl)}</h2>${exs.filter(e => (e.bloque || 'Otros') === bl).map(e => { const m = mejor(e.id); return `<button class="card" style="width:100%;text-align:left" data-e="${e.id}">
       <div class="row between"><b>${esc(e.titulo)}</b>${m !== null ? `<span class="badge done">${m.toFixed(1)}</span>` : ''}</div>
       <p class="muted small">${e.n} preguntas${e.nota ? ' · ' + esc(e.nota) : ''}</p></button>`; }).join('')}`).join('')}

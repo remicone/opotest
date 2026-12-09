@@ -1,0 +1,272 @@
+{
+ "ex": "acad-trebep-9",
+ "op": "AUX",
+ "academia": true,
+ "bloque": "TREBEP (Empleado público)",
+ "titulo": "TREBEP · test 9",
+ "fecha": "2026-12-09",
+ "plantilla": "plantilla de la academia",
+ "nota": "Test de academia · con plantilla",
+ "preg": [
+  {
+   "n": "1",
+   "t": "Empleado público (EBEP)",
+   "p": "De acuerdo con el art. 49 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público (en adelante “TREBEP”), en el caso del disfrute interrumpido del permiso por el cuidado de menor se requerirá, para cada período de disfrute, un preaviso de:",
+   "o": [
+    "al menos díez días y se realizará por días naturales",
+    "al menos díez días y se realizará por semanas completas",
+    "al menos quince días y se realizará por días naturales",
+    "al menos quince días y se realizará por semanas completas"
+   ],
+   "c": 3,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 49 del TREBEP."
+  },
+  {
+   "n": "2",
+   "t": "Empleado público (EBEP)",
+   "p": "Según lo establecido en el art. 49 del TREBEP, en el caso de las semanas a que se refiere el párrafo 3.º, cuando concurran en ambas personas progenitoras, adoptantes, o acogedoras, por el mismo sujeto y hecho causante, y el período solicitado altere seriamente el correcto funcionamiento de la unidad de la administración en la que ambas presten servicios, esta podrá aplazar la concesión del permiso:",
+   "o": [
+    "por un período de díez días, justificándolo por escrito",
+    "por un período de quince días, justificándolo por escrito",
+    "por un período igual al solicitado, pero sustituyendo el disfrute por compensación económica",
+    "por un período razonable, justificándolo por escrito y después de haber ofrecido una alternativa de disfrute más flexible"
+   ],
+   "c": 3,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 49 del TREBEP."
+  },
+  {
+   "n": "3",
+   "t": "Empleado público (EBEP)",
+   "p": "A tenor de lo dispuesto en el art. 49 del TREBEP, en el permiso por adopción, por guarda con fines de adopción, o acogimiento, tanto temporal como permanente, si fuera necesario el desplazamiento previo de los progenitores al país de origen del adoptado, en los casos de adopción o acogimiento internacional, se tendrá derecho, además:",
+   "o": [
+    "a un permiso de hasta dos meses de duración, pero sin retribución alguna",
+    "a un permiso de hasta dos meses de duración, percibiendo durante este periodo exclusivamente las retribuciones básicas",
+    "a un permiso de hasta tres meses de duración, pero sin retribución alguna",
+    "a un permiso de hasta tres meses de duración, percibiendo durante este periodo exclusivamente las retribuciones básicas"
+   ],
+   "c": 1,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 49 del TREBEP."
+  },
+  {
+   "n": "4",
+   "t": "Empleado público (EBEP)",
+   "p": "Respecto de lo que establece el art. 49 del TREBEP, con independencia del permiso previsto en el párrafo anterior y para el supuesto contemplado en dicho párrafo, el permiso por adopción, guarda con fines de adopción o acogimiento, tanto temporal como permanente, podrá iniciarse:",
+   "o": [
+    "hasta dos semanas antes de la resolución judicial por la que se constituya la adopción o la decisión administrativa o judicial de acogimiento",
+    "hasta cuatro semanas antes de la resolución judicial por la que se constituya la adopción o la decisión administrativa o judicial de acogimiento",
+    "dos semanas después de la resolución judicial por la que se constituya la adopción o la decisión administrativa o judicial de acogimiento",
+    "hasta un mes antes de la resolución judicial por la que se constituya la adopción o la decisión administrativa o judicial de acogimiento"
+   ],
+   "c": 1,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 49 del TREBEP."
+  },
+  {
+   "n": "5",
+   "t": "Empleado público (EBEP)",
+   "p": "De conformidad con el art. 49 del TREBEP, los supuestos de adopción, guarda con fines de adopción o acogimiento, tanto temporal como permanente, previstos en este artículo serán los que así se establezcan en el Código Civil o en las leyes civiles de las comunidades autónomas que los regulen, debiendo tener el acogimiento temporal una duración:",
+   "o": [
+    "no inferior a un año",
+    "de un año",
+    "no inferior a seis meses",
+    "de seis meses"
+   ],
+   "c": 0,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 49 del TREBEP."
+  },
+  {
+   "n": "6",
+   "t": "Empleado público (EBEP)",
+   "p": "De acuerdo con el art. 49 del TREBEP, durante el disfrute de este permiso, una vez finalizado el período de descanso obligatorio:",
+   "o": [
+    "no se podrá participar en los cursos de formación que convoque la Administración",
+    "se podrá participar en los cursos de formación que convoque la Administración",
+    "no se podrá participar en los cursos de formación relacionados con las funciones del puesto, salvo que exista informe favorable del superior jerárquico",
+    "se podrá participar en cursos de formación relacionados con las funciones del puesto, previa autorización"
+   ],
+   "c": 1,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 49 del TREBEP."
+  },
+  {
+   "n": "7",
+   "t": "Empleado público (EBEP)",
+   "p": "Según lo establecido en el art. 49 del TREBEP, en caso de fallecimiento del progenitor distinto de la madre biológica, el otro progenitor:",
+   "o": [
+    "deberá hacer uso de la totalidad o, en su caso, de la parte que reste de permiso",
+    "podrá hacer uso de la totalidad o, en su caso, de la parte que reste de permiso",
+    "no podrá hacer uso de la totalidad o, en su caso, de la parte que reste de permiso",
+    "podrá hacer uso únicamente de la mitad del período de permiso pendiente"
+   ],
+   "c": 1,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 49 del TREBEP."
+  },
+  {
+   "n": "8",
+   "t": "Empleado público (EBEP)",
+   "p": "A tenor de lo dispuesto en el art. 49 del TREBEP, en el caso de que se optara por el disfrute del presente permiso con posterioridad a la semana dieciséis del permiso por nacimiento, si el progenitor que disfruta de este último permiso hubiere solicitado la acumulación del tiempo de lactancia de un hijo menor de doce meses en jornadas completas del apartado f) del artículo 48, será:",
+   "o": [
+    "al inicio de ese período cuando se dará comienzo al cómputo del periodo de las doce semanas restantes del permiso del progenitor diferente de la madre biológica",
+    "a la finalización de ese período cuando se dará inicio automáticamente al cómputo del periodo de las doce semanas restantes del permiso del progenitor diferente de la madre biológica",
+    "en el momento en que se solicite la acumulación de ese período cuando se dará inicio al cómputo del periodo de las doce semanas restantes del permiso del progenitor diferente de la madre biológica",
+    "a la finalización de ese período cuando se dará inicio al cómputo del periodo de las doce semanas restantes del permiso del progenitor diferente de la madre biológica"
+   ],
+   "c": 3,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 49 del TREBEP."
+  },
+  {
+   "n": "9",
+   "t": "Empleado público (EBEP)",
+   "p": "Respecto de lo que establece el art. 49 del TREBEP, en los casos previstos en los apartados a), b), y c) el tiempo transcurrido durante el disfrute de estos permisos se computará como de servicio efectivo a todos los efectos, garantizándose la plenitud de derechos económicos de la funcionaria y, en su caso, del otro progenitor funcionario, durante todo el periodo de duración del permiso, y, en su caso, durante los periodos posteriores al disfrute de este, si de acuerdo con la normativa aplicable:",
+   "o": [
+    "el derecho a percibir cualquier concepto retributivo quedará suspendido durante el periodo de disfrute del permiso",
+    "el derecho a percibir algún concepto retributivo se determina en función del periodo de disfrute del permiso",
+    "el derecho a percibir los conceptos retributivos se determina exclusivamente por el tiempo de servicio efectivo, excluyendo el periodo de permiso",
+    "el derecho a percibir determinados conceptos retributivos exigirá la prestación efectiva de servicios durante el permiso"
+   ],
+   "c": 1,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 49 del TREBEP."
+  },
+  {
+   "n": "10",
+   "t": "Empleado público (EBEP)",
+   "p": "De conformidad con el art. 49 del TREBEP, los funcionarios que hayan hecho uso del permiso por nacimiento, adopción, guarda con fines de adopción o acogimiento, tanto temporal como permanente, tendrán derecho, una vez finalizado el periodo de permiso, a reintegrarse a su puesto de trabajo en términos y condiciones:",
+   "o": [
+    "que no les resulten menos favorables al disfrute del permiso, solo pudiendo aplicar las mejoras en condiciones de trabajo previas al disfrute del permiso",
+    "que les resulten favorables al disfrute del permiso, sin beneficiarse de cualquier mejora en las condiciones de trabajo a las que hubieran podido tener derecho durante su ausencia",
+    "que no les resulten menos favorables al disfrute del permiso, así como a beneficiarse de cualquier mejora en las condiciones de trabajo a las que hubieran podido tener derecho durante su ausencia",
+    "que no les resulten menos favorables al disfrute del permiso, condicionando la aplicación de mejoras a la autorización expresa de la jefatura de servicio"
+   ],
+   "c": 2,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 49 del TREBEP."
+  },
+  {
+   "n": "11",
+   "t": "Empleado público (EBEP)",
+   "p": "De acuerdo con el art. 49 del TREBEP, permiso por razón de violencia de género o de violencia sexual sobre la mujer funcionaria: las faltas de asistencia de las funcionarias víctimas de violencia de género o de violencia sexual, totales o parciales:",
+   "o": [
+    "serán consideradas injustificadas si no se presentan informes médicos o sociales previos al disfrute del permiso",
+    "tendrán la consideración de justificadas si existe autorización expresa de la jefatura de servicio",
+    "tendrán la consideración de justificadas por el tiempo y en las condiciones en que así lo determinen los servicios sociales de atención o de salud según proceda",
+    "tendrán la consideración de justificadas solo a efectos administrativos, sin que se computen a efectos de derechos económicos o de servicio efectivo"
+   ],
+   "c": 2,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 49 del TREBEP."
+  },
+  {
+   "n": "12",
+   "t": "Empleado público (EBEP)",
+   "p": "Según lo establecido en el art. 49 del TREBEP, las funcionarias víctimas de violencia sobre la mujer o de violencia sexual, para hacer efectiva su protección o su derecho de asistencia social integral, en los términos que para estos supuestos establezca el plan de igualdad de aplicación o, en su defecto, la Administración pública competente en cada caso:",
+   "o": [
+    "tendrán derecho a la reducción de la jornada con disminución proporcional de la retribución, o la reordenación del tiempo de trabajo, a través de la adaptación del horario, de la aplicación del horario flexible o de otras formas de ordenación del tiempo de trabajo que sean aplicables",
+    "tendrán derecho a la reducción de la jornada sin disminución proporcional de la retribución, o la reordenación del tiempo de trabajo, a través de la adaptación del horario, de la aplicación del horario flexible o de otras formas de ordenación del tiempo de trabajo que sean aplicables",
+    "podrán modificar su jornada o su horario únicamente si lo autoriza expresamente la jefatura de servicio",
+    "no tendrán derecho a la reducción de la jornada con disminución proporcional de la retribución, o la reordenación del tiempo de trabajo, a través de la adaptación del horario, de la aplicación del horario flexible o de otras formas de ordenación del tiempo de trabajo que sean aplicables"
+   ],
+   "c": 0,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 49 del TREBEP."
+  },
+  {
+   "n": "13",
+   "t": "Empleado público (EBEP)",
+   "p": "A tenor de lo dispuesto en el art. 49 del TREBEP, permiso por cuidado de hijo menor, afectado por cáncer u otra enfermedad grave: el funcionario tendrá derecho, siempre que ambas personas progenitoras, adoptantes, guardadoras con fines de adopción o acogedoras de carácter permanente trabajen:",
+   "o": [
+    "a una reducción de la jornada de trabajo de al menos la mitad de la duración de aquélla, percibiendo las retribuciones íntegras, como máximo, hasta que el hijo o persona que hubiere sido objeto de acogimiento permanente o guarda con fines de adopción cumpla los 18 años",
+    "a una reducción de la jornada de trabajo de al menos la mitad de la duración de aquélla, percibiendo las retribuciones íntegras, como máximo, hasta que el hijo o persona que hubiere sido objeto de acogimiento permanente o guarda con fines de adopción cumpla los 21 años",
+    "a una reducción de la jornada de trabajo de al menos la mitad de la duración de aquélla, percibiendo las retribuciones íntegras, como máximo, hasta que el hijo o persona que hubiere sido objeto de acogimiento permanente o guarda con fines de adopción cumpla los 23 años",
+    "a una reducción de la jornada de trabajo de al menos la mitad de la duración de aquélla, percibiendo las retribuciones íntegras, como máximo, hasta que el hijo o persona que hubiere sido objeto de acogimiento permanente o guarda con fines de adopción cumpla los 25 años"
+   ],
+   "c": 2,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 49 del TREBEP."
+  },
+  {
+   "n": "14",
+   "t": "Empleado público (EBEP)",
+   "p": "Respecto de lo que establece el art. 49 del TREBEP, no obstante, cumplidos los 18 años, en los supuestos en que el padecimiento del cáncer o enfermedad grave haya sido diagnosticado antes de alcanzar la mayoría de edad:",
+   "o": [
+    "se podrá reconocer el derecho a la reducción de jornada sin que exista limitación por edad",
+    "se podrá reconocer el derecho a la reducción de jornada hasta que la persona a su cargo cumpla los 20 años",
+    "se podrá reconocer el derecho a la reducción de jornada hasta que la persona a su cargo cumpla los 21 años",
+    "se podrá reconocer el derecho a la reducción de jornada hasta que la persona a su cargo cumpla los 23 años"
+   ],
+   "c": 3,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 49 del TREBEP."
+  },
+  {
+   "n": "15",
+   "t": "Empleado público (EBEP)",
+   "p": "De conformidad con el art. 49 del TREBEP, para hacer efectivo su derecho a la protección y a la asistencia social integral, los funcionarios que hayan sufrido daños físicos o psíquicos como consecuencia de la actividad terrorista, su cónyuge o persona con análoga relación de afectividad, y los hijos de los heridos y fallecidos, siempre que ostenten la condición de funcionarios y de víctimas del terrorismo de acuerdo con la legislación vigente, tendrán derecho:",
+   "o": [
+    "a la reducción de la jornada con retribución íntegra, o a la reordenación del tiempo de trabajo, a través de la adaptación del horario, de la aplicación del horario flexible o de otras formas de ordenación del tiempo de trabajo que sean aplicables",
+    "a la reducción de la jornada con disminución proporcional de la retribución, o a la reordenación del tiempo de trabajo, a través de la adaptación del horario, de la aplicación del horario flexible o de otras formas de ordenación del tiempo de trabajo que sean aplicables",
+    "a la reducción de la jornada con disminución parcial de la retribución, o a la reordenación del tiempo de trabajo, mediante teletrabajo o adaptación de horarios",
+    "a la reducción de la jornada con ajuste proporcional de salario según las horas trabajadas, o a la reorganización del horario únicamente durante hospitalización"
+   ],
+   "c": 1,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 49 del TREBEP."
+  },
+  {
+   "n": "16",
+   "t": "Empleado público (EBEP)",
+   "p": "De acuerdo con el art. 49 del TREBEP, permiso parental para el cuidado de hijo, hija o menor acogido por tiempo superior a un año, hasta el momento en que el menor cumpla ocho años:",
+   "o": [
+    "no tendrá carácter retribuido y tendrá una duración no superior a doce semanas, continuas o discontinuas, podrá disfrutarse a tiempo completo, o en régimen de jornada a tiempo parcial, cuando las necesidades del servicio lo permitan y conforme a los términos que reglamentariamente se establezcan",
+    "tendrá carácter retribuido y tendrá una duración no superior a doce semanas, continuas o discontinuas, podrá disfrutarse a tiempo completo, o en régimen de jornada a tiempo parcial, cuando las necesidades del servicio lo permitan y conforme a los términos que reglamentariamente se establezcan",
+    "no tendrá carácter retribuido y tendrá una duración no superior a ocho semanas, continuas o discontinuas, podrá disfrutarse a tiempo completo, o en régimen de jornada a tiempo parcial, cuando las necesidades del servicio lo permitan y conforme a los términos que reglamentariamente se establezcan",
+    "tendrá carácter retribuido y tendrá una duración no superior a ocho semanas, continuas o discontinuas, podrá disfrutarse a tiempo completo, o en régimen de jornada a tiempo parcial, cuando las necesidades del servicio lo permitan y conforme a los términos que reglamentariamente se establezcan"
+   ],
+   "c": 2,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 49 del TREBEP."
+  },
+  {
+   "n": "17",
+   "t": "Empleado público (EBEP)",
+   "p": "Según lo establecido en el art. 50.1 del TREBEP, los funcionarios públicos tendrán derecho a disfrutar, durante cada año natural, de unas vacaciones retribuidas:",
+   "o": [
+    "de veintidós días hábiles, o de los días que correspondan proporcionalmente si el tiempo de servicio durante el año fue menor",
+    "de veintiocho días hábiles, o de los días que correspondan proporcionalmente si el tiempo de servicio durante el año fue menor",
+    "de treinta días hábiles, o de los días que correspondan proporcionalmente si el tiempo de servicio durante el año fue menor",
+    "de un mes, o de los días que correspondan proporcionalmente si el tiempo de servicio durante el año fue menor"
+   ],
+   "c": 0,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 50.1 del TREBEP."
+  },
+  {
+   "n": "18",
+   "t": "Empleado público (EBEP)",
+   "p": "A tenor de lo dispuesto en el art. 50.2 del TREBEP, cuando las situaciones de permiso de maternidad, incapacidad temporal, riesgo durante la lactancia o riesgo durante el embarazo impidan iniciar el disfrute de las vacaciones dentro del año natural al que correspondan, o una vez iniciado el periodo vacacional sobreviniera una de dichas situaciones, el periodo vacacional:",
+   "o": [
+    "se podrá disfrutar antes de que haya terminado el año natural a que correspondan, siempre que no hayan transcurrido más de doce meses a partir del final del año en que se hayan originado",
+    "se podrá disfrutar aunque haya terminado el año natural a que correspondan y siempre que no hayan transcurrido más de doce meses a partir del final del año en que se hayan originado",
+    "se podrá disfrutar antes de que haya terminado el año natural a que correspondan, siempre que no hayan transcurrido más de dieciocho meses a partir del final del año en que se hayan originado",
+    "se podrá disfrutar aunque haya terminado el año natural a que correspondan y siempre que no hayan transcurrido más de dieciocho meses a partir del final del año en que se hayan originado"
+   ],
+   "c": 3,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 50.2 del TREBEP."
+  },
+  {
+   "n": "19",
+   "t": "Empleado público (EBEP)",
+   "p": "Respecto de lo que establece el art. 50.3 del TREBEP, el período de vacaciones anuales retribuidas de los funcionarios públicos:",
+   "o": [
+    "puede ser sustituido por una cuantía económica, y en los casos de renuncia voluntaria deberá garantizarse la retribución económica de las vacaciones devengadas",
+    "no puede ser sustituido por una cuantía económica, salvo en los casos de renuncia voluntaria que deberá garantizarse la retribución de las vacaciones devengadas",
+    "no puede ser sustituido por una cuantía económica, y en los casos de renuncia voluntaria deberá garantizarse en todo caso el disfrute de las vacaciones devengadas",
+    "ninguna es correcta"
+   ],
+   "c": 2,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 50.3 del TREBEP."
+  },
+  {
+   "n": "20",
+   "t": "Empleado público (EBEP)",
+   "p": "De conformidad con el art. 50.3 del TREBEP, en los casos de conclusión de la relación de servicios de los funcionarios públicos por causas ajenas a la voluntad de estos, tendrán derecho:",
+   "o": [
+    "a exigir el disfrute de las vacaciones devengadas y no disfrutadas; y en particular, en los casos de jubilación por incapacidad permanente o por fallecimiento, hasta un máximo de doce meses",
+    "a solicitar el abono de una compensación económica por las vacaciones devengadas y no disfrutadas; y en particular, en los casos de jubilación por incapacidad permanente o por fallecimiento, hasta un máximo de doce meses",
+    "a exigir el disfrute de las vacaciones devengadas y no disfrutadas; y en particular, en los casos de jubilación por incapacidad permanente o por fallecimiento, hasta un máximo de dieciocho meses",
+    "a solicitar el abono de una compensación económica por las vacaciones devengadas y no disfrutadas; y en particular, en los casos de jubilación por incapacidad permanente o por fallecimiento, hasta un máximo de dieciocho meses"
+   ],
+   "c": 3,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 50.3 del TREBEP."
+  }
+ ]
+}

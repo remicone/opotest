@@ -1,6 +1,6 @@
 {
  "titulo": "TEST ESTATUTO DE AUTONOMÍA DE ARAGÓN (TÍTULO V) 2",
- "archivo": "TEST ESTATUTO DE AUTONOMÍA DE ARAGÓN (TÍTULO V) 2 PREGUNTAS.pdf",
+ "archivo": "TEST ESTATUTO DE AUTONOMÍA DE ARAGÓN (TÍTULO V) 2 RESPUESTAS.pdf",
  "preg": [
   {
    "n": "1",
@@ -10,7 +10,8 @@
     "la potestad legislativa delegada por el Estado, la potestad reglamentaria, la función ejecutiva y el establecimiento de políticas propias",
     "la potestad legislativa, sin perjuicio del control de oportunidad ejercido por el Estado, la potestad reglamentaria bajo el control de los Jueces y Tribunales, la función ejecutiva y el establecimiento de políticas propias",
     "ninguna es correcta"
-   ]
+   ],
+   "c": 0
   },
   {
    "n": "2",
@@ -20,7 +21,8 @@
     "la determinación de las competencias de los municipios y demás entes locales con carácter básico; el régimen de los bienes locales y las modalidades de prestación de los servicios públicos locales, así como las relaciones para la cooperación y colaboración entre los entes locales y entre éstos y la Administración de la Comunidad Autónoma de Aragón.",
     "la determinación de las competencias de los municipios y demás entes locales en las materias de competencias de la Comunidad Autónoma de Aragón; el régimen de los bienes locales y las modalidades de prestación de los servicios públicos locales, así como las relaciones para la cooperación y colaboración entre los entes locales y entre éstos y la Administración de la Comunidad Autónoma de Aragón.",
     "la determinación de las competencias de los municipios y demás entes locales con carácter exclusivo; el régimen de los bienes locales y las modalidades de prestación de los servicios públicos locales, así como las relaciones para la cooperación y colaboración entre los entes locales y entre éstos y la Administración de la Comunidad Autónoma de Aragón."
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "3",
@@ -30,7 +32,8 @@
     "Juego, apuestas y casinos, incluidas las modalidades por medios informáticos y telemáticos, cuando la actividad se desarrolle exclusivamente en Aragón.",
     "Juego, apuestas y casinos, incluidas las modalidades por medios informáticos y telemáticos, cuando la actividad se desarrolle desde Aragón.",
     "Juego, apuestas y casinos, incluidas las modalidades por medios informáticos y telemáticos, cuando la actividad se desarrolle sobre competiciones aragonesas."
-   ]
+   ],
+   "c": 1
   },
   {
    "n": "4",
@@ -40,7 +43,8 @@
     "exclusiva en enseñanza en toda su extensión, niveles y grados, modalidades y especialidades, que, en todo caso, incluye la ordenación del sector de la enseñanza y de la actividad docente y educativa, su programación, inspección y evaluación, entre otros.",
     "ejecutiva en enseñanza en toda su extensión, niveles y grados, modalidades y especialidades, que, en todo caso, incluye la ordenación del sector de la enseñanza y de la actividad docente y educativa, su programación, inspección y evaluación, entre otros.",
     "ninguna es correcta"
-   ]
+   ],
+   "c": 0
   },
   {
    "n": "5",
@@ -50,7 +54,8 @@
     "por el Estado, de conformidad con las leyes de la Comunidad Autónoma",
     "por la Comunidad Autónoma, de conformidad con las leyes del Estado y de desarrollo dictadas por la Comunidad Autónoma",
     "por la Comunidad Autónoma, de conformidad con sus propias leyes"
-   ]
+   ],
+   "c": 0
   },
   {
    "n": "6",
@@ -60,7 +65,8 @@
     "compartida",
     "ejecutiva",
     "ninguna de las anteriores"
-   ]
+   ],
+   "c": 0
   },
   {
    "n": "7",
@@ -70,7 +76,8 @@
     "Sí, tiene la competencia compartida de regular el procedimiento administrativo derivado de las especialidades de la organización propia",
     "Sí, tiene la competencia ejecutiva de reglamentar el procedimiento administrativo derivado de las especialidades de la organización propia",
     "Sí, tiene la competencia compartida para el procedimiento administrativo común"
-   ]
+   ],
+   "c": 0
   },
   {
    "n": "8",
@@ -80,7 +87,8 @@
     "la Comunidad Autónoma de Aragón podrá dictar reglamentos, decretos legislativos y, en su caso, decretos-leyes, para la regulación de su propia competencia funcional y la organización de los servicios necesarios para ello",
     "la Comunidad Autónoma de Aragón podrá dictar legislación de desarrollo y normas reglamentarias para la regulación de su propia competencia funcional y la organización de los servicios necesarios para ello",
     "la Comunidad Autónoma de Aragón no podrá dictar normas reglamentarias para la regulación de su propia competencia funcional y la organización de los servicios necesarios para ello"
-   ]
+   ],
+   "c": 0
   },
   {
    "n": "9",
@@ -90,7 +98,8 @@
     "Colaboración con el Estado en la gestión del catastro",
     "Registro civil, que incluye la provisión de medios personales y materiales",
     "Todas son correctas"
-   ]
+   ],
+   "c": 3
   },
   {
    "n": "10",
@@ -100,7 +109,8 @@
     "compartida de Aragón",
     "ejecutiva de Aragón",
     "exclusiva del Estado"
-   ]
+   ],
+   "c": 0
   },
   {
    "n": "11",
@@ -110,7 +120,8 @@
     "exclusiva en medios de comunicación social y servicios de contenido audiovisual financiados íntegramente por la Comunidad Autónoma, que incluye, en todo caso, crear y mantener su propia televisión, radio y prensa y, en general, cualquier medio de comunicación social para el cumplimiento de sus fines, respetando la autonomía local",
     "ejecutiva en medios de comunicación social y servicios de contenido audiovisual, que incluye, en todo caso, crear y mantener su propia televisión, radio y prensa y, en general, cualquier medio de comunicación social para el cumplimiento de sus fines, respetando la autonomía local",
     "ninguna es correcta"
-   ]
+   ],
+   "c": 0
   },
   {
    "n": "12",
@@ -120,7 +131,8 @@
     "Ejecutiva de Aragón",
     "Concurrente",
     "Ninguna de las anteriores"
-   ]
+   ],
+   "c": 3
   },
   {
    "n": "13",
@@ -130,7 +142,8 @@
     "Compartida",
     "Ejecutiva",
     "Exclusiva del Estado"
-   ]
+   ],
+   "c": 1
   },
   {
    "n": "14",
@@ -139,7 +152,8 @@
     "participará en la fijación de las demarcaciones correspondientes a las Notarías y a los Registros de la propiedad y mercantiles en Aragón, de acuerdo con lo previsto en las leyes generales del Estado",
     "fijará las demarcaciones correspondientes a las Notarías y a los Registros de la propiedad y mercantiles en Aragón, de acuerdo con lo previsto en las leyes generales del Estado",
     "ninguna es correcta"
-   ]
+   ],
+   "c": 0
   },
   {
    "n": "15",
@@ -149,7 +163,8 @@
     "En su caso, las especificaciones de los distintos títulos de competencia podrán considerarse excluyentes de otros posibles contenidos que deban considerarse incluidos en el título competencial respectivo, conforme a la Constitución.",
     "En todo caso, las especificaciones de los distintos títulos de competencia no son excluyentes de otros posibles contenidos que deban considerarse incluidos en el título competencial respectivo, conforme a la Constitución y al presente Estatuto.",
     "Ninguna es correcta"
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "16",
@@ -159,7 +174,8 @@
     "el Derecho básico estatal será aplicable en con preferencia a cualquier otro, en los términos previstos en la Constitución y este Estatuto.",
     "el Derecho del estado quedará derogado",
     "todas son correctas"
-   ]
+   ],
+   "c": 0
   },
   {
    "n": "17",
@@ -169,7 +185,8 @@
     "En las competencias compartidas, la Comunidad Autónoma precisará normativamente los objetivos de las subvenciones territorializables de la Administración central y de la Unión Europea, completando las condiciones de otorgamiento, y asumiendo toda la gestión incluyendo la tramitación y la concesión.",
     "En las competencias compartidas, corresponderá a la Comunidad Autónoma la gestión de las subvenciones territorializables, que incluye su tramitación y concesión.",
     "Ninguna es correcta"
-   ]
+   ],
+   "c": 1
   },
   {
    "n": "18",
@@ -179,7 +196,8 @@
     "Corresponde a la Junta de Seguridad",
     "Corresponde a las Diputaciones Provinciales",
     "Corresponde al Ministerio del Interior"
-   ]
+   ],
+   "c": 0
   },
   {
    "n": "19",
@@ -189,7 +207,8 @@
     "en los casos en que el objeto de sus competencias tiene un alcance territorial superior al del territorio de Aragón, ejerce sus competencias sobre la parte de este objeto situada en su territorio",
     "en los casos en que el objeto de sus competencias tiene un alcance territorial superior al del territorio de Aragón, deberá coordinarse sobre la parte de este objeto situada en su territorio",
     "todas son correctas"
-   ]
+   ],
+   "c": 1
   },
   {
    "n": "20",
@@ -199,7 +218,8 @@
     "Ejecutiva",
     "Exclusiva de Aragón",
     "No es competencia de Aragón"
-   ]
+   ],
+   "c": 2
   }
  ]
 }

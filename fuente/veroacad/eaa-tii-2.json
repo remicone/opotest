@@ -1,6 +1,6 @@
 {
  "titulo": "TEST ESTATUTO DE AUTONOMÍA DE ARAGÓN (TÍTULO II) 2",
- "archivo": "TEST ESTATUTO DE AUTONOMÍA DE ARAGÓN (TÍTULO II) 2 PREGUNTAS.pdf",
+ "archivo": "TEST ESTATUTO DE AUTONOMÍA DE ARAGÓN (TÍTULO II) 2 RESPUESTAS.pdf",
  "preg": [
   {
    "n": "1",
@@ -10,7 +10,8 @@
     "razones imperiosas de interés general",
     "necesidad urgente y extraordinaria",
     "refundición de textos legales"
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "2",
@@ -20,7 +21,8 @@
     "el desarrollo de las instituciones reguladas en el título II",
     "el régimen electoral",
     "todas son correctas"
-   ]
+   ],
+   "c": 3
   },
   {
    "n": "3",
@@ -30,7 +32,8 @@
     "el Presupuesto de la Comunidad Autónoma",
     "la modificación de otras leyes de Cortes de Aragón",
     "todas son correctas"
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "4",
@@ -40,7 +43,8 @@
     "por el Presidente",
     "en el nombre del Rey, por el Presidente",
     "en el nombre del Rey, por el Presidente de las Cortes"
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "5",
@@ -50,7 +54,8 @@
     "en un plazo no superior a veinte días desde su aprobación",
     "en un plazo no superior a treinta días desde su aprobación",
     "en un plazo no superior a diez días desde su aprobación"
-   ]
+   ],
+   "c": 0
   },
   {
    "n": "6",
@@ -60,7 +65,8 @@
     "la fecha de publicación en el «Boletín Oficial del Estado»",
     "la fecha de publicación en el «Boletín Oficial de las Cortes de Aragón»",
     "ninguna es cierta"
-   ]
+   ],
+   "c": 0
   },
   {
    "n": "7",
@@ -70,7 +76,8 @@
     "por las Cortes de Aragón",
     "por el Rey",
     "por el Rey, a propuesta de las Cortes de Aragón"
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "8",
@@ -80,7 +87,8 @@
     "El candidato presentará su programa a las Cortes.",
     "Para ser elegido, el candidato deberá, en primera votación, obtener mayoría absoluta; de no obtenerla, se procederá a una nueva votación cuarenta y ocho horas después de la anterior, y la confianza se entenderá otorgada si obtuviera mayoría simple",
     "Si transcurrido el plazo de dos meses a partir de la constitución de las Cortes de Aragón ningún candidato hubiere sido investido, las Cortes electas quedarán disueltas, procediéndose a la convocatoria de nuevas elecciones"
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "9",
@@ -90,7 +98,8 @@
     "deberá ser propuesta por, al menos, un quince por ciento de los Diputados y Diputadas de al menos dos grupos parlamentarios diferentes",
     "deberá incluir un candidato a la Presidencia del Gobierno de Aragón",
     "se regulará en su procedimiento por la legislación electoral de Aragón"
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "10",
@@ -100,7 +109,8 @@
     "durante el mismo periodo de sesiones",
     "durante la misma legislatura",
     "ninguna es correcta"
-   ]
+   ],
+   "c": 0
   },
   {
    "n": "11",
@@ -110,7 +120,8 @@
     "por incapacidad permanente que le imposibilite para el ejercicio de su cargo reconocida por las Cortes de Aragón por mayoría absoluta",
     "por pérdida de la condición de diputado o diputada a Cortes de Aragón",
     "todas son correctas"
-   ]
+   ],
+   "c": 3
   },
   {
    "n": "12",
@@ -120,7 +131,8 @@
     "por acuerdo del Gobierno de Aragón",
     "por decreto",
     "por ley"
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "13",
@@ -130,7 +142,8 @@
     "en ningún caso antes de que transcurra un año desde la anterior disolución",
     "con anticipación al término natural de la legislatura",
     "todas son correctas"
-   ]
+   ],
+   "c": 0
   },
   {
    "n": "14",
@@ -140,7 +153,8 @@
     "el Presidente, los Vicepresidentes, en su caso, y los Ministros, a los que el Presidente nombra y separa libremente",
     "el Presidente, los Vicepresidentes, y los Consejeros, a los que el Presidente nombra y separa libremente",
     "el Presidente, los Vicepresidentes, en su caso, y los Consejeros, a los que el Presidente nombra y separa libremente"
-   ]
+   ],
+   "c": 3
   },
   {
    "n": "15",
@@ -150,7 +164,8 @@
     "se sitúa en el Edificio Pignatelli",
     "no impide que puedan celebrarse reuniones en otros lugares dentro del territorio de la Comunidad Autónoma",
     "todas son correctas"
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "16",
@@ -160,7 +175,8 @@
     "sino en supuesto de flagrante delito",
     "por las opiniones emitidas durante su mandato",
     "sino por el Tribunal Superior de Justicia"
-   ]
+   ],
+   "c": 1
   },
   {
    "n": "17",
@@ -170,7 +186,8 @@
     "plantear conflictos de competencias y personarse en el Tribunal Constitucional en los supuestos y términos previstos en la Constitución y en la Ley Orgánica del Tribunal Constitucional",
     "interponer recurso de amparo ante el Tribunal Constitucional",
     "todas son correctas"
-   ]
+   ],
+   "c": 1
   },
   {
    "n": "18",
@@ -180,7 +197,8 @@
     "de la Administración de la Comunidad Autónoma",
     "del Gobierno y la Administración de la Comunidad Autónoma",
     "del Gobierno y la Administración de la Comunidad Autónoma y de las entidades locales aragonesas"
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "19",
@@ -190,7 +208,8 @@
     "el conjunto de órganos integrados en el Gobierno de Aragón, así como por la totalidad de los entes dotados de personalidad jurídica dependientes del mismo que sean de naturaleza privada",
     "el conjunto de órganos integrados en el Gobierno de Aragón, así como por la totalidad de los entes dotados de personalidad jurídica dependientes del mismo, siempre que sean de naturaleza pública",
     "el conjunto de órganos integrados en el Gobierno de Aragón, así como por la totalidad de los entes dotados de personalidad jurídica dependientes del mismo, así como las entidades locales"
-   ]
+   ],
+   "c": 0
   },
   {
    "n": "20",
@@ -200,7 +219,8 @@
     "el Presidente de Aragón",
     "las Cortes de Aragón",
     "la Cámara de Cuentas de Aragón"
-   ]
+   ],
+   "c": 2
   }
  ]
 }

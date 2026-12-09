@@ -1,6 +1,6 @@
 {
  "titulo": "TEST INTRODUCCIÓN A LA CONSTITUCIÓN Y ORDENAMIENTO JURÍDICO",
- "archivo": "TEST INTRODUCCIÓN A LA CONSTITUCIÓN Y ORDENAMIENTO JURÍDICO PREGUNTAS.pdf",
+ "archivo": "TEST INTRODUCCIÓN A LA CONSTITUCIÓN Y ORDENAMIENTO JURÍDICO RESPUESTAS.pdf",
  "preg": [
   {
    "n": "1",
@@ -9,7 +9,8 @@
     "28 de noviembre de 1978",
     "6 de diciembre de 1978",
     "29 de diciembre de 1978"
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "2",
@@ -18,7 +19,8 @@
     "Adolfo Suárez",
     "Carrero Blanco",
     "José Calvo-Sotelo"
-   ]
+   ],
+   "c": 0
   },
   {
    "n": "3",
@@ -27,7 +29,8 @@
     "11 Títulos",
     "10 Títulos y un Título Preliminar",
     "9 Títulos y un Título Final"
-   ]
+   ],
+   "c": 1
   },
   {
    "n": "4",
@@ -36,7 +39,8 @@
     "El Título VII",
     "El Título VIII",
     "El Título X"
-   ]
+   ],
+   "c": 1
   },
   {
    "n": "5",
@@ -45,7 +49,8 @@
     "Título I",
     "Título II",
     "Título III"
-   ]
+   ],
+   "c": 0
   },
   {
    "n": "6",
@@ -54,7 +59,8 @@
     "Título I, Capítulo 1",
     "Título I, Capítulo 2",
     "Ninguno es correcto"
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "7",
@@ -63,7 +69,8 @@
     "Del Gobierno y de la Administración",
     "Del Poder Judicial",
     "Economía y Hacienda"
-   ]
+   ],
+   "c": 1
   },
   {
    "n": "8",
@@ -72,7 +79,8 @@
     "Social y democrático de Derecho",
     "Social, democrático y plural",
     "Libre, independiente, y de Derecho"
-   ]
+   ],
+   "c": 0
   },
   {
    "n": "9",
@@ -81,7 +89,8 @@
     "La libertad, la justicia, el pluralismo y la igualdad política",
     "La libertad política, la justicia, la igualdad y el pluralismo",
     "La libertad, la justicia, la igualdad y el pluralismo político"
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "10",
@@ -90,7 +99,8 @@
     "el pueblo español",
     "la Nación española",
     "las Cortes Generales"
-   ]
+   ],
+   "c": 0
   },
   {
    "n": "11",
@@ -99,7 +109,8 @@
     "legalidad",
     "garantía de la arbitrariedad de los poderes públicos",
     "publicidad de las normas"
-   ]
+   ],
+   "c": 1
   },
   {
    "n": "12",
@@ -108,7 +119,8 @@
     "jerarquía normativa",
     "retroactividad de las disposiciones sancionadoras no favorables",
     "A y B son correctas"
-   ]
+   ],
+   "c": 0
   },
   {
    "n": "13",
@@ -117,7 +129,8 @@
     "Dictar normas legales de obligado cumplimiento",
     "Hacer cumplir las leyes",
     "Sancionar incumplimientos de las leyes"
-   ]
+   ],
+   "c": 1
   },
   {
    "n": "14",
@@ -126,7 +139,8 @@
     "presidencialista",
     "parlamentario",
     "asambleario"
-   ]
+   ],
+   "c": 1
   },
   {
    "n": "15",
@@ -135,7 +149,8 @@
     "Directiva Europea",
     "Reglamento Europeo",
     "Ley europea"
-   ]
+   ],
+   "c": 0
   },
   {
    "n": "16",
@@ -144,7 +159,8 @@
     "La ley, la costumbre, y los principios generales del Derecho",
     "La Ley, la jurisprudencia y la costumbre",
     "La Ley, la costumbre y el Derecho Internacional"
-   ]
+   ],
+   "c": 0
   },
   {
    "n": "17",
@@ -153,7 +169,8 @@
     "El Estado y las Comunidades Autónomas, exclusivamente",
     "El Estado y excepcionalmente las Comunidades Autónomas",
     "El Estado, las Comunidades Autónomas y las Entidades Locales"
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "18",
@@ -162,7 +179,8 @@
     "Reglamentario, únicamente",
     "Reglamentario y, en algunas circunstancias, de ley",
     "Reglamentario, de ley, y de ley orgánica"
-   ]
+   ],
+   "c": 1
   },
   {
    "n": "19",
@@ -171,7 +189,8 @@
     "El Real Decreto",
     "El Real Decreto-Ley",
     "El Real Decreto legislativo"
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "20",
@@ -180,7 +199,8 @@
     "El Real Decreto",
     "El Real Decreto-Ley",
     "El Real Decreto legislativo"
-   ]
+   ],
+   "c": 1
   }
  ]
 }

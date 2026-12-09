@@ -1,6 +1,6 @@
 {
  "titulo": "TEST ESTATUTO DE AUTONOMÍA DE ARAGÓN (TÍTULO PRELIMINAR) 2",
- "archivo": "TEST ESTATUTO DE AUTONOMÍA DE ARAGÓN (TÍTULO PRELIMINAR) 2 PREGUNTAS.pdf",
+ "archivo": "TEST ESTATUTO DE AUTONOMÍA DE ARAGÓN (TÍTULO PRELIMINAR) 2 RESPUESTAS.pdf",
  "preg": [
   {
    "n": "1",
@@ -10,7 +10,8 @@
     "ley marco",
     "ley orgánica",
     "estatuto constitucional"
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "2",
@@ -20,7 +21,8 @@
     "Ley 8/2007, de 20 de abril, de reforma del Estatuto de Autonomía de Aragón",
     "Ley Orgánica 5/2007, de 20 de abril, de reforma del Estatuto de Autonomía de Aragón",
     "Ley Orgánica 8/1982, de 10 de agosto, de Estatuto de Autonomía de Aragón."
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "3",
@@ -30,7 +32,8 @@
     "nacionalidad",
     "comunidad autónoma",
     "región"
-   ]
+   ],
+   "c": 1
   },
   {
    "n": "4",
@@ -40,7 +43,8 @@
     "del pueblo español y la Constitución",
     "de las Cortes de Aragón y la Constitución",
     "ninguna es correcta"
-   ]
+   ],
+   "c": 0
   },
   {
    "n": "5",
@@ -50,7 +54,8 @@
     "sus prerrogativas tradicionales, su cultura y el Derecho foral",
     "sus instituciones tradicionales, el Derecho foral y su cultura",
     "lo previsto en la Constitución"
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "6",
@@ -60,7 +65,8 @@
     "municipios, comarcas y provincias de Huesca, Teruel y Zaragoza",
     "las provincias de Huesca, Teruel y Zaragoza",
     "Huesca, Zaragoza y Teruel"
-   ]
+   ],
+   "c": 1
   },
   {
    "n": "7",
@@ -70,7 +76,8 @@
     "cinco barras amarillas horizontales sobre fondo rojo",
     "cinco barras rojas horizontales sobre fondo gualda",
     "todas son incorrectas"
-   ]
+   ],
+   "c": 0
   },
   {
    "n": "8",
@@ -80,7 +87,8 @@
     "tres cuarteles, rematado por la corona correspondiente, que figurará a la izquierda de la bandera",
     "cinco cuarteles, rematado por la corona correspondiente, que figurará en el centro de la bandera",
     "todas son incorrectas"
-   ]
+   ],
+   "c": 3
   },
   {
    "n": "9",
@@ -90,7 +98,8 @@
     "23 de abril",
     "12 de octubre",
     "5 de marzo"
-   ]
+   ],
+   "c": 1
   },
   {
    "n": "10",
@@ -100,7 +109,8 @@
     "gentilicio aragonés",
     "condición personal de aragoneses",
     "condición de vecinos de aragón"
-   ]
+   ],
+   "c": 0
   },
   {
    "n": "11",
@@ -110,7 +120,8 @@
     "municipios, comarcas y provincias",
     "municipios, provincias y las comarcas que puedan constituirse",
     "comarcas"
-   ]
+   ],
+   "c": 1
   },
   {
    "n": "12",
@@ -120,7 +131,8 @@
     "la Declaración Universal de Derechos Humanos",
     "A y B son correctas",
     "ninguna es correcta"
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "13",
@@ -130,7 +142,8 @@
     "una ley orgánica",
     "una ley de las Cortes de Aragón",
     "un Decreto del Gobierno de Aragón"
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "14",
@@ -140,7 +153,8 @@
     "nacimiento",
     "religión",
     "todas son correctas"
-   ]
+   ],
+   "c": 0
   },
   {
    "n": "15",
@@ -150,7 +164,8 @@
     "inmediata",
     "demorada",
     "territorial"
-   ]
+   ],
+   "c": 3
   },
   {
    "n": "16",
@@ -160,7 +175,8 @@
     "inmediata",
     "territorial",
     "directa"
-   ]
+   ],
+   "c": 0
   },
   {
    "n": "17",
@@ -170,7 +186,8 @@
     "supletoria",
     "subsidiaria",
     "ninguna es correcta"
-   ]
+   ],
+   "c": 3
   },
   {
    "n": "18",
@@ -180,7 +197,8 @@
     "la vecindad administrativa de aragoneses",
     "la vecindad civil de aragoneses",
     "la nacionalidad española y la vecindad administrativa en Aragón"
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "19",
@@ -190,7 +208,8 @@
     "los extranjeros que adquieran la nacionalidad española quedarán sujetos a la vecindad civil aragonesa, si en el momento de la adquisición tienen la vecindad administrativa en Aragón",
     "los extranjeros que adquieran la nacionalidad española quedarán sujetos a la vecindad administrativa aragonesa, si en el momento de la adquisición tienen la vecindad civil aragonesa",
     "ninguna es correcta"
-   ]
+   ],
+   "c": 1
   },
   {
    "n": "20",
@@ -200,7 +219,8 @@
     "que lo acuerden los habitantes de dichos municipios o territorios mediante consulta expresamente convocada al efecto y previa autorización competente",
     "que los aprueben las Cortes de Aragón y, posteriormente, las Cortes Generales del Estado, mediante ley ordinaria",
     "que se oiga a la Comunidad o provincia a la que pertenezcan los territorios o municipios a agregar"
-   ]
+   ],
+   "c": 2
   }
  ]
 }

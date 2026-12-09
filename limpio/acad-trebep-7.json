@@ -1,0 +1,272 @@
+{
+ "ex": "acad-trebep-7",
+ "op": "AUX",
+ "academia": true,
+ "bloque": "TREBEP (Empleado público)",
+ "titulo": "TREBEP · test 7",
+ "fecha": "2026-12-09",
+ "plantilla": "plantilla de la academia",
+ "nota": "Test de academia · con plantilla",
+ "preg": [
+  {
+   "n": "1",
+   "t": "Empleado público (EBEP)",
+   "p": "De acuerdo con el art. 45.3 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público (en adelante “TREBEP”), los sistemas podrán estar integrados por procedimientos de:",
+   "o": [
+    "negociación y conciliación",
+    "negociación colectiva",
+    "consultas y pactos",
+    "mediación y arbitraje"
+   ],
+   "c": 3,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 45.3 del TREBEP."
+  },
+  {
+   "n": "2",
+   "t": "Empleado público (EBEP)",
+   "p": "Según lo establecido en el art. 45.4 del TREBEP, siempre que quienes hubieran adoptado el acuerdo o suscrito el compromiso arbitral tuviesen la legitimación que les permita acordar, en el ámbito del conflicto, un Pacto o Acuerdo conforme a lo previsto en este Estatuto, el acuerdo logrado a través de la mediación o de la resolución de arbitraje:",
+   "o": [
+    "no gozará de la misma eficacia jurídica y tramitación de los Pactos y Acuerdos establecidos en el presente Estatuto",
+    "tendrá la misma eficacia jurídica y tramitación de los Pactos y Acuerdos regulados en el presente Estatuto",
+    "estará sujeto a la misma eficacia jurídica y tramitación de los Pactos y Acuerdos autorizados en el presente Estatuto",
+    "alcanzará la misma eficacia jurídica y tramitación de los Pactos y Acuerdos derivados en el presente Estatuto"
+   ],
+   "c": 1,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 45.4 del TREBEP."
+  },
+  {
+   "n": "3",
+   "t": "Empleado público (EBEP)",
+   "p": "De conformidad con el art. 45.5 del TREBEP, la utilización de estos sistemas se efectuará:",
+   "o": [
+    "de acuerdo con los procedimientos que reglamentariamente se aprueben previo acuerdo con las organizaciones sindicales representativas",
+    "conforme a los procedimientos que reglamentariamente se regulen previo acuerdo con las organizaciones sindicales representativas",
+    "conforme a los procedimientos que reglamentariamente se determinen previo acuerdo con las organizaciones sindicales representativas",
+    "mediante los procedimientos que reglamentariamente se negocien previo acuerdo con las organizaciones sindicales representativas"
+   ],
+   "c": 2,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 45.5 del TREBEP."
+  },
+  {
+   "n": "4",
+   "t": "Empleado público (EBEP)",
+   "p": "A tenor de lo dispuesto en el art. 46.1 del TREBEP, están legitimados para convocar una reunión, además de las organizaciones sindicales, directamente o a través de los Delegados Sindicales: (SEÑALA LA INCORRECTA)",
+   "o": [
+    "los Delegados de Personal",
+    "las Juntas de Personal",
+    "los Comités de Empresa",
+    "los empleados públicos de las Administraciones respectivas en número no inferior al 30 por 100 del colectivo convocado"
+   ],
+   "c": 3,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 46.1 del TREBEP."
+  },
+  {
+   "n": "5",
+   "t": "Empleado público (EBEP)",
+   "p": "Respecto a lo que establece el art. 46.2 del TREBEP, las reuniones en el centro de trabajo se autorizarán:",
+   "o": [
+    "fuera de las horas de trabajo, salvo acuerdo entre el órgano competente en materia de personal y quienes estén legitimados para convocarlas",
+    "durante las horas de trabajo, salvo acuerdo con los representantes sindicales",
+    "durante las horas de trabajo, con acuerdo entre el órgano competente y el sindicato mayoritario",
+    "fuera de las horas de trabajo, con acuerdo entre el órgano competente en materia de personal y quienes estén legitimados para convocarlas"
+   ],
+   "c": 0,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 46.2 del TREBEP."
+  },
+  {
+   "n": "6",
+   "t": "Empleado público (EBEP)",
+   "p": "De acuerdo con el art. 46.2 del TREBEP, la celebración de la reunión en el centro de trabajo:",
+   "o": [
+    "no afectará a la prestación de los servicios y los convocantes de la misma serán responsables de su normal desarrollo",
+    "no perjudicará la prestación de los servicios y los convocantes de la misma serán responsables de su normal desarrollo",
+    "la prestación de los servicios será prioritaria y los convocantes de la misma serán responsables de su normal desarrollo",
+    "no garantizará la prestación de los servicios y los convocantes de la misma serán responsables cualquier incidente"
+   ],
+   "c": 1,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 46.2 del TREBEP."
+  },
+  {
+   "n": "7",
+   "t": "Empleado público (EBEP)",
+   "p": "Según lo establecido en el art. 47.1 del TREBEP, quienes establecerán la jornada general y las especiales de trabajo de sus funcionarios públicos:",
+   "o": [
+    "las organizaciones sindicales representativas",
+    "las Administraciones Públicas",
+    "el Ministerio de Trabajo y Economía Social",
+    "el Ministerio del Interior para todos los cuerpos funcionarios"
+   ],
+   "c": 1,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 47.1 del TREBEP."
+  },
+  {
+   "n": "8",
+   "t": "Empleado público (EBEP)",
+   "p": "De conformidad con el art. 47.2 del TREBEP, las Administraciones Públicas adoptarán medidas de flexibilización horaria para garantizar la conciliación de la vida familiar y laboral de los empleados públicos que tengan:",
+   "o": [
+    "a su cargo a hijos e hijas menores de doce años",
+    "necesidades de cuidado respecto de los hijos e hijas mayores de doce años, el cónyuge o pareja de hecho, familiares por consanguinidad hasta el segundo grado",
+    "otras personas que convivan en el mismo domicilio, y que por razones de edad, accidente o enfermedad no puedan valerse por sí mismos",
+    "todas son correctas"
+   ],
+   "c": 3,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 47.2 del TREBEP."
+  },
+  {
+   "n": "9",
+   "t": "Empleado público (EBEP)",
+   "p": "A tenor de lo dispuesto en el art. 47.1 bis del TREBEP, se considera teletrabajo:",
+   "o": [
+    "aquella modalidad de prestación ocasional de servicios fuera del centro de trabajo, siempre que las necesidades del servicio lo permitan, mediante el uso de tecnologías de la información y comunicación",
+    "aquella modalidad de prestación flexible de opción voluntaria para todos los empleados públicos que quieran trabajar desde casa, siempre que las necesidades del servicio lo permitan, mediante el uso de tecnologías de la información y comunicación",
+    "aquella modalidad de prestación de servicios a distancia en la que el contenido competencial del puesto de trabajo puede desarrollarse, siempre que las necesidades del servicio lo permitan, fuera de las dependencias de la Administración, mediante el uso de tecnologías de la información y comunicación",
+    "una forma de trabajo presencial que permite realizar funciones administrativas fuera del horario habitual mediante el uso de tecnologías de la información y comunicación"
+   ],
+   "c": 2,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 47.1 bis del TREBEP."
+  },
+  {
+   "n": "10",
+   "t": "Empleado público (EBEP)",
+   "p": "Respecto a lo que establece el art. 47.2 bis del TREBEP, la prestación del servicio mediante teletrabajo habrá de ser:",
+   "o": [
+    "de libre elección del empleado público y sustituirá completamente a la modalidad presencial",
+    "expresamente autorizada y será compatible con la modalidad presencial",
+    "aplicada cuando no exista posibilidad de trabajar presencialmente",
+    "permitida automáticamente en todos los casos sin necesidad de regulación previa"
+   ],
+   "c": 1,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 47.2 bis del TREBEP."
+  },
+  {
+   "n": "11",
+   "t": "Empleado público (EBEP)",
+   "p": "De acuerdo con el art. 47.3 bis del TREBEP, el personal que preste sus servicios mediante teletrabajo tendrá los mismos deberes y derechos, individuales y colectivos, recogidos en el presente Estatuto que el resto del personal que preste sus servicios en modalidad presencial:",
+   "o": [
+    "incluyendo la normativa de prevención de riesgos laborales que resulte aplicable, salvo aquellos que sean inherentes a la realización de la prestación del servicio de manera presencial",
+    "considerando la normativa de prevención de riesgos laborales que resulte aplicable, excepto en aquellos que sean inherentes a la realización de la prestación del servicio de manera presencial",
+    "excluyendo la normativa de prevención de riesgos laborales que resulte aplicable, salvo aquellos que sean inherentes a la realización de la prestación del servicio de manera presencial",
+    "aplicando la normativa de prevención de riesgos laborales que resulte aplicable, excepto para aquellos que sean inherentes a la realización de la prestación del servicio de manera presencial"
+   ],
+   "c": 0,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 47.3 bis del TREBEP."
+  },
+  {
+   "n": "12",
+   "t": "Empleado público (EBEP)",
+   "p": "Según lo establecido en el art. 47.4 bis del TREBEP, la Administración respecto a las personas que trabajen en esta modalidad:",
+   "o": [
+    "permitirá que cada trabajador decida si quiere medios tecnológicos propios para realizar su actividad, sin obligación de proporcionar o mantener dichos medios",
+    "proporcionará y mantendrá los medios tecnológicos necesarios para su actividad",
+    "mantendrán los medios tecnológicos únicamente cuando sean aportados por los trabajadores, sin obligación de proporcionarlos inicialmente",
+    "suministrará y actualizará los medios tecnológicos necesarios para su actividad"
+   ],
+   "c": 1,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 47.4 bis del TREBEP."
+  },
+  {
+   "n": "13",
+   "t": "Empleado público (EBEP)",
+   "p": "De conformidad con el art. 47.5 bis del TREBEP, el personal laboral al servicio de las Administraciones Públicas se regirá, en materia de teletrabajo:",
+   "o": [
+    "de acuerdo con las normas internas de las Administraciones Públicas y los convenios colectivos aplicables",
+    "conforme a las disposiciones del presente Estatuto y las instrucciones emitidas por cada organismo público",
+    "conforme a lo establecido en las disposiciones generales del ordenamiento laboral y sus reglamentos específicos",
+    "por lo previsto en el presente Estatuto y por sus normas de desarrollo"
+   ],
+   "c": 3,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 47.5 bis del TREBEP."
+  },
+  {
+   "n": "14",
+   "t": "Empleado público (EBEP)",
+   "p": "A tenor de lo dispuesto en el art. 48 del TREBEP, los funcionarios públicos tendrán por accidente o enfermedad graves, hospitalización o intervención quirúrgica sin hospitalización que precise de reposo domiciliario del cónyuge, pareja de hecho o parientes hasta el primer grado por consanguinidad o afinidad, así como de cualquier otra persona distinta de las anteriores que conviva con el funcionario o funcionaria en el mismo domicilio y que requiera el cuidado efectivo de aquella:",
+   "o": [
+    "dos días hábiles",
+    "tres días hábiles",
+    "cuatro días hábiles",
+    "cinco días hábiles"
+   ],
+   "c": 3,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 48 del TREBEP."
+  },
+  {
+   "n": "15",
+   "t": "Empleado público (EBEP)",
+   "p": "Respecto a lo que establece el art. 48 del TREBEP, los funcionarios públicos, cuando se trate de accidente o enfermedad graves, hospitalización o intervención quirúrgica sin hospitalización que precise de reposo domiciliario, de un familiar dentro del segundo grado de consanguinidad o afinidad, el permiso será:",
+   "o": [
+    "de dos días hábiles",
+    "de tres días hábiles",
+    "de cuatro días hábiles",
+    "de cinco días hábiles"
+   ],
+   "c": 2,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 48 del TREBEP."
+  },
+  {
+   "n": "16",
+   "t": "Empleado público (EBEP)",
+   "p": "De acuerdo con el art. 48 del TREBEP, los funcionarios públicos cuando se trate de fallecimiento del cónyuge, pareja de hecho o familiar dentro del primer grado de consanguinidad o afinidad, tendrán:",
+   "o": [
+    "dos días hábiles cuando el suceso se produzca en la misma localidad, y cuatro días hábiles, cuando sea en distinta localidad",
+    "tres días hábiles cuando el suceso se produzca en la misma localidad, y cinco días hábiles, cuando sea en distinta localidad",
+    "dos días hábiles cuando el suceso se produzca en la misma localidad, y cinco días hábiles, cuando sea en distinta localidad",
+    "tres días hábiles cuando el suceso se produzca en la misma localidad, y cuatro días hábiles, cuando sea en distinta localidad"
+   ],
+   "c": 1,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 48 del TREBEP."
+  },
+  {
+   "n": "17",
+   "t": "Empleado público (EBEP)",
+   "p": "Según lo establecido en el art. del TREBEP, los funcionarios públicos tendrán en el caso de fallecimiento de familiar dentro del segundo grado de consanguinidad o afinidad, el permiso será de:",
+   "o": [
+    "dos días hábiles cuando se produzca en la misma localidad y de cuatro días hábiles cuando sea en distinta localidad",
+    "dos días hábiles cuando se produzca en la misma localidad y de cinco días hábiles cuando sea en distinta localidad",
+    "tres días hábiles cuando se produzca en la misma localidad y de cinco días hábiles cuando sea en distinta localidad",
+    "tres días hábiles cuando se produzca en la misma localidad y de cuatro días hábiles cuando sea en distinta localidad"
+   ],
+   "c": 0,
+   "e": "Respuesta según la plantilla de la academia."
+  },
+  {
+   "n": "18",
+   "t": "Empleado público (EBEP)",
+   "p": "De conformidad con el art. 48 del TREBEP, los funcionarios públicos tendrán por traslado de domicilio sin cambio de residencia:",
+   "o": [
+    "tres días",
+    "dos días",
+    "un día",
+    "ningún día"
+   ],
+   "c": 2,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 48 del TREBEP."
+  },
+  {
+   "n": "19",
+   "t": "Empleado público (EBEP)",
+   "p": "A tenor de lo dispuesto en el art. 48 del TREBEP, los funcionarios públicos, para realizar funciones sindicales o de representación del personal:",
+   "o": [
+    "tres días",
+    "dos días",
+    "un día",
+    "tendrán en los términos que se determine"
+   ],
+   "c": 3,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 48 del TREBEP."
+  },
+  {
+   "n": "20",
+   "t": "Empleado público (EBEP)",
+   "p": "Respecto a lo que establece el art. 48 del TREBEP, los funcionarios públicos, para concurrir a exámenes finales y demás pruebas definitivas de aptitud:",
+   "o": [
+    "durante el tiempo estrictamente necesario para realizar el examen",
+    "durante media jornada laboral, siempre que el examen se celebre por la mañana",
+    "durante los días de su celebración",
+    "hasta 4 horas para cada examen"
+   ],
+   "c": 2,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 48 del TREBEP."
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 {
  "titulo": "TEST ESTATUTO DE AUTONOMÍA DE ARAGÓN (TÍTULO V) 1",
- "archivo": "TEST ESTATUTO DE AUTONOMÍA DE ARAGÓN (TÍTULO V) 1 PREGUNTAS.pdf",
+ "archivo": "TEST ESTATUTO DE AUTONOMÍA DE ARAGÓN (TÍTULO V) 1 RESPUESTAS.pdf",
  "preg": [
   {
    "n": "1",
@@ -10,7 +10,8 @@
     "exclusivas y compartidas",
     "exclusivas, compartidas y ejecutivas",
     "exclusivas y ejecutivas"
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "2",
@@ -20,7 +21,8 @@
     "en el territorio de Aragón, excepto los supuestos a que hacen referencia expresamente el presente Estatuto",
     "desplegará su eficacia en el territorio de Aragón, excepto los supuestos a que hacen referencia expresamente el presente Estatuto y otras disposiciones legales del Estado que establecen la eficacia jurídica extraterritorial de las disposiciones y los actos de la Comunidad Autónoma de Aragón",
     "todas son incorrectas"
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "3",
@@ -30,7 +32,8 @@
     "ejerce sus competencias sobre la parte de este objeto situada en su territorio, sin perjuicio de los instrumentos de colaboración que se establezcan con otros entes territoriales",
     "ejerce sus competencias sobre la parte de este objeto situada en su territorio, sin perjuicio de los instrumentos de colaboración que se establezcan con otros entes territoriales o, solidariamente, de la coordinación por el Estado de las Comunidades Autónomas afectadas",
     "todas son incorrectas"
-   ]
+   ],
+   "c": 1
   },
   {
    "n": "4",
@@ -40,7 +43,8 @@
     "la función ejecutiva y el establecimiento de políticas propias, respetando lo dispuesto en los artículos 150 y 159.1 de la Constitución",
     "ambas son correctas",
     "ambas son incorrectas"
-   ]
+   ],
+   "c": 0
   },
   {
    "n": "5",
@@ -50,7 +54,8 @@
     "Derecho procesal derivado de las particularidades del derecho foral aragonés",
     "Lenguas y modalidades lingüísticas utilizadas en Aragón",
     "a y b son correctas"
-   ]
+   ],
+   "c": 0
   },
   {
    "n": "6",
@@ -60,7 +65,8 @@
     "la Comunidad Autónoma y su régimen electoral",
     "el Estado y su régimen electoral",
     "cada Ayuntamiento"
-   ]
+   ],
+   "c": 1
   },
   {
    "n": "7",
@@ -70,7 +76,8 @@
     "equilibrio territorial, social, económico y ambiental",
     "equilibrio territorial, demográfico, socioeconómico y ambiental",
     "equilibrio territorial, socioeconómico y ambiental"
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "8",
@@ -80,7 +87,8 @@
     "Ferrocarriles, que, en todo caso, incluye la coordinación, explotación, conservación y administración de las infraestructuras que se encuentren íntegramente en el territorio de la Comunidad Autónoma",
     "Transporte terrestre de viajeros y mercancías por carretera, por ferrocarril y por cable, así como el transporte fluvial, que transcurran íntegramente por el territorio de la Comunidad Autónoma",
     "a y c son correctas"
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "9",
@@ -90,7 +98,8 @@
     "compartida",
     "ejecutiva",
     "delegada"
-   ]
+   ],
+   "c": 0
   },
   {
    "n": "10",
@@ -100,7 +109,8 @@
     "autonomía universitaria",
     "autonomía",
     "descentralización"
-   ]
+   ],
+   "c": 1
   },
   {
    "n": "11",
@@ -110,7 +120,8 @@
     "Gestión de la asistencia sanitaria de la Seguridad Social",
     "Gestión del régimen económico de la Seguridad Social y los servicios que integran el sistema, y en el marco del respeto al principio de unidad de caja",
     "todas son incorrectas"
-   ]
+   ],
+   "c": 0
   },
   {
    "n": "12",
@@ -120,7 +131,8 @@
     "Biotecnología, biomedicina y genética",
     "Mercados de valores y centros de contratación situados en el territorio de Aragón, que, en todo caso, incluye su regulación, establecimiento y solvencia, de acuerdo con la legislación civil aplicable",
     "a y b son correctas"
-   ]
+   ],
+   "c": 0
   },
   {
    "n": "13",
@@ -130,7 +142,8 @@
     "El desarrollo de las bases del Estado previstas en el artículo 149.1.17.ª de la Constitución para las Administraciones Públicas aragonesas, incluidas las Entidades Locales",
     "El desarrollo de las bases del Estado previstas en el artículo 149.1.18.ª de la Constitución para las Administraciones Públicas aragonesas, incluidas las Entidades Locales",
     "El desarrollo de las bases del Estado previstas en el artículo 149.1.19.ª de la Constitución para las Administraciones Públicas aragonesas, incluidas las Entidades Locales"
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "14",
@@ -140,7 +153,8 @@
     "Colaboración con el Estado en la gestión del catastro",
     "Ordenación del crédito, banca, seguros, mutualidades de previsión social, entidades gestoras de planes y fondos de pensiones y otras mutualidades no integradas en el sistema de Seguridad Social",
     "a y b son correctas"
-   ]
+   ],
+   "c": 1
   },
   {
    "n": "15",
@@ -150,7 +164,8 @@
     "Políticas de integración de inmigrantes, en especial, el establecimiento de las medidas necesarias para su adecuada integración social, laboral y económica",
     "Ordenación farmacéutica",
     "Servicio de meteorología y de climatología de la Comunidad Autónoma"
-   ]
+   ],
+   "c": 0
   },
   {
    "n": "16",
@@ -160,7 +175,8 @@
     "Museos, archivos, bibliotecas y otras colecciones de naturaleza análoga de titularidad estatal cuya gestión se reserve la Administración General del Estado",
     "Productos farmacéuticos",
     "Ferias internacionales que se celebren en Aragón"
-   ]
+   ],
+   "c": 1
   },
   {
    "n": "17",
@@ -170,7 +186,8 @@
     "mérito obligatorio",
     "mérito considerable",
     "mérito indispensable"
-   ]
+   ],
+   "c": 0
   },
   {
    "n": "18",
@@ -180,7 +197,8 @@
     "En el caso de las competencias exclusivas, la Comunidad Autónoma especificará los objetivos a los que se destinen las subvenciones territorializables de la Administración central y las de la Unión Europea, así como la regulación de las condiciones de otorgamiento y la gestión de su tramitación y concesión",
     "ambas son correctas",
     "ambas son incorrectas"
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "19",
@@ -190,7 +208,8 @@
     "en la determinación del carácter no territorializable de las subvenciones comunitarias y en su gestión y tramitación",
     "en la determinación del carácter no territorializable de las subvenciones estatales y comunitarias y en su gestión y tramitación",
     "todas son incorrectas"
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "20",
@@ -200,7 +219,8 @@
     "exclusiva y compartida",
     "exclusiva y ejecutiva",
     "exclusiva, compartida y ejecutiva"
-   ]
+   ],
+   "c": 0
   }
  ]
 }

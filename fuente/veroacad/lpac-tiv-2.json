@@ -1,6 +1,6 @@
 {
  "titulo": "TEST LPAC (TÍTULO IV) 2",
- "archivo": "TEST LPAC (TÍTULO IV) 2 PREGUNTAS.pdf",
+ "archivo": "TEST LPAC (TÍTULO IV) 2 RESPUESTAS.pdf",
  "preg": [
   {
    "n": "1",
@@ -10,7 +10,8 @@
     "transcurra el plazo máximo para resolver el procedimiento",
     "se inicie el procedimiento administrativo",
     "ninguna es correcta"
-   ]
+   ],
+   "c": 0
   },
   {
    "n": "2",
@@ -20,7 +21,8 @@
     "a otros con los que guarde identidad total o conexión sustancial, siempre que correspondan a órganos diferentes para su tramitación y resolución",
     "a otros con los que guarde identidad sustancial o íntima conexión, siempre que sea el mismo órgano quien deba tramitar y resolver el procedimiento",
     "a otros procedimientos conexos, previa autorización del órgano superior jerárquico"
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "3",
@@ -30,7 +32,8 @@
     "procederá recurso potestativo de reposición",
     "procederá recurso extraordinario de revisión",
     "no procederá recurso alguno"
-   ]
+   ],
+   "c": 3
   },
   {
    "n": "4",
@@ -40,7 +43,8 @@
     "a petición razonada de otros órganos",
     "a solicitud del interesado",
     "por denuncia"
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "5",
@@ -50,7 +54,8 @@
     "el acto por el que cualquier persona, en cumplimiento o no de una obligación legal, pone en conocimiento de un órgano administrativo la existencia de un determinado hecho que pudiera justificar la iniciación de oficio de un procedimiento administrativo",
     "la actuación derivada del conocimiento directo o indirecto de las circunstancias, conductas o hechos objeto del procedimiento por el órgano que tiene atribuida la competencia de iniciación",
     "la propuesta de iniciación del procedimiento formulada por cualquier órgano administrativo que no tiene competencia para iniciar el mismo y que ha tenido conocimiento de las circunstancias, conductas o hechos objeto del procedimiento, bien ocasionalmente o bien por tener atribuidas funciones de inspección, averiguación o investigación"
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "6",
@@ -60,7 +65,8 @@
     "la propuesta de iniciación del procedimiento formulada por cualquier órgano administrativo que no tiene competencia para iniciar el mismo y que ha tenido conocimiento de las circunstancias, conductas o hechos objeto del procedimiento, bien ocasionalmente o bien por tener atribuidas funciones de inspección, averiguación o investigación",
     "el acto por el que cualquier persona, en cumplimiento o no de una obligación legal, pone en conocimiento de un órgano administrativo la existencia de un determinado hecho que pudiera justificar la iniciación de oficio de un procedimiento administrativo",
     "la emitida por un órgano administrativo superior jerárquico del competente para la iniciación del procedimiento"
-   ]
+   ],
+   "c": 3
   },
   {
    "n": "7",
@@ -70,7 +76,8 @@
     "las conductas o hechos que pudieran constituir infracción administrativa y su tipificación",
     "así como el lugar, la fecha, fechas o período de tiempo continuado en que los hechos se produjeron",
     "todas son correctas"
-   ]
+   ],
+   "c": 3
   },
   {
    "n": "8",
@@ -80,7 +87,8 @@
     "la propuesta de iniciación del procedimiento formulada por cualquier órgano administrativo que no tiene competencia para iniciar el mismo y que ha tenido conocimiento de las circunstancias, conductas o hechos objeto del procedimiento, bien ocasionalmente o bien por tener atribuidas funciones de inspección, averiguación o investigación",
     "la emitida por un órgano administrativo superior jerárquico del competente para la iniciación del procedimiento",
     "la actuación derivada del conocimiento directo o indirecto de las circunstancias, conductas o hechos objeto del procedimiento por el órgano que tiene atribuida la competencia de iniciación"
-   ]
+   ],
+   "c": 1
   },
   {
    "n": "9",
@@ -90,7 +98,8 @@
     "vincula al órgano competente para iniciar el procedimiento, si bien deberá comunicar al órgano que la hubiera formulado los motivos por los que, en su caso, procede la iniciación",
     "no vincula al órgano competente para iniciar el procedimiento, si bien deberá comunicar a las personas interesadas los motivos por los que, en su caso, no procede la iniciación",
     "vincula al órgano competente para iniciar el procedimiento, si bien deberá comunicar a las personas interesadas los motivos por los que, en su caso, procede la iniciación"
-   ]
+   ],
+   "c": 0
   },
   {
    "n": "10",
@@ -100,7 +109,8 @@
     "las conductas o hechos objeto de infracción administrativa y la posible resolución sancionadora",
     "así como el lugar, la fecha, fechas o período de tiempo continuado en que los hechos se produjeron",
     "todas son correctas"
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "11",
@@ -110,7 +120,8 @@
     "la lesión producida en una persona o grupo de personas, su relación de causalidad con el funcionamiento del servicio público, su evaluación económica si fuera posible, y el momento en que la lesión efectivamente se produjo",
     "el daño causado a las personas afectadas, el órgano responsable, la evaluación económica y el momento en que se produjo el daño",
     "la lesión producida a los interesados, su relación de causalidad con el funcionamiento del servicio público y la cuantía económica del daño"
-   ]
+   ],
+   "c": 1
   },
   {
    "n": "12",
@@ -120,7 +131,8 @@
     "la emitida por un órgano administrativo superior jerárquico del competente para la iniciación del procedimiento",
     "la actuación derivada del conocimiento directo o indirecto de las circunstancias, conductas o hechos objeto del procedimiento por el órgano que tiene atribuida la competencia de iniciación",
     "la propuesta de iniciación del procedimiento formulada por cualquier órgano administrativo que no tiene competencia para iniciar el mismo y que ha tenido conocimiento de las circunstancias, conductas o hechos objeto del procedimiento, bien ocasionalmente o bien por tener atribuidas funciones de inspección, averiguación o investigación"
-   ]
+   ],
+   "c": 0
   },
   {
    "n": "13",
@@ -130,7 +142,8 @@
     "la identidad de los presuntos responsables y el relato de los hechos que se ponen en conocimiento de la Administración",
     "la identidad de la persona que presenta la denuncia y la posible sanción aplicable",
     "la identidad de la persona o personas que las presentan y el relato de los hechos que se ponen en conocimiento de la Administración"
-   ]
+   ],
+   "c": 3
   },
   {
    "n": "14",
@@ -140,7 +153,8 @@
     "recogerán la fecha de su comisión y, cuando sea posible, la identificación de los presuntos responsables",
     "recogerán la fecha de su comisión y notificarán a los responsables",
     "recogerán la fecha de su comisión y, cuando sea posible, indicarán la gravedad de la infracción"
-   ]
+   ],
+   "c": 1
   },
   {
    "n": "15",
@@ -150,7 +164,8 @@
     "la iniciación del procedimiento podrá ser motivada y no requerirá notificación a los denunciantes la decisión de si se ha iniciado o no el procedimiento",
     "los denunciantes deben aportar pruebas adicionales antes de que se decida iniciar el procedimiento",
     "la no iniciación del procedimiento deberá ser motivada y se notificará a los denunciantes la decisión de si se ha iniciado o no el procedimiento"
-   ]
+   ],
+   "c": 3
   },
   {
    "n": "16",
@@ -160,7 +175,8 @@
     "sea el primero en aportar elementos de prueba que aporten un valor añadido significativo respecto de aquellos de los que se disponga",
     "sea el primero en aportar elementos de prueba que permitan iniciar el procedimiento o comprobar la infracción, siempre y cuando en el momento de aportarse aquellos no se disponga de elementos suficientes para ordenar la misma y se repare el perjuicio causado",
     "aporte elementos de prueba que permitan iniciar el procedimiento o comprobar la infracción, siempre y cuando no haya participado en la infracción"
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "17",
@@ -170,7 +186,8 @@
     "el denunciante sea el primero en aportar elementos de prueba que aporten un valor añadido significativo respecto de aquellos de los que se disponga",
     "el denunciante aporte elementos de prueba siempre y cuando no haya participado en la infracción",
     "el denunciante facilite elementos de prueba que aporten un valor añadido significativo respecto de aquellos de los que se disponga"
-   ]
+   ],
+   "c": 3
   },
   {
    "n": "18",
@@ -180,7 +197,8 @@
     "cese en la participación de la infracción aunque haya destruido elementos de prueba relacionados con el objeto de la denuncia",
     "cese en la participación de la infracción y no haya otros infractores involucrados",
     "cese en la participación de la infracción, sin necesidad de conservar los elementos de prueba relacionados con la denuncia"
-   ]
+   ],
+   "c": 0
   },
   {
    "n": "19",
@@ -190,7 +208,8 @@
     "garantiza que la denuncia será tramitada como procedimiento sancionador",
     "obliga al órgano competente a iniciar el procedimiento automáticamente",
     "no confiere, por sí sola, la condición de interesado en el procedimiento"
-   ]
+   ],
+   "c": 3
   },
   {
    "n": "20",
@@ -200,7 +219,8 @@
     "siempre de oficio por acuerdo del órgano competente y la fase instructora podrá encomendarse al mismo órgano que resuelva",
     "siempre de oficio por acuerdo del órgano competente y establecerán la debida separación entre la fase instructora y la sancionadora, que se encomendará a órganos distintos",
     "de oficio o como consecuencia de denuncia, y establecerán la debida separación entre la fase instructora y la sancionadora, que se encomendará a órganos distintos"
-   ]
+   ],
+   "c": 2
   }
  ]
 }

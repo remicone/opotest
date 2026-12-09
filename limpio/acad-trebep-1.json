@@ -1,0 +1,272 @@
+{
+ "ex": "acad-trebep-1",
+ "op": "AUX",
+ "academia": true,
+ "bloque": "TREBEP (Empleado público)",
+ "titulo": "TREBEP · test 1",
+ "fecha": "2026-12-09",
+ "plantilla": "plantilla de la academia",
+ "nota": "Test de academia · con plantilla",
+ "preg": [
+  {
+   "n": "1",
+   "t": "Empleado público (EBEP)",
+   "p": "De acuerdo con el art. 1.1 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público (en adelante “TREBEP”), el presente Estatuto tiene por objeto:",
+   "o": [
+    "regular las bases del régimen estatutario de los funcionarios públicos incluidos en su ámbito de aplicación",
+    "establecer las bases del régimen estatutario de los funcionarios públicos incluidos en su ámbito de aplicación",
+    "determinar las bases del régimen estatutario de los funcionarios públicos no incluidos en su ámbito de aplicación",
+    "establecer las bases del régimen estatutario de los funcionarios y personal laboral de las empresas públicas"
+   ],
+   "c": 1,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 1.1 del TREBEP."
+  },
+  {
+   "n": "2",
+   "t": "Empleado público (EBEP)",
+   "p": "Según lo establecido en el art. 1.3 del TREBEP, este Estatuto refleja, del mismo modo, los siguientes fundamentos de actuación:",
+   "o": [
+    "servicio a los ciudadanos y a los intereses generales",
+    "igualdad, mérito y capacidad en el acceso y en la promoción profesional",
+    "igualdad de trato entre mujeres y hombres",
+    "todas son correctas"
+   ],
+   "c": 3,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 1.3 del TREBEP."
+  },
+  {
+   "n": "3",
+   "t": "Empleado público (EBEP)",
+   "p": "Respecto a lo que establece el art. 1.3 del TREBEP, este Estatuto refleja, del mismo modo, los siguientes fundamentos de actuación: (SEÑALA LA INCORRECTA)",
+   "o": [
+    "sometimiento pleno a la ley y al Derecho",
+    "objetividad, profesionalidad e imparcialidad en el servicio garantizadas con la estabilidad en la condición de funcionario de carrera",
+    "eficacia en la planificación y gestión de los recursos humanos",
+    "desarrollo y cualificación profesional permanente de los empleados públicos"
+   ],
+   "c": 1,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 1.3 del TREBEP."
+  },
+  {
+   "n": "4",
+   "t": "Empleado público (EBEP)",
+   "p": "A tenor de lo dispuesto en el art. 1.3 del TREBEP, este Estatuto refleja, del mismo modo, los siguientes fundamentos de actuación:",
+   "o": [
+    "transparencia",
+    "evaluación y delegación en la gestión",
+    "eficacia en la atribución, ordenación y desempeño de las funciones y tareas",
+    "negociación colectiva y consulta, a través de los representantes, en la determinación de las condiciones de empleo"
+   ],
+   "c": 0,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 1.3 del TREBEP."
+  },
+  {
+   "n": "5",
+   "t": "Empleado público (EBEP)",
+   "p": "De conformidad con el art. 2.1 del TREBEP, este Estatuto se aplica al personal funcionario y en lo que proceda al personal laboral al servicio de las siguientes Administraciones Públicas:",
+   "o": [
+    "la Administración General del Estado, las Administraciones de las comunidades autónomas y de las ciudades de Ceuta y Melilla",
+    "las Administraciones de las entidades locales",
+    "los organismos públicos, agencias y demás entidades de derecho público con personalidad jurídica propia, vinculadas o dependientes de cualquiera de las Administraciones Públicas y las Universidades Públicas",
+    "todas son correctas"
+   ],
+   "c": 3,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 2.1 del TREBEP."
+  },
+  {
+   "n": "6",
+   "t": "Empleado público (EBEP)",
+   "p": "Respecto a lo que establece el art. 2.2 del TREBEP, en la aplicación de este Estatuto al personal de investigación:",
+   "o": [
+    "se aplicarán normas singulares para adecuarlo a sus peculiaridades",
+    "solo se podrán dictar normas singulares para adecuarlo a sus peculiaridades",
+    "se podrán dictar normas singulares para adecuarlo a sus peculiaridades",
+    "deberán dictar normas singulares para adecuarlo a sus peculiaridades"
+   ],
+   "c": 2,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 2.2 del TREBEP."
+  },
+  {
+   "n": "7",
+   "t": "Empleado público (EBEP)",
+   "p": "Según lo establecido en el art. 2.3 del TREBEP, por la legislación específica dictada por el Estado y por las comunidades autónomas en el ámbito de sus respectivas competencias y por lo previsto en el presente Estatuto, excepto el capítulo II del título III, salvo el artículo 20, y los artículos 22.3, 24 y 84, se regirán:",
+   "o": [
+    "el personal docente e investigador de las universidades públicas",
+    "el personal laboral fijo y eventual de las Administraciones Públicas",
+    "el personal docente y el personal estatutario de los Servicios de Salud",
+    "el personal funcionario de carrera y el personal interino del ámbito sanitario"
+   ],
+   "c": 2,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 2.3 del TREBEP."
+  },
+  {
+   "n": "8",
+   "t": "Empleado público (EBEP)",
+   "p": "A tenor de lo dispuesto en el art. 2.4 del TREBEP, cada vez que este Estatuto haga mención al personal funcionario de carrera se entenderá comprendido:",
+   "o": [
+    "el personal estatutario de los Servicios de Salud",
+    "exclusivamente al personal de la Administración General del Estado",
+    "únicamente a los funcionarios docentes",
+    "solo al personal interino y eventual del ámbito sanitario"
+   ],
+   "c": 0,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 2.4 del TREBEP."
+  },
+  {
+   "n": "9",
+   "t": "Empleado público (EBEP)",
+   "p": "De conformidad con el art. 2.5 del TREBEP, para todo el personal de las Administraciones Públicas no incluido en su ámbito de aplicación, el presente Estatuto tiene carácter:",
+   "o": [
+    "subsidiario",
+    "supletorio",
+    "prioritario",
+    "ninguna es correcta"
+   ],
+   "c": 1,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 2.5 del TREBEP."
+  },
+  {
+   "n": "10",
+   "t": "Empleado público (EBEP)",
+   "p": "Respecto a lo que establece el art. 3.1 del TREBEP, el personal funcionario de las entidades locales se rige por:",
+   "o": [
+    "solo la legislación estatal que resulte de aplicación, de la que forma parte este Estatuto y por la legislación de las comunidades autónomas, con respeto a la autonomía local",
+    "la legislación estatal que resulte de aplicación, de la que forma parte este Estatuto y por la legislación de las comunidades autónomas, con respeto a la autonomía local",
+    "exclusivamente la legislación estatal que resulte de aplicación, de la que forma parte este Estatuto y por la legislación de las comunidades autónomas, con respeto a la autonomía local",
+    "la legislación estatal que resulte de aplicación, de la que forma parte este Estatuto y por las ordenanzas municipales aprobadas por el pleno de cada entidad local"
+   ],
+   "c": 1,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 3.1 del TREBEP."
+  },
+  {
+   "n": "11",
+   "t": "Empleado público (EBEP)",
+   "p": "De acuerdo con el art. 3.2 del TREBEP, los Cuerpos de Policía Local se rigen:",
+   "o": [
+    "también por este Estatuto y por la legislación de las comunidades autónomas, excepto en lo establecido para ellos en la Ley Orgánica 2/1986, de 13 de marzo, de Fuerzas y Cuerpos de Seguridad",
+    "exclusivamente por este Estatuto y por la legislación de las comunidades autónomas, excepto en lo establecido para ellos en la Ley Orgánica 2/1986, de 13 de marzo, de Fuerzas y Cuerpos de Seguridad",
+    "únicamente por este Estatuto y por la legislación de las comunidades autónomas, excepto en lo establecido para ellos en la Ley Orgánica 2/1986, de 13 de marzo, de Fuerzas y Cuerpos de Seguridad",
+    "solo por Estatuto y por la legislación de las comunidades autónomas, excepto en lo establecido para ellos en la Ley Orgánica 2/1986, de 13 de marzo, de Fuerzas y Cuerpos de Seguridad"
+   ],
+   "c": 0,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 3.2 del TREBEP."
+  },
+  {
+   "n": "12",
+   "t": "Empleado público (EBEP)",
+   "p": "Según lo establecido en el art. 4 del TREBEP, las disposiciones de este Estatuto sólo se aplicarán directamente cuando así lo disponga su legislación específica al siguiente personal:",
+   "o": [
+    "personal funcionario de las Cortes Generales y de las asambleas legislativas de las comunidades autónomas",
+    "personal eventual de los demás Órganos Constitucionales del Estado y de los órganos estatutarios de las comunidades autónomas",
+    "jueces, Magistrados, Fiscales y demás personal laboral al servicio de la Administración de Justicia",
+    "a y b son correctas"
+   ],
+   "c": 0,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 4 del TREBEP."
+  },
+  {
+   "n": "13",
+   "t": "Empleado público (EBEP)",
+   "p": "A tenor de lo dispuesto en el art. 4 del TREBEP, las disposiciones de este Estatuto sólo se aplicarán directamente cuando así lo disponga su legislación específica al siguiente personal: (SEÑALA LA INCORRECTA)",
+   "o": [
+    "personal militar de las Fuerzas Armadas",
+    "personal de las Fuerzas y Cuerpos de Seguridad",
+    "personal retribuido por arancel",
+    "personal docente"
+   ],
+   "c": 3,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 4 del TREBEP."
+  },
+  {
+   "n": "14",
+   "t": "Empleado público (EBEP)",
+   "p": "De conformidad con el art. 5 del TREBEP, el personal laboral de la Sociedad Estatal Correos y Telégrafos se regirá por:",
+   "o": [
+    "la legislación laboral y supletoriamente por lo dispuesto en este Estatuto",
+    "sus normas específicas y demás normas convencionalmente aplicables",
+    "la legislación laboral y demás normas convencionalmente aplicables",
+    "sus normas específicas y supletoriamente por lo dispuesto en este Estatuto"
+   ],
+   "c": 2,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 5 del TREBEP."
+  },
+  {
+   "n": "15",
+   "t": "Empleado público (EBEP)",
+   "p": "Respecto a lo que establece el art. 6 del TREBEP, en desarrollo de este Estatuto, las leyes reguladoras de la Función Pública de la Administración General del Estado y de las comunidades autónomas aprobarán, en el ámbito de sus competencias:",
+   "o": [
+    "el Gobierno y los Consejos de Gobierno de las comunidades autónomas",
+    "las Cortes Generales y las asambleas legislativas de las comunidades autónomas",
+    "las Cortes Generales y los Consejos de Gobierno de las comunidades autónomas",
+    "el Congreso de los Diputados y los Parlamentos autonómicos"
+   ],
+   "c": 1,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 6 del TREBEP."
+  },
+  {
+   "n": "16",
+   "t": "Empleado público (EBEP)",
+   "p": "De acuerdo con el art. 7 del TREBEP, el personal laboral al servicio de las Administraciones públicas se rige por la normativa de:",
+   "o": [
+    "únicamente el Estatuto Básico del Empleado Público",
+    "exclusivamente la legislación laboral vigente",
+    "los convenios colectivos suscritos con las Administraciones Públicas",
+    "la legislación laboral y por las demás normas convencionalmente aplicables, por los preceptos de este Estatuto que así lo dispongan"
+   ],
+   "c": 3,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 7 del TREBEP."
+  },
+  {
+   "n": "17",
+   "t": "Empleado público (EBEP)",
+   "p": "Según lo establecido en el art. 8.1 del TREBEP, son empleados públicos:",
+   "o": [
+    "quienes desempeñan funciones retribuidas en las Administraciones Públicas al servicio de los intereses generales",
+    "quienes desempeñan funciones no retribuidas en las Administraciones Públicas al servicio de los intereses generales",
+    "quienes desempeñan funciones retribuidas en las Administraciones Públicas al servicio de entidades privadas",
+    "quienes desarrollan funciones en las Administraciones Públicas al servicio de los intereses generales"
+   ],
+   "c": 0,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 8.1 del TREBEP."
+  },
+  {
+   "n": "18",
+   "t": "Empleado público (EBEP)",
+   "p": "A tenor de lo dispuesto en el art. 8.2 del TREBEP, los empleados públicos se clasifican en:",
+   "o": [
+    "funcionarios de carrera, funcionarios interinos y personal laboral",
+    "funcionarios de carrera, funcionarios interinos y personal eventual",
+    "funcionarios de carrera y funcionarios interinos",
+    "funcionarios de carrera, funcionarios interinos, personal laboral y personal eventual"
+   ],
+   "c": 3,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 8.2 del TREBEP."
+  },
+  {
+   "n": "19",
+   "t": "Empleado público (EBEP)",
+   "p": "De conformidad con el art. 9.1 del TREBEP, quienes, en virtud de nombramiento legal, están vinculados a una Administración Pública por una relación estatutaria regulada por el Derecho Administrativo para el desempeño de servicios profesionales retribuidos de carácter permanente, son:",
+   "o": [
+    "personal eventual",
+    "personal laboral",
+    "funcionarios interinos",
+    "funcionarios de carrera"
+   ],
+   "c": 3,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 9.1 del TREBEP."
+  },
+  {
+   "n": "20",
+   "t": "Empleado público (EBEP)",
+   "p": "Respecto a lo que establece el art. 9.2 del TREBEP, en todo caso, el ejercicio de las funciones que impliquen la participación directa o indirecta en el ejercicio de las potestades públicas o en la salvaguardia de los intereses generales del Estado y de las Administraciones Públicas corresponden:",
+   "o": [
+    "únicamente al personal laboral al servicio de las Administraciones Públicas",
+    "exclusivamente a los funcionarios públicos, en los términos que en la ley de desarrollo de cada Administración Pública se establezca",
+    "exclusivamente al personal eventual nombrado por la Administración",
+    "todas son correctas"
+   ],
+   "c": 1,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 9.2 del TREBEP."
+  }
+ ]
+}

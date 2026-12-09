@@ -1,6 +1,6 @@
 {
  "titulo": "TEST LPAC (TÍTULO II) 2",
- "archivo": "TEST LPAC (TÍTULO II) 2 PREGUNTAS.pdf",
+ "archivo": "TEST LPAC (TÍTULO II) 2 RESPUESTAS.pdf",
  "preg": [
   {
    "n": "1",
@@ -10,7 +10,8 @@
     "una relación de las oficinas en las que se solicitara asistencia para la presentación electrónica de documentos",
     "una relación de las oficinas en las que se prestará asistencia para la presentación electrónica de documentos",
     "un listado provisional de oficinas en las que se prestará asistencia para la presentación electrónica de documentos"
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "2",
@@ -20,7 +21,8 @@
     "no se tendrán por presentados en el registro",
     "se trasladarán automáticamente al órgano competente para su validación",
     "se tendrán por presentados en el registro, siempre que se haga dentro del plazo"
-   ]
+   ],
+   "c": 1
   },
   {
    "n": "3",
@@ -30,7 +32,8 @@
     "tendrá que mantener un archivo electrónico único de los documentos electrónicos que correspondan a procedimientos finalizados, en los términos establecidos en la normativa reguladora aplicable",
     "podrá mantener un archivo electrónico único de los documentos electrónicos que correspondan a procedimientos finalizados, en los términos establecidos en la normativa reguladora aplicable",
     "deberá mantener un archivo electrónico único de los documentos electrónicos que correspondan a procedimientos finalizados, en los términos establecidos en la normativa reguladora aplicable"
-   ]
+   ],
+   "c": 3
   },
   {
    "n": "4",
@@ -40,7 +43,8 @@
     "en un formato que permita asegurar la validez, confidencialidad y la conservación del documento, así como su modificación posterior por parte del órgano emisor, en caso de errores materiales",
     "en un formato que permita garantizar la autenticidad, integridad y conservación del documento, y su consulta dependerá del soporte físico en el que se conserve",
     "en un formato que permita garantizar la autenticidad, protección y conservación del documento, así como el acceso desde diferentes aplicaciones"
-   ]
+   ],
+   "c": 0
   },
   {
    "n": "5",
@@ -50,7 +54,8 @@
     "medidas de seguridad, de acuerdo con lo previsto en el Esquema Nacional de Seguridad, que garanticen la autenticidad, confidencialidad, validez, calidad, protección y conservación de los documentos almacenados",
     "medidas de seguridad, conforme con lo previsto en el Esquema Nacional de Seguridad, que garanticen la integridad, autenticidad, confidencialidad, permanencia, protección y conservación de los documentos almacenados",
     "medidas de seguridad, de acuerdo con lo previsto en el Esquema Nacional de Seguridad, que garanticen la integridad, autenticidad, confidencialidad, calidad, protección y conservación de los documentos almacenados"
-   ]
+   ],
+   "c": 3
   },
   {
    "n": "6",
@@ -60,7 +65,8 @@
     "lo establecido en la legislación en materia de blanqueo de dinero y financiación de actividades terroristas",
     "el honor, la intimidad personal o familiar o supusieran la comunicación de datos confidenciales de terceros de los que tengan conocimiento por la prestación de servicios profesionales de diagnóstico, asesoramiento o defensa",
     "a y b son correctas"
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "7",
@@ -70,7 +76,8 @@
     "el deber de proporcionárselos a la Administración actuante",
     "la responsabilidad de proporcionárselos a la Administración actuante",
     "la posibilidad de proporcionárselos a la Administración actuante"
-   ]
+   ],
+   "c": 1
   },
   {
    "n": "8",
@@ -80,7 +87,8 @@
     "será necesario obtener el consentimiento del mismo o, en su defecto, la oportuna autorización judicial",
     "tendrán que obtener el consentimiento del mismo o, en su defecto, la oportuna autorización judicial",
     "deberán obtener el consentimiento del mismo o, en su defecto, la oportuna autorización judicial"
-   ]
+   ],
+   "c": 3
   },
   {
    "n": "9",
@@ -90,7 +98,8 @@
     "cuando así esté previsto en una norma con rango de ley",
     "cuando la Administración lo requiera",
     "cuando se trate de trámites relacionados con asuntos fiscales"
-   ]
+   ],
+   "c": 1
   },
   {
    "n": "10",
@@ -100,7 +109,8 @@
     "el lugar, fecha y el objeto de la comparecencia, así como los efectos de no atenderla",
     "el lugar, fecha, hora, los medios disponibles y objeto de la comparecencia, así como las repercusiones del incumplimiento de la comparecencia",
     "el lugar, fecha y el objeto de la comparecencia, así como las sanciones o efectos derivados de la incomparecencia"
-   ]
+   ],
+   "c": 0
   },
   {
    "n": "11",
@@ -110,7 +120,8 @@
     "ésta considere que es necesario dejar constancia",
     "así lo solicite",
     "todas son correctas"
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "12",
@@ -120,7 +131,8 @@
     "los órganos colegiados de la Administración General del Estado",
     "el personal funcionario con habilitación nacional",
     "los titulares de las unidades administrativas y el personal al servicio de las Administraciones Públicas que tuviesen a su cargo la resolución o el despacho de los asuntos"
-   ]
+   ],
+   "c": 3
   },
   {
    "n": "13",
@@ -130,7 +142,8 @@
     "cualquier ciudadano",
     "los superiores jerárquicos del personal afectado",
     "todas son correctas"
-   ]
+   ],
+   "c": 0
   },
   {
    "n": "14",
@@ -140,7 +153,8 @@
     "a dictar resolución expresa y a notificarla en todos los procedimientos cualquiera que sea su forma de tramitación",
     "a dictar resolución provisional y a notificarla en la mayoría de los procedimientos cualquiera que sea su forma de resolución",
     "a dictar resolución expresa y a notificarla en todos los procedimientos cualquiera que sea su forma de iniciación"
-   ]
+   ],
+   "c": 3
   },
   {
    "n": "15",
@@ -150,7 +164,8 @@
     "prescripción, renuncia del derecho, suspensión del procedimiento o ampliación de la solicitud, así como de desaparición sobrevenida del objeto del procedimiento",
     "prescripción, renuncia del derecho, caducidad del procedimiento o desistimiento de la solicitud, excepto la desaparición sobrevenida del objeto del procedimiento",
     "prescripción, renuncia del derecho, caducidad del procedimiento o continuación de la solicitud, así como de desaparición sobrevenida del objeto del procedimiento"
-   ]
+   ],
+   "c": 0
   },
   {
    "n": "16",
@@ -160,7 +175,8 @@
     "convenio",
     "declaración responsable o comunicación",
     "todas son correctas"
-   ]
+   ],
+   "c": 3
   },
   {
    "n": "17",
@@ -170,7 +186,8 @@
     "dos meses salvo que una norma con rango de Ley establezca uno mayor o así venga previsto en el Derecho de la Unión Europea",
     "tres meses salvo que una norma con rango de Ley establezca uno mayor o así venga previsto en el Derecho de la Unión Europea",
     "seis meses salvo que una norma con rango de Ley establezca uno mayor o así venga previsto en el Derecho de la Unión Europea"
-   ]
+   ],
+   "c": 3
   },
   {
    "n": "18",
@@ -180,7 +197,8 @@
     "dos meses",
     "tres meses",
     "seis meses"
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "19",
@@ -190,7 +208,8 @@
     "en los iniciados a solicitud del interesado, desde la fecha en que la solicitud haya tenido entrada en el registro electrónico de la Administración u Organismo competente para su tramitación",
     "en los procedimientos iniciados a instancia de parte, desde la fecha de presentación de la solicitud",
     "a y b son correctas"
-   ]
+   ],
+   "c": 3
   },
   {
    "n": "20",
@@ -200,7 +219,8 @@
     "publicar y mantener actualizadas en el portal web, a efectos informativos, las relaciones de procedimientos de su competencia, con indicación de los plazos máximos de duración de los mismos, así como de los efectos que produzca el silencio administrativo",
     "publicar y actualizar en el portal web, a efectos informativos, las relaciones de procedimientos de su competencia, con indicación de los plazos mínimos de duración de los mismos, así como de los efectos que produzca el silencio administrativo",
     "conservar y mantener actualizadas en el portal web, a efectos informativos, las relaciones de procedimientos de su competencia, con indicación de los plazos máximos de duración de los mismos, así como de los efectos que produzca el silencio administrativo"
-   ]
+   ],
+   "c": 1
   }
  ]
 }

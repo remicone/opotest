@@ -5,8 +5,8 @@
  "bloque": "Ley 39/2015 (LPAC)",
  "titulo": "LPAC (Título IV) · test 1",
  "fecha": "2026-12-09",
- "plantilla": "sin plantilla (respuestas de Claude)",
- "nota": "Test de academia",
+ "plantilla": "plantilla de la academia",
+ "nota": "Test de academia · con plantilla",
  "preg": [
   {
    "n": "1",

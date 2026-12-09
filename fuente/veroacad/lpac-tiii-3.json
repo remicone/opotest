@@ -1,6 +1,6 @@
 {
  "titulo": "TEST LPAC (TÍTULO III) 3",
- "archivo": "TEST LPAC (TÍTULO III) 3 PREGUNTAS.pdf",
+ "archivo": "TEST LPAC (TÍTULO III) 3 RESPUESTAS.pdf",
  "preg": [
   {
    "n": "1",
@@ -10,7 +10,8 @@
     "no impedirá que la notificación sea considerada plenamente válida",
     "requerirá que el interesado confirme la notificación para que sea considerada plenamente válida",
     "retrasará el inicio del cómputo del plazo de notificación hasta que se complete el procedimiento"
-   ]
+   ],
+   "c": 1
   },
   {
    "n": "2",
@@ -20,7 +21,8 @@
     "se tomará como fecha de notificación la indicada por el funcionario responsable",
     "se tomará como fecha de notificación la de aquélla que se hubiera producido en último lugar",
     "se tomará como fecha de notificación la de aquélla que se hubiera producido en primer lugar"
-   ]
+   ],
+   "c": 3
   },
   {
    "n": "3",
@@ -30,7 +32,8 @@
     "podrán ser puestas a disposición del interesado en la sede electrónica de la Administración u Organismo actuante para que pueda acceder al contenido de las mismas de forma voluntaria",
     "deberán ser puestas a disposición del interesado en la sede electrónica de la Administración u Organismo actuante para que pueda acceder al contenido de las mismas de forma voluntaria",
     "podrán ser puestas a disposición del interesado en la sede electrónica de la Administración u Organismo actuante para que pueda acceder obligatoriamente al contenido de las mismas"
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "4",
@@ -40,7 +43,8 @@
     "podrá hacerse cargo de la misma cualquier persona mayor de catorce años que se encuentre en el domicilio y haga constar su identidad",
     "deberá hacerse cargo de la misma cualquier persona mayor de dieciocho años que se encuentre en el domicilio y haga constar su identidad",
     "podrá hacerse cargo de la misma cualquier persona mayor de dieciocho años que se encuentre en el domicilio y haga constar su identidad"
-   ]
+   ],
+   "c": 1
   },
   {
    "n": "5",
@@ -50,7 +54,8 @@
     "junto con el día y el lugar en que se intentó la notificación, intento que se repetirá por dos ocasiones adicionales dentro de las próximas veinticuatro horas",
     "junto con el día y el lugar donde se intentó la notificación, intento que se repetirá tantas veces como sea necesario dentro de los cinco días siguientes",
     "junto con el día y la hora en que se intentó la notificación, intento que se repetirá por una sola vez y en una hora distinta dentro de los tres días siguientes"
-   ]
+   ],
+   "c": 3
   },
   {
    "n": "6",
@@ -60,7 +65,8 @@
     "podrá realizarse después de las catorce horas y viceversa, dejando en todo caso al menos un margen de diferencia de cuatro horas entre ambos intentos de notificación",
     "deberá realizarse después de las quince horas y viceversa, dejando en todo caso al menos un margen de diferencia de tres horas entre ambos intentos de notificación",
     "podrá realizarse después de las quince horas y viceversa, dejando en todo caso al menos un margen de diferencia de cuatro horas entre ambos intentos de notificación"
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "7",
@@ -70,7 +76,8 @@
     "se le exigirá que el resto de notificaciones se puedan realizar a través de medios electrónicos",
     "se le comunicará que únicamente puede realizar el resto de notificaciones a través de medios electrónicos",
     "se le informará de que las notificaciones deberán realizarse obligatoriamente a través de medios electrónicos"
-   ]
+   ],
+   "c": 0
   },
   {
    "n": "8",
@@ -80,7 +87,8 @@
     "la dirección electrónica habilitada única",
     "mediante ambos sistemas, según disponga cada Administración u Organismo",
     "todas son correctas"
-   ]
+   ],
+   "c": 3
   },
   {
    "n": "9",
@@ -90,7 +98,8 @@
     "el acceso por el interesado o su representante debidamente identificado al contenido de la notificación",
     "la consulta por el interesado de los avisos electrónicos, sin acceder al contenido de la notificación",
     "la presencia física del interesado o su representante en las dependencias administrativas para recibir la notificación"
-   ]
+   ],
+   "c": 1
   },
   {
    "n": "10",
@@ -100,7 +109,8 @@
     "en el momento en que se reciba el aviso de notificación",
     "en el momento en que el interesado acceda únicamente a la sede electrónica, sin abrir la notificación",
     "en el momento en que se produzca el envío de su contenido al interesado"
-   ]
+   ],
+   "c": 0
   },
   {
    "n": "11",
@@ -110,7 +120,8 @@
     "cuando hayan transcurrido diez quince días hábiles desde la puesta a disposición de la notificación sin que se acceda a su contenido",
     "cuando hayan transcurrido diez días naturales desde la puesta a disposición de la notificación sin que se acceda a su contenido",
     "cuando hayan transcurrido diez días hábiles desde la puesta a disposición de la notificación sin que se acceda a su contenido"
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "12",
@@ -120,7 +131,8 @@
     "la puesta a disposición de la notificación en la sede electrónica de la Administración u Organismo correspondiente",
     "la puesta a disposición de la notificación en cualquier dirección electrónica habilitada única",
     "la puesta a disposición de la notificación en la sede electrónica de la Administración u Organismo actuante o en la dirección electrónica habilitada única"
-   ]
+   ],
+   "c": 3
   },
   {
    "n": "13",
@@ -130,7 +142,8 @@
     "desde el Punto de Acceso General electrónico de la Administración, que funcionará como un portal de acceso",
     "desde la Sede Electrónica de cada ministerio, con carácter obligatorio y exclusivo para todas las notificaciones",
     "desde el Portal de Transparencia, donde se publicarán las notificaciones de carácter individual"
-   ]
+   ],
+   "c": 1
   },
   {
    "n": "14",
@@ -140,7 +153,8 @@
     "por medio de un anuncio publicado en el Diario Oficial de la comunidad autónoma competente",
     "por medio de una publicación en el Punto de Acceso General electrónico como forma única de notificación supletoria",
     "por medio de un anuncio en el tablón de edictos del ayuntamiento del último domicilio conocido del interesado"
-   ]
+   ],
+   "c": 0
   },
   {
    "n": "15",
@@ -150,7 +164,8 @@
     "posteriormente y con carácter obligatorio",
     "previamente y con carácter facultativo",
     "posteriormente y con carácter preceptivo"
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "16",
@@ -160,7 +175,8 @@
     "a través de los restantes medios de difusión, que no excluirán la obligación de publicar el correspondiente anuncio en el Diario Oficial de la comunidad autónoma competente",
     "a través de los restantes medios de difusión, que no excluirán la obligación de publicar el correspondiente anuncio en el Punto de Acceso General electrónico como vía supletoria",
     "a través de los restantes medios de difusión, que no excluirán la obligación de publicar el correspondiente anuncio en el tablón de edictos del ayuntamiento del último domicilio conocido del interesado"
-   ]
+   ],
+   "c": 0
   },
   {
    "n": "17",
@@ -170,7 +186,8 @@
     "lo aconsejen razones de interés público apreciadas por el órgano competente",
     "el interesado lo solicite expresamente en cualquier fase del procedimiento",
     "a y b son correctas"
-   ]
+   ],
+   "c": 3
   },
   {
    "n": "18",
@@ -180,7 +197,8 @@
     "cuando el acto produzca efectos exclusivamente internos dentro de la Administración, afectando únicamente a procedimientos o actuaciones administrativas internas",
     "cuando el acto tenga por destinatario a una pluralidad indeterminada de personas o cuando la Administración estime que la notificación efectuada a un solo interesado es insuficiente para garantizar la notificación a todos, siendo, en este último caso, adicional a la individualmente realizada",
     "a y c son correctas"
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "19",
@@ -190,7 +208,8 @@
     "podrán publicarse de forma conjunta los aspectos coincidentes, especificándose solamente los aspectos individuales de cada acto",
     "deberán publicarse de forma conjunta los aspectos coincidentes, omitiendo los aspectos individuales de cada acto",
     "podrán publicarse de forma conjunta los aspectos coincidentes, haciendo constar los aspectos individuales de cada acto de forma simplificada"
-   ]
+   ],
+   "c": 1
   },
   {
    "n": "20",
@@ -200,7 +219,8 @@
     "el diario oficial de la comunidad autónoma de residencia del interesado, aunque el acto provenga de otra Administración",
     "el diario oficial que corresponda, según cual sea la Administración de la que proceda el acto a notificar",
     "el Boletín Oficial del Estado, independientemente de la Administración de la que proceda el acto a notificar"
-   ]
+   ],
+   "c": 2
   }
  ]
 }

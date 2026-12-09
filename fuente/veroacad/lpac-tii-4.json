@@ -1,6 +1,6 @@
 {
  "titulo": "TEST LPAC (TÍTULO II) 4",
- "archivo": "TEST LPAC (TÍTULO II) 4 PREGUNTAS.pdf",
+ "archivo": "TEST LPAC (TÍTULO II) 4 RESPUESTAS.pdf",
  "preg": [
   {
    "n": "1",
@@ -10,7 +10,8 @@
     "contener información de cualquier naturaleza archivada en un soporte electrónico según un formato determinado susceptible de identificación y tratamiento diferenciado",
     "contener únicamente información en papel, sin posibilidad de identificación ni tratamiento electrónico",
     "excluir información de cualquier naturaleza archivada en un soporte electrónico según un formato determinado susceptible de identificación y tratamiento diferenciado"
-   ]
+   ],
+   "c": 1
   },
   {
    "n": "2",
@@ -20,7 +21,8 @@
     "disponer de una referencia temporal del momento en que han sido emitidos",
     "contener los metadatos mínimos exigidos",
     "incorporar las firmas electrónicas que correspondan de acuerdo con lo previsto en la normativa aplicable"
-   ]
+   ],
+   "c": 3
   },
   {
    "n": "3",
@@ -30,7 +32,8 @@
     "los documentos electrónicos que formen parte de un expediente administrativo",
     "los documentos electrónicos que no formen parte de un expediente administrativo",
     "a y c son correctas"
-   ]
+   ],
+   "c": 3
   },
   {
    "n": "4",
@@ -40,7 +43,8 @@
     "el Gobierno central",
     "el Ministerio de Justicia",
     "el Tribunal Supremo"
-   ]
+   ],
+   "c": 0
   },
   {
    "n": "5",
@@ -50,7 +54,8 @@
     "surten únicamente efectos administrativos",
     "tendrán validez en las restantes Administraciones",
     "b y c son correctas"
-   ]
+   ],
+   "c": 3
   },
   {
    "n": "6",
@@ -60,7 +65,8 @@
     "podrán realizar copias auténticas mediante funcionario habilitado o mediante actuación administrativa automatizada",
     "tendrán que realizar copias auténticas mediante funcionario habilitado o mediante actuación administrativa automatizada",
     "solo podrán realizar copias auténticas mediante funcionario habilitado o mediante actuación administrativa automatizada"
-   ]
+   ],
+   "c": 1
   },
   {
    "n": "7",
@@ -70,7 +76,8 @@
     "solo se debe mantener un registro interno sin necesidad de interconexión con otras Administraciones",
     "constarán los funcionarios habilitados para la expedición de copias auténticas que podrán ser plenamente interoperables y estar interconectados con los de las restantes Administraciones Públicas, a los efectos de comprobar la validez de la citada habilitación",
     "solo constarán los funcionarios habilitados para la expedición de copias auténticas que podrán ser plenamente interoperables y estar interconectados con los de las restantes Administraciones Públicas, a los efectos de comprobar la validez de la citada habilitación"
-   ]
+   ],
+   "c": 0
   },
   {
    "n": "8",
@@ -80,7 +87,8 @@
     "las realizadas únicamente en soporte papel, por cualquier persona, sin necesidad de garantizar la identidad del órgano que ha realizado la copia ni su contenido",
     "las realizadas, cualquiera que sea su soporte, por los órganos competentes de las Administraciones Públicas en las que quede garantizada la identidad del órgano que ha realizado la copia y su contenido",
     "las realizadas únicamente por los órganos competentes de las Administraciones Públicas en las que se presuma la identidad del órgano que ha realizado la copia y su contenido"
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "9",
@@ -90,7 +98,8 @@
     "la misma validez y efectividad",
     "la misma validez y eficacia",
     "la misma autenticidad y efectividad"
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "10",
@@ -100,7 +109,8 @@
     "las copias electrónicas de documentos en soporte papel o en otro soporte no electrónico susceptible de digitalización, requerirán que el documento haya sido digitalizado y deberán incluir los metadatos que acrediten su condición de copia y que se visualicen al consultar el documento",
     "las copias en soporte papel de documentos electrónicos requerirán que en las mismas figure la condición de copia y contendrán un código generado electrónicamente u otro sistema de verificación, que permitirá contrastar la autenticidad de la copia mediante el acceso a los archivos electrónicos del órgano u Organismo público emisor",
     "las copias en soporte papel de documentos originales emitidos en dicho soporte se proporcionarán mediante una copia auténtica en papel del documento electrónico que se encuentre en poder de la Administración o bien mediante una puesta de manifiesto electrónica conteniendo copia auténtica del documento original"
-   ]
+   ],
+   "c": 0
   },
   {
    "n": "11",
@@ -110,7 +120,8 @@
     "a través de la sede electrónica correspondiente",
     "publicándolos en el boletín oficial",
     "todas son correctas"
-   ]
+   ],
+   "c": 1
   },
   {
    "n": "12",
@@ -120,7 +131,8 @@
     "únicamente antes de que finalice el expediente administrativo",
     "en cualquier momento",
     "solo dentro de los 30 días posteriores a la emisión del documento"
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "13",
@@ -130,7 +142,8 @@
     "estarán obligadas a expedir copias auténticas electrónicas de dichos documentos",
     "no están obligadas a expedir copias auténticas electrónicas de dichos documentos",
     "estarán facultadas a expedir copias auténticas electrónicas de dichos documentos"
-   ]
+   ],
+   "c": 1
   },
   {
    "n": "14",
@@ -140,7 +153,8 @@
     "por la Ley de Procedimiento Administrativo Común exclusivamente",
     "por las instrucciones internas de cada órgano administrativo",
     "por su legislación específica"
-   ]
+   ],
+   "c": 3
   },
   {
    "n": "15",
@@ -150,7 +164,8 @@
     "los datos y documentos requeridos por las Administraciones Públicas de acuerdo con lo dispuesto en la normativa aplicable, así como cualquier otro documento que estimen conveniente",
     "los datos y documentos solicitados por las Administraciones Públicas de acuerdo con lo dispuesto en la normativa aplicable, así como cualquier otro documento que estimen conveniente",
     "los datos y documentos requeridos por las Administraciones Públicas de acuerdo con lo dispuesto en la normativa aplicable, incluyendo cualquier otro documento que estimen conveniente"
-   ]
+   ],
+   "c": 0
   },
   {
    "n": "16",
@@ -160,7 +175,8 @@
     "no aportar documentos que ya se encuentren en poder de la Administración actuante o hayan sido entregados por cualquier otra Administración",
     "no aportar documentos que ya se encuentren en poder de la Administración actuante o hayan sido elaborados por cualquier otra Administración",
     "deben aportar todos documentos que incluso ya se encuentren en poder de la Administración actuante o hayan sido elaborados por cualquier otra Administración"
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "17",
@@ -170,7 +186,8 @@
     "diez días a contar desde su solicitud",
     "quince días a contar desde su solicitud",
     "veinte días a contar desde su solicitud"
-   ]
+   ],
+   "c": 1
   },
   {
    "n": "18",
@@ -180,7 +197,8 @@
     "la presentación de documentos originales, salvo que, con carácter excepcional, la normativa reguladora aplicable establezca lo contrario",
     "la presentación de documentos en papel, a menos que, con carácter excepcional, la normativa reguladora aplicable establezca lo contrario",
     "la presentación de copias originales, a menos que, con carácter excepcional, la normativa reguladora aplicable establezca lo contrario"
-   ]
+   ],
+   "c": 1
   },
   {
    "n": "19",
@@ -190,7 +208,8 @@
     "el interesado podrá obtener una copia auténtica, según los requisitos establecidos en el artículo 27, con carácter previo a su presentación electrónica. La copia electrónica resultante reflejará expresamente esta circunstancia",
     "el interesado tendrá que obtener una copia auténtica, siempre con los requisitos establecidos en el artículo 27, con carácter previo a su presentación electrónica. La copia electrónica resultante reflejará expresamente esta circunstancia",
     "el interesado deberá obtener una copia auténtica, siempre con los requisitos establecidos en el artículo 27, tras su presentación electrónica. La copia electrónica resultante reflejará expresamente esta circunstancia"
-   ]
+   ],
+   "c": 0
   },
   {
    "n": "20",
@@ -200,7 +219,8 @@
     "de manera motivada el cotejo de las copias aportadas por el interesado, para lo que tendrán que requerir la exhibición del documento o de la información original",
     "de manera motivada el cotejo de las copias aportadas por el interesado, para lo que podrán requerir la exhibición del documento o de la información original",
     "de manera razonada el cotejo de las copias aportadas por el interesado, para lo que deberán requerir la exhibición del documento o de la información original"
-   ]
+   ],
+   "c": 2
   }
  ]
 }

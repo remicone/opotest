@@ -1,6 +1,6 @@
 {
  "titulo": "TEST ESTATUTO DE AUTONOMÍA DE ARAGÓN (TÍTULO PRELIMINAR) 1",
- "archivo": "TEST ESTATUTO DE AUTONOMÍA DE ARAGÓN (TÍTULO PRELIMINAR) 1 PREGUNTAS.pdf",
+ "archivo": "TEST ESTATUTO DE AUTONOMÍA DE ARAGÓN (TÍTULO PRELIMINAR) 1 RESPUESTAS.pdf",
  "preg": [
   {
    "n": "1",
@@ -10,7 +10,8 @@
     "que la Constitución reconoce a toda nacionalidad",
     "que la Constitución garantiza a toda nacionalidad",
     "que la Constitución reconoce y garantiza a toda región"
-   ]
+   ],
+   "c": 0
   },
   {
    "n": "2",
@@ -20,7 +21,8 @@
     "provincia autónoma",
     "nacionalidad histórica",
     "nacionalidad"
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "3",
@@ -30,7 +32,8 @@
     "comarcas y municipios",
     "municipios, provincias y las comarcas que se constituyan",
     "ninguna es correcta"
-   ]
+   ],
+   "c": 0
   },
   {
    "n": "4",
@@ -40,7 +43,8 @@
     "con el tradicional de Aragón, y comprende el de los municipios, comarcas y provincias de Huesca, Teruel y Zaragoza",
     "con el nuevo de Aragón, y comprende el de los municipios, comarcas y provincias de Huesca, Teruel y Zaragoza",
     "con el histórico de Aragón, y comprende el de los municipios, comarcas y provincias de Huesca, Teruel y Zaragoza"
-   ]
+   ],
+   "c": 3
   },
   {
    "n": "5",
@@ -50,7 +54,8 @@
     "el municipio de Zaragoza",
     "la ciudad de Zaragoza",
     "Zaragoza"
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "6",
@@ -60,7 +65,8 @@
     "los aragoneses tienen como lengua propia el aragonés y el catalán",
     "los aragoneses tienen como lengua propia el castellano, el aragonés y el catalán",
     "ninguna es correcta"
-   ]
+   ],
+   "c": 3
   },
   {
    "n": "7",
@@ -70,7 +76,8 @@
     "los ciudadanos españoles con vecindad administrativa en cualquiera de los municipios de Aragón",
     "quienes vivan en Aragón por más de 10 años",
     "cualquier español o ciudadano de la Unión Europea residente en Aragón"
-   ]
+   ],
+   "c": 1
   },
   {
    "n": "8",
@@ -80,7 +87,8 @@
     "la participación en las decisiones de interés general de los ciudadanos aragoneses residentes en el extranjero",
     "la participación en las decisiones de interés general de los ciudadanos extranjeros residentes en Aragón",
     "la participación en las decisiones de interés general de los ciudadanos extranjeros residentes en España"
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "9",
@@ -90,7 +98,8 @@
     "el emblema de la Corona de Aragón",
     "el pendón de Alfonso I",
     "ninguno es correcto"
-   ]
+   ],
+   "c": 3
   },
   {
    "n": "10",
@@ -100,7 +109,8 @@
     "la jota, la bandera y el escudo",
     "el escudo, la bandera y la Virgen del Pilar",
     "ninguno es correcto"
-   ]
+   ],
+   "c": 3
   },
   {
    "n": "11",
@@ -110,7 +120,8 @@
     "Los derechos y libertades de los aragoneses y aragonesas incluidos en la Declaración Universal de Derechos Humanos",
     "Los derechos y libertades de los aragoneses y aragonesas incluidos en los demás instrumentos internacionales de protección de los mismos suscritos o ratificados por España",
     "Todas son correctas"
-   ]
+   ],
+   "c": 3
   },
   {
    "n": "12",
@@ -120,7 +131,8 @@
     "la comarca de Zaragoza",
     "la ciudad de Zaragoza",
     "ninguna es correcta"
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "13",
@@ -130,7 +142,8 @@
     "convivencia",
     "entendimiento",
     "todas son correctas"
-   ]
+   ],
+   "c": 3
   },
   {
    "n": "14",
@@ -140,7 +153,8 @@
     "regulará el régimen jurídico de la enseñanza de estas lenguas en los niveles de escolaridad obligatoria",
     "los derechos de utilización de los hablantes de esos territorios, respetando en todo caso la primacía del castellano",
     "ninguna es correcta"
-   ]
+   ],
+   "c": 0
   },
   {
    "n": "15",
@@ -150,7 +164,8 @@
     "Al Presidente de Aragón",
     "Al Gobierno de Aragón",
     "A cualquiera de los anteriores"
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "16",
@@ -160,7 +175,8 @@
     "por una ley de las Cortes de Aragón",
     "por el Gobierno de Aragón",
     "por un acuerdo bilateral con el Estado"
-   ]
+   ],
+   "c": 1
   },
   {
    "n": "17",
@@ -170,7 +186,8 @@
     "las normas y disposiciones de la Comunidad Autónoma",
     "únicamente las Leyes de la Comunidad Autónoma",
     "las normas, excepto las disposiciones, de la Comunidad Autónoma"
-   ]
+   ],
+   "c": 1
   },
   {
    "n": "18",
@@ -180,7 +197,8 @@
     "siempre que residan en Aragón",
     "siempre que residan en cualquiera de los municipios de Aragón",
     "siempre que residan en España"
-   ]
+   ],
+   "c": 0
   },
   {
    "n": "19",
@@ -190,7 +208,8 @@
     "otros municipios y comarcas, limítrofes o enclavados",
     "otros territorios o municipios, limítrofes o enclavados",
     "otros territorios o provincias, limítrofes o enclavadas"
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "20",
@@ -200,7 +219,8 @@
     "Las Cortes Generales del Estado",
     "El municipio respectivo",
     "La población del municipio respectivo, mediante consulta convocada al efecto"
-   ]
+   ],
+   "c": 1
   }
  ]
 }

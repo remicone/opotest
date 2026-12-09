@@ -1,6 +1,6 @@
 {
  "titulo": "TEST ESTATUTO DE AUTONOMÍA DE ARAGÓN (TÍTULO II) 1",
- "archivo": "TEST ESTATUTO DE AUTONOMÍA DE ARAGÓN (TÍTULO II) 1 PREGUNTAS.pdf",
+ "archivo": "TEST ESTATUTO DE AUTONOMÍA DE ARAGÓN (TÍTULO II) 1 RESPUESTAS.pdf",
  "preg": [
   {
    "n": "1",
@@ -10,7 +10,8 @@
     "las Cortes, el Presidente de las Cortes, el Gobierno de Aragón, el Tribunal Superior de Justicia y el Justicia",
     "las Cortes, el Presidente, el Gobierno o la Diputación General y el Justicia",
     "ninguno es correcto"
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "2",
@@ -20,7 +21,8 @@
     "Los Diputados y Diputadas a Cortes de Aragón",
     "A y B son correctas",
     "Ninguna es correcta"
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "3",
@@ -30,17 +32,19 @@
     "La sede permanente de las Cortes de Aragón es la ciudad de Zaragoza, en el Palacio de la Aljafería, sin perjuicio de que se puedan celebrar sesiones en otros lugares dentro del territorio de Aragón.",
     "Las Cortes de Aragón representan al pueblo aragonés, ejercen la potestad reglamentaria, aprueban los presupuestos de la Comunidad Autónoma, impulsan y controlan la acción del Gobierno de Aragón, y ejercen las demás competencias que les confieren la Constitución, este Estatuto y el resto de normas del ordenamiento jurídico",
     "Todas son correctas"
-   ]
+   ],
+   "c": 1
   },
   {
    "n": "4",
-   "p": "De acuerdo con el artículo 36 del Estatuto de Autonomía de Aragón, las Cortes de Aragón, según se establezca en la ley electoral, estarán integradas por un número de escaños comprendido entre TEST ESTATUTO DE AUTONOMÍA DE ARAGÓN (TÍTULO II)",
+   "p": "De acuerdo con el artículo 36 del Estatuto de Autonomía de Aragón, las Cortes de Aragón, según se establezca en la ley electoral, estarán integradas por un número de escaños comprendido entre",
    "o": [
     "65 y 80",
     "67 y 80",
     "75 y 90",
     "60 y 80"
-   ]
+   ],
+   "c": 0
   },
   {
    "n": "5",
@@ -50,7 +54,8 @@
     "en todo caso, por un mínimo de 18 escaños",
     "en todo caso, por un mínimo de 14 escaños",
     "en todo caso, por un mínimo de 15 escaños"
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "6",
@@ -60,7 +65,8 @@
     "no supere 2,75 veces la correspondiente a la menos poblada",
     "no supere 3,25 veces la correspondiente a la menos poblada",
     "no supere 3 veces la correspondiente a la menos poblada"
-   ]
+   ],
+   "c": 3
   },
   {
    "n": "7",
@@ -70,17 +76,19 @@
     "la provincia",
     "la comarca",
     "el territorio de Aragón"
-   ]
+   ],
+   "c": 1
   },
   {
    "n": "8",
    "p": "De acuerdo con el artículo 37 del Estatuto de Autonomía de Aragón, la elección se verificará atendiendo a criterios de",
    "o": [
-    "proporcionalidad matemática, que asegure, además, la representación de las diversas zonas del territorio TEST ESTATUTO DE AUTONOMÍA DE ARAGÓN (TÍTULO II)",
+    "proporcionalidad matemática, que asegure, además, la representación de las diversas zonas del territorio",
     "democracia directa, que asegure, además, la representación de las diversas zonas del territorio",
     "representación proporcional, que asegure, además, la representación de las diversas zonas del territorio",
     "representación inversamente proporcional a la población, que asegure, además, la representación de las diversas zonas del territorio"
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "9",
@@ -90,7 +98,8 @@
     "bicameral",
     "potestativo",
     "supletorio"
-   ]
+   ],
+   "c": 0
   },
   {
    "n": "10",
@@ -100,7 +109,8 @@
     "Que será aprobada por las Cortes de Aragón por mayoría absoluta",
     "Que tendrá carácter básico",
     "Que deberá ser ratificada por las Cortes Generales del Estado"
-   ]
+   ],
+   "c": 1
   },
   {
    "n": "11",
@@ -109,8 +119,9 @@
     "los ciudadanos y ciudadanas que, teniendo vecindad civil aragonesa, y de acuerdo con lo previsto en la ley electoral, estén en el pleno uso de sus derechos políticos",
     "los ciudadanos y ciudadanas que, teniendo vecindad administrativa en uno de los municipios de Aragón, y de acuerdo con lo previsto en la ley electoral, estén en el pleno uso de sus derechos políticos",
     "los ciudadanos y ciudadanas que, teniendo la condición política de aragoneses, y de acuerdo con lo previsto en la ley electoral, estén en el pleno uso de sus derechos políticos",
-    "ninguna es correcta TEST ESTATUTO DE AUTONOMÍA DE ARAGÓN (TÍTULO II)"
-   ]
+    "ninguna es correcta"
+   ],
+   "c": 2
   },
   {
    "n": "12",
@@ -120,7 +131,8 @@
     "Fuera del territorio aragonés, su responsabilidad penal será exigible, en los mismos términos, ante la Sala de lo Penal del Tribunal Supremo.",
     "Los Diputados y Diputadas a Cortes de Aragón no estarán vinculados por mandato imperativo y serán inviolables, aun después de haber cesado en su mandato, por los votos y opiniones que emitan en el ejercicio de su cargo.",
     "Todas son correctas."
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "13",
@@ -130,7 +142,8 @@
     "entre octubre y diciembre, el primero, y entre febrero y junio, el segundo",
     "entre septiembre y diciembre, el primero, y entre enero y junio, el segundo",
     "entre septiembre y diciembre, el primero, y entre febrero y julio, el segundo"
-   ]
+   ],
+   "c": 0
   },
   {
    "n": "14",
@@ -140,17 +153,19 @@
     "La tutela del ordenamiento jurídico aragonés, velando por su defensa y aplicación.",
     "La defensa de este Estatuto",
     "Ninguna es correcta"
-   ]
+   ],
+   "c": 3
   },
   {
    "n": "15",
    "p": "De acuerdo con el artículo 41 del Estatuto de Autonomía de Aragón, corresponde a las Cortes de Aragón",
    "o": [
-    "La recepción de la información que proporcionará el Gobierno de España sobre tratados internacionales y proyectos de legislación aduanera, en cuanto se refieran a materias de particular interés para Aragón. TEST ESTATUTO DE AUTONOMÍA DE ARAGÓN (TÍTULO II)",
+    "La recepción de la información que proporcionará el Gobierno de España sobre tratados internacionales y proyectos de legislación aduanera, en cuanto se refieran a materias de particular interés para Aragón.",
     "El ejercicio de la potestad tributaria y la autorización del recurso al crédito.",
     "El control de los medios de comunicación social cuya titularidad corresponda a la Comunidad Autónoma.",
     "Todas son correctas"
-   ]
+   ],
+   "c": 3
   },
   {
    "n": "16",
@@ -160,7 +175,8 @@
     "La elección, nombramiento y cese de los miembros del Tribunal Superior de Justicia de Aragón, conforme a lo establecido en la ley que lo regule.",
     "La convalidación de los Reales Decretos-leyes a que hace referencia el artículo 44",
     "Todas son correctas"
-   ]
+   ],
+   "c": 0
   },
   {
    "n": "17",
@@ -170,7 +186,8 @@
     "a los miembros de las Cortes de Aragón y al Gobierno de Aragón",
     "al Gobierno de Aragón",
     "a los grupos políticos de las Cortes de Aragón"
-   ]
+   ],
+   "c": 1
   },
   {
    "n": "18",
@@ -180,7 +197,8 @@
     "el desarrollo de las instituciones reguladas en el título II",
     "el régimen electoral",
     "los tributos"
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "19",
@@ -188,9 +206,10 @@
    "o": [
     "mediante ley",
     "una materia concreta y con la determinación de un plazo cierto para ejercerla",
-    "ambas son correctas TEST ESTATUTO DE AUTONOMÍA DE ARAGÓN (TÍTULO II)",
+    "ambas son correctas",
     "ninguna es correcta"
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "20",
@@ -200,7 +219,8 @@
     "por la Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa",
     "por el Reglamento de las Cortes de Aragón y, en su caso, por la misma ley de delegación",
     "por la Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional"
-   ]
+   ],
+   "c": 2
   }
  ]
 }

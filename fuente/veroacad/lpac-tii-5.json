@@ -1,6 +1,6 @@
 {
  "titulo": "TEST LPAC (TÍTULO II) 5",
- "archivo": "TEST LPAC (TÍTULO II) 5 PREGUNTAS.pdf",
+ "archivo": "TEST LPAC (TÍTULO II) 5 RESPUESTAS.pdf",
  "preg": [
   {
    "n": "1",
@@ -10,7 +10,8 @@
     "eficacia, únicamente en el ámbito de la actividad de las Administraciones Públicas",
     "eficacia, exclusivamente en el ámbito de la actividad de las Administraciones Públicas",
     "eficacia jurídica en el marco de las actuaciones tanto administrativas como privadas"
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "2",
@@ -20,7 +21,8 @@
     "la veracidad de los documentos que presenten",
     "aportar documentación exclusivamente en soporte papel",
     "que todos los documentos presentados hayan sido emitidos por una Administración Pública"
-   ]
+   ],
+   "c": 1
   },
   {
    "n": "3",
@@ -30,7 +32,8 @@
     "eximen únicamente a las Administraciones Públicas cuando así lo establezca expresamente una norma reglamentaria",
     "obligan a las autoridades y personal al servicio de las Administraciones Públicas competentes para la tramitación de los asuntos, así como a los interesados en los mismos",
     "eximen a las autoridades y personal al servicio de las Administraciones Públicas competentes para la tramitación de los asuntos, así como a los interesados en los mismos"
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "4",
@@ -40,7 +43,8 @@
     "computadas exclusivamente en días laborables según el calendario laboral del funcionario responsable",
     "hábiles únicamente si el plazo es inferior a 24 horas",
     "hábiles a partir del siguiente día hábil a la notificación, dentro del horario de atención al público"
-   ]
+   ],
+   "c": 0
   },
   {
    "n": "5",
@@ -50,7 +54,8 @@
     "únicamente dentro del horario laboral de la Administración correspondiente",
     "en función de las horas naturales, sin referencia al momento de la notificación",
     "de hora en hora y de minuto en minuto desde la hora y minuto en que tenga lugar la notificación o publicación del acto de que se trate"
-   ]
+   ],
+   "c": 3
   },
   {
    "n": "6",
@@ -60,7 +65,8 @@
     "se expresarán en días",
     "se computará en horas naturales hasta su vencimiento",
     "se mantendrá el cómputo por horas si el acto administrativo así lo dispone"
-   ]
+   ],
+   "c": 1
   },
   {
    "n": "7",
@@ -70,7 +76,8 @@
     "se entienden como días laborables según el calendario de la Administración",
     "se entiende que éstos son hábiles, excluyéndose del cómputo los sábados, los domingos y los declarados festivos",
     "Se entienden como días naturales, incluyendo sábados, domingos y festivos"
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "8",
@@ -80,7 +87,8 @@
     "las correspondientes notificaciones",
     "los registros electrónicos",
     "la sede administrativa"
-   ]
+   ],
+   "c": 1
   },
   {
    "n": "9",
@@ -90,7 +98,8 @@
     "a partir del día siguiente a aquel en que tenga lugar la notificación o publicación del acto de que se trate",
     "a partir del día en que se registre electrónicamente la solicitud del interesado",
     "a partir del mismo día en que se firme la resolución administrativa"
-   ]
+   ],
+   "c": 1
   },
   {
    "n": "10",
@@ -100,7 +109,8 @@
     "a partir del mismo día en que tenga lugar la notificación o publicación del acto de que se trate, o desde el mismo en que se produzca la estimación o desestimación por silencio administrativo",
     "a partir del último día del mes en que se publique el acto en el boletín oficial",
     "a partir del mismo momento en que el interesado acceda electrónicamente al contenido del acto"
-   ]
+   ],
+   "c": 0
   },
   {
    "n": "11",
@@ -110,7 +120,8 @@
     "se entenderá prorrogado al primer día hábil siguiente",
     "se entenderá que el plazo finaliza en el último día natural del mes en curso",
     "ninguna es correcta"
-   ]
+   ],
+   "c": 1
   },
   {
    "n": "12",
@@ -120,7 +131,8 @@
     "hábil únicamente en sede electrónica",
     "inhábil en todo caso",
     "inhábil salvo disposición expresa"
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "13",
@@ -130,7 +142,8 @@
     "el calendario de días naturales a efectos de notificación",
     "el calendario de festivos locales a efectos de jornada laboral",
     "el calendario de días inhábiles para empleados públicos"
-   ]
+   ],
+   "c": 0
   },
   {
    "n": "14",
@@ -140,7 +153,8 @@
     "comprenderá los días festivos de las Entidades Locales correspondientes a su ámbito territorial, a los que se aplicará a efectos exclusivamente laborales",
     "comprenderá los días hábiles de las Entidades Locales correspondientes a su ámbito territorial, a las que será de aplicación",
     "comprenderá los días inhábiles de las Entidades Locales correspondientes a su ámbito territorial, a las que será de aplicación"
-   ]
+   ],
+   "c": 3
   },
   {
    "n": "15",
@@ -150,7 +164,8 @@
     "antes del comienzo de cada año en el diario oficial que corresponda, así como en otros medios de difusión que garanticen su conocimiento generalizado",
     "una vez iniciado el año en el diario oficial que corresponda, así como en otros medios de difusión que garanticen su conocimiento generalizado",
     "junto con el calendario laboral aprobado por los sindicatos y las administraciones públicas"
-   ]
+   ],
+   "c": 1
   },
   {
    "n": "16",
@@ -160,7 +175,8 @@
     "implica cambios obligatorios en la jornada y horario del personal en los centros de trabajo de las Administraciones Públicas, la organización del tiempo de trabajo o el régimen de jornada y horarios de las mismas",
     "no determina por sí sola el funcionamiento de los centros de trabajo de las Administraciones Públicas, la organización del tiempo de trabajo o el régimen de jornada y horarios de las mismas",
     "determina por sí sola el funcionamiento de los centros de trabajo de las Administraciones Públicas, la organización del tiempo de trabajo o el régimen de jornada y horarios de las mismas"
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "17",
@@ -170,7 +186,8 @@
     "los días y el horario en el que deban permanecer abiertas las oficinas que prestarán asistencia para la presentación electrónica de documentos, garantizando el derecho de los interesados a ser asistidos en el uso de medios electrónicos",
     "los días y el horario en que se recibirán exclusivamente solicitudes en formato papel, garantizando el derecho de los interesados a ser asistidos en el uso de medios electrónicos",
     "los días y el horario en que se resolverán los expedientes electrónicos presentados, garantizando el derecho de los interesados a ser asistidos en el uso de medios electrónicos"
-   ]
+   ],
+   "c": 1
   },
   {
    "n": "18",
@@ -180,7 +197,8 @@
     "por la fecha y hora oficial de la sede electrónica de acceso, que deberá contar con las medidas de seguridad necesarias para garantizar su integridad y figurar de modo accesible y visible",
     "por la fecha y hora oficial de la primera consulta del documento en la sede electrónica, que deberá contar con las medidas de seguridad necesarias para garantizar su integridad y figurar de modo accesible y visible",
     "por la fecha y hora oficial de recepción en el órgano administrativo, que deberá contar con las medidas de seguridad necesarias para garantizar su integridad y figurar de modo accesible y visible"
-   ]
+   ],
+   "c": 1
   },
   {
    "n": "19",
@@ -190,7 +208,8 @@
     "a los efectos del cómputo de plazo fijado en días hábiles, y en lo que se refiere al cumplimiento de plazos por los interesados, la presentación en un día inhábil se entenderá realizada en la primera hora del primer día hábil siguiente salvo que una norma permita expresamente la recepción en día inhábil",
     "los documentos se considerarán presentados por el orden de hora efectiva en el que lo fueron en el día inhábil",
     "los documentos presentados en el día hábil se reputarán posteriores, según el mismo orden, a los que lo fueran el primer día hábil posterior"
-   ]
+   ],
+   "c": 3
   },
   {
    "n": "20",
@@ -200,7 +219,8 @@
     "el inicio del cómputo de los plazos que hayan de cumplir las Administraciones Públicas vendrá determinado desde la validación técnica del documento en el sistema interno",
     "la fecha y hora efectiva de inicio del cómputo de plazos deberá ser comunicada a quien presentó el documento",
     "a y c son correctas"
-   ]
+   ],
+   "c": 3
   }
  ]
 }

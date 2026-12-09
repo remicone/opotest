@@ -1,0 +1,272 @@
+{
+ "ex": "acad-lpac-tv-2",
+ "op": "AUX",
+ "academia": true,
+ "bloque": "Ley 39/2015 (LPAC)",
+ "titulo": "LPAC (Título V) · test 2",
+ "fecha": "2026-12-09",
+ "plantilla": "plantilla de la academia",
+ "nota": "Test de academia · con plantilla",
+ "preg": [
+  {
+   "n": "1",
+   "t": "Procedimiento administrativo",
+   "p": "De acuerdo con lo establecido en el art. 112.1 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas (en adelante “LPAC”), contra las resoluciones y los actos de trámite, si estos últimos deciden directa o indirectamente el fondo del asunto, determinan la imposibilidad de continuar el procedimiento, producen indefensión o perjuicio irreparable a derechos e intereses legítimos, podrán interponerse por los interesados:",
+   "o": [
+    "el recurso potestativo de reposición, que cabrá fundar en cualquiera de los motivos de nulidad o anulabilidad previstos en los artículos 47 y 48 de esta Ley",
+    "el recurso de alzada, que cabrá fundar en cualquiera de los motivos de nulidad o anulabilidad previstos en los artículos 47 y 48 de esta Ley",
+    "el recurso extraordinario de revisión, que cabrá fundar en cualquiera de los motivos de nulidad o anulabilidad previstos en los artículos 47 y 48 de esta Ley",
+    "los recursos de alzada y potestativo de reposición, que cabrá fundar en cualquiera de los motivos de nulidad o anulabilidad previstos en los artículos 47 y 48 de esta Ley"
+   ],
+   "c": 3,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 112.1 de la LPAC."
+  },
+  {
+   "n": "2",
+   "t": "Procedimiento administrativo",
+   "p": "De conformidad con el art. 112.2 de la LPAC, las leyes podrán sustituir el recurso de alzada, en supuestos o ámbitos sectoriales determinados, y cuando la especificidad de la materia así lo justifique, por otros procedimientos de:",
+   "o": [
+    "reclamación, conciliación, mediación y arbitraje, ante órganos jerárquicos o Comisiones dependientes de instrucciones jerárquicas, con respeto a los principios, garantías y plazos que la presente Ley reconoce a las personas y a los interesados en todo procedimiento administrativo",
+    "impugnación, reclamación, conciliación, mediación y arbitraje, ante órganos colegiados o Comisiones específicas no sometidas a instrucciones jerárquicas, con respeto a los principios, garantías y plazos que la presente Ley reconoce a las personas y a los interesados en todo procedimiento administrativo",
+    "reclamación, conciliación, mediación y arbitraje, ante órganos jerárquicos o Comisiones dependientes de instrucciones jerárquicas, con sujeción a los principios y plazos que la presente Ley reconoce a las personas y a los interesados en todo procedimiento administrativo",
+    "impugnación, reclamación, mediación y arbitraje, ante órganos colegiados o Comisiones específicas no sometidas a instrucciones jerárquicas, con sujeción a los principios y plazos que la presente Ley reconoce a las personas y a los interesados en todo procedimiento administrativo"
+   ],
+   "c": 1,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 112.2 de la LPAC."
+  },
+  {
+   "n": "3",
+   "t": "Procedimiento administrativo",
+   "p": "A tenor de lo dispuesto en el art. 112.3 de la LPAC, contra las disposiciones administrativas de carácter general:",
+   "o": [
+    "cabrá recurso de alzada ante el órgano superior jerárquico",
+    "cabrá recurso potestativo de reposición ante el mismo órgano",
+    "cabrá recurso contencioso-administrativo de forma directa ante la jurisdicción administrativa",
+    "no cabrá recurso en vía administrativa"
+   ],
+   "c": 3,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 112.3 de la LPAC."
+  },
+  {
+   "n": "4",
+   "t": "Procedimiento administrativo",
+   "p": "Respecto a lo que establece el art. 112.3 de la LPAC, los recursos contra un acto administrativo que se funden únicamente en la nulidad de alguna disposición administrativa de carácter general podrán interponerse:",
+   "o": [
+    "ante el órgano superior jerárquico del que dictó la disposición",
+    "directamente ante el órgano que dictó dicha disposición",
+    "mediante recurso de alzada",
+    "recurso potestativo de reposición ante el mismo órgano que dictó el acto"
+   ],
+   "c": 1,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 112.3 de la LPAC."
+  },
+  {
+   "n": "5",
+   "t": "Procedimiento administrativo",
+   "p": "Según el art. 112.4 de la LPAC, las reclamaciones económico-administrativas:",
+   "o": [
+    "se ajustarán a los procedimientos establecidos por su legislación específica",
+    "se podrán tramitarse mediante recurso de alzada ante el órgano que dictó el acto",
+    "se deberá interponer directamente ante el órgano que dictó el acto",
+    "ninguna es correcta"
+   ],
+   "c": 0,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 112.4 de la LPAC."
+  },
+  {
+   "n": "6",
+   "t": "Procedimiento administrativo",
+   "p": "De conformidad con el art. 113 de la LPAC, contra los actos firmes en vía administrativa:",
+   "o": [
+    "sólo procederá el recurso de reposición de revisión cuando concurra alguna de las circunstancias previstas en el artículo 125.1",
+    "sólo procederá el recurso extraordinario de revisión cuando concurra alguna de las circunstancias previstas en el artículo 125.1",
+    "procederá de alzada y el extraordinario de revisión",
+    "no cabrá recurso en vía administrativa"
+   ],
+   "c": 1,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 113 de la LPAC."
+  },
+  {
+   "n": "7",
+   "t": "Procedimiento administrativo",
+   "p": "De conformidad con el art. 114.1 de la LPAC, ponen fin a la vía administrativa:",
+   "o": [
+    "las resoluciones de reposición",
+    "las resoluciones de los recursos de alzada",
+    "los acuerdos de tramitación del procedimiento",
+    "todas son correctas"
+   ],
+   "c": 1,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 114.1 de la LPAC."
+  },
+  {
+   "n": "8",
+   "t": "Procedimiento administrativo",
+   "p": "A tenor de lo dispuesto en el art. 114.1 de la LPAC, ponen fin a la vía administrativa: (SEÑALA LA INCORRECTA)",
+   "o": [
+    "las resoluciones de los órganos administrativos que carezcan de superior jerárquico, salvo que una Ley establezca lo contrario",
+    "las resoluciones de los procedimientos a que se refiere el artículo 112.2",
+    "las resoluciones de los procedimientos sancionadores",
+    "los acuerdos, pactos, convenios o contratos que tengan la consideración de finalizadores del procedimiento"
+   ],
+   "c": 2,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 114.1 de la LPAC."
+  },
+  {
+   "n": "9",
+   "t": "Procedimiento administrativo",
+   "p": "Respecto a lo que establece el art. 114.1 de la LPAC, ponen fin a la vía administrativa:",
+   "o": [
+    "la resolución de los procedimientos complementarios en materia sancionadora a los que se refiere el artículo 90.4",
+    "la resolución administrativa de los procedimientos de responsabilidad patrimonial, cualquiera que fuese el tipo de relación, pública o privada, de que derive",
+    "las demás resoluciones de órganos administrativos cuando una disposición legal o reglamentaria así lo establezca",
+    "todas son correctas"
+   ],
+   "c": 3,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 114.1 de la LPAC."
+  },
+  {
+   "n": "10",
+   "t": "Procedimiento administrativo",
+   "p": "Según el art. 114.2 de la LPAC, en el ámbito estatal ponen fin a la vía administrativa los actos y resoluciones siguientes:",
+   "o": [
+    "los actos administrativos de los miembros y órganos del Gobierno",
+    "los emanados de los Secretarios generales y Subsecretarios en el ejercicio de las competencias que tienen atribuidas los órganos de los que dependen",
+    "los emanados de los órganos directivos con nivel de Jefe de Servicio o superior, en relación con las competencias que tengan atribuidas en materia de personal",
+    "a y c son correctas"
+   ],
+   "c": 0,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 114.2 de la LPAC."
+  },
+  {
+   "n": "11",
+   "t": "Procedimiento administrativo",
+   "p": "De conformidad con el art. 115.1 de la LPAC, la interposición del recurso deberá expresar: (SEÑALA LA INCORRECTA)",
+   "o": [
+    "el acto que se recurre y la razón de su impugnación",
+    "el nombre y apellidos del recurrente, así como la identificación personal del mismo",
+    "lugar, fecha, firma del recurrente, identificación del medio y, en su caso, del lugar que se señale a efectos de notificaciones",
+    "órgano superior o unidad administrativa central al que se dirige y su correspondiente código de identificación"
+   ],
+   "c": 3,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 115.1 de la LPAC."
+  },
+  {
+   "n": "12",
+   "t": "Procedimiento administrativo",
+   "p": "De conformidad con el art. 115.2 de la LPAC, el error o la ausencia de la calificación del recurso por parte del recurrente:",
+   "o": [
+    "se paralizará su tramitación, hasta que se deduzca su verdadero carácter",
+    "no se paralizará su tramitación, y proseguirá el procedimiento",
+    "no será obstáculo para su tramitación, siempre que se deduzca su verdadero carácter",
+    "la tramitación quedará supeditada a la identificación de su auténtica naturaleza"
+   ],
+   "c": 2,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 115.2 de la LPAC."
+  },
+  {
+   "n": "13",
+   "t": "Procedimiento administrativo",
+   "p": "A tenor de lo dispuesto en el art. 115.3 de la LPAC, los vicios y defectos que hagan anulable un acto:",
+   "o": [
+    "no podrán ser alegados por quienes los hubieren causado",
+    "solo podrán ser alegados por quienes los hubieren causado",
+    "no podrán ser alegados por terceros, salvo que la autoridad lo permita expresamente",
+    "no afectarán a la validez del acto"
+   ],
+   "c": 0,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 115.3 de la LPAC."
+  },
+  {
+   "n": "14",
+   "t": "Procedimiento administrativo",
+   "p": "Respecto a lo que establece el art. 116 de la LPAC, serán causas de inadmisión las siguientes: (SEÑALA LA INCORRECTA)",
+   "o": [
+    "carecer de legitimación el recurrente",
+    "tratarse de un acto susceptible de recurso",
+    "ser incompetente el órgano administrativo, cuando el competente perteneciera a otra Administración Pública",
+    "haber transcurrido el plazo para la interposición del recurso"
+   ],
+   "c": 1,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 116 de la LPAC."
+  },
+  {
+   "n": "15",
+   "t": "Procedimiento administrativo",
+   "p": "Según el art. 117.1 de la LPAC, la interposición de cualquier recurso, excepto en los casos en que una disposición establezca lo contrario:",
+   "o": [
+    "no suspenderá la ejecución del acto impugnado",
+    "suspenderá la ejecución del acto impugnado",
+    "la ejecución del acto se prorrogará hasta que se resuelva el recurso",
+    "interrumpe los efectos del acto impugnado"
+   ],
+   "c": 0,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 117.1 de la LPAC."
+  },
+  {
+   "n": "16",
+   "t": "Procedimiento administrativo",
+   "p": "De conformidad con el art. 117.2 de la LPAC, el órgano a quien competa resolver el recurso, previa ponderación, suficientemente razonada, entre el perjuicio que causaría al interés público o a terceros la suspensión y el ocasionado al recurrente como consecuencia de la eficacia inmediata del acto recurrido, podrá suspender, de oficio o a solicitud del recurrente, la ejecución del acto impugnado cuando concurran alguna de las siguientes circunstancias:",
+   "o": [
+    "que la ejecución pudiera causar perjuicios de imposible o difícil reparación",
+    "que la impugnación se fundamente en alguna de las causas de nulidad de pleno derecho previstas en el artículo 47.1 de esta Ley",
+    "que el recurso no se presente dentro del plazo legal",
+    "a y b son correctas"
+   ],
+   "c": 3,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 117.2 de la LPAC."
+  },
+  {
+   "n": "17",
+   "t": "Procedimiento administrativo",
+   "p": "De conformidad con el art. 117.3 de la LPAC, la ejecución del acto impugnado se entenderá suspendida si transcurrido:",
+   "o": [
+    "un mes desde que la solicitud de suspensión haya tenido entrada en el registro electrónico de la Administración u Organismo competente para decidir sobre la misma, el órgano a quien competa resolver el recurso no ha dictado y notificado resolución expresa al respecto",
+    "dos meses desde que la solicitud de suspensión haya tenido entrada en el registro electrónico de la Administración u Organismo competente para decidir sobre la misma, el órgano a quien competa resolver el recurso no ha dictado y notificado resolución expresa al respecto",
+    "tres meses desde que la solicitud de suspensión haya tenido entrada en el registro electrónico de la Administración u Organismo competente para decidir sobre la misma, el órgano a quien competa resolver el recurso no ha dictado y notificado resolución expresa al respecto",
+    "seis meses desde que la solicitud de suspensión haya tenido entrada en el registro electrónico de la Administración u Organismo competente para decidir sobre la misma, el órgano a quien competa resolver el recurso no ha dictado y notificado resolución expresa al respecto"
+   ],
+   "c": 0,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 117.3 de la LPAC."
+  },
+  {
+   "n": "18",
+   "t": "Procedimiento administrativo",
+   "p": "A tenor de lo dispuesto en el art. 117.4 de la LPAC, al dictar el acuerdo de suspensión:",
+   "o": [
+    "podrá adoptarse la anulación automática del acto impugnado",
+    "podrán interrumpirse los efectos del acto impugnado hasta que se resuelva el recurso",
+    "podrán adoptarse las medidas cautelares que sean necesarias para asegurar la protección del interés público o de terceros y la eficacia de la resolución o el acto impugnado",
+    "podrá adoptarse la compensación económica automática al recurrente y la eficacia de la resolución o el acto impugnado"
+   ],
+   "c": 2,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 117.4 de la LPAC."
+  },
+  {
+   "n": "19",
+   "t": "Procedimiento administrativo",
+   "p": "Respecto a lo que establece el art. 117.4 de la LPAC, la suspensión se prolongará después de agotada la vía administrativa cuando:",
+   "o": [
+    "habiéndose cumplido el plazo legal para recurrir, aunque no exista solicitud previa del interesado",
+    "habiéndolo solicitado previamente el interesado, exista medida cautelar y los efectos de ésta se extiendan a la vía contencioso-administrativa",
+    "se aleguen motivos de conveniencia personal del recurrente, sin que concurran perjuicios para terceros ni interés público",
+    "la autoridad administrativa estime conveniente proteger el interés público"
+   ],
+   "c": 1,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 117.4 de la LPAC."
+  },
+  {
+   "n": "20",
+   "t": "Procedimiento administrativo",
+   "p": "Según el art. 117.4 de la LPAC, se mantendrá la suspensión hasta que se produzca el correspondiente pronunciamiento judicial sobre la solicitud, si el interesado interpusiera:",
+   "o": [
+    "recurso de revisión, solicitando expresamente la suspensión del acto objeto del proceso",
+    "recurso extraordinario de revisión, solicitando la suspensión del acto objeto del proceso",
+    "recurso de reposición, solicitando expresamente la suspensión del acto objeto del proceso",
+    "recurso contencioso-administrativo, solicitando la suspensión del acto objeto del proceso"
+   ],
+   "c": 3,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 117.4 de la LPAC."
+  }
+ ]
+}

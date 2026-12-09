@@ -1,6 +1,6 @@
 {
  "titulo": "TEST LPAC (TÍTULO II) 1",
- "archivo": "TEST LPAC (TÍTULO II) 1 PREGUNTAS.pdf",
+ "archivo": "TEST LPAC (TÍTULO II) 1 RESPUESTAS.pdf",
  "preg": [
   {
    "n": "1",
@@ -10,7 +10,8 @@
     "a ser asistidos en el uso de medios electrónicos en sus relaciones con las Administraciones Públicas",
     "a utilizar las lenguas oficiales en el territorio de su Comunidad Autónoma, de acuerdo con lo previsto en esta Ley y en el resto del ordenamiento jurídico",
     "todas son correctas"
-   ]
+   ],
+   "c": 3
   },
   {
    "n": "2",
@@ -20,7 +21,8 @@
     "a exigir las responsabilidades de las Administraciones Públicas y autoridades, cuando así corresponda legalmente",
     "a ser asistido por un abogado de oficio en todos los procedimientos administrativos",
     "a la obtención y utilización de los medios de identificación y firma electrónica contemplados en esta Ley"
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "3",
@@ -30,7 +32,8 @@
     "las personas jurídicas",
     "las personas físicas y las personas jurídicas",
     "las entidades sin personalidad jurídica"
-   ]
+   ],
+   "c": 0
   },
   {
    "n": "4",
@@ -40,7 +43,8 @@
     "las entidades con personalidad jurídica",
     "quienes ejerzan una actividad profesional para la que no se requiera colegiación obligatoria, para las gestiones y actuaciones que realicen con las Administraciones Públicas en ejercicio de dicha actividad profesional. En todo caso, dentro de este colectivo se entenderán incluidos los notarios y registradores de la propiedad y mercantiles",
     "todas son correctas"
-   ]
+   ],
+   "c": 0
   },
   {
    "n": "5",
@@ -50,7 +54,8 @@
     "reglamentariamente",
     "obligatoriamente",
     "jurídicamente"
-   ]
+   ],
+   "c": 1
   },
   {
    "n": "6",
@@ -60,7 +65,8 @@
     "la lengua que sea cooficial en la Comunidad Autónoma correspondiente",
     "el castellano",
     "ninguna es correcta"
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "7",
@@ -70,7 +76,8 @@
     "la Administración Local y los organismos públicos",
     "las Administraciones de las Comunidades Autónomas y de las Entidades Locales",
     "los organismos públicos y de las Entidades de derecho público"
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "8",
@@ -80,7 +87,8 @@
     "a la lengua cooficial en ella los documentos, expedientes o partes de los mismos que deban surtir efecto dentro del territorio de la Comunidad Autónoma y los documentos dirigidos a los interesados que así lo soliciten expresamente",
     "al castellano y a la lengua cooficial en ella los documentos, expedientes o partes de los mismos que deban surtir efecto fuera del territorio de la Comunidad Autónoma y los documentos dirigidos a los interesados que así lo soliciten expresamente",
     "al castellano los documentos, expedientes o partes de los mismos que deban surtir efecto fuera del territorio de la Comunidad Autónoma y los documentos dirigidos a los interesados que así lo soliciten expresamente"
-   ]
+   ],
+   "c": 3
   },
   {
    "n": "9",
@@ -90,7 +98,8 @@
     "si debieran surtir efectos en el territorio nacional aunque no sea cooficial esa misma lengua distinta del castellano",
     "si debieran surtir efectos en el territorio de una Comunidad Autónoma donde sea cooficial esa misma lengua distinta del castellano",
     "si debieran surtir efectos en el territorio de una Comunidad Autónoma únicamente donde sea cooficial esa misma lengua distinta del castellano"
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "10",
@@ -100,7 +109,8 @@
     "el correspondiente inscripción de todo documento que sea recibido en cualquier órgano administrativo, Organismo público o Entidad vinculado o dependiente a éstos",
     "el correspondiente asiento de todo documento que sea presentado en cualquier órgano administrativo, Organismo público o Entidad vinculado o dependiente a éstos",
     "el correspondiente inscripción y anotación de todo documento que sea presentado o que se reciba en cualquier órgano administrativo, Organismo público o Entidad vinculado o dependiente a éstos"
-   ]
+   ],
+   "c": 0
   },
   {
    "n": "11",
@@ -110,7 +120,8 @@
     "la entrada de los documentos oficiales dirigidos a otros órganos o particulares",
     "la salida de los documentos oficiales dirigidos a otros órganos o particulares",
     "la salida y entrada de los documentos confidenciales dirigidos a otros órganos o particulares"
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "12",
@@ -120,7 +131,8 @@
     "tendrán que disponer de su propio registro electrónico plenamente interoperable e interconectado con el Registro Electrónico General de la Administración de la que depende",
     "deberán disponer de su propio registro electrónico plenamente interoperable e interconectado con el Registro Electrónico General de la Administración de la que depende",
     "podrán disponer de su propio registro electrónico plenamente interoperable e interconectado con el Registro Electrónico General de la Administración de la que depende"
-   ]
+   ],
+   "c": 3
   },
   {
    "n": "13",
@@ -130,7 +142,8 @@
     "un portal que restringirá el acceso a los registros electrónicos de cada Organismo",
     "un portal que permitirá el acceso a los registros electrónicos de cada Organismo",
     "un portal independiente que facilitará el acceso a los registros electrónicos de cada Organismo"
-   ]
+   ],
+   "c": 0
   },
   {
    "n": "14",
@@ -140,7 +153,8 @@
     "las garantías y medidas de seguridad previstas en la legislación en materia de protección de datos de carácter personal",
     "las garantías y medidas de seguridad recogidas en la legislación en materia de protección de datos de carácter personal",
     "las garantías y medidas de seguridad establecidas en la legislación en materia de protección de datos de carácter personal"
-   ]
+   ],
+   "c": 1
   },
   {
    "n": "15",
@@ -150,7 +164,8 @@
     "el orden temporal de recepción o salida de los documentos, y señalarán la fecha del día en que se produzcan",
     "el orden temporal de recepción o salida de los documentos, e indicarán la fecha del día en que se produzcan",
     "el orden riguroso de recepción o salida de los documentos, e indicarán la fecha del día en que se produzcan"
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "16",
@@ -160,7 +175,8 @@
     "de un número, epígrafe expresivo de su naturaleza, fecha y hora de su presentación, identificación del interesado, órgano administrativo, si procede, y persona u órgano administrativo al que se envía, y, en su caso, referencia temporal del momento en que han sido emitidos",
     "de un número, epígrafe expresivo de su naturaleza, fecha y hora oficial de su presentación, identificación del interesado, órgano administrativo remitente, si procede, y persona u órgano administrativo al que se envía, y, en su caso, referencia al contenido del documento que se registra",
     "de un número, epígrafe expresivo de su naturaleza, fecha y hora de su presentación, identificación del instructor, órgano administrativo remitente, si procede, y persona u órgano administrativo al que se envía, y, en su caso, referencia al contenido del documento que se registra"
-   ]
+   ],
+   "c": 0
   },
   {
    "n": "17",
@@ -170,7 +186,8 @@
     "en las representaciones diplomáticas u oficinas consulares de España en el extranjero",
     "en las oficinas, en la forma que reglamentariamente se establezca",
     "a y c son correctas"
-   ]
+   ],
+   "c": 1
   },
   {
    "n": "18",
@@ -180,7 +197,8 @@
     "deberán ser plenamente interoperables, de modo que se garantice su compatibilidad informática e interconexión, excepto la transmisión telemática de los asientos registrales y de los documentos que se presenten en cualquiera de los registros",
     "tendrán que ser plenamente interoperables, de modo que se garantice su compatibilidad informática e interconexión, así como la transmisión telemática de los asientos registrales y de los documentos que se presenten en cualquiera de los registros",
     "deberán ser plenamente interoperables, de modo que se garantice su compatibilidad informática e interconexión, así como la transmisión telemática de los asientos registrales y de los documentos que se presenten en cualquiera de los registros"
-   ]
+   ],
+   "c": 3
   },
   {
    "n": "19",
@@ -190,7 +208,8 @@
     "digitalizados, de acuerdo con lo previsto en el artículo 27 y demás normativa aplicable, por la oficina de asistencia en materia de registros en la que hayan sido presentados para su incorporación al expediente administrativo electrónico, devolviéndose los originales al interesado",
     "digitalizados, de acuerdo con lo previsto en el artículo 27 y demás normativa aplicable, por la oficina de asistencia en materia de registros en la que hayan sido presentados y archivados para su incorporación al expediente administrativo electrónico, devolviéndose los originales al interesado",
     "ninguna es correcta"
-   ]
+   ],
+   "c": 1
   },
   {
    "n": "20",
@@ -200,7 +219,8 @@
     "podrán hacerse efectivos mediante domiciliación bancaria dirigida a la oficina pública correspondiente",
     "deberán hacerse efectivos a través de domiciliación bancaria dirigida a la oficina pública correspondiente",
     "podrán hacerse efectivos mediante transferencia dirigida a la oficina pública correspondiente"
-   ]
+   ],
+   "c": 3
   }
  ]
 }

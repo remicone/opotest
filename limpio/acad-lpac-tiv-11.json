@@ -1,0 +1,207 @@
+{
+ "ex": "acad-lpac-tiv-11",
+ "op": "AUX",
+ "academia": true,
+ "bloque": "Ley 39/2015 (LPAC)",
+ "titulo": "LPAC (Título IV) · test 11",
+ "fecha": "2026-12-09",
+ "plantilla": "plantilla de la academia",
+ "nota": "Test de academia · con plantilla",
+ "preg": [
+  {
+   "n": "1",
+   "t": "Procedimiento administrativo",
+   "p": "Respecto de lo establecido en el art. 100.1 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas (en adelante LPAC), la ejecución forzosa por las Administraciones Públicas se efectuará, respetando siempre el principio de proporcionalidad, por los siguientes medios: (SEÑALA LA INCORRECTA)",
+   "o": [
+    "compulsión sobre las personas",
+    "apremio sobre el patrimonio",
+    "desahucio administrativo",
+    "multa coercitiva"
+   ],
+   "c": 2,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 100.1 de la LPAC."
+  },
+  {
+   "n": "2",
+   "t": "Procedimiento administrativo",
+   "p": "Según el art. 100.2 de la LPAC, si fueran varios los medios de ejecución admisibles:",
+   "o": [
+    "se elegirá el que resulte más eficaz para la Administración",
+    "se elegirá el que resulte más favorable para el interesado",
+    "se elegirá el menos restrictivo de la libertad individual",
+    "se elegirá el que implique una menor duración del procedimiento"
+   ],
+   "c": 2,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 100.2 de la LPAC."
+  },
+  {
+   "n": "3",
+   "t": "Procedimiento administrativo",
+   "p": "De conformidad con el art. 100.3 de la LPAC, si fuese necesario entrar en el domicilio del afectado o en los restantes lugares que requieran la autorización de su titular, las Administraciones Públicas deberán:",
+   "o": [
+    "obtener el consentimiento del mismo y, en todo caso, la oportuna autorización judicial",
+    "obtener el consentimiento del mismo o, en su defecto, la autorización del órgano administrativo competente",
+    "obtener siempre la oportuna autorización judicial",
+    "obtener el consentimiento del mismo o, en su defecto, la oportuna autorización judicial"
+   ],
+   "c": 3,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 100.3 de la LPAC."
+  },
+  {
+   "n": "4",
+   "t": "Procedimiento administrativo",
+   "p": "De acuerdo con el art. 101.1 de la LPAC, si en virtud de acto administrativo hubiera de satisfacerse cantidad líquida:",
+   "o": [
+    "se seguirá el procedimiento previsto en las normas reguladoras del procedimiento de apremio",
+    "se seguirá el procedimiento previsto en las normas reguladoras del procedimiento judicial de ejecución",
+    "se seguirá el procedimiento previsto en las normas reguladoras del procedimiento administrativo ordinario",
+    "se seguirá el procedimiento previsto en las normas reguladoras del procedimiento de ejecución subsidiaria"
+   ],
+   "c": 0,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 101.1 de la LPAC."
+  },
+  {
+   "n": "5",
+   "t": "Procedimiento administrativo",
+   "p": "A tenor de lo dispuesto en el art. 101.2 de la LPAC, para imponer a los administrados una obligación pecuniaria será necesario:",
+   "o": [
+    "que estuviese establecida mediante una norma con rango reglamentario",
+    "que estuviese establecida con arreglo a una norma de rango legal",
+    "que estuviese establecida mediante una disposición administrativa de carácter general",
+    "que estuviese prevista en una resolución administrativa firme"
+   ],
+   "c": 1,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 101.2 de la LPAC."
+  },
+  {
+   "n": "6",
+   "t": "Procedimiento administrativo",
+   "p": "Respecto de lo establecido en el art. 102.1 de la LPAC, habrá lugar a la ejecución subsidiaria cuando se trate de actos:",
+   "o": [
+    "que por no ser personalísimos deban ser realizados directamente por el obligado",
+    "que aun siendo personalísimos, puedan ser realizados por sujeto distinto del obligado",
+    "que por ser personalísimos deban ser realizados exclusivamente por el obligado",
+    "que por no ser personalísimos puedan ser realizados por sujeto distinto del obligado"
+   ],
+   "c": 3,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 102.1 de la LPAC."
+  },
+  {
+   "n": "7",
+   "t": "Procedimiento administrativo",
+   "p": "Según el art. 102.2 de la LPAC, en la ejecución subsidiaria, las Administraciones Públicas realizarán el acto:",
+   "o": [
+    "por sí o a través de las personas que determine el obligado, a costa de la Administración",
+    "exclusivamente a través de las personas que determinen, a costa del obligado",
+    "por sí o a través de las personas que determinen, a costa del obligado",
+    "por sí o a través de las personas que determine el obligado, a su costa"
+   ],
+   "c": 2,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 102.2 de la LPAC."
+  },
+  {
+   "n": "8",
+   "t": "Procedimiento administrativo",
+   "p": "De conformidad con el art. 102.3 de la LPAC, el importe de los gastos, daños y perjuicios:",
+   "o": [
+    "se exigirá conforme a lo dispuesto en el artículo 101 de la LPAC",
+    "se exigirá mediante resolución judicial",
+    "se exigirá conforme al procedimiento administrativo ordinario",
+    "será asumido directamente por la Administración Pública"
+   ],
+   "c": 0,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 102.3 de la LPAC."
+  },
+  {
+   "n": "9",
+   "t": "Procedimiento administrativo",
+   "p": "De acuerdo con el art. 102.4 de la LPAC, los importes correspondientes a los gastos, daños y perjuicios:",
+   "o": [
+    "podrá liquidarse de forma provisional y realizarse después de la ejecución, a reserva de la liquidación definitiva",
+    "deberá liquidarse de forma provisional y realizarse antes de la ejecución, sin necesidad de liquidación definitiva",
+    "podrá liquidarse de forma provisional y realizarse antes de la ejecución, a reserva de la liquidación definitiva",
+    "podrá liquidarse de forma definitiva y realizarse antes de la ejecución, a reserva de una liquidación posterior"
+   ],
+   "c": 2,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 102.4 de la LPAC."
+  },
+  {
+   "n": "10",
+   "t": "Procedimiento administrativo",
+   "p": "A tenor de lo dispuesto en el art. 103.1 de la LPAC, cuando así lo autoricen las Leyes, y en la forma y cuantía que éstas determinen, las Administraciones Públicas pueden, para la ejecución de determinados actos:",
+   "o": [
+    "imponer multas coercitivas, reiteradas en los plazos que determine libremente la Administración",
+    "imponer multas coercitivas, por una sola vez, dentro del plazo establecido para cumplir lo ordenado",
+    "imponer multas coercitivas, reiteradas por lapsos de tiempo que sean suficientes para cumplir lo ordenado",
+    "imponer multas coercitivas, reiteradas por lapsos de tiempo inferiores al necesario para cumplir lo ordenado"
+   ],
+   "c": 2,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 103.1 de la LPAC."
+  },
+  {
+   "n": "11",
+   "t": "Procedimiento administrativo",
+   "p": "Respecto de lo establecido en el art. 103.1 de la LPAC, las Administraciones Públicas pueden imponer multas coercitivas, para la ejecución de determinados actos, en los siguientes supuestos: (SEÑALA LA INCORRECTA)",
+   "o": [
+    "actos personalísimos en que no proceda la compulsión directa sobre la persona del obligado",
+    "actos en que, procediendo la compulsión, la Administración no la estimara conveniente",
+    "actos cuya ejecución pueda el obligado encargar a otra persona.",
+    "actos que impliquen exclusivamente el pago de una cantidad líquida"
+   ],
+   "c": 3,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 103.1 de la LPAC."
+  },
+  {
+   "n": "12",
+   "t": "Procedimiento administrativo",
+   "p": "Según el art. 103.2 de la LPAC, la multa coercitiva:",
+   "o": [
+    "es sustitutiva de las sanciones que puedan imponerse con tal carácter e incompatible con ellas",
+    "es complementaria de las sanciones que puedan imponerse con tal carácter, pero incompatible con ellas",
+    "es dependiente de las sanciones que puedan imponerse con tal carácter y compatible con ellas",
+    "es independiente de las sanciones que puedan imponerse con tal carácter y compatible con ellas"
+   ],
+   "c": 3,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 103.2 de la LPAC."
+  },
+  {
+   "n": "13",
+   "t": "Procedimiento administrativo",
+   "p": "De conformidad con el art. 104.1 de la LPAC, los actos administrativos que impongan una obligación personalísima de no hacer o soportar podrán ser ejecutados por compulsión directa sobre las personas:",
+   "o": [
+    "en los casos en que la ley lo permita y dentro del respeto debido a la dignidad de las personas",
+    "en los casos en que la ley expresamente lo autorice, y dentro siempre del respeto debido a su dignidad y a los derechos reconocidos en la Constitución",
+    "en cualquier caso, siempre que exista un acto administrativo firme",
+    "en los casos en que así lo determine el órgano administrativo competente, respetando los derechos reconocidos en la Constitución"
+   ],
+   "c": 1,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 104.1 de la LPAC."
+  },
+  {
+   "n": "14",
+   "t": "Procedimiento administrativo",
+   "p": "De acuerdo con el art. 104.2 de la LPAC, si, tratándose de obligaciones personalísimas de hacer, no se realizase la prestación, el obligado:",
+   "o": [
+    "deberá realizar nuevamente la prestación en un plazo determinado por la Administración",
+    "deberá resarcir los daños y perjuicios, a cuya liquidación y cobro se procederá en vía administrativa",
+    "quedará exento de responsabilidad si la prestación no pudiera ser ejecutada por la Administración",
+    "deberá resarcir los daños y perjuicios, cuya liquidación y cobro corresponderán exclusivamente a la vía judicial"
+   ],
+   "c": 1,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 104.2 de la LPAC."
+  },
+  {
+   "n": "15",
+   "t": "Procedimiento administrativo",
+   "p": "A tenor de lo dispuesto en el art. 105 de la LPAC, las acciones posesorias contra las actuaciones de los órganos administrativos realizadas en materia de su competencia y de acuerdo con el procedimiento legalmente establecido:",
+   "o": [
+    "se admitirán a trámite cuando se haya agotado la vía administrativa",
+    "quedarán suspendidas hasta que finalice el procedimiento administrativo",
+    "no se admitirán a trámite",
+    "se admitirán a trámite cuando no se haya seguido el procedimiento legalmente establecido"
+   ],
+   "c": 2,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 105 de la LPAC."
+  }
+ ]
+}

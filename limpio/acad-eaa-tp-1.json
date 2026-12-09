@@ -5,8 +5,8 @@
  "bloque": "Estatuto de Autonomía de Aragón",
  "titulo": "Estatuto de Aragón (Título Preliminar) · test 1",
  "fecha": "2026-12-09",
- "plantilla": "sin plantilla (respuestas de Claude)",
- "nota": "Test de academia",
+ "plantilla": "plantilla de la academia",
+ "nota": "Test de academia · con plantilla",
  "preg": [
   {
    "n": "1",

@@ -1,0 +1,272 @@
+{
+ "ex": "acad-lpac-tiv-3",
+ "op": "AUX",
+ "academia": true,
+ "bloque": "Ley 39/2015 (LPAC)",
+ "titulo": "LPAC (Título IV) · test 3",
+ "fecha": "2026-12-09",
+ "plantilla": "plantilla de la academia",
+ "nota": "Test de academia · con plantilla",
+ "preg": [
+  {
+   "n": "1",
+   "t": "Procedimiento administrativo",
+   "p": "De acuerdo con lo establecido en el art. 63.2 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas (en adelante “LPAC”), en los procedimientos de carácter sancionador:",
+   "o": [
+    "en ningún caso se podrá imponer una sanción sin que se haya tramitado el oportuno procedimiento",
+    "se podrá imponer una sanción sin procedimiento previo en casos de urgencia debidamente motivada",
+    "se podrá imponer una sanción sin que se haya tramitado el oportuno procedimiento cuando se trate de infracciones leves",
+    "bastará con garantizar el derecho de audiencia del interesado para imponer la sanción"
+   ],
+   "c": 0,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 63.2 de la LPAC."
+  },
+  {
+   "n": "2",
+   "t": "Procedimiento administrativo",
+   "p": "De conformidad con el art. 63.3 de la LPAC, en los procedimientos de carácter sancionador:",
+   "o": [
+    "las infracciones continuadas se sancionarán automáticamente al inicio del procedimiento sin necesidad de resolución previa",
+    "siempre que existan infracciones continuadas se podrá imponer la sanción sin necesidad de una resolución sancionadora previa",
+    "se podrán iniciar nuevos procedimientos por infracciones continuadas en cualquier momento sin esperar a que recaiga una resolución sancionadora previa",
+    "no se podrán iniciar nuevos procedimientos por hechos o conductas tipificadas como infracciones en cuya comisión el infractor persista de forma continuada, en tanto no haya recaído una primera resolución sancionadora, con carácter ejecutivo"
+   ],
+   "c": 3,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 63.3 de la LPAC."
+  },
+  {
+   "n": "3",
+   "t": "Procedimiento administrativo",
+   "p": "Según al art. 64.1 de la LPAC, el acuerdo de iniciación de los procedimientos sancionadores:",
+   "o": [
+    "se notificará a los interesados y, posteriormente, se dará traslado al instructor de las actuaciones que se consideren relevantes",
+    "se comunicará al instructor del procedimiento, con traslado de cuantas actuaciones existan al respecto, y se notificará a los interesados, entendiendo en todo caso por tal al inculpado",
+    "se notificará a los interesados antes de comunicarlo al instructor del procedimiento, respetando los plazos del trámite de audiencia",
+    "se comunicará al órgano encargado de resolver el procedimiento y se notificará al inculpado como único interesado"
+   ],
+   "c": 1,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 64.1 de la LPAC."
+  },
+  {
+   "n": "4",
+   "t": "Procedimiento administrativo",
+   "p": "A tenor de lo dispuesto en el art. 64.1 de la LPAC, la incoación de los procedimientos con carácter sancionador:",
+   "o": [
+    "se comunicará al denunciante cuando las normas reguladoras del procedimiento así lo prevean",
+    "se notificará al denunciante cuando las normas reguladoras del procedimiento así lo prevean",
+    "se comunicará al denunciante después de dictarse la resolución sancionadora",
+    "se notificará al denunciante después de dictarse la resolución sancionadora"
+   ],
+   "c": 0,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 64.1 de la LPAC."
+  },
+  {
+   "n": "5",
+   "t": "Procedimiento administrativo",
+   "p": "Respecto a lo que establece el art. 64.2 de la LPAC, el acuerdo de iniciación deberá contener al menos:",
+   "o": [
+    "identificación del instructor y, en su caso, Secretario del procedimiento, con expresa indicación del régimen de recusación de los mismos",
+    "la calificación de los hechos y la cuantía definitiva de las sanciones, sin perjuicio de lo que resulte de la instrucción",
+    "medidas de carácter definitivo que se hayan acordado por el órgano competente para iniciar el procedimiento sancionador, sin perjuicio de las que se puedan adoptar durante el mismo de conformidad con el artículo 56",
+    "identificación de la persona o personas implicadas"
+   ],
+   "c": 0,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 64.2 de la LPAC."
+  },
+  {
+   "n": "6",
+   "t": "Procedimiento administrativo",
+   "p": "De acuerdo con lo establecido en el art. 64.2 de la LPAC, el acuerdo de iniciación deberá contener al menos: (SEÑALA LA INCORRECTA)",
+   "o": [
+    "los hechos que motivan la incoación del procedimiento, su posible calificación y las sanciones que pudieran corresponder, sin perjuicio de lo que resulte de la instrucción",
+    "identificación del instructor y, en su caso, Secretario del procedimiento, con expresa indicación del régimen de recusación de los mismos.",
+    "indicación de la obligación a formular alegaciones y a la audiencia en el procedimiento y de los plazos para su ejercicio, así como indicación de que, en caso de no efectuar alegaciones en el plazo previsto, podrá ser considerado propuesta de resolución",
+    "las medidas de carácter provisional que se hayan acordado por el órgano competente para iniciar el procedimiento sancionador, sin perjuicio de las que se puedan adoptar durante el mismo de conformidad con el artículo 56"
+   ],
+   "c": 2,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 64.2 de la LPAC."
+  },
+  {
+   "n": "7",
+   "t": "Procedimiento administrativo",
+   "p": "De conformidad con el art. 64.3 de la LPAC, cuando en el momento de dictar el acuerdo de iniciación no existan elementos suficientes para la calificación inicial de los hechos que motivan la incoación del procedimiento, la citada calificación:",
+   "o": [
+    "deberá realizarse en una fase posterior mediante la elaboración de un Pliego de cargos, que podrá ser notificado a los interesados",
+    "podrá realizarse en una fase posterior mediante la elaboración de un Pliego de cargos, que deberá ser notificado a los interesados",
+    "deberá realizarse en una fase anterior a la elaboración de un Pliego de cargos, que podrá ser comunicado a los interesados",
+    "podrá realizarse en una fase anterior a la elaboración de un Pliego de cargos, que deberá ser comunicado a los interesados"
+   ],
+   "c": 1,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 64.3 de la LPAC."
+  },
+  {
+   "n": "8",
+   "t": "Procedimiento administrativo",
+   "p": "A tenor de lo dispuesto en el art. 65.1 de la LPAC, cuando las Administraciones Públicas decidan iniciar de oficio un procedimiento de responsabilidad patrimonial:",
+   "o": [
+    "será necesario que no haya prescrito el derecho a la reclamación del interesado al que se refiere el artículo 67",
+    "se iniciará en cualquier momento desde la producción del daño, siempre que exista daño efectivo evaluable económicamente",
+    "será necesario que el interesado haya presentado previamente una reclamación expresa, dentro del plazo legal",
+    "será imprescindible que el interesado manifieste su conformidad expresa con la incoación del procedimiento por la Administración"
+   ],
+   "c": 0,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 65.1 de la LPAC."
+  },
+  {
+   "n": "9",
+   "t": "Procedimiento administrativo",
+   "p": "Según el art. 65.2 de la LPAC, el acuerdo de iniciación de un procedimiento de responsabilidad patrimonial:",
+   "o": [
+    "se notificará a los particulares presuntamente lesionados, concediéndoles un plazo de quince días para que aporten cuantas alegaciones, documentos o información estimen conveniente a su derecho y propongan cuantas pruebas sean pertinentes para el reconocimiento del mismo",
+    "se publicará en el Punto de Acceso General electrónico, concediéndoles a los interesados un plazo de diez días aporten cuantas alegaciones, documentos o información estimen conveniente a su derecho y propongan cuantas pruebas sean pertinentes para el reconocimiento del mismo",
+    "se notificará a los interesados presuntamente lesionados, una vez instruido el procedimiento, con carácter previo a la propuesta de resolución",
+    "se notificará a los particulares presuntamente lesionados, concediéndoles un plazo de diez días para que aporten cuantas alegaciones, documentos o información estimen conveniente a su derecho y propongan cuantas pruebas sean pertinentes para el reconocimiento del mismo"
+   ],
+   "c": 3,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 65.2 de la LPAC."
+  },
+  {
+   "n": "10",
+   "t": "Procedimiento administrativo",
+   "p": "De conformidad con el art. 65.2 de la LPAC, el procedimiento de responsabilidad patrimonial iniciado de oficio:",
+   "o": [
+    "se archivará automáticamente si los particulares no presentan documentación o alegaciones en el plazo previsto",
+    "quedará suspenso hasta que los particulares se personen o presenten alegaciones dentro del plazo",
+    "se instruirá aunque los particulares presuntamente lesionados no se personen en el plazo establecido",
+    "no podrá iniciarse si los particulares no comparecen voluntariamente para formular alegaciones"
+   ],
+   "c": 2,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 65.2 de la LPAC."
+  },
+  {
+   "n": "11",
+   "t": "Procedimiento administrativo",
+   "p": "De acuerdo al art. 66.1 de la LPAC, las solicitudes que se formulen deberán contener: (SEÑALA LA INCORRECTA)",
+   "o": [
+    "nombre y apellidos del interesado y, en su caso, de la persona que lo represente",
+    "hechos, razones y petición en que se concrete, con toda claridad, la solicitud",
+    "identificación del medio electrónico del interesado como único medio válido de notificación",
+    "firma del solicitante o acreditación de la autenticidad de su voluntad expresada por cualquier medio"
+   ],
+   "c": 2,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 66.1 de la LPAC."
+  },
+  {
+   "n": "12",
+   "t": "Procedimiento administrativo",
+   "p": "A tenor de lo dispuesto en el art. 66.1 de la LPAC, las oficinas de asistencia en materia de registros:",
+   "o": [
+    "estarán obligadas a facilitar a los interesados el código de identificación si el interesado lo desconoce",
+    "deberán mantener y actualizar en la sede electrónica correspondiente un listado con los códigos de identificación vigentes",
+    "deberán requerir a los interesados que aporten su dirección de correo electrónico y/o dispositivo electrónico para ser avisados de las notificaciones",
+    "a y b son correctas"
+   ],
+   "c": 0,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 66.1 de la LPAC."
+  },
+  {
+   "n": "13",
+   "t": "Procedimiento administrativo",
+   "p": "Respecto a lo que establece el art. 66.2 de la LPAC, cuando las pretensiones correspondientes a una pluralidad de personas tengan un contenido y fundamento idéntico o sustancialmente similar:",
+   "o": [
+    "deberán ser formuladas en una única solicitud, salvo que las normas reguladoras de los procedimientos específicos dispongan otra cosa",
+    "podrán ser formuladas en una única solicitud, salvo que las normas reguladoras de los procedimientos específicos dispongan otra cosa",
+    "deberán ser formuladas en solicitudes separadas, salvo que las normas reguladoras de los procedimientos generales dispongan otra cosa",
+    "podrán ser formuladas en solicitudes separadas, salvo que las normas reguladoras de los procedimientos generales dispongan otra cosa"
+   ],
+   "c": 1,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 66.2 de la LPAC."
+  },
+  {
+   "n": "14",
+   "t": "Procedimiento administrativo",
+   "p": "Según el art. 66.3 de la LPAC, de las solicitudes, comunicaciones y escritos que presenten los interesados electrónicamente o en las oficinas de asistencia en materia de registros de la Administración:",
+   "o": [
+    "podrán éstos exigir el correspondiente recibo que acredite la fecha y hora de presentación",
+    "deberán éstos exigir el correspondiente recibo cuando la solicitud se presente electrónicamente",
+    "podrán éstos exigir un recibo que detalle exclusivamente el contenido de la solicitud presentada",
+    "deberán éstos exigir un recibo obligatorio si presentan los escritos presencialmente"
+   ],
+   "c": 0,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 66.3 de la LPAC."
+  },
+  {
+   "n": "15",
+   "t": "Procedimiento administrativo",
+   "p": "De acuerdo con lo establecido en el art. 66.4 de la LPAC, las Administraciones Públicas deberán:",
+   "o": [
+    "establecer modelos y sistemas de presentación masiva que permitan a los interesados presentar simultáneamente varias solicitudes",
+    "establecer modelos y sistemas de presentación masiva a disposición de los interesados en las correspondientes sedes electrónicas y en las oficinas de asistencia en materia de registros de las Administraciones Públicas",
+    "establecer modelos y sistemas de presentación masiva de uso voluntario",
+    "todas son correctas"
+   ],
+   "c": 3,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 66.4 de la LPAC."
+  },
+  {
+   "n": "16",
+   "t": "Procedimiento administrativo",
+   "p": "De conformidad con el art. 66.5 de la LPAC, los sistemas normalizados de solicitud podrán:",
+   "o": [
+    "incluir comprobaciones automáticas de la información aportada respecto de datos almacenados en sistemas propios o pertenecientes a otras Administraciones",
+    "garantizar automáticamente que toda la información aportada sea correcta y completa",
+    "ofrecer el formulario cumplimentado, en todo o en parte, con objeto de que el interesado verifique la información y, en su caso, la modifique y complete",
+    "a y c son correctas"
+   ],
+   "c": 3,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 66.5 de la LPAC."
+  },
+  {
+   "n": "17",
+   "t": "Procedimiento administrativo",
+   "p": "A tenor de lo dispuesto en el art. 66.6 de la LPAC, cuando la Administración en un procedimiento concreto establezca expresamente modelos específicos de presentación de solicitudes:",
+   "o": [
+    "los modelos solo serán obligatorios si se presentan de forma electrónica",
+    "dichos modelos estarán prohibidos en procedimientos sancionadores",
+    "los interesados podrán optar por no utilizarlos",
+    "éstos serán de uso obligatorio por los interesados"
+   ],
+   "c": 3,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 66.6 de la LPAC."
+  },
+  {
+   "n": "18",
+   "t": "Procedimiento administrativo",
+   "p": "Respecto a lo que establece el art. 67.1 de la LPAC, el derecho a reclamar en un procedimiento de responsabilidad patrimonial prescribe:",
+   "o": [
+    "a los seis meses de producido el hecho o el acto que motive la indemnización o se manifieste su efecto lesivo",
+    "al año de producido el hecho o el acto que motive la indemnización o se manifieste su efecto lesivo",
+    "a los dos años de producido el hecho o el acto que motive la indemnización o se manifieste su efecto lesivo",
+    "ninguna es correcta"
+   ],
+   "c": 1,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 67.1 de la LPAC."
+  },
+  {
+   "n": "19",
+   "t": "Procedimiento administrativo",
+   "p": "A tenor del artículo 67.1 de la LPAC, en caso de daños de carácter físico o psíquico a las personas, el plazo para reclamar la responsabilidad patrimonial comienza a contarse:",
+   "o": [
+    "desde la producción del hecho o acto que causó el daño",
+    "desde la curación o la determinación del alcance de las secuelas",
+    "al año desde la curación o la determinación del alcance de las secuelas",
+    "al año desde la producción del hecho o acto que causó el daño"
+   ],
+   "c": 1,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 67.1 de la LPAC."
+  },
+  {
+   "n": "20",
+   "t": "Procedimiento administrativo",
+   "p": "A tenor del artículo 67.1 de la LPAC, en los casos en que proceda reconocer derecho a indemnización por anulación en vía administrativa o contencioso-administrativa de un acto o disposición de carácter general, el derecho a reclamar prescribirá:",
+   "o": [
+    "seis meses desde la notificación de la resolución administrativa o la sentencia definitiva",
+    "al año de haberse notificado la resolución administrativa o la sentencia definitiva",
+    "seis meses desde la interposición del recurso contencioso-administrativo que motive la anulación",
+    "al año desde la interposición del recurso contencioso-administrativo que motive la anulación"
+   ],
+   "c": 1,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 67.1 de la LPAC."
+  }
+ ]
+}

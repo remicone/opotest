@@ -1,6 +1,6 @@
 {
  "titulo": "TEST LPAC (TÍTULO I) 2",
- "archivo": "TEST LPAC (TÍTULO I) 2 PREGUNTAS.pdf",
+ "archivo": "TEST LPAC (TÍTULO I) 2 RESPUESTAS.pdf",
  "preg": [
   {
    "n": "1",
@@ -10,7 +10,8 @@
     "la comprobación de su nombre y apellidos o razón social, según corresponda, que consten en el Documento Nacional de Identidad o en las correspondientes escrituras de constitución",
     "la comprobación de su nombre y apellidos o denominación o razón social, según corresponda, que consten en el Documento Nacional de Identidad o documento identificativo equivalente",
     "la comprobación de su nombre y apellidos o denominación social, según corresponda, que consten en el Documento Nacional de Identidad o documento identificativo equivalente"
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "2",
@@ -20,7 +21,8 @@
     "la utilización de uno de los sistemas previstos en las letras a) y b) sea posible para todo procedimiento, aun cuando se admita para ese mismo procedimiento alguno de los previstos en la letra c)",
     "la utilización de uno de los sistemas previstos en las letras b) y c) sea posible para todo procedimiento, aun cuando se admita para ese mismo procedimiento alguno de los previstos en la letra a)",
     "la utilización de uno de los sistemas previstos en las letras a) sea posible para todo procedimiento, aun cuando se admita para ese mismo procedimiento alguno de los previstos en la letra b)"
-   ]
+   ],
+   "c": 1
   },
   {
    "n": "3",
@@ -30,7 +32,8 @@
     "Firmas o certificados basados en sistemas electrónicos cualificados expedidos por prestadores incluidos en la ‘‘Lista de confianza de prestadores de servicios de certificación’’",
     "Sistemas basados en certificados electrónicos cualificados de firma electrónica expedidos por certificadores incluidos en la ‘‘Lista de confianza de prestadores de servicios de certificación electrónica’’",
     "Sistemas basados en certificados electrónicos cualificados de firma electrónica expedidos por prestadores incluidos en la ‘‘Lista de confianza de prestadores de servicios de certificación’’"
-   ]
+   ],
+   "c": 3
   },
   {
    "n": "4",
@@ -40,7 +43,8 @@
     "dos meses desde dicha comunicación, durante los cuales el órgano estatal competente por motivos de seguridad pública podrá acudir a la vía jurisdiccional, previo informe vinculante de la Secretaría de Estado de Seguridad, que deberá emitir en el plazo de diez días desde su solicitud",
     "dos meses desde dicha comunicación, durante los cuales el órgano estatal competente por motivos de seguridad ciudadana podrá acudir a la vía jurisdiccional, previo informe de la Secretaría de Estado de Seguridad, que deberá emitir en el plazo de diez días desde su solicitud",
     "tres meses desde dicha comunicación, durante los cuales el órgano estatal competente por motivos de seguridad ciudadana podrá acudir a la vía jurisdiccional, previo informe de la Secretaría de Estado de Seguridad, que deberá emitir en el plazo de veinte días desde su solicitud"
-   ]
+   ],
+   "c": 1
   },
   {
    "n": "5",
@@ -50,7 +54,8 @@
     "en territorio español",
     "en territorio de la Unión Europea, y en caso de tratarse de categorías especiales de datos, en territorio español",
     "en territorio español, y en caso de tratarse de categorías especiales de datos, en la Comunidad de Madrid"
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "6",
@@ -60,7 +65,8 @@
     "no podrán ser objeto de transferencia a un tercer país u organización internacional, con excepción de los que hayan sido objeto de una decisión de adecuación de la Comisión Europea",
     "no podrán ser objeto de transferencia a un tercer país u organización internacional, con excepción de los que hayan sido objeto de una decisión de adecuación de la Comisión Europea o cuando así lo exija el cumplimiento de las obligaciones internacionales asumidas por el Reino de España",
     "ninguna es correcta"
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "7",
@@ -70,7 +76,8 @@
     "en su caso",
     "en todo caso",
     "ninguna es correcta"
-   ]
+   ],
+   "c": 0
   },
   {
    "n": "8",
@@ -80,7 +87,8 @@
     "la autenticidad de la expresión de su voluntad y consentimiento, así como la integridad e inmutabilidad del documento",
     "la autenticidad de la expresión de su voluntad y consentimiento, así como la integridad e inalterabilidad del documento",
     "la fiabilidad de la expresión de su voluntad y consentimiento, así como la inmutabilidad e inalterabilidad del documento"
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "9",
@@ -90,7 +98,8 @@
     "cuando los interesados utilicen un sistema de firma de los previstos en este artículo, su identidad se entenderá ya acreditada mediante el propio acto de la firma",
     "a y b son correctas",
     "a y b son incorrectas"
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "10",
@@ -100,7 +109,8 @@
     "presentar declaraciones responsables o comunicaciones",
     "interponer recursos",
     "todas son correctas"
-   ]
+   ],
+   "c": 3
   },
   {
    "n": "11",
@@ -110,7 +120,8 @@
     "a los interesados incluidos en los apartados 2 y 3 del artículo 14",
     "a los interesados no incluidos en los apartados 1 y 2 del artículo 14 que así lo soliciten",
     "a los interesados no incluidos en los apartados 2 y 3 del artículo 14 que así lo soliciten"
-   ]
+   ],
+   "c": 3
   },
   {
    "n": "12",
@@ -120,7 +131,8 @@
     "inconformidad o litigio",
     "discrepancia",
     "litigio"
-   ]
+   ],
+   "c": 0
   },
   {
    "n": "13",
@@ -130,7 +142,8 @@
     "plenamente interoperables con los de las restantes Administraciones Públicas, a los efectos de comprobar la eficacia de las citadas habilitaciones",
     "plenamente interoperables y estar interconectados con los de las restantes Administraciones Públicas, a los efectos de comprobar la validez de las citadas habilitaciones",
     "todas son incorrectas"
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "14",
@@ -140,7 +153,8 @@
     "De los interesados",
     "De los interesados en el procedimiento",
     "De los interesados en el procedimiento administrativo común"
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "15",
@@ -150,7 +164,8 @@
     "del art. 1 al art. 12",
     "del art. 6 al art. 15",
     "ninguna es correcta"
-   ]
+   ],
+   "c": 0
   }
  ]
 }

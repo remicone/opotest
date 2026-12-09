@@ -1,0 +1,272 @@
+{
+ "ex": "acad-lpac-tv-4",
+ "op": "AUX",
+ "academia": true,
+ "bloque": "Ley 39/2015 (LPAC)",
+ "titulo": "LPAC (Título V) · test 4",
+ "fecha": "2026-12-09",
+ "plantilla": "plantilla de la academia",
+ "nota": "Test de academia · con plantilla",
+ "preg": [
+  {
+   "n": "1",
+   "t": "Procedimiento administrativo",
+   "p": "De conformidad con el art. 122.1 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas (en adelante “LPAC”), si el acto no fuera expreso el solicitante y otros posibles interesados podrán interponer recurso de alzada:",
+   "o": [
+    "en el plazo de un mes a partir del día siguiente a aquel en que se entienda desestimada la solicitud por silencio administrativo",
+    "en el plazo de tres meses a partir del día siguiente a aquel en que se entienda desestimada la solicitud por silencio administrativo",
+    "en el plazo de seis meses a partir del día siguiente a aquel en que se entienda desestimada la solicitud por silencio administrativo",
+    "en cualquier momento a partir del día siguiente a aquel en que, de acuerdo con su normativa específica, se produzcan los efectos del silencio administrativo"
+   ],
+   "c": 3,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 122.1 de la LPAC."
+  },
+  {
+   "n": "2",
+   "t": "Procedimiento administrativo",
+   "p": "De acuerdo con el art. 122.2 de la LPAC, el plazo máximo para dictar y notificar la resolución será de:",
+   "o": [
+    "un mes",
+    "dos meses",
+    "tres meses",
+    "seis meses"
+   ],
+   "c": 2,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 122.2 de la LPAC."
+  },
+  {
+   "n": "3",
+   "t": "Procedimiento administrativo",
+   "p": "A tenor de lo dispuesto en el art. 122.2 de la LPAC, transcurrido este plazo sin que recaiga resolución, se podrá entender:",
+   "o": [
+    "caducado el procedimiento administrativo",
+    "suspendido el plazo para recurrir en vía administrativa",
+    "desestimado el recurso",
+    "estimado el recurso"
+   ],
+   "c": 2,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 122.2 de la LPAC."
+  },
+  {
+   "n": "4",
+   "t": "Procedimiento administrativo",
+   "p": "Respecto a lo que establece el art. 122.3 de la LPAC, contra la resolución de un recurso de alzada:",
+   "o": [
+    "cabrá interponer recurso potestativo de reposición o directamente recurso contencioso-administrativo",
+    "no cabrá ningún otro recurso administrativo, salvo el recurso extraordinario de revisión",
+    "cabrá cualquier recurso administrativo ordinario que proceda conforme a la normativa sectorial aplicable",
+    "no cabrá ningún otro recurso administrativo, sin perjuicio del recurso de reposición"
+   ],
+   "c": 1,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 122.3 de la LPAC."
+  },
+  {
+   "n": "5",
+   "t": "Procedimiento administrativo",
+   "p": "Según el art. 123.1 de la LPAC, los actos administrativos que pongan fin a la vía administrativa:",
+   "o": [
+    "podrán ser recurridos potestativamente en reposición ante el mismo órgano que los hubiera dictado o ser impugnados directamente ante el orden jurisdiccional contencioso-administrativo",
+    "podrán ser impugnados directamente ante el orden jurisdiccional contencioso-administrativo",
+    "podrán ser recurridos mediante recurso extraordinario de revisión, con carácter previo al contencioso-administrativo",
+    "solo pueden recurrirse mediante recurso extraordinario de revisión"
+   ],
+   "c": 0,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 123.1 de la LPAC."
+  },
+  {
+   "n": "6",
+   "t": "Procedimiento administrativo",
+   "p": "De conformidad con el art. 123.2 de la LPAC, no se podrá interponer recurso contencioso-administrativo hasta que:",
+   "o": [
+    "el órgano superior jerárquico revise la resolución del recurso de reposición",
+    "haya transcurrido el plazo de un mes desde que se interpuso el recurso de reposición",
+    "sea resuelto expresamente o se haya producido la desestimación presunta del recurso de reposición interpuesto",
+    "sea resuelto tácitamente o se haya producido la desestimación presunta del recurso de reposición interpuesto"
+   ],
+   "c": 2,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 123.2 de la LPAC."
+  },
+  {
+   "n": "7",
+   "t": "Procedimiento administrativo",
+   "p": "De acuerdo con el art. 124.1 de la LPAC, el plazo para la interposición del recurso de reposición será:",
+   "o": [
+    "de un mes, si el acto fuera expreso",
+    "de tres meses, si el acto fuera expreso",
+    "de un mes, si el acto no fuera expreso",
+    "de tres meses, si el acto no fuera expreso"
+   ],
+   "c": 0,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 124.1 de la LPAC."
+  },
+  {
+   "n": "8",
+   "t": "Procedimiento administrativo",
+   "p": "A tenor de lo dispuesto en el art. 124.1 de la LPAC, transcurrido dicho plazo:",
+   "o": [
+    "no podrá interponerse recurso alguno",
+    "únicamente podrá interponerse recurso contencioso‑administrativo, sin perjuicio, en su caso, del recurso de alzada",
+    "podrá interponerse cualquier recurso administrativo ordinario ante el mismo órgano",
+    "únicamente podrá interponerse recurso contencioso-administrativo, sin perjuicio, en su caso, de la procedencia del recurso extraordinario de revisión"
+   ],
+   "c": 3,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 124.1 de la LPAC."
+  },
+  {
+   "n": "9",
+   "t": "Procedimiento administrativo",
+   "p": "Respecto a lo que establece el art. 124.1 de la LPAC, si el acto no fuera expreso, el solicitante y otros posibles interesados:",
+   "o": [
+    "no podrán interponer recurso de reposición en ningún momento, aunque se produzca el acto presunto",
+    "podrán interponer recurso de reposición en cualquier momento a partir del día siguiente a aquel en que, de acuerdo con su normativa específica, se produzca el acto presunto",
+    "podrán interponer recurso de reposición únicamente dentro de un mes a partir de la fecha de notificación del acto presunto",
+    "deberán interponer directamente recurso contencioso-administrativo sin necesidad de agotar la vía administrativa"
+   ],
+   "c": 1,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 124.1 de la LPAC."
+  },
+  {
+   "n": "10",
+   "t": "Procedimiento administrativo",
+   "p": "Según el art. 124.2 de la LPAC, el plazo máximo para dictar y notificar la resolución del recurso será de:",
+   "o": [
+    "un mes",
+    "dos meses",
+    "tres meses",
+    "seis meses"
+   ],
+   "c": 0,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 124.2 de la LPAC."
+  },
+  {
+   "n": "11",
+   "t": "Procedimiento administrativo",
+   "p": "De conformidad con el art. 124.3 de la LPAC, contra la resolución de un recurso de reposición:",
+   "o": [
+    "no podrá interponerse de nuevo dicho recurso",
+    "cabrá interponer recurso potestativo de reposición o directamente recurso contencioso-administrativo",
+    "no cabrá ningún otro recurso administrativo, sin perjuicio del recurso de reposición",
+    "no cabrá ningún otro recurso administrativo, salvo el recurso extraordinario de revisión"
+   ],
+   "c": 0,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 124.3 de la LPAC."
+  },
+  {
+   "n": "12",
+   "t": "Procedimiento administrativo",
+   "p": "De acuerdo con el art. 125.1 de la LPAC, contra los actos firmes en vía administrativa:",
+   "o": [
+    "no se podrá interponer ningún recurso, dado que el acto es firme en vía administrativa",
+    "podrá interponerse el recurso contencioso-administrativo directamente, sin necesidad de agotar la vía administrativa",
+    "podrá interponerse el recurso extraordinario de revisión ante el órgano administrativo que los dictó, que también será el competente para su resolución",
+    "podrá interponerse recurso de reposición ante el órgano superior jerárquico"
+   ],
+   "c": 2,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 125.1 de la LPAC."
+  },
+  {
+   "n": "13",
+   "t": "Procedimiento administrativo",
+   "p": "A tenor de lo dispuesto en el art. 125.1 de la LPAC, podrá interponerse el recurso extraordinario de revisión ante el órgano administrativo que los dictó, cuando:",
+   "o": [
+    "al dictarlos se aporten nuevos documentos no incorporados al expediente inicial",
+    "al dictarlos se hubiera incurrido en error de hecho, que resulte de los propios documentos incorporados al expediente",
+    "al dictarlos se hubiera incurrido en error de derecho, que resulte de los propios documentos incorporados al expediente",
+    "al dictarlos se hubiera incurrido en error de hecho, apreciable en la interpretación normativa"
+   ],
+   "c": 1,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 125.1 de la LPAC."
+  },
+  {
+   "n": "14",
+   "t": "Procedimiento administrativo",
+   "p": "Respecto a lo que establece el art. 125.1 de la LPAC, podrá interponerse el recurso extraordinario de revisión ante el órgano administrativo que los dictó, cuando:",
+   "o": [
+    "aparezcan documentos existentes con anterioridad a la resolución recurrida y no incorporados al expediente",
+    "aparezcan documentos aportados por el interesado, siempre que tengan relevancia para la resolución del asunto",
+    "aparezcan documentos de valor esencial para la resolución del asunto que, aunque sean posteriores, evidencien el error de la resolución recurrida",
+    "aparezcan documentos posteriores a la resolución, siempre que hayan sido emitidos por órganos judiciales"
+   ],
+   "c": 2,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 125.1 de la LPAC."
+  },
+  {
+   "n": "15",
+   "t": "Procedimiento administrativo",
+   "p": "Según el art. 125.1 de la LPAC, podrá interponerse el recurso extraordinario de revisión ante el órgano administrativo que los dictó, cuando:",
+   "o": [
+    "en la resolución hayan influido esencialmente documentos o testimonios declarados falsos por sentencia judicial firme, anterior o posterior a aquella resolución",
+    "la resolución se hubiese dictado como consecuencia de prevaricación, cohecho, violencia, maquinación fraudulenta u otra conducta punible y se haya declarado así en virtud de sentencia judicial firme",
+    "al dictarlos se hubiera incurrido en error de derecho en la aplicación de normas jurídicas",
+    "a y b son correctas"
+   ],
+   "c": 3,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 125.1 de la LPAC."
+  },
+  {
+   "n": "16",
+   "t": "Procedimiento administrativo",
+   "p": "De conformidad con el art. 125.2 de la LPAC, el recurso extraordinario de revisión se interpondrá, cuando se trate de la causa a) del apartado anterior:",
+   "o": [
+    "dentro del plazo de un mes desde la notificación de la resolución impugnada",
+    "dentro del plazo de tres meses desde la notificación de la resolución impugnada",
+    "dentro del plazo de seis meses desde la notificación de la resolución impugnada",
+    "dentro del plazo de cuatro años siguientes a la fecha de la notificación de la resolución impugnada"
+   ],
+   "c": 3,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 125.2 de la LPAC."
+  },
+  {
+   "n": "17",
+   "t": "Procedimiento administrativo",
+   "p": "De acuerdo con el art. 125.2 de la LPAC, en los demás casos, el plazo para interponer recurso se contará desde el conocimiento de los documentos o desde que la sentencia judicial quedó firme, será:",
+   "o": [
+    "de un mes",
+    "de dos meses",
+    "de tres meses",
+    "de seis meses"
+   ],
+   "c": 2,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 125.2 de la LPAC."
+  },
+  {
+   "n": "18",
+   "t": "Procedimiento administrativo",
+   "p": "A tenor de lo dispuesto en el art. 126.1 de la LPAC, el órgano competente para la resolución del recurso podrá acordar motivadamente la inadmisión a trámite, sin necesidad de recabar dictamen del Consejo de Estado u órgano consultivo de la Comunidad Autónoma:",
+   "o": [
+    "cuando el mismo se funde en alguna de las causas previstas en el apartado 1 del artículo anterior o en el supuesto de que se hubiesen estimado en cuanto al fondo otros recursos sustancialmente iguales",
+    "cuando el mismo no se funde en alguna de las causas previstas en el apartado 1 del artículo anterior o en el supuesto de que se hubiesen desestimado en cuanto al fondo otros recursos sustancialmente iguales",
+    "cuando el mismo no se hubiese aportado documentación esencial para fundamentar el recurso o cuando el recurrente carezca de legitimación para interponerlo",
+    "cuando el recurso se interponga fuera de plazo o no se ajuste a las formalidades de presentación establecidas en la ley"
+   ],
+   "c": 1,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 126.1 de la LPAC."
+  },
+  {
+   "n": "19",
+   "t": "Procedimiento administrativo",
+   "p": "Respecto a lo que establece el art. 126.2 de la LPAC, el órgano al que corresponde conocer del recurso extraordinario de revisión debe pronunciarse:",
+   "o": [
+    "sobre la procedencia del recurso y, si procede, remitir la decisión sobre el fondo a otro órgano",
+    "sólo sobre la procedencia del recurso y sobre el fondo de la cuestión resuelta por el acto recurrido",
+    "no sólo sobre la procedencia del recurso, sino también, en su caso, sobre el fondo de la cuestión resuelta por el acto recurrido",
+    "únicamente sobre el fondo de la cuestión resuelta por el acto recurrido, sin perjuicio de que deba pronunciarse asimismo sobre la procedencia del recurso"
+   ],
+   "c": 2,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 126.2 de la LPAC."
+  },
+  {
+   "n": "20",
+   "t": "Procedimiento administrativo",
+   "p": "Según el art. 126.3 de la LPAC, desde la interposición del recurso extraordinario de revisión sin haberse dictado y notificado la resolución, se entenderá desestimado, quedando expedita la vía jurisdiccional contencioso-administrativa, transcurrido el plazo de:",
+   "o": [
+    "un mes",
+    "dos meses",
+    "tres meses",
+    "seis meses"
+   ],
+   "c": 2,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 126.3 de la LPAC."
+  }
+ ]
+}

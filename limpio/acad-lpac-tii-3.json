@@ -1,0 +1,272 @@
+{
+ "ex": "acad-lpac-tii-3",
+ "op": "AUX",
+ "academia": true,
+ "bloque": "Ley 39/2015 (LPAC)",
+ "titulo": "LPAC (Título II) · test 3",
+ "fecha": "2026-12-09",
+ "plantilla": "plantilla de la academia",
+ "nota": "Test de academia · con plantilla",
+ "preg": [
+  {
+   "n": "1",
+   "t": "Procedimiento administrativo",
+   "p": "De acuerdo con lo establecido en el art. 21.4 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas (en adelante “LPAC”), las Administraciones Públicas informarán a los interesados de:",
+   "o": [
+    "el plazo máximo establecido para la resolución de los procedimientos",
+    "el plazo máximo establecido para la notificación de los actos que pongan fin a los procedimientos",
+    "los efectos que pueda producir el silencio administrativo",
+    "todas son correctas"
+   ],
+   "c": 3,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 21.4 de la LPAC."
+  },
+  {
+   "n": "2",
+   "t": "Procedimiento administrativo",
+   "p": "Según el art. 21.5 de la LPAC, cuando el número de las solicitudes formuladas o las personas afectadas pudieran suponer un incumplimiento del plazo máximo de resolución, el órgano competente para resolver, a propuesta razonada del órgano instructor, o el superior jerárquico del órgano competente para resolver, a propuesta de éste, podrán:",
+   "o": [
+    "disponer de los medios personales y materiales para cumplir con el despacho adecuado y en plazo",
+    "habilitar los medios personales y materiales precisos que aseguren la correcta gestión del procedimiento y en plazo",
+    "habilitar los medios personales y materiales para cumplir con el despacho adecuado y en plazo",
+    "disponer de los medios personales y materiales para cumplir con el despacho adecuado y el cumplimiento del plazo legal de resolución"
+   ],
+   "c": 2,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 21.5 de la LPAC."
+  },
+  {
+   "n": "3",
+   "t": "Procedimiento administrativo",
+   "p": "A tenor de lo dispuesto en el art. 21.6 de la LPAC, son directamente responsables, del cumplimiento de la obligación legal de dictar resolución expresa en plazo:",
+   "o": [
+    "el personal al servicio de las Administraciones Públicas encargado de la tramitación de los asuntos, así como los titulares de los órganos administrativos, en el ámbito de sus competencias",
+    "el personal al servicio de las Administraciones Públicas al que corresponde la tramitación de los asuntos, así como los titulares de los órganos administrativos, en el ámbito de sus competencias",
+    "el personal al servicio de las Administraciones Públicas que tenga a su cargo el despacho de los asuntos, así como los titulares de los órganos administrativos, en el ámbito de sus competencias",
+    "el personal al servicio de las Administraciones Públicas encargado de gestionar la tramitación de los asuntos, así como los titulares de los órganos administrativos, en el ámbito de sus competencias"
+   ],
+   "c": 2,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 21.6 de la LPAC."
+  },
+  {
+   "n": "4",
+   "t": "Procedimiento administrativo",
+   "p": "De conformidad con el art. 22.1 de la LPAC, el transcurso del plazo máximo legal para resolver un procedimiento y notificar la resolución se podrá suspender en los siguientes casos: (SEÑALA LA INCORRECTA)",
+   "o": [
+    "cuando deba requerirse a cualquier interesado para la subsanación de deficiencias o la aportación de documentos y otros elementos de juicio necesarios, por el tiempo que medie entre la notificación del requerimiento y su efectivo cumplimiento por el destinatario, o, en su defecto, por el del plazo concedido, todo ello sin perjuicio de lo previsto en el artículo 68 de la presente Ley",
+    "cuando deba obtenerse un pronunciamiento previo y preceptivo de un órgano de la Unión Europea, por el tiempo que medie entre la petición, que habrá de comunicarse a los interesados, y la notificación del pronunciamiento a la Administración instructora, que también deberá serles comunicada",
+    "cuando exista un procedimiento finalizado en el ámbito de la Unión Europea que condicione directamente el contenido de la resolución de que se trate, desde que se tenga constancia de su existencia, lo que deberá ser comunicado a los interesados, hasta que se resuelva, lo que también habrá de ser notificado",
+    "cuando deban realizarse pruebas técnicas o análisis contradictorios o dirimentes propuestos por los interesados, durante el tiempo necesario para la incorporación de los resultados al expediente"
+   ],
+   "c": 2,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 22.1 de la LPAC."
+  },
+  {
+   "n": "5",
+   "t": "Procedimiento administrativo",
+   "p": "Respecto a lo que establece el art. 22.1 de la LPAC, el transcurso del plazo máximo legal para resolver un procedimiento y notificar la resolución se podrá suspender en los siguientes casos:",
+   "o": [
+    "cuando se inicien negociaciones con vistas a la conclusión de un pacto o convenio en los términos previstos en el artículo 86 de esta Ley, desde la declaración formal al respecto y hasta la conclusión sin efecto, en su caso, de las referidas negociaciones, que se constatará mediante declaración formulada por la Administración o los interesados",
+    "cuando el órgano competente para resolver decida realizar alguna actuación complementaria de las previstas en el artículo 87, desde el momento en que se notifique a los interesados el acuerdo motivado del inicio de las actuaciones hasta que se produzca su terminación",
+    "cuando para la resolución del procedimiento sea indispensable la obtención de un previo pronunciamiento por parte de un órgano jurisdiccional, desde el momento en que se solicita, lo que habrá de comunicarse a los interesados, hasta que la Administración tenga constancia del mismo, lo que también deberá serles comunicado",
+    "a y c son correctas"
+   ],
+   "c": 3,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 22.1 de la LPAC."
+  },
+  {
+   "n": "6",
+   "t": "Procedimiento administrativo",
+   "p": "De acuerdo con lo dispuesto en el art. 22.2 de la LPAC, el transcurso del plazo máximo legal para resolver un procedimiento y notificar la resolución se suspenderá en los siguientes casos:",
+   "o": [
+    "cuando una Administración Pública requiera a otra para que anule o revise un acto que entienda que es ilegal y que constituya la base para el que la primera haya de dictar en el ámbito de sus competencias, en el supuesto al que se refiere el apartado 5 del artículo 39 de esta Ley, desde que se realiza el requerimiento hasta que se atienda o, en su caso, se resuelva el recurso interpuesto ante la jurisdicción contencioso administrativa. Deberá ser comunicado a los interesados tanto la realización del requerimiento, como su cumplimiento o, en su caso, la resolución del correspondiente recurso contencioso-administrativo",
+    "cuando el órgano competente para resolver deba realizar alguna actuación complementaria de las previstas en el artículo 87, en el mismo momento en que se notifique a los interesados el acuerdo motivado del inicio de las actuaciones hasta que se produzca su terminación",
+    "cuando los interesados promuevan la recusación en algún momento de la tramitación de un procedimiento, desde que ésta se plantee hasta que sea resuelta por el superior jerárquico del recusado",
+    "todas son correctas"
+   ],
+   "c": 0,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 22.2 de la LPAC."
+  },
+  {
+   "n": "7",
+   "t": "Procedimiento administrativo",
+   "p": "Según el art. 23.1 de la LPAC, excepcionalmente, cuando se hayan agotado los medios personales y materiales disponibles a los que se refiere el apartado 5 del artículo 21, el órgano competente para resolver, a propuesta, en su caso, del órgano instructor o el superior jerárquico del órgano competente para resolver, podrá acordar de manera motivada:",
+   "o": [
+    "la ampliación del plazo máximo de resolución y notificación, pudiendo ser éste superior al establecido para la tramitación del procedimiento",
+    "la ampliación del plazo máximo de resolución y notificación, no pudiendo ser éste superior al establecido para la tramitación del procedimiento",
+    "la ampliación del plazo máximo de resolución y notificación, no pudiendo ser éste inferior al establecido para la tramitación del procedimiento",
+    "la ampliación del plazo máximo de resolución y notificación, pudiendo ser éste inferior al establecido para la tramitación del procedimiento"
+   ],
+   "c": 1,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 23.1 de la LPAC."
+  },
+  {
+   "n": "8",
+   "t": "Procedimiento administrativo",
+   "p": "A tenor de lo dispuesto en el art. 23.2 de la LPAC, contra el acuerdo que resuelva sobre la ampliación de plazos, que deberá ser notificado a los interesados:",
+   "o": [
+    "recurso de alzada",
+    "recurso potestativo de reposición",
+    "recurso extraordinario de revisión",
+    "no cabrá recurso alguno"
+   ],
+   "c": 3,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 23.2 de la LPAC."
+  },
+  {
+   "n": "9",
+   "t": "Procedimiento administrativo",
+   "p": "Respecto a lo que establece el art. 24.1 de la LPAC, en los procedimientos iniciados a solicitud del interesado, sin perjuicio de la resolución que la Administración debe dictar en la forma prevista en el apartado 3 de este artículo, el vencimiento del plazo máximo sin haberse notificado resolución expresa, legitima al interesado o interesados para entenderla:",
+   "o": [
+    "estimada por silencio administrativo, excepto en los supuestos en los que una norma con rango de ley o una norma de Derecho de la Unión Europea o de Derecho internacional aplicable en España establezcan lo contrario",
+    "desestimada por silencio administrativo, excepto en los supuestos en los que una norma con rango de ley o una norma de Derecho de la Unión Europea o de Derecho internacional aplicable en España establezcan lo contrario",
+    "estimada por silencio administrativo, incluso en los supuestos en los que una norma con rango de ley o una norma de Derecho de la Unión Europea o de Derecho internacional aplicable en España establezcan lo contrario",
+    "desestimada por silencio administrativo, incluso en los supuestos en los que una norma con rango de ley o una norma de Derecho de la Unión Europea o de Derecho internacional aplicable en España establezcan lo contrario"
+   ],
+   "c": 0,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 24.1 de la LPAC."
+  },
+  {
+   "n": "10",
+   "t": "Procedimiento administrativo",
+   "p": "De acuerdo con lo dispuesto en el art. 24.1 de la LPAC, aquellos cuya estimación tuviera como consecuencia que se transfirieran al solicitante o a terceros facultades relativas al dominio público o al servicio público, impliquen el ejercicio de actividades que puedan dañar el medio ambiente y en los procedimientos de responsabilidad patrimonial de las Administraciones Públicas, el silencio tendrá:",
+   "o": [
+    "efecto estimatorio en los procedimientos relativos al ejercicio del derecho de petición",
+    "efecto desestimatorio en los procedimientos relativos al ejercicio del derecho de petición",
+    "efecto estimatorio en los procedimientos vinculados al ejercicio del derecho de petición",
+    "efecto desestimatorio en los procedimientos no vinculados al ejercicio del derecho de petición"
+   ],
+   "c": 1,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 24.1 de la LPAC."
+  },
+  {
+   "n": "11",
+   "t": "Procedimiento administrativo",
+   "p": "Según el art. 24.1 de la LPAC, en los procedimientos de impugnación de actos y disposiciones y en los de revisión de oficio iniciados a solicitud de los interesados:",
+   "o": [
+    "el sentido del silencio también será desestimatorio",
+    "el sentido del silencio también será estimatorio",
+    "el sentido del silencio suspende el plazo de resolución",
+    "ninguna es correcta"
+   ],
+   "c": 0,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 24.1 de la LPAC."
+  },
+  {
+   "n": "12",
+   "t": "Procedimiento administrativo",
+   "p": "A tenor de lo dispuesto en el art. 24.1 de la LPAC, cuando el recurso de alzada se haya interpuesto contra la desestimación por silencio administrativo de una solicitud por el transcurso del plazo:",
+   "o": [
+    "se entenderá estimado el mismo si, antes de que finalice el plazo de resolución, el órgano administrativo competente no dictase y notificase resolución expresa",
+    "se entenderá desestimado el mismo si, durante la tramitación del recurso, el órgano administrativo competente no dictase y notificase resolución expresa",
+    "se entenderá estimado el mismo si, llegado el plazo de resolución, el órgano administrativo competente no dictase y notificase resolución expresa",
+    "se entenderá desestimado el mismo si, llegado el plazo de resolución, el órgano administrativo competente no dictase y notificase resolución expresa"
+   ],
+   "c": 2,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 24.1 de la LPAC."
+  },
+  {
+   "n": "13",
+   "t": "Procedimiento administrativo",
+   "p": "De conformidad con el art. 24.2 de la LPAC, la estimación por silencio administrativo tiene a todos los efectos de:",
+   "o": [
+    "permitir la interposición del recurso administrativo o contencioso-administrativo que resulte procedente",
+    "la consideración de acto administrativo finalizador del procedimiento",
+    "la calificación de acto administrativo finalizador del procedimiento",
+    "impedir la interposición del recurso administrativo o contencioso-administrativo que resulte procedente"
+   ],
+   "c": 1,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 24.2 de la LPAC."
+  },
+  {
+   "n": "14",
+   "t": "Procedimiento administrativo",
+   "p": "Respecto a lo que establece el art. 24.3 de la LPAC, la obligación de dictar resolución expresa a que se refiere el apartado primero del artículo 21 se sujetará al siguiente régimen:",
+   "o": [
+    "en los casos de desestimación por silencio administrativo, la resolución expresa posterior a la producción del acto únicamente podrá dictarse de ser confirmatoria del mismo",
+    "en los casos de estimación por silencio administrativo, la resolución expresa posterior a la producción del acto sólo podrá dictarse de ser confirmatoria del mismo",
+    "en los casos de desestimación por silencio administrativo, la resolución expresa posterior a la producción del acto únicamente podrá dictarse de ser confirmatoria del mismo",
+    "en los casos de estimación por silencio administrativo, la resolución expresa posterior al vencimiento del plazo se adoptará por la Administración sin vinculación alguna al sentido del silencio"
+   ],
+   "c": 1,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 24.3 de la LPAC."
+  },
+  {
+   "n": "15",
+   "t": "Procedimiento administrativo",
+   "p": "De acuerdo con lo dispuesto en el art. 24.3 de la LPAC, la obligación de dictar resolución expresa a que se refiere el apartado primero del artículo 21 se sujetará al siguiente régimen:",
+   "o": [
+    "en los casos de desestimación por silencio administrativo, la resolución expresa posterior al vencimiento del plazo se adoptará por la Administración sin vinculación alguna al sentido del silencio",
+    "en los casos de estimación por silencio administrativo, la resolución expresa posterior al vencimiento del plazo se adoptará por la Administración sin vinculación alguna al sentido del silencio",
+    "en los casos de desestimación por silencio administrativo, la resolución expresa posterior a la producción del acto sólo podrá dictarse de ser confirmatoria del mismo",
+    "en los casos de estimación por silencio administrativo, la resolución expresa posterior al vencimiento del plazo se adoptará por la Administración sin vinculación alguna al sentido del silencio"
+   ],
+   "c": 0,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 24.3 de la LPAC."
+  },
+  {
+   "n": "16",
+   "t": "Procedimiento administrativo",
+   "p": "Según el art. 24.4 de la LPAC, los actos administrativos producidos por silencio administrativo:",
+   "o": [
+    "se podrán hacer valer tanto ante la Administración como ante cualquier persona física o jurídica, pública o privada",
+    "sólo podrán hacerse valer ante la Administración así como ante cualquier persona física o jurídica, pública o privada",
+    "deberán hacerse valer tanto ante la Administración como ante cualquier persona física o jurídica, pública o privada",
+    "ninguna es correcta"
+   ],
+   "c": 0,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 24.4 de la LPAC."
+  },
+  {
+   "n": "17",
+   "t": "Procedimiento administrativo",
+   "p": "A tenor de lo dispuesto en el art. 25.1 de la LPAC, en los procedimientos iniciados de oficio en los que pudiera derivarse el reconocimiento o, en su caso, la constitución de derechos u otras situaciones jurídicas favorables, los interesados que hubieren comparecido podrán entender:",
+   "o": [
+    "estimadas sus pretensiones por silencio administrativo",
+    "desestimadas sus pretensiones por caducidad del procedimiento",
+    "desestimadas sus pretensiones por silencio administrativo",
+    "estimadas sus pretensiones por caducidad del procedimiento"
+   ],
+   "c": 2,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 25.1 de la LPAC."
+  },
+  {
+   "n": "18",
+   "t": "Procedimiento administrativo",
+   "p": "De conformidad con el art. 25.2 de la LPAC, se interrumpirá el cómputo del plazo para resolver y notificar la resolución:",
+   "o": [
+    "cuando la Administración decida ampliar el plazo de resolución por razones de eficiencia",
+    "en los supuestos en los que el procedimiento se hubiera paralizado por causa imputable al interesado",
+    "cuando la Administración reciba un informe favorable de un órgano consultivo",
+    "cuando se hubiera paralizado por la necesidad de recabar informes preceptivos"
+   ],
+   "c": 1,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 25.2 de la LPAC."
+  },
+  {
+   "n": "19",
+   "t": "Procedimiento administrativo",
+   "p": "Respecto a lo que establece el art. 26.1 de la LPAC, se entiende por documentos públicos administrativos:",
+   "o": [
+    "aquellos firmados electrónicamente por cualquier ciudadano con certificado digital",
+    "los válidamente emitidos por los órganos de las Administraciones Públicas",
+    "los emitidos por particulares que obren en poder de la Administración",
+    "los que hayan sido registrados por notario y entregados a una Administración Pública"
+   ],
+   "c": 1,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 26.1 de la LPAC."
+  },
+  {
+   "n": "20",
+   "t": "Procedimiento administrativo",
+   "p": "De acuerdo con lo dispuesto en el art. 26.1 de la LPAC, las Administraciones Públicas emitirán los documentos administrativos por escrito, a través de medios electrónicos, a menos que su naturaleza exija otra forma más adecuada de:",
+   "o": [
+    "comunicación y verificación",
+    "expresión y verificación",
+    "declaración y constancia",
+    "expresión y constancia"
+   ],
+   "c": 3,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 26.1 de la LPAC."
+  }
+ ]
+}

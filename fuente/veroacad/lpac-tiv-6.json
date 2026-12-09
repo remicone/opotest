@@ -1,6 +1,6 @@
 {
  "titulo": "TEST LPAC (TÍTULO IV) 6",
- "archivo": "TEST LPAC (TÍTULO IV) 6 PREGUNTAS.pdf",
+ "archivo": "TEST LPAC (TÍTULO IV) 6 RESPUESTAS.pdf",
  "preg": [
   {
    "n": "1",
@@ -10,7 +10,8 @@
     "no superior a veinte ni inferior a diez días",
     "no superior a quince días",
     "no superior a treinta días ni inferior a diez días"
-   ]
+   ],
+   "c": 0
   },
   {
    "n": "2",
@@ -20,7 +21,8 @@
     "su magnitud impida seguir el curso normal del procedimiento",
     "sean manifiestamente improcedentes o innecesarias, mediante resolución motivada",
     "no vengan exigidas por la normativa aplicable"
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "3",
@@ -30,7 +32,8 @@
     "corresponderá al instructor del procedimiento probar que no ha existido discriminación",
     "corresponderá al órgano administrativo estime que la medida adoptada fue proporcionada, sin aportar justificación probada",
     "corresponderá a la persona a quien se impute la situación discriminatoria la aportación de una justificación objetiva y razonable, suficientemente probada, de las medidas adoptadas y de su proporcionalidad"
-   ]
+   ],
+   "c": 3
   },
   {
    "n": "4",
@@ -40,7 +43,8 @@
     "los hechos declarados probados por resoluciones judiciales penales firmes podrán ser revisados libremente por la Administración",
     "los hechos declarados probados por resoluciones judiciales penales firmes vincularán a las Administraciones Públicas respecto de los procedimientos sancionadores que substancien",
     "los hechos declarados probados por resoluciones judiciales penales firmes no vincularán a las Administraciones Públicas respecto de los procedimientos sancionadores que substancien"
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "5",
@@ -50,7 +54,8 @@
     "harán prueba de éstos salvo que se acredite lo contrario",
     "tendrán valor meramente informativo por los funcionarios con autoridad",
     "harán prueba de éstos únicamente si lo solicita el interesado"
-   ]
+   ],
+   "c": 1
   },
   {
    "n": "6",
@@ -60,7 +65,8 @@
     "consultivo",
     "vinculante",
     "preceptivo"
-   ]
+   ],
+   "c": 3
   },
   {
    "n": "7",
@@ -70,7 +76,8 @@
     "remitirse al órgano superior para su ratificación",
     "incluirse en la propuesta de resolución",
     "ser comunicada previamente a los interesados antes de incluirla en la resolución"
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "8",
@@ -80,7 +87,8 @@
     "informarán a los interesados una vez finalizadas las pruebas",
     "comunicará a los interesados el plazo máximo de cinco días antes de la realización de la prueba",
     "comunicará a los interesados, solo cuando el órgano instructor lo considere necesario"
-   ]
+   ],
+   "c": 0
   },
   {
    "n": "9",
@@ -90,7 +98,8 @@
     "exclusivamente la advertencia, en su caso, de que el interesado puede nombrar técnicos para que le asistan",
     "el lugar, fecha y hora en que se practicará la prueba, con la advertencia, en su caso, de que el interesado puede nombrar técnicos para que le asistan",
     "el lugar, fecha y hora en que se practicará la prueba"
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "10",
@@ -100,7 +109,8 @@
     "ésta podrá exigir el anticipo de los mismos, a reserva de la liquidación definitiva, una vez practicada la prueba",
     "con personas personas físicas y jurídica",
     "b y c son correctas"
-   ]
+   ],
+   "c": 1
   },
   {
    "n": "11",
@@ -110,7 +120,8 @@
     "sean preceptivos por las disposiciones legales, y los que se juzguen necesarios para resolver, citándose el precepto que los exija o fundamentando, en su caso, la conveniencia de reclamarlos",
     "los interesados consideren relevantes para la decisión que se tome, mediante petición motivada al órgano instructor",
     "el órgano instructor lo estime conveniente, sin necesidad de justificar la petición"
-   ]
+   ],
+   "c": 1
   },
   {
    "n": "12",
@@ -120,7 +131,8 @@
     "se señalará el plazo en el que debe emitirse el informe",
     "se deberá acompañar siempre una propuesta de resolución motivada",
     "se concretará el extremo o extremos acerca de los que se solicita"
-   ]
+   ],
+   "c": 3
   },
   {
    "n": "13",
@@ -130,7 +142,8 @@
     "vinculantes y facultativos",
     "facultativos y no vinculantes",
     "preceptivos y vinculantes"
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "14",
@@ -140,7 +153,8 @@
     "diez días, salvo que una disposición o el cumplimiento del resto de los plazos del procedimiento permita o exija otro plazo mayor o menor",
     "quince días, salvo que una disposición o el cumplimiento del resto de los plazos del procedimiento permita o exija otro plazo mayor o menor",
     "veinte días, salvo que una disposición o el cumplimiento del resto de los plazos del procedimiento permita o exija otro plazo mayor o menor"
-   ]
+   ],
+   "c": 1
   },
   {
    "n": "15",
@@ -150,7 +164,8 @@
     "se considerará el informe emitido favorablemente, permitiendo continuar con el procedimiento",
     "se podrán proseguir las actuaciones salvo cuando se trate de un informe preceptivo, en cuyo caso se podrá suspender el transcurso del plazo máximo legal para resolver el procedimiento",
     "se deberán proseguir las actuaciones sin excepción, incluso cuando se trate de un informe preceptivo"
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "16",
@@ -160,7 +175,8 @@
     "se suspenderán las actuaciones",
     "se deberán proseguir las actuaciones sin excepción",
     "se suspenderá definitivamente el procedimiento"
-   ]
+   ],
+   "c": 0
   },
   {
    "n": "17",
@@ -170,7 +186,8 @@
     "podrá no ser tenido en cuenta al adoptar la correspondiente resolución",
     "será considerado automáticamente desfavorable para el interesado",
     "no podrá no ser tenido en cuenta al adoptar la correspondiente resolución"
-   ]
+   ],
+   "c": 1
   },
   {
    "n": "18",
@@ -180,7 +197,8 @@
     "no será preceptivo solicitar informe al servicio cuyo funcionamiento haya ocasionado la presunta lesión indemnizable",
     "será preceptivo solicitar informe al servicio cuyo funcionamiento haya ocasionado la presunta lesión indemnizable, no pudiendo exceder de diez días el plazo de su emisión",
     "será facultativo solicitar informe al servicio cuyo funcionamiento haya ocasionado la presunta lesión indemnizable, no pudiendo exceder de diez días el plazo de su emisión"
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "19",
@@ -190,7 +208,8 @@
     "igual o superior a 40.000 euros o a la que se establezca en la correspondiente legislación autonómica",
     "igual o superior a 50.000 euros o a la que se establezca en la correspondiente legislación autonómica",
     "igual o superior a 80.000 euros o a la que se establezca en la correspondiente legislación autonómica"
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "20",
@@ -200,7 +219,8 @@
     "diez días a contar desde la finalización del trámite de audiencia",
     "quince días a contar desde la finalización del trámite de audiencia",
     "veinte días a contar desde la finalización del trámite de audiencia"
-   ]
+   ],
+   "c": 1
   }
  ]
 }

@@ -1,0 +1,226 @@
+{
+ "titulo": "TEST LPAC (TÍTULO V) 3",
+ "archivo": "TEST LPAC (TÍTULO V) 3 RESPUESTAS.pdf",
+ "preg": [
+  {
+   "n": "1",
+   "p": "De acuerdo con lo establecido en el art. 117.5 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas (en adelante “LPAC”), cuando el recurso tenga por objeto la impugnación de un acto administrativo que afecte a una pluralidad indeterminada de personas, la suspensión de su eficacia:",
+   "o": [
+    "habrá de ser publicada en el periódico oficial en que aquél se insertó",
+    "habrá de ser publicada en el Boletín Oficial del Estado",
+    "deberá comunicarse únicamente al órgano que dictó el acto impugnado",
+    "deberá notificarse individualmente a todos los interesados afectados"
+   ],
+   "c": 0
+  },
+  {
+   "n": "2",
+   "p": "De conformidad con el art. 118.1 de la LPAC, cuando hayan de tenerse en cuenta nuevos hechos o documentos no recogidos en el expediente originario, se pondrán de manifiesto a los interesados para que, en un plazo:",
+   "o": [
+    "de diez días, formulen las alegaciones y presenten los documentos y justificantes que estimen procedentes",
+    "de quince días, formulen las alegaciones y presenten los documentos y justificantes que estimen procedentes",
+    "no inferior a cinco días ni superior a diez, formulen las alegaciones y presenten los documentos y justificantes que estimen procedentes",
+    "no inferior a diez días ni superior a quince, formulen las alegaciones y presenten los documentos y justificantes que estimen procedentes"
+   ],
+   "c": 3
+  },
+  {
+   "n": "3",
+   "p": "A tenor de lo dispuesto en el art. 118.1 de la LPAC, no se tendrán en cuenta en la resolución de los recursos, hechos, documentos o alegaciones del recurrente, cuando:",
+   "o": [
+    "no guarden relación directa con el objeto del recurso",
+    "no hayan sido admitidos expresamente por el órgano competente",
+    "habiendo podido aportarlos en el trámite de alegaciones no lo haya hecho",
+    "se presenten fuera del plazo de interposición del recurso"
+   ],
+   "c": 2
+  },
+  {
+   "n": "4",
+   "p": "Respecto a lo que establece el art. 118.1 de la LPAC, no podrá solicitarse la práctica de pruebas cuando:",
+   "o": [
+    "no hayan sido expresamente admitidas por el órgano que dictó la resolución recurrida",
+    "su falta de realización en el procedimiento en el que se dictó la resolución recurrida fuera imputable al interesado",
+    "se refieran a hechos nuevos producidos con posterioridad a la resolución recurrida",
+    "pueda suponer una dilación indebida del procedimiento administrativo"
+   ],
+   "c": 1
+  },
+  {
+   "n": "5",
+   "p": "Según el art. 118.2 de la LPAC, si hubiera otros interesados se les dará, en todo caso, traslado del recurso para que en el plazo:",
+   "o": [
+    "de diez días, aleguen cuanto estimen procedente",
+    "de quince días, aleguen cuanto estimen procedente",
+    "no inferior a cinco días ni superior a diez, aleguen cuanto estimen procedente",
+    "no inferior a diez días ni superior a quince, aleguen cuanto estimen procedente"
+   ],
+   "c": 3
+  },
+  {
+   "n": "6",
+   "p": "De conformidad con el art. 118.3 de la LPAC, no tienen el carácter de documentos nuevos a los efectos de este artículo:",
+   "o": [
+    "los documentos que acrediten hechos nuevos producidos con posterioridad a la resolución impugnada",
+    "los informes emitidos por órganos distintos del que dictó la resolución recurrida tras la interposición del recurso",
+    "el recurso, los informes y las propuestas, así como los documentos que los interesados hayan aportado al expediente antes de recaer la resolución impugnada",
+    "el recurso, los informes y las propuestas, así como los documentos que los interesados hayan aportado al expediente con posterioridad a recaer la resolución impugnada"
+   ],
+   "c": 2
+  },
+  {
+   "n": "7",
+   "p": "De conformidad con el art. 119.1 de la LPAC, la resolución del recurso:",
+   "o": [
+    "estimará o desestimará el recurso, declarando en su caso la nulidad del acto recurrido",
+    "estimará íntegramente las pretensiones formuladas o declarará la inadmisión del recurso",
+    "desestimará las pretensiones cuando no se aprecien causas de nulidad o anulabilidad",
+    "estimará en todo o en parte o desestimará las pretensiones formuladas en el mismo o declarará su inadmisión"
+   ],
+   "c": 3
+  },
+  {
+   "n": "8",
+   "p": "A tenor de lo dispuesto en el art. 119.2 de la LPAC, cuando existiendo vicio de forma no se estime procedente resolver sobre el fondo:",
+   "o": [
+    "se ordenará la retroacción del procedimiento al momento en el que el vicio fue cometido, sin posibilidad de convalidación de actuaciones por el órgano competente",
+    "se ordenará la retroacción del procedimiento únicamente si el vicio afecta al derecho de defensa, pudiendo eventualmente acordarse la convalidación de actuaciones",
+    "se ordenará la retroacción del procedimiento al momento en el que el vicio fue cometido, sin perjuicio de que eventualmente pueda acordarse la convalidación de actuaciones por el órgano competente para ello",
+    "se ordenará la retroacción del procedimiento al momento en que se notificó la resolución recurrida, sin perjuicio de que eventualmente pueda acordarse la convalidación de actuaciones"
+   ],
+   "c": 2
+  },
+  {
+   "n": "9",
+   "p": "Respecto a lo que establece el art. 119.3 de la LPAC, el órgano que resuelva el recurso decidirá cuantas cuestiones, tanto de forma como de fondo, plantee el procedimiento, hayan sido o no alegadas por los interesados:",
+   "o": [
+    "se les oirá previamente, no obstante, la resolución será congruente con las peticiones formuladas por el recurrente, sin que en ningún caso pueda agravarse su situación inicial",
+    "se les oirá previamente, no obstante, la resolución podrá ser congruente con las peticiones formuladas por el recurrente, o incluir otras cuestiones que no hayan sido planteadas",
+    "se les oirá previamente, no obstante, la resolución será congruente con las peticiones formuladas por el recurrente, aunque en algún caso se pueda modificar la situación inicial del recurrente",
+    "y puedan resolver directamente sobre ella sin necesidad de audiencia previa"
+   ],
+   "c": 0
+  },
+  {
+   "n": "10",
+   "p": "Según el art. 120.1 de la LPAC, cuando deban resolverse una pluralidad de recursos administrativos que traigan causa de un mismo acto administrativo y se hubiera interpuesto un recurso judicial contra una resolución administrativa o bien contra el correspondiente acto presunto desestimatorio, el órgano administrativo:",
+   "o": [
+    "podrá acordar la suspensión del plazo para resolver únicamente de aquellos recursos interpuestos antes del recurso judicial",
+    "podrá acordar la suspensión del plazo para resolver hasta que recaiga pronunciamiento judicial",
+    "podrá resolver los recursos que hayan sido interpuestos antes del recurso judicial, dejando los demás pendientes",
+    "deberá resolver inmediatamente todos los recursos sin esperar al pronunciamiento judicial"
+   ],
+   "c": 1
+  },
+  {
+   "n": "11",
+   "p": "De conformidad con el art. 120.2 de la LPAC, el acuerdo de suspensión:",
+   "o": [
+    "deberá ser notificado a los interesados, quienes no podrán recurrirlo",
+    "podrá ser notificado a los interesados, quienes no podrán recurrirlo",
+    "deberá ser notificado a los interesados, quienes podrán recurrirlo",
+    "podrá ser notificado a los interesados, quienes podrán recurrirlo"
+   ],
+   "c": 2
+  },
+  {
+   "n": "12",
+   "p": "De conformidad con el art. 120.2 de la LPAC, la interposición del correspondiente recurso por un interesado:",
+   "o": [
+    "suspenderá automáticamente los restantes procedimientos de recurso por traer causa del mismo acto administrativo",
+    "no afectará a los restantes procedimientos de recurso, salvo que los interesados así lo soliciten expresamente",
+    "afectará a los restantes procedimientos de recurso que se encuentren suspendidos por traer causa del mismo acto administrativo",
+    "no afectará a los restantes procedimientos de recurso que se encuentren suspendidos por traer causa del mismo acto administrativo"
+   ],
+   "c": 3
+  },
+  {
+   "n": "13",
+   "p": "A tenor de lo dispuesto en el art. 120.3 de la LPAC, recaído el pronunciamiento judicial, será comunicado a los interesados y el órgano administrativo competente para resolver:",
+   "o": [
+    "podrá dictar resolución sin necesidad de realizar ningún trámite adicional, salvo el de audiencia, cuando proceda",
+    "podrá dictar resolución sin necesidad de realizar ningún trámite adicional, salvo que el órgano competente lo considere conveniente",
+    "deberá dictar resolución sin necesidad de realizar ningún trámite adicional, salvo el de audiencia, cuando proceda",
+    "deberá dictar resolución sin necesidad de realizar ningún trámite adicional, salvo que el órgano competente lo considere conveniente"
+   ],
+   "c": 0
+  },
+  {
+   "n": "14",
+   "p": "Respecto a lo que establece el art. 121.1 de la LPAC, las resoluciones y actos a que se refiere el artículo 112.1, cuando no pongan fin a la vía administrativa:",
+   "o": [
+    "podrán ser recurridos en reposición ante el mismo órgano que los dictó",
+    "podrán ser recurridos en alzada ante el órgano superior jerárquico del que los dictó",
+    "podrán ser recurridos si los actos ponen fin a la vía administrativa",
+    "podrán ser recurridos mediante recurso extraordinario de revisión, independientemente del órgano que los dictó"
+   ],
+   "c": 1
+  },
+  {
+   "n": "15",
+   "p": "Según el art. 121.1 de la LPAC, los Tribunales y órganos de selección del personal al servicio de las Administraciones Públicas y cualesquiera otros que, en el seno de éstas, actúen con autonomía funcional, se considerarán:",
+   "o": [
+    "dependientes exclusivamente del órgano que haya nombrado a todos sus miembros, sin tener en cuenta la adscripción",
+    "dependientes únicamente del órgano superior jerárquico del presidente, aunque estén adscritos a otro órgano",
+    "independientes del órgano al que estén adscritos, aunque actúen con autonomía funcional",
+    "dependientes del órgano al que estén adscritos o, en su defecto, del que haya nombrado al presidente de los mismos"
+   ],
+   "c": 3
+  },
+  {
+   "n": "16",
+   "p": "De conformidad con el art. 121.2 de la LPAC, el recurso podrá interponerse:",
+   "o": [
+    "ante cualquier órgano administrativo de la misma administración, siempre que esté relacionado con el procedimiento",
+    "ante el órgano que dictó el acto que se impugna o ante el competente para resolverlo",
+    "únicamente ante el órgano superior jerárquico del que dictó el acto impugnado",
+    "ante el órgano que dictó el acto que se impugna, únicamente si no existe un órgano superior competente para resolverlo"
+   ],
+   "c": 1
+  },
+  {
+   "n": "17",
+   "p": "De conformidad con el art. 121.2 de la LPAC, si el recurso se hubiera interpuesto ante el órgano que dictó el acto impugnado, éste deberá remitirlo al competente en el plazo de:",
+   "o": [
+    "cinco días, con su informe y con una copia completa y ordenada del expediente",
+    "diez días, con su informe y con una copia completa y ordenada del expediente",
+    "quince días, con su informe y con una copia completa y ordenada del expediente",
+    "veinte días, con su informe y con una copia completa y ordenada del expediente"
+   ],
+   "c": 1
+  },
+  {
+   "n": "18",
+   "p": "A tenor de lo dispuesto en el art. 121.2 de la LPAC, será responsable directo del cumplimiento de lo previsto en el párrafo anterior:",
+   "o": [
+    "el titular del órgano superior jerárquico al que esté adscrito el órgano que dictó el acto recurrido",
+    "el funcionario que dictó o ejecutó materialmente el acto recurrido",
+    "el titular del órgano que dictó el acto recurrido",
+    "el secretario general del órgano que dictó el acto recurrido"
+   ],
+   "c": 2
+  },
+  {
+   "n": "19",
+   "p": "Respecto a lo que establece el art. 122.1 de la LPAC, el plazo para la interposición del recurso de alzada será:",
+   "o": [
+    "de un mes, si el acto fuera expreso",
+    "de tres meses, si el acto fuera expreso",
+    "de un mes, si el acto no fuera expreso",
+    "de tres meses, si el acto no fuera expreso"
+   ],
+   "c": 0
+  },
+  {
+   "n": "20",
+   "p": "Según el art. 122.1 de la LPAC, transcurrido dicho plazo sin haberse interpuesto el recurso, la resolución:",
+   "o": [
+    "será firme en vía administrativa y en vía judicial, salvo casos excepcionales",
+    "no será firme hasta que expire el plazo de recursos extraordinarios",
+    "será firme a efectos administrativos, aunque no impedirá la interposición de recursos extraordinarios",
+    "será firme a todos los efectos"
+   ],
+   "c": 3
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 {
  "titulo": "TEST LPAC (TÍTULO II) 6",
- "archivo": "TEST LPAC (TÍTULO II) 6 PREGUNTAS.pdf",
+ "archivo": "TEST LPAC (TÍTULO II) 6 RESPUESTAS.pdf",
  "preg": [
   {
    "n": "1",
@@ -10,7 +10,8 @@
     "no exime a la Administración del cumplimiento de la obligación legal de resolver",
     "exime a la Administración del cumplimiento de la obligación legal de resolver",
     "no exime a la Administración del cumplimiento de la obligación de informar a los interesados"
-   ]
+   ],
+   "c": 1
   },
   {
    "n": "2",
@@ -20,7 +21,8 @@
     "por escrito, a través de medios electrónicos, siempre que la naturaleza del acto no exija una expresión verbal",
     "por escrito, a través de medios electrónicos, sin excepción alguna respecto a la forma de expresión",
     "por escrito, a través de medios electrónicos, a menos que su naturaleza exija otra forma más adecuada de expresión y constancia"
-   ]
+   ],
+   "c": 3
   },
   {
    "n": "3",
@@ -30,7 +32,8 @@
     "incorporar una referencia temporal del momento en que han sido emitidos",
     "incorporar los metadatos mínimos exigidos",
     "incorporar las firmas electrónicas que correspondan de acuerdo con lo previsto en la normativa aplicable"
-   ]
+   ],
+   "c": 0
   },
   {
    "n": "4",
@@ -40,7 +43,8 @@
     "sean trasladados a un tercero a través de medios electrónicos",
     "sean enviados a un tercero por medios electrónicos o físicos sin restricción",
     "sean transferidos a un tercero únicamente mediante comunicación verbal"
-   ]
+   ],
+   "c": 1
   },
   {
    "n": "5",
@@ -50,7 +54,8 @@
     "el proceso tecnológico que permite convertir un documento electrónico en un fichero en soporte papel que contiene la imagen codificada, fiel e íntegra del documento",
     "el proceso tecnológico que permite copiar un documento en soporte papel a otro soporte no electrónico sin codificar la imagen",
     "el proceso tecnológico que genera una copia física de un documento electrónico para su archivo"
-   ]
+   ],
+   "c": 0
   },
   {
    "n": "6",
@@ -60,7 +65,8 @@
     "deberán solicitar nuevamente al interesado su aportación",
     "podrán solicitar nuevamente al interesado su aportación",
     "no podrán solicitar nuevamente al interesado su aportación"
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "7",
@@ -70,7 +76,8 @@
     "únicamente a los titulares de los órganos administrativos responsables del procedimiento",
     "solo a las autoridades y personal al servicio de las Administraciones Públicas competentes para la tramitación de los asuntos",
     "solo a los interesados en los asuntos administrativos"
-   ]
+   ],
+   "c": 0
   },
   {
    "n": "8",
@@ -80,7 +87,8 @@
     "en las comunicaciones a los interesados",
     "en las publicaciones oficiales",
     "en las correspondientes notificaciones"
-   ]
+   ],
+   "c": 3
   },
   {
    "n": "9",
@@ -90,7 +98,8 @@
     "se entenderá que el plazo expira el primer día hábil del mes",
     "se entenderá que el plazo expira el último día del mes",
     "se entenderá que el plazo expira el último día hábil del mes anterior"
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "10",
@@ -100,7 +109,8 @@
     "antes del comienzo de cada año en el diario oficial que corresponda, así como en otros medios de difusión que garanticen su conocimiento generalizado",
     "al finalizar cada ejercicio presupuestario en el diario oficial que corresponda, así como en otros medios de difusión que garanticen su conocimiento generalizado",
     "antes del comienzo de cada trimestre en el diario oficial que corresponda, así como en otros medios de difusión que garanticen su conocimiento generalizado"
-   ]
+   ],
+   "c": 1
   },
   {
    "n": "11",
@@ -110,7 +120,8 @@
     "se reputarán anteriores, siguiendo el mismo orden, a los que lo fueran el último día hábil anterior",
     "se reputarán posteriores, según el mismo orden, a los que lo fueran el primer día hábil posterior",
     "se reputarán anteriores, según el mismo orden, a los que lo fueran el primer día hábil posterior"
-   ]
+   ],
+   "c": 3
   },
   {
    "n": "12",
@@ -120,7 +131,8 @@
     "todos los días del año durante las veinticuatro horas",
     "todos los días del año, excepto los festivos nacionales, durante las veinticuatro horas",
     "solo los días hábiles del año durante las veinticuatro horas"
-   ]
+   ],
+   "c": 1
   },
   {
    "n": "13",
@@ -130,7 +142,8 @@
     "el único calendario de días hábiles que se aplicará a efectos del cómputo de plazos en los registros electrónicos",
     "el único calendario de días inhábiles que se aplicará a efectos del cómputo de plazos en los registros electrónicos",
     "el calendario de días inhábiles aprobado por el Ministerio de Administraciones Públicas"
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "14",
@@ -140,7 +153,8 @@
     "de oficio o a petición de los interesados, una ampliación de los plazos establecidos, que no exceda de la mitad de los mismos, si las circunstancias lo aconsejan y con ello no se perjudican derechos de tercero",
     "de oficio o a petición de los interesados, una ampliación de los plazos establecidos, que pueda exceder de la mitad de los mismos, si las circunstancias lo aconsejan y con ello no se perjudican derechos de tercero",
     "de oficio o a petición de los interesados, una reducción de los plazos establecidos, si las circunstancias lo aconsejan y con ello no se perjudican derechos de tercero"
-   ]
+   ],
+   "c": 1
   },
   {
    "n": "15",
@@ -150,7 +164,8 @@
     "los procedimientos tramitados exclusivamente por las misiones diplomáticas y oficinas consulares dentro de España",
     "los procedimientos tramitados por las misiones diplomáticas y oficinas consulares, así como a aquellos que, sustanciándose en el interior, exijan cumplimentar algún trámite en el extranjero o en los que intervengan interesados residentes de España",
     "los procedimientos tramitados por las misiones diplomáticas y oficinas consulares, así como a aquellos que, sustanciándose en el interior, exijan cumplimentar algún trámite en el extranjero o en los que intervengan interesados residentes fuera de España"
-   ]
+   ],
+   "c": 3
   },
   {
    "n": "16",
@@ -160,7 +175,8 @@
     "después del vencimiento del plazo de que se trate, y podrá ampliarse un plazo ya vencido si se justifica",
     "antes del vencimiento del plazo de que se trate, y podrá ser objeto de ampliación un plazo ya vencido",
     "después del vencimiento del plazo, y no podrá ampliarse un plazo que aún no haya vencido"
-   ]
+   ],
+   "c": 0
   },
   {
    "n": "17",
@@ -170,7 +186,8 @@
     "deberá determinar una ampliación de los plazos no vencidos, debiendo publicar en la sede electrónica tanto la incidencia técnica acontecida como la ampliación concreta del plazo no vencido",
     "podrá determinar una ampliación de los plazos no vencidos, teniendo que publicar en la sede electrónica tanto la incidencia técnica acontecida como la ampliación concreta del plazo no vencido",
     "deberá determinar una ampliación de los plazos no vencidos, siendo necesario publicar en la sede electrónica tanto la incidencia técnica acontecida como la ampliación concreta del plazo no vencido"
-   ]
+   ],
+   "c": 0
   },
   {
    "n": "18",
@@ -180,7 +197,8 @@
     "deberá acordar la ampliación general de plazos de los procedimientos administrativos",
     "podrá acordar la ampliación general de plazos de los procedimientos administrativos",
     "podrá notificar individualmente a cada interesado sin modificar los plazos"
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "19",
@@ -190,7 +208,8 @@
     "se duplican todos los plazos establecidos para garantizar una mayor participación",
     "se reducirán a la mitad los plazos establecidos para el procedimiento ordinario, salvo los relativos a la presentación de solicitudes y recursos",
     "se eliminarán todos los plazos del procedimiento ordinario"
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "20",
@@ -200,7 +219,8 @@
     "cabrá recurso de revisión",
     "cabrá recurso de extraordinario de revisión",
     "no cabrá recurso alguno, sin perjuicio del procedente contra la resolución que ponga fin al procedimiento"
-   ]
+   ],
+   "c": 3
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "titulo": "TEST LPAC (TÍTULO IV) 7",
- "archivo": "TEST LPAC (TÍTULO IV) 7 PREGUNTAS.pdf",
+ "archivo": "TEST LPAC (TÍTULO IV) 7 RESPUESTAS.pdf",
  "preg": [
   {
    "n": "1",
@@ -10,7 +10,8 @@
     "dos meses",
     "tres meses",
     "seis meses"
-   ]
+   ],
+   "c": 1
   },
   {
    "n": "2",
@@ -20,7 +21,8 @@
     "la valoración del daño causado y la cuantía y modo de la indemnización",
     "la propuesta de resolución del procedimiento",
     "a y b son correctas"
-   ]
+   ],
+   "c": 3
   },
   {
    "n": "3",
@@ -30,7 +32,8 @@
     "será facultativo el informe del Consejo General del Poder Judicial, que deberá emitirse en el plazo de dos meses",
     "será preceptivo el informe del Consejo General del Poder Judicial que será evacuado en el plazo máximo de un mes",
     "será preceptivo el informe del Consejo General del Poder Judicial que será evacuado en el plazo máximo de dos meses"
-   ]
+   ],
+   "c": 3
   },
   {
    "n": "4",
@@ -40,7 +43,8 @@
     "dos meses",
     "tres meses",
     "seis meses"
-   ]
+   ],
+   "c": 1
   },
   {
    "n": "5",
@@ -50,7 +54,8 @@
     "tras la notificación de la propuesta de resolución y antes de su ejecución",
     "antes de dictar la resolución definitiva, con carácter previo a su notificación",
     "inmediatamente antes de redactar la propuesta de resolución"
-   ]
+   ],
+   "c": 3
   },
   {
    "n": "6",
@@ -60,7 +65,8 @@
     "anterior a la solicitud del informe del órgano competente para el asesoramiento jurídico o a la solicitud del Dictamen del Consejo de Estado u órgano consultivo equivalente de la Comunidad Autónoma",
     "simultánea a la solicitud del informe del órgano competente para el asesoramiento jurídico o a la solicitud del Dictamen del Consejo de Estado u órgano consultivo equivalente de la Comunidad Autónoma",
     "con carácter previo a la resolución del procedimiento, cuando así lo soliciten los interesados"
-   ]
+   ],
+   "c": 1
   },
   {
    "n": "7",
@@ -70,7 +76,8 @@
     "no inferior a diez días ni superior a veinte",
     "no inferior a diez días ni superior a treinta",
     "no inferior a quince días ni superior a treinta"
-   ]
+   ],
+   "c": 0
   },
   {
    "n": "8",
@@ -80,7 +87,8 @@
     "se produce la caducidad del procedimiento por inactividad del interesado",
     "se entiende desistido el interesado de su solicitud",
     "se tendrá por realizado el trámite"
-   ]
+   ],
+   "c": 3
   },
   {
    "n": "9",
@@ -90,7 +98,8 @@
     "no figuren en el procedimiento ni sean tenidos en cuenta en la resolución otros hechos ni otras alegaciones y pruebas que las aducidas por el interesado",
     "el trámite de audiencia ya se hubiera realizado en un procedimiento anterior sobre el mismo asunto",
     "se trate de procedimientos urgentes o de especial tramitación"
-   ]
+   ],
+   "c": 1
   },
   {
    "n": "10",
@@ -100,7 +109,8 @@
     "al efecto de que se persone en el mismo",
     "exponga lo que a su derecho convenga y proponga cuantos medios de prueba estime necesarios",
     "comunicándole la resolución final del procedimiento"
-   ]
+   ],
+   "c": 3
   },
   {
    "n": "11",
@@ -110,7 +120,8 @@
     "prescindir de un período de información pública cuando el procedimiento afecte a terceros",
     "acordar un período de información pública",
     "sustituir un período de información pública por un simple trámite de notificación individual a los interesados"
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "12",
@@ -120,7 +131,8 @@
     "se limitará la consulta del expediente a quienes lo soliciten expresamente",
     "se publicará un anuncio en el Diario oficial correspondiente",
     "se notificará individualmente a todos los posibles interesados"
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "13",
@@ -130,7 +142,8 @@
     "en ningún caso podrá ser inferior a diez días",
     "en ningún caso podrá ser inferior a quince días",
     "en ningún caso podrá ser inferior a veinte días"
-   ]
+   ],
+   "c": 3
   },
   {
    "n": "14",
@@ -140,7 +153,8 @@
     "impedirá a los interesados interponer los recursos procedentes contra la resolución definitiva del procedimiento",
     "los interesados deberán esperar a la reapertura del expediente para poder recurrir",
     "supondrá la renuncia automática a cualquier recurso o alegación posterior"
-   ]
+   ],
+   "c": 0
   },
   {
    "n": "15",
@@ -150,7 +164,8 @@
     "otorga la condición de interesado si se acredita interés legítimo en la resolución del procedimiento",
     "no otorga, por sí misma, la condición de interesado",
     "otorga la condición de interesado si se presenta alegaciones"
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "16",
@@ -160,7 +175,8 @@
     "obtener de la Administración resoluciones individuales aunque planteen cuestiones sustancialmente iguales",
     "obtener de la Administración una respuesta razonada, que podrá ser común para todas aquellas alegaciones que planteen cuestiones sustancialmente iguales",
     "obtener automáticamente la condición de interesado en el procedimiento"
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "17",
@@ -170,7 +186,8 @@
     "establecer otras formas, medios y cauces de participación de las personas, directamente o a través de las organizaciones y asociaciones reconocidas por la ley",
     "establecer otras formas, medios y cauces de participación en procedimientos sancionadores",
     "establecer otras formas, medios y cauces de participación que sustituyan los trámites de audiencia e información pública"
-   ]
+   ],
+   "c": 1
   },
   {
    "n": "18",
@@ -180,7 +197,8 @@
     "la suspensión",
     "la renuncia",
     "la declaración de caducidad"
-   ]
+   ],
+   "c": 1
   },
   {
    "n": "19",
@@ -190,7 +208,8 @@
     "cuando el interesado no aporta documentación en plazo",
     "la imposibilidad material de continuarlo por causas sobrevenidas y la resolución que se dicte deberá ser motivada en todo caso",
     "la imposibilidad legal de continuarlo por falta de habilitación normativa específica"
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "20",
@@ -200,7 +219,8 @@
     "se deberá resolver el procedimiento siempre que la infracción sea leve",
     "se producirá la terminación del procedimiento cuando el infractor reconozca su responsabilidad y renuncie a la vía jurisdiccional contencioso‑administrativa",
     "se podrá resolver el procedimiento con la imposición de la sanción que proceda"
-   ]
+   ],
+   "c": 3
   }
  ]
 }

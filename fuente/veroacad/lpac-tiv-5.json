@@ -1,6 +1,6 @@
 {
  "titulo": "TEST LPAC (TÍTULO IV) 5",
- "archivo": "TEST LPAC (TÍTULO IV) 5 PREGUNTAS.pdf",
+ "archivo": "TEST LPAC (TÍTULO IV) 5 RESPUESTAS.pdf",
  "preg": [
   {
    "n": "1",
@@ -10,7 +10,8 @@
     "los juicios de valor emitidos por las Administraciones Públicas, salvo que se trate de informes, preceptivos y facultativos, solicitados antes de la resolución administrativa que ponga fin al procedimiento",
     "la resolución que pone fin al procedimiento",
     "a y b son correctas"
-   ]
+   ],
+   "c": 3
   },
   {
    "n": "2",
@@ -20,7 +21,8 @@
     "transparencia y publicidad",
     "jerarquía y publicidad",
     "jerarquía y coordinación administrativa"
-   ]
+   ],
+   "c": 1
   },
   {
    "n": "3",
@@ -30,7 +32,8 @@
     "se guardará el orden riguroso de incoación en todos los asuntos, independientemente de su naturaleza",
     "se podrá cambiar el orden de incoación en cualquier momento sin necesidad de motivación ni constancia escrita",
     "se guardará el orden riguroso de incoación en asuntos de homogénea naturaleza, salvo que por el titular de la unidad administrativa se dé orden motivada en contrario, de la que quede constancia"
-   ]
+   ],
+   "c": 3
   },
   {
    "n": "4",
@@ -40,7 +43,8 @@
     "la exigencia de responsabilidad disciplinaria del infractor y, en su caso, será causa de remoción del puesto de trabajo",
     "la anulación automática del expediente afectado y se reiniciará su tramitación desde cero",
     "la imposición de una sanción económica proporcional al retraso o irregularidad detectada"
-   ]
+   ],
+   "c": 1
   },
   {
    "n": "5",
@@ -50,7 +54,8 @@
     "responsables directos de la tramitación del procedimiento, excepto en los supuestos en que los plazos estén fijados por norma específica",
     "responsables directos únicamente de la fase final del procedimiento y de la aprobación de la resolución",
     "responsables directos de la tramitación del procedimiento y, en especial, del cumplimiento de los plazos cuando se trate de procedimientos iniciados de oficio"
-   ]
+   ],
+   "c": 0
   },
   {
    "n": "6",
@@ -60,7 +65,8 @@
     "tramitación conjunta",
     "simplificación administrativa",
     "eficiencia procedimental"
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "7",
@@ -70,7 +76,8 @@
     "podrá consignarse en la notificación cursada el plazo legal establecido al efecto",
     "deberá consignarse en la comunicación cursada el plazo legal establecido al efecto",
     "podrá consignarse en la comunicación cursada el plazo legal establecido al efecto"
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "8",
@@ -80,7 +87,8 @@
     "quince días a partir del siguiente al de la notificación del correspondiente acto, salvo en el caso de que en la norma correspondiente se fije plazo distinto",
     "diez días a partir del siguiente al de la comunicación del correspondiente acto, salvo en el caso de que en la norma correspondiente se fije plazo distinto",
     "quince días a partir del siguiente al de la comunicación del correspondiente acto, salvo en el caso de que en la norma correspondiente se fije plazo distinto"
-   ]
+   ],
+   "c": 0
   },
   {
    "n": "9",
@@ -90,7 +98,8 @@
     "diez días para cumplimentarlo",
     "quince días para cumplimentarlo",
     "veinte días para cumplimentarlo"
-   ]
+   ],
+   "c": 1
   },
   {
    "n": "10",
@@ -100,7 +109,8 @@
     "decaídos en su derecho al trámite correspondiente. No obstante, se le aplicará automáticamente una sanción económica proporcional al retraso en el cumplimiento del trámite",
     "suspendidos en su derecho al trámite correspondiente. No obstante, se le prorrogará el plazo de forma automática hasta que finalice el mes natural siguiente",
     "decaídos en su derecho al trámite correspondiente. No obstante, se admitirá la actuación del interesado y producirá sus efectos legales, si se produjera antes o dentro del día que se notifique la resolución en la que se tenga por transcurrido el plazo"
-   ]
+   ],
+   "c": 3
   },
   {
    "n": "11",
@@ -110,7 +120,8 @@
     "impugnación de actos administrativos",
     "alegaciones de los interesados",
     "recusación"
-   ]
+   ],
+   "c": 3
   },
   {
    "n": "12",
@@ -120,7 +131,8 @@
     "de oficio y a través de medios electrónicos, por el órgano que tramite el procedimiento, sin perjuicio del derecho de los interesados a proponer aquellas actuaciones que requieran su intervención o constituyan trámites legal o reglamentariamente establecidos",
     "de oficio y a través de medios electrónicos, por el órgano que incoe el procedimiento, sin perjuicio del derecho de los interesados a proponer actuaciones",
     "de oficio y a través de medios electrónicos, por el órgano que resuelve el procedimiento, sin perjuicio del derecho de los interesados a proponer actuaciones"
-   ]
+   ],
+   "c": 1
   },
   {
    "n": "13",
@@ -130,7 +142,8 @@
     "la identificación de los órganos responsables y la tramitación ordenada de los expedientes",
     "facilitar la simplificación y la publicidad de los procedimientos",
     "todas son correctas"
-   ]
+   ],
+   "c": 3
   },
   {
    "n": "14",
@@ -140,7 +153,8 @@
     "en la forma que decida el órgano que tramite el procedimiento, en la medida de lo posible, compatible con los plazos administrativos",
     "en la forma que resulte más conveniente para ellos y sea compatible, en la medida de lo posible, con sus obligaciones laborales o profesionales",
     "en la forma que resulte más conveniente para la Administración y atendiendo al interés público"
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "15",
@@ -150,7 +164,8 @@
     "contradicción y de igualdad de los interesados en el procedimiento",
     "transparencia y simplificación administrativa",
     "igualdad y eficacia administrativa"
-   ]
+   ],
+   "c": 1
   },
   {
    "n": "16",
@@ -160,7 +175,8 @@
     "al inicio del procedimiento, mediante escrito presentado ante el órgano instructor",
     "en cualquier momento del procedimiento anterior al trámite de audiencia",
     "solamente cuando el órgano instructor lo solicite expresamente"
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "17",
@@ -170,7 +186,8 @@
     "durante el trámite de audiencia",
     "antes de la notificación de la resolución definitiva",
     "cuando el órgano instructor lo solicite expresamente, y siempre por escrito"
-   ]
+   ],
+   "c": 0
   },
   {
    "n": "18",
@@ -180,7 +197,8 @@
     "la suspensión inmediata del procedimiento hasta que se resuelva la alegación",
     "la remisión de las alegaciones al órgano superior para su ratificación",
     "la exigencia de la correspondiente responsabilidad disciplinaria"
-   ]
+   ],
+   "c": 3
   },
   {
    "n": "19",
@@ -190,7 +208,8 @@
     "por cualquier medio de prueba admisible en Derecho, siendo su valoración discrecional del órgano administrativo",
     "por cualquier medio de prueba admisible en Derecho, cuya valoración se realizará de acuerdo con los criterios establecidos en la Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil",
     "por cualquier medio de prueba documental o pericial, cuya valoración se efectuará conforme a los criterios de la Ley Orgánica del Poder Judicial"
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "20",
@@ -200,7 +219,8 @@
     "no superior a veinte días ni inferior a diez, a fin de que puedan practicarse cuantas juzgue pertinentes",
     "no superior a treinta días ni inferior a quince, a fin de que puedan practicarse cuantas juzgue pertinentes",
     "no superior a treinta días ni inferior a diez, a fin de que puedan practicarse cuantas juzgue pertinentes"
-   ]
+   ],
+   "c": 3
   }
  ]
 }

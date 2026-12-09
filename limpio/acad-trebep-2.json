@@ -1,0 +1,272 @@
+{
+ "ex": "acad-trebep-2",
+ "op": "AUX",
+ "academia": true,
+ "bloque": "TREBEP (Empleado público)",
+ "titulo": "TREBEP · test 2",
+ "fecha": "2026-12-09",
+ "plantilla": "plantilla de la academia",
+ "nota": "Test de academia · con plantilla",
+ "preg": [
+  {
+   "n": "1",
+   "t": "Empleado público (EBEP)",
+   "p": "De acuerdo con el art. 10.1 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público (en adelante “TREBEP”), los que, por razones expresamente justificadas de necesidad y urgencia, son nombrados como tales con carácter temporal para el desempeño de funciones propias de funcionarios de carrera son:",
+   "o": [
+    "personal eventual",
+    "personal laboral",
+    "funcionarios interinos",
+    "funcionarios de carrera"
+   ],
+   "c": 2,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 10.1 del TREBEP."
+  },
+  {
+   "n": "2",
+   "t": "Empleado público (EBEP)",
+   "p": "Según lo establecido en el art. 10.2 del TREBEP, los procedimientos de selección del personal funcionario interino serán públicos, rigiéndose en todo caso por los principios de:",
+   "o": [
+    "igualdad, mérito, capacidad, publicidad y celeridad",
+    "igualdad, mérito, capacidad, publicidad y necesidad",
+    "igualdad, mérito, capacidad y urgencia",
+    "igualdad, mérito y capacidad"
+   ],
+   "c": 0,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 10.2 del TREBEP."
+  },
+  {
+   "n": "3",
+   "t": "Empleado público (EBEP)",
+   "p": "A tenor de lo dispuesto en el art. 10.3 del TREBEP, en todo caso, la Administración formalizará de oficio la finalización de la relación de interinidad por cualquiera de las siguientes causas, además de por las previstas en el artículo 63, sin derecho a compensación alguna:",
+   "o": [
+    "por la cobertura reglada del puesto mediante promoción interna a través de cualquiera de los procedimientos legalmente establecidos",
+    "por reestructuraciones internas que den lugar a la supresión o a la amortización de los puestos asignados",
+    "por la finalización del plazo autorizado expresamente recogido en su nombramiento",
+    "todas son correctas"
+   ],
+   "c": 2,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 10.3 del TREBEP."
+  },
+  {
+   "n": "4",
+   "t": "Empleado público (EBEP)",
+   "p": "Respecto de lo que establece el art. 10.4 del TREBEP, no obstante, desde el nombramiento del personal funcionario interino se producirá el fin de la relación de interinidad, y la vacante solo podrá ser ocupada por personal funcionario de carrera, transcurrido:",
+   "o": [
+    "un año",
+    "dos años",
+    "tres años",
+    "cuatro años"
+   ],
+   "c": 2,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 10.4 del TREBEP."
+  },
+  {
+   "n": "5",
+   "t": "Empleado público (EBEP)",
+   "p": "De conformidad con el art. 11.1 del TREBEP, es personal laboral:",
+   "o": [
+    "el que en virtud de contrato de nombramiento legal, están vinculados a una Administración Pública por una relación estatutaria regulada por el Derecho Administrativo para el desempeño de servicios profesionales retribuidos de carácter permanente",
+    "el que por razones expresamente justificadas de necesidad y urgencia, son nombrados como tales con carácter temporal para el desempeño de funciones propias de funcionarios de carrera",
+    "el que en virtud de contrato de trabajo formalizado por escrito, en cualquiera de las modalidades de contratación de personal previstas en la legislación laboral, presta servicios retribuidos por las Administraciones Públicas",
+    "ninguna es correcta"
+   ],
+   "c": 2,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 11.1 del TREBEP."
+  },
+  {
+   "n": "6",
+   "t": "Empleado público (EBEP)",
+   "p": "De acuerdo con el art. 11.1 del TREBEP, en función de la duración del contrato del personal laboral éste podrá ser:",
+   "o": [
+    "fijo, eventual o temporal",
+    "fijo, por tiempo indefinido o temporal",
+    "fijo, por tiempo indefinido o eventual",
+    "funcionario, interino o eventual"
+   ],
+   "c": 1,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 11.1 del TREBEP."
+  },
+  {
+   "n": "7",
+   "t": "Empleado público (EBEP)",
+   "p": "Según lo establecido en el art. 11.2 del TREBEP, establecerán los criterios para la determinación de los puestos de trabajo que pueden ser desempeñados por personal laboral que se dicten en:",
+   "o": [
+    "las leyes de Función Pública en desarrollo de este Estatuto",
+    "el órgano de contratación de cada Administración",
+    "las organizaciones sindicales mediante convenio colectivo",
+    "el órgano de contratación según sus necesidades internas"
+   ],
+   "c": 0,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 11.2 del TREBEP."
+  },
+  {
+   "n": "8",
+   "t": "Empleado público (EBEP)",
+   "p": "A tenor de lo dispuesto en el art. 11.3 del TREBEP, los procedimientos de selección del personal laboral serán públicos, rigiéndose en todo caso por los principios de:",
+   "o": [
+    "mérito y capacidad",
+    "igualdad, mérito y capacidad",
+    "igualdad, mérito, capacidad y celeridad",
+    "igualdad, mérito, capacidad, necesidad y urgencia"
+   ],
+   "c": 1,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 11.3 del TREBEP."
+  },
+  {
+   "n": "9",
+   "t": "Empleado público (EBEP)",
+   "p": "Respecto de lo que establece el art. 12.1 del TREBEP, el que, en virtud de nombramiento y con carácter no permanente, sólo realiza funciones expresamente calificadas como de confianza o asesoramiento especial, siendo retribuido con cargo a los créditos presupuestarios consignados para este fin, es:",
+   "o": [
+    "funcionario de carrera",
+    "funcionario interino",
+    "personal eventual",
+    "personal laboral"
+   ],
+   "c": 2,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 12.1 del TREBEP."
+  },
+  {
+   "n": "10",
+   "t": "Empleado público (EBEP)",
+   "p": "De conformidad con el art. 12.2 del TREBEP, las leyes de Función Pública que se dicten en desarrollo de este Estatuto determinarán:",
+   "o": [
+    "los órganos de gobierno de las Administraciones Públicas que podrán disponer de este tipo de personal",
+    "el número máximo se establecerá por los respectivos órganos de gobierno",
+    "el número y las condiciones retributivas serán públicas",
+    "todas son correctas"
+   ],
+   "c": 3,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 12.2 del TREBEP."
+  },
+  {
+   "n": "11",
+   "t": "Empleado público (EBEP)",
+   "p": "De acuerdo con el art. 12.3 del TREBEP, el nombramiento y cese serán libres. El cese tendrá lugar, en todo caso:",
+   "o": [
+    "por la cobertura reglada del puesto por personal funcionario de carrera a través de cualquiera de los procedimientos legalmente establecidos",
+    "cuando se produzca el de la autoridad a la que se preste la función de confianza o asesoramiento",
+    "por razones organizativas que den lugar a la supresión o a la amortización de los puestos asignados",
+    "por la finalización de la causa que dio lugar a su nombramiento"
+   ],
+   "c": 1,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 12.3 del TREBEP."
+  },
+  {
+   "n": "12",
+   "t": "Empleado público (EBEP)",
+   "p": "Según lo establecido en el art. 12.4 del TREBEP, la condición de personal eventual:",
+   "o": [
+    "no podrá constituir mérito para el acceso a la Función Pública o para la promoción interna",
+    "podrá constituir mérito para el acceso a la Función Pública y para la promoción interna",
+    "no podrá constituir mérito para el acceso a la Función Pública pero sí para la promoción interna",
+    "podrá constituir mérito para el acceso a la Función Pública pero no para la promoción interna"
+   ],
+   "c": 0,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 12.4 del TREBEP."
+  },
+  {
+   "n": "13",
+   "t": "Empleado público (EBEP)",
+   "p": "A tenor de lo dispuesto en el art. 12.5 del TREBEP, en lo que sea adecuado a la naturaleza de su condición, al personal eventual le será aplicable:",
+   "o": [
+    "el régimen disciplinario del personal laboral temporal",
+    "el régimen general de los funcionarios de carrera",
+    "el régimen específico del personal interino",
+    "el régimen laboral común establecido en el Estatuto de los Trabajadores"
+   ],
+   "c": 1,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 12.5 del TREBEP."
+  },
+  {
+   "n": "14",
+   "t": "Empleado público (EBEP)",
+   "p": "Respecto de lo que establece el art. 13.1 del TREBEP, el que desarrolla funciones directivas profesionales en las Administraciones Públicas, definidas como tales en las normas específicas de cada Administración es:",
+   "o": [
+    "funcionario de carrera",
+    "funcionario interino",
+    "personal directivo",
+    "personal eventual"
+   ],
+   "c": 2,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 13.1 del TREBEP."
+  },
+  {
+   "n": "15",
+   "t": "Empleado público (EBEP)",
+   "p": "De conformidad con el art. 14 del TREBEP, los empleados públicos tienen los siguientes derechos de carácter individual en correspondencia con la naturaleza jurídica de su relación de servicio: (SEÑALA LA INCORRECTA)",
+   "o": [
+    "a la inamovilidad en la condición de funcionario de carrera",
+    "a la progresión en la carrera profesional y promoción interna según principios constitucionales de igualdad, mérito y capacidad mediante la implantación de sistemas objetivos y transparentes de evaluación",
+    "a la formación continua y a la actualización permanente de sus conocimientos y capacidades profesionales, preferentemente en horario laboral",
+    "a la libertad sindical"
+   ],
+   "c": 3,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 14 del TREBEP."
+  },
+  {
+   "n": "16",
+   "t": "Empleado público (EBEP)",
+   "p": "De acuerdo con el art. 15 del TREBEP, los empleados públicos tienen los siguientes derechos individuales que se ejercen de forma colectiva:",
+   "o": [
+    "a la adopción de medidas que favorezcan la conciliación de la vida personal, familiar y laboral",
+    "a recibir protección eficaz en materia de seguridad y salud en el trabajo",
+    "al ejercicio de la huelga, con la garantía del mantenimiento de los servicios esenciales de la comunidad",
+    "a las vacaciones, descansos, permisos y licencias"
+   ],
+   "c": 2,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 15 del TREBEP."
+  },
+  {
+   "n": "17",
+   "t": "Empleado público (EBEP)",
+   "p": "Según lo establecido en el art. 16.1 del TREBEP, tendrán derecho a la promoción profesional:",
+   "o": [
+    "los funcionarios de carrera",
+    "los funcionarios interinos",
+    "el personal directivo",
+    "el personal eventual"
+   ],
+   "c": 0,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 16.1 del TREBEP."
+  },
+  {
+   "n": "18",
+   "t": "Empleado público (EBEP)",
+   "p": "A tenor de lo dispuesto en el art. 16.2 del TREBEP, la carrera profesional es:",
+   "o": [
+    "el conjunto ordenado de oportunidades de ascenso y expectativas de progreso profesional conforme a los principios de igualdad, mérito, capacidad y celeridad",
+    "el conjunto ordenado de oportunidades de ascenso y expectativas de progreso profesional conforme a los principios de igualdad, mérito y capacidad",
+    "el conjunto ordenado de oportunidades en el ámbito laboral y expectativas de progreso profesional conforme a los principios de mérito y capacidad",
+    "el conjunto ordenado de oportunidades de progreso y expectativas de objetivo profesional conforme a los principios de igualdad, mérito y capacidad"
+   ],
+   "c": 1,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 16.2 del TREBEP."
+  },
+  {
+   "n": "19",
+   "t": "Empleado público (EBEP)",
+   "p": "Respecto de lo que establece el art. 16.3 del TREBEP, la carrera vertical consiste en:",
+   "o": [
+    "el ascenso en la estructura de puestos de trabajo por los procedimientos de provisión establecidos en el capítulo III del título V de este Estatuto",
+    "el acceso a cuerpos o escalas del mismo Subgrupo profesional, de acuerdo con lo dispuesto en el artículo 18",
+    "la progresión de grado, categoría, escalón u otros conceptos análogos, sin necesidad de cambiar de puesto de trabajo y de conformidad con lo establecido en la letra b) del artículo 17 y en el apartado 3 del artículo 20 de este Estatuto",
+    "el ascenso desde un cuerpo o escala de un Subgrupo, o Grupo de clasificación profesional en el supuesto de que éste no tenga Subgrupo, a otro superior, de acuerdo con lo dispuesto en el artículo 18"
+   ],
+   "c": 0,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 16.3 del TREBEP."
+  },
+  {
+   "n": "20",
+   "t": "Empleado público (EBEP)",
+   "p": "De conformidad con el art. 16.3 del TREBEP, la carrera horizontal consiste en:",
+   "o": [
+    "el ascenso en la estructura de puestos de trabajo por los procedimientos de provisión establecidos en el capítulo III del título V de este Estatuto",
+    "el acceso a cuerpos o escalas del mismo Subgrupo profesional, de acuerdo con lo dispuesto en el artículo 18",
+    "la progresión de grado, categoría, escalón u otros conceptos análogos, sin necesidad de cambiar de puesto de trabajo y de conformidad con lo establecido en la letra b) del artículo 17 y en el apartado 3 del artículo 20 de este Estatuto",
+    "el ascenso desde un cuerpo o escala de un Subgrupo, o Grupo de clasificación profesional en el supuesto de que éste no tenga Subgrupo, a otro superior, de acuerdo con lo dispuesto en el artículo 18"
+   ],
+   "c": 2,
+   "e": "Respuesta según la plantilla de la academia. Base: art. 16.3 del TREBEP."
+  }
+ ]
+}

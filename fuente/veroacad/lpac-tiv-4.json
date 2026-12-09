@@ -1,6 +1,6 @@
 {
  "titulo": "TEST LPAC (TÍTULO IV) 4",
- "archivo": "TEST LPAC (TÍTULO IV) 4 PREGUNTAS.pdf",
+ "archivo": "TEST LPAC (TÍTULO IV) 4 RESPUESTAS.pdf",
  "preg": [
   {
    "n": "1",
@@ -10,7 +10,8 @@
     "a los dos años desde la publicación en el «Diario Oficial de la Unión Europea»",
     "al año de la publicación en el «Boletín Oficial del Estado» o en el «Diario Oficial de la Unión Europea»",
     "a los dos años desde la publicación en el «Boletín Oficial del Estado» o en el «Diario Oficial de la Unión Europea»"
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "2",
@@ -20,7 +21,8 @@
     "la evaluación económica de la responsabilidad patrimonial, si fuera posible",
     "las lesiones producidas",
     "la fecha en que se produjo la curación o se determinó el alcance de las secuelas"
-   ]
+   ],
+   "c": 3
   },
   {
    "n": "3",
@@ -30,7 +32,8 @@
     "diez días",
     "quince días",
     "veinte días"
-   ]
+   ],
+   "c": 1
   },
   {
    "n": "4",
@@ -40,7 +43,8 @@
     "diez días",
     "quince días",
     "veinte días"
-   ]
+   ],
+   "c": 0
   },
   {
    "n": "5",
@@ -50,7 +54,8 @@
     "se levantará acta sucinta, que se incorporará al procedimiento",
     "se notificará al interesado para que ratifique la modificación o mejora voluntaria",
     "el solicitante quedará obligado a modificar la solicitud o mejora voluntaria"
-   ]
+   ],
+   "c": 1
   },
   {
    "n": "6",
@@ -60,7 +65,8 @@
     "la subsane a través de su presentación electrónica, y a estos efectos, se considerará como fecha de presentación de la solicitud aquella en la que haya sido realizada en primer lugar",
     "la subsane a través de su presentación presencial, y a estos efectos, se considerará como fecha de presentación de la solicitud aquella en la que haya sido realizada la subsanación",
     "la subsane a través de su presentación electrónica, y a estos efectos, se considerará como fecha de presentación de la solicitud aquella en la que haya sido realizada la subsanación"
-   ]
+   ],
+   "c": 3
   },
   {
    "n": "7",
@@ -70,7 +76,8 @@
     "una declaración responsable",
     "una autorización administrativa",
     "una declaración administrativa"
-   ]
+   ],
+   "c": 1
   },
   {
    "n": "8",
@@ -80,7 +87,8 @@
     "deberá aportarla si hay error de forma",
     "deberá aportarla",
     "no está obligado a aportarla"
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "9",
@@ -90,7 +98,8 @@
     "autorización administrativa",
     "declaración administrativa",
     "comunicación"
-   ]
+   ],
+   "c": 3
   },
   {
    "n": "10",
@@ -100,7 +109,8 @@
     "el reconocimiento o ejercicio de un derecho o bien el inicio de una actividad, desde el día de su presentación, sin perjuicio de las facultades de comprobación, control e inspección que tengan atribuidas las Administraciones Públicas",
     "el reconocimiento o ejercicio de un derecho o bien el inicio de una actividad, desde que la Administración verifica la documentación aportada, sin perjuicio de las facultades de comprobación, control e inspección",
     "el reconocimiento o ejercicio de un derecho o bien el inicio de una actividad, desde que la Administración dicte resolución expresa o se produzca el silencio administrativo, con independencia de las facultades de comprobación, control e inspección"
-   ]
+   ],
+   "c": 1
   },
   {
    "n": "11",
@@ -110,7 +120,8 @@
     "después de que la Administración compruebe todos los requisitos previos",
     "siempre antes del inicio de la actividad, sin excepción",
     "dentro de un plazo posterior al inicio de la actividad cuando la legislación correspondiente lo prevea expresamente"
-   ]
+   ],
+   "c": 3
   },
   {
    "n": "12",
@@ -120,7 +131,8 @@
     "deberá esperar a la finalización del procedimiento para declarar la imposibilidad de continuar con el ejercicio del derecho o actividad afectada desde el momento en que se tenga constancia de tales hechos",
     "determinará la imposibilidad de continuar con el ejercicio del derecho o actividad afectada tras dictar la resolución administrativa correspondiente",
     "se permitirá continuar con el ejercicio del derecho o actividad afectada mientras se subsanen los errores"
-   ]
+   ],
+   "c": 0
   },
   {
    "n": "13",
@@ -130,7 +142,8 @@
     "la prohibición de iniciar un nuevo procedimiento con el mismo objeto mientras no se subsanen las irregularidades apreciadas",
     "la imposibilidad de instar un nuevo procedimiento con el mismo objeto durante un período de tiempo determinado por la ley",
     "a y c son correctas"
-   ]
+   ],
+   "c": 3
   },
   {
    "n": "14",
@@ -140,7 +153,8 @@
     "modelos de declaración responsable y de comunicación, accesibles únicamente a través de la sede electrónica de la Administración competente",
     "modelos de declaración responsable y de comunicación, fácilmente accesibles a los interesados",
     "modelos de declaración responsable y de comunicación, que deberán publicarse exclusivamente en el diario oficial correspondiente"
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "15",
@@ -150,7 +164,8 @@
     "una comunicación",
     "una autorización administrativa expresa",
     "bien una declaración responsable, bien una comunicación, sin que sea posible la exigencia de ambas acumulativamente"
-   ]
+   ],
+   "c": 3
   },
   {
    "n": "16",
@@ -160,7 +175,8 @@
     "el conjunto ordenado de documentos y actuaciones que sirven de antecedente y fundamento a la resolución administrativa, así como las diligencias encaminadas a ejecutarla",
     "el conjunto de documentos y actuaciones que sirven de antecedente a la incoación del procedimiento administrativo",
     "el conjunto ordenado de documentos y actuaciones que integran el procedimiento administrativo, una vez notificada la resolución"
-   ]
+   ],
+   "c": 1
   },
   {
    "n": "17",
@@ -170,7 +186,8 @@
     "la formación del expediente mediante documentos y diligencias en formato electrónico, reservándose a la Administración decidir el índice numerado de todos los documentos que contenga cuando se remita",
     "la agregación ordenada de documentos electrónicos con índice numerado solo si el expediente se remite a otro órgano",
     "la acumulación de documentos, pruebas, informes y acuerdos en formato electrónico, aunque no es obligatorio incluir notificaciones ni dictámenes"
-   ]
+   ],
+   "c": 0
   },
   {
    "n": "18",
@@ -180,7 +197,8 @@
     "copia electrónica certificada de la resolución adoptada, así como copia material de la misma",
     "copia electrónica certificada de la resolución adoptada",
     "copia en papel de la resolución adoptada, siempre que conste en un índice numerado"
-   ]
+   ],
+   "c": 2
   },
   {
    "n": "19",
@@ -190,7 +208,8 @@
     "en el Esquema Nacional de Interoperabilidad y en las correspondientes Normas Técnicas de Interoperabilidad, y se enviará completo, foliado, autentificado y acompañado de un índice, asimismo autentificado, de los documentos que contenga",
     "en el Esquema Nacional de Interoperabilidad y en el Esquema Nacional de Seguridad, y se enviará con los documentos más relevantes, foliado, autentificado y acompañado de un índice, asimismo autentificado, de los documentos que contenga",
     "en el Esquema Nacional de Interoperabilidad y en las correspondientes Normas Técnicas de Interoperabilidad, y se enviará completo, foliado, autentificado y acompañado de un índice, cuando se trate de expedientes con más de 20 documentos"
-   ]
+   ],
+   "c": 1
   },
   {
    "n": "20",
@@ -200,7 +219,8 @@
     "permitirá su recuperación siempre que sea preciso, siendo admisible que un mismo documento forme parte de distintos expedientes electrónicos",
     "garantizará únicamente la integridad del expediente electrónico, sin afectar a la recuperación ni a la reutilización de documentos en otros expedientes",
     "garantizará la integridad y la inmutabilidad, pero la reutilización de documentos en otros expedientes requiere autorización expresa"
-   ]
+   ],
+   "c": 1
   }
  ]
 }
