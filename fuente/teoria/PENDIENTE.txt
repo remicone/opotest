@@ -1,0 +1,11 @@
+# Fichas de teoría (petición de Adrián, 2026-12-09)
+En cada pregunta: «📖 BOE · art. N LEY» (herramientas/leyes.mjs detecta ley y artículo; se puede forzar con "bo" en el JSON)
+y «📘 Teoría: tema» si hay ficha para su tema (fuente/teoria/<id>.md → web/datos/teoria.json, la app abre la sección más parecida).
+Adrián eligió: BOE para leyes + fichas escritas por Claude para los temas técnicos (los apuntes de JORGE NO: repo público y son de otros).
+
+Formato .md: cabecera `titulo:` y `temas: A; B` (nombres exactos de q.t), intro y secciones `## …` (listas «- », `### `, **negrita**, tablas).
+Para escribir una ficha: `node <scratchpad>/dump.mjs "Tema|Otro tema" 120` vuelca enunciado → correcta | explicación;
+comprobar a qué sección iría cada pregunta: `node <scratchpad>/secc.mjs <id>` (ninguna ≤ 10 %).
+
+HECHAS: carpinteria (Carpintería, Supuesto · Carpintería), fontaneria (Fontanería, Supuesto · Fontanería, Agua, CTE · Agua y saneamiento).
+PENDIENTES por nº de preguntas: Ofimática (+ Ofimática y reprografía, Informática básica, Internet y correo, Supuesto · Ofimática), Electricidad (+ Electricidad (REBT), Supuesto · Electricidad, Reglamento BT, Electrotecnia, Protecciones…), Albañilería (+ Supuesto · Albañilería, Albañilería y CTE, Pintura, Supuesto · Pintura), Programación (+ Supuestos Python/Java/HTML), Prevención de riesgos (+ Supuesto), Redes, Sistemas operativos, Bases de datos (+ Supuesto · SQL Oracle), Protección contra incendios (+ Instalaciones contra incendios, Supuesto), Seguridad (TAI), Atención al ciudadano, Medio ambiente y residuos, Hardware y CPD, Iluminación, Urbanismo, Tráfico, Calefacción y climatización (+ RITE, Calefacción, Gas), Cerrajería (+ y soldadura), Sonido e imagen/Audiovisuales, Archivo, Alta tensión, Psicotécnicos (trucos), …
