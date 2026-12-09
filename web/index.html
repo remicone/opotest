@@ -538,7 +538,7 @@ function hojaRespuestas() {
 
 function pantallaPregunta() {
   const q = T.qs[T.i], r = T.resp[T.i], corr = T.alMomento && (T.visto || r !== null);
-  const ant = T.i > 0 ? (corr ? '<button class="btn" id="ant" style="flex:1;white-space:nowrap">← Anterior</button>' : '<button class="btn" id="ant" style="flex:0 0 52px;padding-left:0;padding-right:0" title="Pregunta anterior" aria-label="Pregunta anterior">←</button>') : '';
+  const ant = T.i > 0 ? (corr || T.alMomento ? '<button class="btn" id="ant" style="flex:1;white-space:nowrap">← Anterior</button>' : '<button class="btn" id="ant" style="flex:0 0 52px;padding-left:0;padding-right:0" title="Pregunta anterior" aria-label="Pregunta anterior">←</button>') : '';
   const ex = B.examenes.find(e => e.id === q.ex) || {};
   pararReloj();
   render(`<div>
@@ -752,7 +752,14 @@ function pantallaAjustes() {
   try { Object.keys(localStorage).filter(k => k.startsWith('opotest:cred:')).forEach(k => localStorage.removeItem(k)); } catch {}   // restos del sistema antiguo
   const ses = sesionActiva();
   if (ses && B.perfiles.some(p => p.id === ses)) { cargarPerfil(ses); pantallaInicio(); } else pantallaPerfiles();
-  if ('serviceWorker' in navigator && location.protocol !== 'file:') navigator.serviceWorker.register('sw.js').catch(() => {});
+  if ('serviceWorker' in navigator && location.protocol !== 'file:') {
+    navigator.serviceWorker.register('sw.js').then(reg => document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') reg.update().catch(() => {}); })).catch(() => {});
+    // Al llegar una versión nueva, recarga (en mitad de una pregunta espera a que salgas del test)
+    if (navigator.serviceWorker.controller) navigator.serviceWorker.addEventListener('controllerchange', () => {
+      const recargar = () => { if (!document.getElementById('blanco') && !document.getElementById('sig')) { location.reload(); return true; } };
+      if (!recargar()) { const t = setInterval(() => { if (recargar()) clearInterval(t); }, 3000); }
+    });
+  }
 })();
 </script>
 </body>
