@@ -1,0 +1,252 @@
+{
+ "ex": "acad-ce-intro",
+ "op": "AUX",
+ "academia": true,
+ "bloque": "Constitución y ordenamiento jurídico",
+ "titulo": "Introducción a la Constitución y ordenamiento jurídico",
+ "fecha": "2026-12-09",
+ "plantilla": "sin plantilla (respuestas de Claude)",
+ "nota": "Test de academia",
+ "preg": [
+  {
+   "n": "1",
+   "t": "Constitución",
+   "p": "La Constitución Española de 1978 entró en vigor el",
+   "o": [
+    "28 de noviembre de 1978",
+    "6 de diciembre de 1978",
+    "29 de diciembre de 1978"
+   ],
+   "c": 2,
+   "e": "Se publicó en el BOE el 29 de diciembre de 1978 y entró en vigor ese mismo día (disposición final). El 6 de diciembre fue el referéndum y el 27 la sanción por el Rey."
+  },
+  {
+   "n": "2",
+   "t": "Constitución",
+   "p": "El Gobierno que impulsó la Ley de Reforma Política de 1977 estaba presidido por",
+   "o": [
+    "Adolfo Suárez",
+    "Carrero Blanco",
+    "José Calvo-Sotelo"
+   ],
+   "c": 0,
+   "e": "La Ley para la Reforma Política (Ley 1/1977) la impulsó el Gobierno de Adolfo Suárez."
+  },
+  {
+   "n": "3",
+   "t": "Constitución",
+   "p": "¿Cuál es la expresión más correcta en cuanto a la estructura de la Constitución y cuántos títulos tiene?",
+   "o": [
+    "11 Títulos",
+    "10 Títulos y un Título Preliminar",
+    "9 Títulos y un Título Final"
+   ],
+   "c": 1,
+   "e": "La Constitución tiene un Título Preliminar y diez títulos (I a X), además de disposiciones adicionales, transitorias, derogatoria y final."
+  },
+  {
+   "n": "4",
+   "t": "Constitución",
+   "p": "En la Constitución Española de 1978, lleva por nombre “De la organización territorial del Estado”",
+   "o": [
+    "El Título VII",
+    "El Título VIII",
+    "El Título X"
+   ],
+   "c": 1,
+   "e": "Título VIII: «De la organización territorial del Estado»."
+  },
+  {
+   "n": "5",
+   "t": "Constitución",
+   "p": "En la Constitución Española de 1978, lleva por nombre “De los derechos y deberes fundamentales”",
+   "o": [
+    "Título I",
+    "Título II",
+    "Título III"
+   ],
+   "c": 0,
+   "e": "Título I: «De los derechos y deberes fundamentales»."
+  },
+  {
+   "n": "6",
+   "t": "Constitución",
+   "p": "En la Constitución Española de 1978, lleva por nombre “De los Derechos Humanos”",
+   "o": [
+    "Título I, Capítulo 1",
+    "Título I, Capítulo 2",
+    "Ninguno es correcto"
+   ],
+   "c": 2,
+   "e": "Ningún título ni capítulo de la Constitución se llama así. El Capítulo 1.º del Título I es «De los españoles y los extranjeros» y el 2.º «Derechos y libertades»."
+  },
+  {
+   "n": "7",
+   "t": "Constitución",
+   "p": "El Título VI de la CE lleva por título:",
+   "o": [
+    "Del Gobierno y de la Administración",
+    "Del Poder Judicial",
+    "Economía y Hacienda"
+   ],
+   "c": 1,
+   "e": "Título VI: «Del Poder Judicial». El IV es «Del Gobierno y de la Administración» y el VII «Economía y Hacienda»."
+  },
+  {
+   "n": "8",
+   "t": "Constitución",
+   "p": "De acuerdo al artículo 1 de la CE, España se constituye en un Estado:",
+   "o": [
+    "Social y democrático de Derecho",
+    "Social, democrático y plural",
+    "Libre, independiente, y de Derecho"
+   ],
+   "c": 0,
+   "e": "Art. 1.1 CE: «España se constituye en un Estado social y democrático de Derecho»."
+  },
+  {
+   "n": "9",
+   "t": "Constitución",
+   "p": "De acuerdo al artículo 1 de la CE, España propugna como valores superiores de su ordenamiento jurídico",
+   "o": [
+    "La libertad, la justicia, el pluralismo y la igualdad política",
+    "La libertad política, la justicia, la igualdad y el pluralismo",
+    "La libertad, la justicia, la igualdad y el pluralismo político"
+   ],
+   "c": 2,
+   "e": "Art. 1.1 CE: «…la libertad, la justicia, la igualdad y el pluralismo político»."
+  },
+  {
+   "n": "10",
+   "t": "Constitución",
+   "p": "Según el art. 1 CE, la soberanía nacional reside en",
+   "o": [
+    "el pueblo español",
+    "la Nación española",
+    "las Cortes Generales"
+   ],
+   "c": 0,
+   "e": "Art. 1.2 CE: «La soberanía nacional reside en el pueblo español, del que emanan los poderes del Estado»."
+  },
+  {
+   "n": "11",
+   "t": "Constitución",
+   "p": "No es un principio garantizado constitucionalmente de conformidad con el art. 9.3 CE:",
+   "o": [
+    "legalidad",
+    "garantía de la arbitrariedad de los poderes públicos",
+    "publicidad de las normas"
+   ],
+   "c": 1,
+   "e": "El art. 9.3 CE garantiza la «interdicción» (prohibición) de la arbitrariedad de los poderes públicos, no su garantía."
+  },
+  {
+   "n": "12",
+   "t": "Constitución",
+   "p": "Es un principio garantizado constitucionalmente de conformidad con el art. 9.3 CE:",
+   "o": [
+    "jerarquía normativa",
+    "retroactividad de las disposiciones sancionadoras no favorables",
+    "A y B son correctas"
+   ],
+   "c": 0,
+   "e": "Art. 9.3 CE: garantiza la jerarquía normativa y la IRRETROACTIVIDAD de las disposiciones sancionadoras no favorables."
+  },
+  {
+   "n": "13",
+   "t": "Constitución",
+   "p": "De acuerdo con la doctrina de la división de poderes, le corresponde al Poder Ejecutivo:",
+   "o": [
+    "Dictar normas legales de obligado cumplimiento",
+    "Hacer cumplir las leyes",
+    "Sancionar incumplimientos de las leyes"
+   ],
+   "c": 1,
+   "e": "Al ejecutivo le corresponde ejecutar o hacer cumplir las leyes; hacerlas es del legislativo y sancionar su incumplimiento, del judicial."
+  },
+  {
+   "n": "14",
+   "t": "Constitución",
+   "p": "En base a la relación existente entre el poder ejecutivo y legislativo en nuestro sistema jurídico, éste podría calificarse doctrinalmente de:",
+   "o": [
+    "presidencialista",
+    "parlamentario",
+    "asambleario"
+   ],
+   "c": 1,
+   "e": "Sistema parlamentario: el Gobierno necesita la confianza del Congreso y responde ante él (arts. 99, 108 y 113 CE)."
+  },
+  {
+   "n": "15",
+   "t": "Constitución",
+   "p": "Dentro del Derecho derivado de la Unión Europea, requiere trasposición al Derecho interno español",
+   "o": [
+    "Directiva Europea",
+    "Reglamento Europeo",
+    "Ley europea"
+   ],
+   "c": 0,
+   "e": "La directiva obliga en cuanto al resultado y necesita trasposición; el reglamento es directamente aplicable. La «ley europea» no llegó a existir (estaba en el fallido Tratado Constitucional)."
+  },
+  {
+   "n": "16",
+   "t": "Constitución",
+   "p": "Dentro del sistema de fuentes de nuestro ordenamiento jurídico, son fuentes del Derecho",
+   "o": [
+    "La ley, la costumbre, y los principios generales del Derecho",
+    "La Ley, la jurisprudencia y la costumbre",
+    "La Ley, la costumbre y el Derecho Internacional"
+   ],
+   "c": 0,
+   "e": "Art. 1.1 del Código Civil: la ley, la costumbre y los principios generales del Derecho. La jurisprudencia solo complementa el ordenamiento (art. 1.6 CC)."
+  },
+  {
+   "n": "17",
+   "t": "Constitución",
+   "p": "Tienen potestad para dictar normas de rango reglamentario",
+   "o": [
+    "El Estado y las Comunidades Autónomas, exclusivamente",
+    "El Estado y excepcionalmente las Comunidades Autónomas",
+    "El Estado, las Comunidades Autónomas y las Entidades Locales"
+   ],
+   "c": 2,
+   "e": "El Estado, las Comunidades Autónomas y las Entidades Locales (ordenanzas y reglamentos) tienen potestad reglamentaria."
+  },
+  {
+   "n": "18",
+   "t": "Constitución",
+   "p": "Los gobiernos autonómicos de las Comunidades Autónomas podrán hacer normas con rango",
+   "o": [
+    "Reglamentario, únicamente",
+    "Reglamentario y, en algunas circunstancias, de ley",
+    "Reglamentario, de ley, y de ley orgánica"
+   ],
+   "c": 1,
+   "e": "Dictan reglamentos y, si su Estatuto lo prevé, normas con rango de ley (decretos legislativos y decretos-leyes autonómicos). Nunca leyes orgánicas, que son de las Cortes Generales."
+  },
+  {
+   "n": "19",
+   "t": "Constitución",
+   "p": "Requiere una previa delegación del poder legislativo a favor del poder ejecutivo",
+   "o": [
+    "El Real Decreto",
+    "El Real Decreto-Ley",
+    "El Real Decreto legislativo"
+   ],
+   "c": 2,
+   "e": "Real Decreto Legislativo: requiere delegación de las Cortes mediante ley (arts. 82 a 85 CE)."
+  },
+  {
+   "n": "20",
+   "t": "Constitución",
+   "p": "Únicamente se puede dictar en situaciones de extraordinaria y urgente necesidad, y con ratificación posterior por el poder legislativo:",
+   "o": [
+    "El Real Decreto",
+    "El Real Decreto-Ley",
+    "El Real Decreto legislativo"
+   ],
+   "c": 1,
+   "e": "Real Decreto-ley: solo en caso de extraordinaria y urgente necesidad, y debe convalidarlo el Congreso en 30 días (art. 86 CE)."
+  }
+ ]
+}

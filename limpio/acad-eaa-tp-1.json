@@ -1,0 +1,272 @@
+{
+ "ex": "acad-eaa-tp-1",
+ "op": "AUX",
+ "academia": true,
+ "bloque": "Estatuto de Autonomía de Aragón",
+ "titulo": "Estatuto de Aragón (Título Preliminar) · test 1",
+ "fecha": "2026-12-09",
+ "plantilla": "sin plantilla (respuestas de Claude)",
+ "nota": "Test de academia",
+ "preg": [
+  {
+   "n": "1",
+   "t": "Estatuto de Aragón",
+   "p": "Según el artículo 1 del Estatuto de Autonomía de Aragón, la Comunidad Autónoma de Aragón ejerce su derecho a la autonomía",
+   "o": [
+    "que la Constitución reconoce y garantiza a toda nacionalidad",
+    "que la Constitución reconoce a toda nacionalidad",
+    "que la Constitución garantiza a toda nacionalidad",
+    "que la Constitución reconoce y garantiza a toda región"
+   ],
+   "c": 0,
+   "e": "Art. 1.1 EAA: «…el derecho a la autonomía que la Constitución reconoce y garantiza a toda nacionalidad»."
+  },
+  {
+   "n": "2",
+   "t": "Estatuto de Aragón",
+   "p": "Conforme al artículo 1 del Estatuto de Autonomía de Aragón, Aragón se autodefine como:",
+   "o": [
+    "estado federado",
+    "provincia autónoma",
+    "nacionalidad histórica",
+    "nacionalidad"
+   ],
+   "c": 2,
+   "e": "Art. 1.1 EAA: «Aragón, nacionalidad histórica, ejerce su autogobierno…»."
+  },
+  {
+   "n": "3",
+   "t": "Estatuto de Aragón",
+   "p": "De acuerdo al artículo 5 del Estatuto de Autonomía de Aragón, la Comunidad Autónoma de Aragón se organiza territorialmente en:",
+   "o": [
+    "municipios, provincias y comarcas",
+    "comarcas y municipios",
+    "municipios, provincias y las comarcas que se constituyan",
+    "ninguna es correcta"
+   ],
+   "c": 0,
+   "e": "Art. 5 EAA: «Aragón estructura su organización territorial en municipios, comarcas y provincias». La a) recoge los tres niveles (en otro orden); la c) añade «que se constituyan», que no dice el Estatuto."
+  },
+  {
+   "n": "4",
+   "t": "Estatuto de Aragón",
+   "p": "A tenor del artículo 2 del Estatuto de Autonomía de Aragón, el territorio de la Comunidad Autónoma se corresponde",
+   "o": [
+    "con el histórico de la Corona de Aragón, y comprende el de los municipios, comarcas y provincias de Huesca, Teruel y Zaragoza",
+    "con el tradicional de Aragón, y comprende el de los municipios, comarcas y provincias de Huesca, Teruel y Zaragoza",
+    "con el nuevo de Aragón, y comprende el de los municipios, comarcas y provincias de Huesca, Teruel y Zaragoza",
+    "con el histórico de Aragón, y comprende el de los municipios, comarcas y provincias de Huesca, Teruel y Zaragoza"
+   ],
+   "c": 3,
+   "e": "Art. 2 EAA: el territorio «se corresponde con el histórico de Aragón, y comprende el de los municipios, comarcas y provincias de Huesca, Teruel y Zaragoza»."
+  },
+  {
+   "n": "5",
+   "t": "Estatuto de Aragón",
+   "p": "Según el artículo 3 del Estatuto de Autonomía de Aragón, la capital de Aragón es",
+   "o": [
+    "la villa de Zaragoza",
+    "el municipio de Zaragoza",
+    "la ciudad de Zaragoza",
+    "Zaragoza"
+   ],
+   "c": 2,
+   "e": "Art. 3.3 EAA: «La capital de Aragón es la ciudad de Zaragoza»."
+  },
+  {
+   "n": "6",
+   "t": "Estatuto de Aragón",
+   "p": "Conforme al artículo 3 del Estatuto de Autonomía de Aragón:",
+   "o": [
+    "los aragoneses tienen como lengua propia el castellano exclusivamente",
+    "los aragoneses tienen como lengua propia el aragonés y el catalán",
+    "los aragoneses tienen como lengua propia el castellano, el aragonés y el catalán",
+    "ninguna es correcta"
+   ],
+   "c": 3,
+   "e": "El Estatuto no nombra ninguna lengua concreta: el art. 7 habla de «las lenguas y modalidades lingüísticas propias de Aragón» y remite a una ley de Cortes. Ninguna de las tres afirmaciones está en el Estatuto."
+  },
+  {
+   "n": "7",
+   "t": "Estatuto de Aragón",
+   "p": "De acuerdo al artículo 4 del Estatuto de Autonomía de Aragón, tienen la condición política de aragoneses:",
+   "o": [
+    "solo los nacidos en Aragón",
+    "los ciudadanos españoles con vecindad administrativa en cualquiera de los municipios de Aragón",
+    "quienes vivan en Aragón por más de 10 años",
+    "cualquier español o ciudadano de la Unión Europea residente en Aragón"
+   ],
+   "c": 1,
+   "e": "Art. 4.1 EAA: tienen la condición política de aragoneses los ciudadanos españoles con vecindad administrativa en cualquiera de los municipios de Aragón (o que cumplan los requisitos legales)."
+  },
+  {
+   "n": "8",
+   "t": "Estatuto de Aragón",
+   "p": "A tenor del artículo 4 del Estatuto de Autonomía de Aragón, los poderes públicos aragoneses, dentro del marco constitucional, establecerán las vías adecuadas para facilitar y potenciar:",
+   "o": [
+    "la participación en las decisiones de interés general de los ciudadanos aragoneses residentes en otras partes del territorio nacional",
+    "la participación en las decisiones de interés general de los ciudadanos aragoneses residentes en el extranjero",
+    "la participación en las decisiones de interés general de los ciudadanos extranjeros residentes en Aragón",
+    "la participación en las decisiones de interés general de los ciudadanos extranjeros residentes en España"
+   ],
+   "c": 2,
+   "e": "Art. 4.3 EAA: facilitar y potenciar la participación en las decisiones de interés general «de los ciudadanos extranjeros residentes en Aragón»."
+  },
+  {
+   "n": "9",
+   "t": "Estatuto de Aragón",
+   "p": "Según el artículo 5 del Estatuto de Autonomía de Aragón, la bandera de Aragón se inspira en:",
+   "o": [
+    "la de los Reyes Católicos",
+    "el emblema de la Corona de Aragón",
+    "el pendón de Alfonso I",
+    "ninguno es correcto"
+   ],
+   "c": 3,
+   "e": "Art. 3.1 EAA: la bandera es «la tradicional de las cuatro barras rojas horizontales sobre fondo amarillo». El Estatuto no dice en qué se inspira."
+  },
+  {
+   "n": "10",
+   "t": "Estatuto de Aragón",
+   "p": "Conforme al artículo 5 del Estatuto de Autonomía de Aragón, los símbolos de Aragón incluyen:",
+   "o": [
+    "la bandera, el escudo y el himno",
+    "la jota, la bandera y el escudo",
+    "el escudo, la bandera y la Virgen del Pilar",
+    "ninguno es correcto"
+   ],
+   "c": 3,
+   "e": "El art. 3 EAA solo regula como símbolos la bandera y el escudo (además de capital y Día de Aragón). El himno existe (Ley 3/1989), pero no está en el Estatuto, así que la a) no es lo que dice la norma."
+  },
+  {
+   "n": "11",
+   "t": "Estatuto de Aragón",
+   "p": "De acuerdo al artículo 6 del Estatuto de Autonomía de Aragón, los poderes públicos aragoneses están vinculados por",
+   "o": [
+    "Los derechos y libertades de los aragoneses y aragonesas reconocidos en la Constitución",
+    "Los derechos y libertades de los aragoneses y aragonesas incluidos en la Declaración Universal de Derechos Humanos",
+    "Los derechos y libertades de los aragoneses y aragonesas incluidos en los demás instrumentos internacionales de protección de los mismos suscritos o ratificados por España",
+    "Todas son correctas"
+   ],
+   "c": 3,
+   "e": "Art. 6 EAA: los derechos son los de la Constitución, la Declaración Universal de Derechos Humanos y los demás instrumentos internacionales ratificados por España (6.1), y los poderes públicos están vinculados por todos ellos (6.2)."
+  },
+  {
+   "n": "12",
+   "t": "Estatuto de Aragón",
+   "p": "A tenor del artículo 3 del Estatuto de Autonomía de Aragón, la capital de Aragón es:",
+   "o": [
+    "la provincia de Zaragoza",
+    "la comarca de Zaragoza",
+    "la ciudad de Zaragoza",
+    "ninguna es correcta"
+   ],
+   "c": 2,
+   "e": "Art. 3.3 EAA: «La capital de Aragón es la ciudad de Zaragoza»."
+  },
+  {
+   "n": "13",
+   "t": "Estatuto de Aragón",
+   "p": "Según el artículo 7 del Estatuto de Autonomía de Aragón, las lenguas y modalidades lingüísticas propias de Aragón constituyen una de las manifestaciones más destacadas del patrimonio histórico y cultural aragonés y un valor social de",
+   "o": [
+    "respeto",
+    "convivencia",
+    "entendimiento",
+    "todas son correctas"
+   ],
+   "c": 3,
+   "e": "Art. 7.1 EAA: «…un valor social de respeto, convivencia y entendimiento»."
+  },
+  {
+   "n": "14",
+   "t": "Estatuto de Aragón",
+   "p": "Según el artículo 7 del Estatuto de Autonomía de Aragón, en relación a las lenguas, una ley de las Cortes de Aragón",
+   "o": [
+    "establecerá las zonas de uso predominante de las lenguas y modalidades propias de Aragón",
+    "regulará el régimen jurídico de la enseñanza de estas lenguas en los niveles de escolaridad obligatoria",
+    "los derechos de utilización de los hablantes de esos territorios, respetando en todo caso la primacía del castellano",
+    "ninguna es correcta"
+   ],
+   "c": 0,
+   "e": "Art. 7.2 EAA: una ley de Cortes «establecerá las zonas de uso predominante de las lenguas y modalidades propias de Aragón». La c) inventa la «primacía del castellano» y la b) no es el texto."
+  },
+  {
+   "n": "15",
+   "t": "Estatuto de Aragón",
+   "p": "Según el artículo 8 del Estatuto de Autonomía de Aragón, ¿a quién le corresponde formalizar acuerdos de cooperación con instituciones y entidades de los territorios en los que existan comunidades aragonesas del exterior y solicitar del Estado la celebración de los correspondientes tratados o convenios internacionales?",
+   "o": [
+    "A las Cortes de Aragón",
+    "Al Presidente de Aragón",
+    "Al Gobierno de Aragón",
+    "A cualquiera de los anteriores"
+   ],
+   "c": 2,
+   "e": "Art. 8.2 EAA: «El Gobierno de Aragón, en el ámbito de sus competencias, podrá formalizar acuerdos de cooperación…»."
+  },
+  {
+   "n": "16",
+   "t": "Estatuto de Aragón",
+   "p": "El alcance, el contenido y la forma de ejercicio del derecho a participar, colaborar y compartir la vida social y cultural del pueblo aragonés sin perjuicio de las competencias del Estado se regulará, de acuerdo con el artículo 8 del Estatuto de Autonomía de Aragón",
+   "o": [
+    "por una Ley orgánica del Estado",
+    "por una ley de las Cortes de Aragón",
+    "por el Gobierno de Aragón",
+    "por un acuerdo bilateral con el Estado"
+   ],
+   "c": 1,
+   "e": "Art. 8.1 EAA: «Una ley de las Cortes de Aragón regulará el alcance, el contenido y la forma de ejercicio de este derecho»."
+  },
+  {
+   "n": "17",
+   "t": "Estatuto de Aragón",
+   "p": "Según el artículo 9 del Estatuto de Autonomía de Aragón, tendrán eficacia territorial",
+   "o": [
+    "las normas de la Comunidad Autónoma",
+    "las normas y disposiciones de la Comunidad Autónoma",
+    "únicamente las Leyes de la Comunidad Autónoma",
+    "las normas, excepto las disposiciones, de la Comunidad Autónoma"
+   ],
+   "c": 1,
+   "e": "Art. 9.1 EAA: «Las normas y disposiciones de la Comunidad Autónoma de Aragón tendrán eficacia territorial…»."
+  },
+  {
+   "n": "18",
+   "t": "Estatuto de Aragón",
+   "p": "Según el artículo 9 del Estatuto de Autonomía de Aragón, el Derecho foral de Aragón tendrá eficacia personal y será de aplicación a todos los que ostenten la vecindad civil aragonesa,",
+   "o": [
+    "independientemente del lugar de su residencia",
+    "siempre que residan en Aragón",
+    "siempre que residan en cualquiera de los municipios de Aragón",
+    "siempre que residan en España"
+   ],
+   "c": 0,
+   "e": "Art. 9.2 EAA: a quienes tengan vecindad civil aragonesa «independientemente del lugar de su residencia»."
+  },
+  {
+   "n": "19",
+   "t": "Estatuto de Aragón",
+   "p": "Podrán incorporarse a la Comunidad Autónoma de Aragón",
+   "o": [
+    "otros municipios, limítrofes o enclavados",
+    "otros municipios y comarcas, limítrofes o enclavados",
+    "otros territorios o municipios, limítrofes o enclavados",
+    "otros territorios o provincias, limítrofes o enclavadas"
+   ],
+   "c": 2,
+   "e": "Art. 10 EAA: «otros territorios o municipios, limítrofes o enclavados»."
+  },
+  {
+   "n": "20",
+   "t": "Estatuto de Aragón",
+   "p": "Según el artículo 10 del Estatuto de Autonomía de Aragón, la aprobación final a la incorporación de municipios a la Comunidad Autónoma de Aragón le corresponde a",
+   "o": [
+    "Las Cortes de Aragón",
+    "Las Cortes Generales del Estado",
+    "El municipio respectivo",
+    "La población del municipio respectivo, mediante consulta convocada al efecto"
+   ],
+   "c": 1,
+   "e": "Art. 10.c) EAA: lo aprueban las Cortes de Aragón y, posteriormente, las Cortes Generales del Estado mediante ley orgánica. La última palabra es de las Cortes Generales."
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+1|c|Art. 70.1 EAA: competencias exclusivas, compartidas y ejecutivas.
+2|c|Art. 70.2 EAA, literal: excepto los supuestos del propio Estatuto y de otras disposiciones legales del Estado que establecen la eficacia extraterritorial de los actos de la Comunidad Autónoma.
+3|b|Art. 70.3 EAA: «…sin perjuicio de los instrumentos de colaboración que se establezcan con otros entes territoriales o, subsidiariamente, de la coordinación por el Estado». La c) cambia «subsidiariamente» por «solidariamente», así que es falsa; la b) es la más completa sin errores.|La b) es correcta pero incompleta (no menciona la coordinación subsidiaria del Estado). Se elige porque la c) contiene un error («solidariamente»).
+4|a|Art. 71 EAA: potestad legislativa, reglamentaria, función ejecutiva y políticas propias, respetando los arts. 140 y 149.1 CE. La b) cita mal los artículos (150 y 159.1).
+5|a|Art. 71.2.ª EAA. La b) falla: es el Derecho procesal derivado de las particularidades del derecho sustantivo aragonés (71.3.ª). La c) también: son las lenguas «propias» de Aragón (71.4.ª), no las «utilizadas».
+6|b|Art. 71.5.ª EAA: incluye la determinación de los órganos de gobierno de los entes locales creados por la Comunidad Autónoma y su régimen electoral.
+7|c|Art. 71.8.ª EAA: equilibrio territorial, demográfico, socioeconómico y ambiental.
+8|c|Art. 71.15.ª EAA, literal. La a) cambia «régimen financiero» por «régimen socioeconómico» (71.13.ª) y la b) cambia «infraestructuras de su titularidad» por «que se encuentren íntegramente en el territorio» (71.12.ª).
+9|a|Art. 72.1 EAA: competencia exclusiva en materia de aguas que discurran íntegramente por su territorio.
+10|b|Art. 73 EAA: «…con respeto al principio de autonomía universitaria».
+11|a|Art. 75.1.ª EAA (compartida). La b) y la c) son competencias ejecutivas (art. 77.1.ª y 77.8.ª).
+12|a|Art. 75.7.ª EAA. La biotecnología es competencia exclusiva (71.42.ª) y los mercados de valores se regulan de acuerdo con la legislación mercantil, no civil (75.8.ª).
+13|c|Art. 75.11.ª EAA: bases del art. 149.1.18.ª CE (régimen jurídico de las Administraciones Públicas).
+14|b|Art. 77.10.ª EAA. La a) dice «meteorológico» y el Estatuto dice control «metrológico» (77.4.ª); la c) es competencia compartida (75.9.ª).
+15|a|Art. 77.17.ª EAA. La b) es compartida (75.6.ª), y la c) y la d) son exclusivas (71.56.ª y 71.16.ª).
+16|b|Es la incorrecta: el art. 77.9.ª EAA dice «cuya gestión NO se reserve la Administración General del Estado». Las demás son ejecutivas (77.15.ª, 77.7.ª y 77.5.ª).
+17|a|Art. 78.1 EAA: mérito preferente.
+18|c|Art. 79.1 y 79.2 EAA: las dos son literales.
+19|c|Art. 79.3 EAA: en la determinación del carácter no territorializable de las subvenciones estatales y comunitarias y en su gestión y tramitación.
+20|a|Art. 80.2 EAA: en las materias de competencia exclusiva.

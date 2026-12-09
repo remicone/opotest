@@ -1,0 +1,15 @@
+1|c|Art. 9.1 LPAC: nombre y apellidos o denominación o razón social que consten en el DNI o documento identificativo equivalente.
+2|b|Art. 9.2 LPAC (último párrafo): los sistemas a) y b) deben poder usarse en todo procedimiento, aunque se admita también alguno de la letra c).
+3|d|Art. 9.2.a) LPAC, literal: certificados electrónicos cualificados de firma electrónica expedidos por prestadores incluidos en la «Lista de confianza de prestadores de servicios de certificación».
+4|b|Art. 9.2.c) LPAC (redacción del RDL 14/2019): dos meses, seguridad pública, informe vinculante de la Secretaría de Estado de Seguridad en diez días.
+5|c|Art. 9.3 LPAC: en territorio de la Unión Europea, y si son categorías especiales de datos, en territorio español.
+6|c|Art. 9.3 LPAC, segundo párrafo, literal.
+7|a|Art. 9.4 LPAC: «En todo caso… servirá para acreditar frente a todas las Administraciones Públicas, salvo prueba en contrario…».
+8|c|Art. 10.1 LPAC: autenticidad de la expresión de su voluntad y consentimiento, e integridad e inalterabilidad del documento.
+9|c|Art. 10.4 (la a) y art. 10.5 (la b) LPAC: las dos son literales.
+10|d|Art. 11.2 LPAC: solo se exige firma para formular solicitudes, presentar declaraciones responsables o comunicaciones, interponer recursos, desistir de acciones y renunciar a derechos.
+11|d|Art. 12.2 LPAC: a los interesados NO incluidos en los apartados 2 y 3 del art. 14 (los no obligados a relacionarse electrónicamente) que así lo soliciten.
+12|a|Art. 12.2 LPAC: debe quedar constancia para los casos de discrepancia o litigio.
+13|c|Art. 12.3 LPAC: plenamente interoperables e interconectados, a efectos de comprobar la validez de las habilitaciones.
+14|c|El Título I de la Ley 39/2015 se titula «De los interesados en el procedimiento».
+15|a|El Título I abarca los arts. 3 a 12 (Capítulo I, capacidad y concepto de interesado: arts. 3-8; Capítulo II, identificación y firma: arts. 9-12).

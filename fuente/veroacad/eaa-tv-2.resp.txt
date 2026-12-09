@@ -1,0 +1,20 @@
+1|a|Art. 71 EAA: potestad legislativa, potestad reglamentaria, función ejecutiva y establecimiento de políticas propias.
+2|c|Art. 71.5.ª EAA, literal. La b) y la d) cambian «en las materias de competencias de la Comunidad Autónoma» por «con carácter básico» o «exclusivo»; la a) se deja el régimen de los bienes locales.
+3|b|Art. 71.50.ª EAA: incluidas las modalidades por medios informáticos y telemáticos, cuando la actividad se desarrolle exclusivamente en Aragón.
+4|a|Art. 73 EAA: la enseñanza es competencia compartida.
+5|a|Art. 78.1 EAA: por la Comunidad Autónoma, de conformidad con las leyes del Estado.
+6|a|Art. 71.5.ª EAA: forma parte de la competencia exclusiva en régimen local.
+7|a|Art. 71.7.ª EAA: competencia exclusiva sobre el procedimiento administrativo derivado de las especialidades de la organización propia. El procedimiento administrativo común es del Estado (art. 149.1.18.ª CE).
+8|a|Art. 77 EAA: en las competencias ejecutivas puede dictar reglamentos para regular su propia competencia funcional y la organización de los servicios.
+9|d|Art. 77.11.ª, 77.10.ª y 77.14.ª EAA: las tres son competencias ejecutivas.
+10|a|Art. 71.47.ª EAA: la artesanía es competencia exclusiva.
+11|a|Art. 74.1 EAA: competencia compartida en medios de comunicación social y servicios de contenido audiovisual.
+12|d|Art. 75.1.ª EAA: la Seguridad Social es compartida «a excepción de las normas que configuran su régimen económico», que quedan para el Estado. Aragón solo tiene la gestión de ese régimen económico (ejecutiva, art. 77.8.ª), no las normas.
+13|b|Art. 75.12.ª EAA: régimen jurídico, procedimiento, contratación y responsabilidad de la Administración de la Comunidad Autónoma (compartida).
+14|a|Art. 78.2 EAA: participará en la fijación de las demarcaciones.
+15|c|Art. 80.1 EAA: las especificaciones de los títulos de competencia no son excluyentes de otros contenidos.
+16|a|Art. 80.2 EAA.
+17|b|Art. 79.2 EAA, literal, para las competencias compartidas. La a) es la regla de las exclusivas y la c) la de las ejecutivas.
+18|a|Art. 76.3 EAA: corresponde a la Comunidad Autónoma la coordinación de la actuación de las Policías locales aragonesas.
+19|b|Art. 70.3 EAA.
+20|c|Art. 71.30.ª EAA: colegios profesionales y ejercicio de profesiones tituladas (exclusiva).

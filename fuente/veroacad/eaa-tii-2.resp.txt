@@ -1,0 +1,20 @@
+1|c|Art. 44.1 EAA: «En caso de necesidad urgente y extraordinaria…».
+2|d|Art. 44.1 EAA: no pueden ser objeto de Decreto-ley el desarrollo de los derechos, deberes y libertades, las instituciones del título II, el régimen electoral, los tributos y el Presupuesto.
+3|c|Los tributos y el Presupuesto están expresamente excluidos (art. 44.1 EAA). Modificar otras leyes de Cortes no está prohibido.
+4|c|Art. 45 EAA: «serán promulgadas, en nombre del Rey, por el Presidente».
+5|a|Art. 45 EAA: en un plazo no superior a quince días desde su aprobación.
+6|a|Art. 45 EAA: a efectos de vigencia rige la fecha de publicación en el «Boletín Oficial de Aragón».
+7|c|Art. 46.1 EAA: el Presidente es elegido por las Cortes de Aragón de entre sus diputados y nombrado por el Rey.
+8|c|Art. 48.2 EAA: la segunda votación es veinticuatro horas después, no cuarenta y ocho. Las demás son literales.
+9|c|Art. 50.2 EAA: debe proponerla al menos el 15 % de los diputados (sin exigir grupos distintos) e incluir un candidato. Se aprueba por mayoría absoluta y su procedimiento lo regula el Reglamento de las Cortes.
+10|a|Art. 50.5 EAA: hasta transcurrido un año desde la fecha de la votación.
+11|d|Art. 51 EAA: las tres son causas de cese del Presidente.
+12|c|Art. 52.2 EAA: la disolución se acordará por decreto, en el que se convocan las elecciones.
+13|a|Art. 52.3 EAA. La b) falla por el «en ningún caso»: el art. 52.4 exceptúa la disolución automática del art. 48.3. Y la disolución anticipada es justo lo que permite el art. 52.1.
+14|d|Art. 53.2 EAA: «el Presidente, los Vicepresidentes, en su caso, y los Consejeros, a los que el Presidente nombra y separa libremente».
+15|c|Art. 54 EAA: sede en Zaragoza, sin perjuicio de reuniones en otros lugares; solo una ley de Cortes (no un decreto) puede cambiarla. El Estatuto no nombra el edificio Pignatelli.
+16|b|Art. 55.1 EAA (redacción de la LO 15/2022): no podrán ser detenidos ni retenidos sino en supuesto de flagrante delito.
+17|b|Art. 57 EAA: recursos de inconstitucionalidad, conflictos de competencias y personación ante el TC. No habla de cuestiones de inconstitucionalidad (son de los jueces) ni de amparo.
+18|c|Art. 58.1 EAA: supremo órgano consultivo del Gobierno y la Administración de la Comunidad Autónoma.
+19|a|Art. 59.2.a) EAA: los órganos del Gobierno de Aragón y la totalidad de los entes con personalidad jurídica dependientes de él. Las entidades locales van en otra letra (59.2.b).
+20|c|Art. 59.3 EAA: el Justicia rinde cuentas de su gestión ante las Cortes de Aragón.

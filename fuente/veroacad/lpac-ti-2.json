@@ -1,0 +1,156 @@
+{
+ "titulo": "TEST LPAC (TÍTULO I) 2",
+ "archivo": "TEST LPAC (TÍTULO I) 2 PREGUNTAS.pdf",
+ "preg": [
+  {
+   "n": "1",
+   "p": "De acuerdo con lo establecido en el art. 9.1 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas (en adelante “LPAC”), las Administraciones Públicas están obligadas a verificar la identidad de los interesados en el procedimiento administrativo, mediante:",
+   "o": [
+    "la comprobación de su nombre y apellidos, según corresponda, que consten en el Documento Nacional de Identidad",
+    "la comprobación de su nombre y apellidos o razón social, según corresponda, que consten en el Documento Nacional de Identidad o en las correspondientes escrituras de constitución",
+    "la comprobación de su nombre y apellidos o denominación o razón social, según corresponda, que consten en el Documento Nacional de Identidad o documento identificativo equivalente",
+    "la comprobación de su nombre y apellidos o denominación social, según corresponda, que consten en el Documento Nacional de Identidad o documento identificativo equivalente"
+   ]
+  },
+  {
+   "n": "2",
+   "p": "Según el art. 9.2 de la LPAC, las Administraciones Públicas deberán garantizar que:",
+   "o": [
+    "la utilización de uno de los sistemas previstos en las letras a) y b) sea posible para todo procedimiento",
+    "la utilización de uno de los sistemas previstos en las letras a) y b) sea posible para todo procedimiento, aun cuando se admita para ese mismo procedimiento alguno de los previstos en la letra c)",
+    "la utilización de uno de los sistemas previstos en las letras b) y c) sea posible para todo procedimiento, aun cuando se admita para ese mismo procedimiento alguno de los previstos en la letra a)",
+    "la utilización de uno de los sistemas previstos en las letras a) sea posible para todo procedimiento, aun cuando se admita para ese mismo procedimiento alguno de los previstos en la letra b)"
+   ]
+  },
+  {
+   "n": "3",
+   "p": "Respecto a lo que establece el art. 9.2 de la LPAC, los interesados podrán identificarse electrónicamente ante las Administraciones Públicas a través de los sistemas siguientes:",
+   "o": [
+    "Sistemas basados en certificados electrónicos cualificados de firma electrónica expedidos por prestadores incluidos en la ‘‘Lista de confianza de prestadores de servicios de certificación cualificada’’",
+    "Firmas o certificados basados en sistemas electrónicos cualificados expedidos por prestadores incluidos en la ‘‘Lista de confianza de prestadores de servicios de certificación’’",
+    "Sistemas basados en certificados electrónicos cualificados de firma electrónica expedidos por certificadores incluidos en la ‘‘Lista de confianza de prestadores de servicios de certificación electrónica’’",
+    "Sistemas basados en certificados electrónicos cualificados de firma electrónica expedidos por prestadores incluidos en la ‘‘Lista de confianza de prestadores de servicios de certificación’’"
+   ]
+  },
+  {
+   "n": "4",
+   "p": "A tenor de lo dispuesto en el art. 9.2 de la LPAC, los interesados podrán identificarse electrónicamente ante las Administraciones Públicas a través de cualquier otro sistema que las Administraciones públicas consideren válido en los términos y condiciones que se establezca. De forma previa a la eficacia jurídica del sistema, habrán de transcurrir:",
+   "o": [
+    "dos meses desde dicha comunicación, durante los cuales el órgano estatal competente por motivos de seguridad ciudadana podrá acudir a la vía jurisdiccional, previo informe de la Secretaría de Estado de Seguridad, que deberá emitir en el plazo de quince días desde su solicitud",
+    "dos meses desde dicha comunicación, durante los cuales el órgano estatal competente por motivos de seguridad pública podrá acudir a la vía jurisdiccional, previo informe vinculante de la Secretaría de Estado de Seguridad, que deberá emitir en el plazo de diez días desde su solicitud",
+    "dos meses desde dicha comunicación, durante los cuales el órgano estatal competente por motivos de seguridad ciudadana podrá acudir a la vía jurisdiccional, previo informe de la Secretaría de Estado de Seguridad, que deberá emitir en el plazo de diez días desde su solicitud",
+    "tres meses desde dicha comunicación, durante los cuales el órgano estatal competente por motivos de seguridad ciudadana podrá acudir a la vía jurisdiccional, previo informe de la Secretaría de Estado de Seguridad, que deberá emitir en el plazo de veinte días desde su solicitud"
+   ]
+  },
+  {
+   "n": "5",
+   "p": "Según lo establecido en el art. 9.3 de la LPAC, en relación con los sistemas de identificación previstos en la letra c) del apartado anterior, se establece la obligatoriedad de que los recursos técnicos necesarios para la recogida, almacenamiento, tratamiento y gestión de dichos sistemas se encuentren situados:",
+   "o": [
+    "en territorio de la Unión Europea",
+    "en territorio español",
+    "en territorio de la Unión Europea, y en caso de tratarse de categorías especiales de datos, en territorio español",
+    "en territorio español, y en caso de tratarse de categorías especiales de datos, en la Comunidad de Madrid"
+   ]
+  },
+  {
+   "n": "6",
+   "p": "A tenor de lo dispuesto en el art. 9.3 de la LPAC, los datos a que se refiere el párrafo anterior:",
+   "o": [
+    "no podrán ser objeto de transferencia a un tercer país u organización internacional",
+    "no podrán ser objeto de transferencia a un tercer país u organización internacional, con excepción de los que hayan sido objeto de una decisión de adecuación de la Comisión Europea",
+    "no podrán ser objeto de transferencia a un tercer país u organización internacional, con excepción de los que hayan sido objeto de una decisión de adecuación de la Comisión Europea o cuando así lo exija el cumplimiento de las obligaciones internacionales asumidas por el Reino de España",
+    "ninguna es correcta"
+   ]
+  },
+  {
+   "n": "7",
+   "p": "De acuerdo con el art. 9.4 de la LPAC, la aceptación de alguno de estos sistemas por la Administración General del Estado servirá para acreditar frente a todas las Administraciones Públicas la identificación electrónica de los interesados en el procedimiento administrativo:",
+   "o": [
+    "en todo caso, salvo prueba en contrario",
+    "en su caso",
+    "en todo caso",
+    "ninguna es correcta"
+   ]
+  },
+  {
+   "n": "8",
+   "p": "De conformidad con el art. 10.1 de la LPAC, los interesados podrán firmar a través de cualquier medio que permita acreditar:",
+   "o": [
+    "la fiabilidad de la expresión de su voluntad y consentimiento, así como la integridad e inmutabilidad del documento",
+    "la autenticidad de la expresión de su voluntad y consentimiento, así como la integridad e inmutabilidad del documento",
+    "la autenticidad de la expresión de su voluntad y consentimiento, así como la integridad e inalterabilidad del documento",
+    "la fiabilidad de la expresión de su voluntad y consentimiento, así como la inmutabilidad e inalterabilidad del documento"
+   ]
+  },
+  {
+   "n": "9",
+   "p": "Según el art. 10 de la LPAC, señala la correcta o más correcta entre las posibles en relación con los sistemas de firma admitidos por las Administraciones Públicas:",
+   "o": [
+    "cuando así lo disponga expresamente la normativa reguladora aplicable, las Administraciones Públicas podrán admitir los sistemas de identificación contemplados en esta Ley como sistema de firma cuando permitan acreditar la autenticidad de la expresión de la voluntad y consentimiento de los interesados",
+    "cuando los interesados utilicen un sistema de firma de los previstos en este artículo, su identidad se entenderá ya acreditada mediante el propio acto de la firma",
+    "a y b son correctas",
+    "a y b son incorrectas"
+   ]
+  },
+  {
+   "n": "10",
+   "p": "Respecto a lo que establece el art. 11.2 de la LPAC, las Administraciones Públicas sólo requerirán a los interesados el uso obligatorio de firma para:",
+   "o": [
+    "formular solicitudes",
+    "presentar declaraciones responsables o comunicaciones",
+    "interponer recursos",
+    "todas son correctas"
+   ]
+  },
+  {
+   "n": "11",
+   "p": "A tenor de lo dispuesto en el art. 12.2 de la LPAC, las Administraciones Públicas asistirán en el uso de medios electrónicos, especialmente en lo referente a la identificación y firma electrónica, presentación de solicitudes a través del registro electrónico general y obtención de copias auténticas:",
+   "o": [
+    "a los interesados incluidos en los apartados 1 y 2 del artículo 14 que así lo soliciten",
+    "a los interesados incluidos en los apartados 2 y 3 del artículo 14",
+    "a los interesados no incluidos en los apartados 1 y 2 del artículo 14 que así lo soliciten",
+    "a los interesados no incluidos en los apartados 2 y 3 del artículo 14 que así lo soliciten"
+   ]
+  },
+  {
+   "n": "12",
+   "p": "De acuerdo con lo establecido en el art. 12.2 de la LPAC, asimismo, si alguno de estos interesados no dispone de los medios electrónicos necesarios, su identificación o firma electrónica en el procedimiento administrativo podrá ser válidamente realizada por un funcionario público mediante el uso del sistema de firma electrónica del que esté dotado para ello. En este caso, será necesario que el interesado que carezca de los medios electrónicos necesarios se identifique ante el funcionario y preste su consentimiento expreso para esta actuación, de lo que deberá quedar constancia para los casos de:",
+   "o": [
+    "discrepancia o litigio",
+    "inconformidad o litigio",
+    "discrepancia",
+    "litigio"
+   ]
+  },
+  {
+   "n": "13",
+   "p": "Según lo establecido en el art. 12.3 de la LPAC, la Administración General del Estado, las Comunidades Autónomas y las Entidades Locales mantendrán actualizado un registro, u otro sistema equivalente, donde constarán los funcionarios habilitados para la identificación o firma regulada en este artículo. Estos registros o sistemas deberán ser:",
+   "o": [
+    "interoperables y estar interconectados con los de las restantes Administraciones Públicas, a los efectos de comprobar la validez y eficacia de las citadas habilitaciones",
+    "plenamente interoperables con los de las restantes Administraciones Públicas, a los efectos de comprobar la eficacia de las citadas habilitaciones",
+    "plenamente interoperables y estar interconectados con los de las restantes Administraciones Públicas, a los efectos de comprobar la validez de las citadas habilitaciones",
+    "todas son incorrectas"
+   ]
+  },
+  {
+   "n": "14",
+   "p": "De conformidad con la estructura de la LPAC, el Título I se denomina:",
+   "o": [
+    "De la capacidad de obrar y el concepto de interesado",
+    "De los interesados",
+    "De los interesados en el procedimiento",
+    "De los interesados en el procedimiento administrativo común"
+   ]
+  },
+  {
+   "n": "15",
+   "p": "De acuerdo con la estructura de la LPAC, el Título I adarca:",
+   "o": [
+    "del art. 3 al art. 12",
+    "del art. 1 al art. 12",
+    "del art. 6 al art. 15",
+    "ninguna es correcta"
+   ]
+  }
+ ]
+}

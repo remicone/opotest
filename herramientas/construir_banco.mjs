@@ -45,10 +45,10 @@ for (const f of fs.readdirSync(LIMPIO).filter(f => f.endsWith('.json')).sort()) 
     ids.add(id);
     if (!(q.c >= 0 && q.c < q.o.length)) throw new Error(`${f}: respuesta fuera de rango en ${q.n}`);
     if (q.s && !(d.sup || {})[q.s]) throw new Error(`${f}: la pregunta ${q.n} apunta al supuesto ${q.s}, que no existe`);
-    preguntas.push({ id, ex: exId, op: d.op, n: q.n, t: q.t, p: q.p, ...(q.cod ? { cod: q.cod } : {}), o: q.o, c: q.c, e: q.e, ...(q.aviso ? { aviso: q.aviso } : {}), ...(q.s ? { s: `${exId}-s${q.s}` } : {}), ...(q.img ? { img: existeImg(q.img) } : {}), of: (d.generada || q.nueva) ? 0 : 1 });
+    preguntas.push({ id, ex: exId, op: d.op, n: q.n, t: q.t, p: q.p, ...(q.cod ? { cod: q.cod } : {}), o: q.o, c: q.c, e: q.e, ...(q.aviso ? { aviso: q.aviso } : {}), ...(q.s ? { s: `${exId}-s${q.s}` } : {}), ...(q.img ? { img: existeImg(q.img) } : {}), of: (d.generada || d.academia || q.nueva) ? 0 : 1, ...(d.academia ? { ac: 1 } : {}) });
   }
   // los bloques generados no son exámenes: no salen en «Simulacro oficial»
-  if (!d.generada) examenes.push({ id: exId, op: d.op, titulo: d.titulo, fecha: d.fecha, plantilla: d.plantilla, nota: d.nota || '', n: d.preg.length });
+  if (!d.generada) examenes.push({ id: exId, op: d.op, titulo: d.titulo, fecha: d.fecha, plantilla: d.plantilla, nota: d.nota || '', n: d.preg.length, ...(d.academia ? { acad: 1, bloque: d.bloque } : {}) });
 }
 fs.mkdirSync(path.dirname(SALIDA), { recursive: true });
 fs.writeFileSync(SALIDA, JSON.stringify({ version: new Date().toISOString().slice(0, 16), perfiles, oposiciones, examenes, supuestos, preguntas }));

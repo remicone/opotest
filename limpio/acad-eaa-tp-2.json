@@ -1,0 +1,272 @@
+{
+ "ex": "acad-eaa-tp-2",
+ "op": "AUX",
+ "academia": true,
+ "bloque": "Estatuto de Autonomía de Aragón",
+ "titulo": "Estatuto de Aragón (Título Preliminar) · test 2",
+ "fecha": "2026-12-09",
+ "plantilla": "sin plantilla (respuestas de Claude)",
+ "nota": "Test de academia",
+ "preg": [
+  {
+   "n": "1",
+   "t": "Estatuto de Aragón",
+   "p": "Señala qué categoría de norma jurídica regula el Estatuto de Autonomía de Aragón:",
+   "o": [
+    "ley ordinaria",
+    "ley marco",
+    "ley orgánica",
+    "estatuto constitucional"
+   ],
+   "c": 2,
+   "e": "El Estatuto de Autonomía se aprueba por ley orgánica (art. 81 y 147 CE). El vigente es la LO 5/2007."
+  },
+  {
+   "n": "2",
+   "t": "Estatuto de Aragón",
+   "p": "El título normativo del vigente Estatuto de la Comunidad Autónoma de Aragón es:",
+   "o": [
+    "Ley 5/2008, de 20 de abril, de reforma del Estatuto de Autonomía de Aragón",
+    "Ley 8/2007, de 20 de abril, de reforma del Estatuto de Autonomía de Aragón",
+    "Ley Orgánica 5/2007, de 20 de abril, de reforma del Estatuto de Autonomía de Aragón",
+    "Ley Orgánica 8/1982, de 10 de agosto, de Estatuto de Autonomía de Aragón."
+   ],
+   "c": 2,
+   "e": "Ley Orgánica 5/2007, de 20 de abril, de reforma del Estatuto de Autonomía de Aragón. La LO 8/1982 era el Estatuto original."
+  },
+  {
+   "n": "3",
+   "t": "Estatuto de Aragón",
+   "p": "Según el art. 1.1 del Estatuto de Autonomía de Aragón, Aragón, nacionalidad histórica, ejerce su autogobierno de acuerdo con el presente Estatuto, en el ejercicio del derecho a la autonomía que la Constitución garantiza y reconoce a toda:",
+   "o": [
+    "nación",
+    "nacionalidad",
+    "comunidad autónoma",
+    "región"
+   ],
+   "c": 1,
+   "e": "Art. 1.1 EAA: «…que la Constitución reconoce y garantiza a toda nacionalidad»."
+  },
+  {
+   "n": "4",
+   "t": "Estatuto de Aragón",
+   "p": "De acuerdo con el art. 1.2 del Estatuto de Autonomía de Aragón, los poderes de la Comunidad Autónoma de Aragón emanan:",
+   "o": [
+    "del pueblo aragonés y la Constitución",
+    "del pueblo español y la Constitución",
+    "de las Cortes de Aragón y la Constitución",
+    "ninguna es correcta"
+   ],
+   "c": 0,
+   "e": "Art. 1.2 EAA: «Los poderes de la Comunidad Autónoma de Aragón emanan del pueblo aragonés y de la Constitución»."
+  },
+  {
+   "n": "5",
+   "t": "Estatuto de Aragón",
+   "p": "A tenor de lo que dispone el art. 1.3 del Estatuto de Autonomía, Aragón ostenta por su historia una identidad propia en virtud de:",
+   "o": [
+    "sus instituciones tradicionales, sus prerrogativas históricas y su supremacía de identidad",
+    "sus prerrogativas tradicionales, su cultura y el Derecho foral",
+    "sus instituciones tradicionales, el Derecho foral y su cultura",
+    "lo previsto en la Constitución"
+   ],
+   "c": 2,
+   "e": "Art. 1.3 EAA: «…una identidad propia en virtud de sus instituciones tradicionales, el Derecho foral y su cultura»."
+  },
+  {
+   "n": "6",
+   "t": "Estatuto de Aragón",
+   "p": "Respecto de lo establecido en el art. 2 del Estatuto de Autonomía de Aragón, el territorio se corresponde con el histórico de Aragón, que comprende:",
+   "o": [
+    "municipios y provincias de Huesca, Teruel y Zaragoza",
+    "municipios, comarcas y provincias de Huesca, Teruel y Zaragoza",
+    "las provincias de Huesca, Teruel y Zaragoza",
+    "Huesca, Zaragoza y Teruel"
+   ],
+   "c": 1,
+   "e": "Art. 2 EAA: «…comprende el de los municipios, comarcas y provincias de Huesca, Teruel y Zaragoza»."
+  },
+  {
+   "n": "7",
+   "t": "Estatuto de Aragón",
+   "p": "El art. 3.1 del Estatuto de Autonomía establece que la bandera de Aragón es la tradicional de las:",
+   "o": [
+    "cuatro barras rojas horizontales sobre fondo amarillo",
+    "cinco barras amarillas horizontales sobre fondo rojo",
+    "cinco barras rojas horizontales sobre fondo gualda",
+    "todas son incorrectas"
+   ],
+   "c": 0,
+   "e": "Art. 3.1 EAA: «las cuatro barras rojas horizontales sobre fondo amarillo»."
+  },
+  {
+   "n": "8",
+   "t": "Estatuto de Aragón",
+   "p": "Según el art. 3.1 del Estatuto de Autonomía de Aragón, el escudo de Aragón es el tradicional de:",
+   "o": [
+    "cuatro cuarteles, rematado por la corona correspondiente, que figurará a la izquierda de la bandera",
+    "tres cuarteles, rematado por la corona correspondiente, que figurará a la izquierda de la bandera",
+    "cinco cuarteles, rematado por la corona correspondiente, que figurará en el centro de la bandera",
+    "todas son incorrectas"
+   ],
+   "c": 3,
+   "e": "Art. 3.2 EAA: el escudo es «el tradicional de los cuatro cuarteles, rematado por la corona correspondiente, que figurará en el centro de la bandera». La a) lo pone a la izquierda y la c) dice cinco cuarteles: las dos fallan."
+  },
+  {
+   "n": "9",
+   "t": "Estatuto de Aragón",
+   "p": "De acuerdo con el art. 3.4 del Estatuto de Autonomía de Aragón, el día de Aragón es el:",
+   "o": [
+    "5 de marzo",
+    "23 de abril",
+    "12 de octubre",
+    "5 de marzo"
+   ],
+   "c": 1,
+   "e": "Art. 3.4 EAA: «El día de Aragón es el 23 de abril»."
+  },
+  {
+   "n": "10",
+   "t": "Estatuto de Aragón",
+   "p": "A tenor de lo dispuesto en el art. 4.1 del Estatuto de Autonomía de Aragón, a los efectos del presente Estatuto, los ciudadanos españoles que tengan vecindad administrativa en cualquiera de los municipios de Aragón o cumplan los requisitos que la legislación aplicable pueda establecer, gozan de:",
+   "o": [
+    "condición política de aragoneses",
+    "gentilicio aragonés",
+    "condición personal de aragoneses",
+    "condición de vecinos de aragón"
+   ],
+   "c": 0,
+   "e": "Art. 4.1 EAA: «gozan de la condición política de aragoneses…»."
+  },
+  {
+   "n": "11",
+   "t": "Estatuto de Aragón",
+   "p": "El art. 5 del Estatuto de Autonomía de Aragón dispone que su estructura territorial se divide en:",
+   "o": [
+    "municipios y provincias",
+    "municipios, comarcas y provincias",
+    "municipios, provincias y las comarcas que puedan constituirse",
+    "comarcas"
+   ],
+   "c": 1,
+   "e": "Art. 5 EAA: «municipios, comarcas y provincias»."
+  },
+  {
+   "n": "12",
+   "t": "Estatuto de Aragón",
+   "p": "Respecto de lo que establece el art. 6.1 del Estatuto de Autonomía de Aragón, los derechos y libertades de los aragoneses y aragonesas son los reconocidos en:",
+   "o": [
+    "la Constitución",
+    "la Declaración Universal de Derechos Humanos",
+    "A y B son correctas",
+    "ninguna es correcta"
+   ],
+   "c": 2,
+   "e": "Art. 6.1 EAA: son los reconocidos en la Constitución, en la Declaración Universal de Derechos Humanos y en los demás instrumentos internacionales (y en el propio Estatuto). Las dos primeras están en la lista."
+  },
+  {
+   "n": "13",
+   "t": "Estatuto de Aragón",
+   "p": "Según el art. 7.2 del Estatuto de Autonomía de Aragón, establecerá las zonas de uso predominante de las lenguas y modalidades propias de Aragón:",
+   "o": [
+    "una ley de las Cortes Generales",
+    "una ley orgánica",
+    "una ley de las Cortes de Aragón",
+    "un Decreto del Gobierno de Aragón"
+   ],
+   "c": 2,
+   "e": "Art. 7.2 EAA: «Una ley de las Cortes de Aragón establecerá las zonas de uso predominante…»."
+  },
+  {
+   "n": "14",
+   "t": "Estatuto de Aragón",
+   "p": "De acuerdo con el art. 7.3 del Estatuto de Autonomía de Aragón, nadie podrá ser discriminado por razón de:",
+   "o": [
+    "lengua",
+    "nacimiento",
+    "religión",
+    "todas son correctas"
+   ],
+   "c": 0,
+   "e": "Art. 7.3 EAA: «Nadie podrá ser discriminado por razón de la lengua»."
+  },
+  {
+   "n": "15",
+   "t": "Estatuto de Aragón",
+   "p": "El art. 9 del Estatuto de Autonomía de Aragón dispone que las normas y disposiciones de la Comunidad Autónoma de Aragón tendrán eficacia:",
+   "o": [
+    "personal",
+    "inmediata",
+    "demorada",
+    "territorial"
+   ],
+   "c": 3,
+   "e": "Art. 9.1 EAA: eficacia territorial."
+  },
+  {
+   "n": "16",
+   "t": "Estatuto de Aragón",
+   "p": "El art. 9 del Estatuto de Autonomía de Aragón establece que el Derecho foral de Aragón tendrá eficacia:",
+   "o": [
+    "personal",
+    "inmediata",
+    "territorial",
+    "directa"
+   ],
+   "c": 0,
+   "e": "Art. 9.2 EAA: el Derecho foral tiene eficacia personal."
+  },
+  {
+   "n": "17",
+   "t": "Estatuto de Aragón",
+   "p": "El art. 9 del Estatuto de Autonomía de Aragón establece que el Derecho penal de Aragón tendrá eficacia:",
+   "o": [
+    "personal",
+    "supletoria",
+    "subsidiaria",
+    "ninguna es correcta"
+   ],
+   "c": 3,
+   "e": "Aragón no tiene Derecho penal propio: el Derecho penal es competencia exclusiva del Estado (art. 149.1.6.ª CE). El art. 9 solo habla del Derecho foral (civil)."
+  },
+  {
+   "n": "18",
+   "t": "Estatuto de Aragón",
+   "p": "De acuerdo con el art. 9.2 del Estatuto de Autonomía de Aragón, el Derecho foral será de aplicación a todos los que ostenten:",
+   "o": [
+    "la condición política de aragoneses",
+    "la vecindad administrativa de aragoneses",
+    "la vecindad civil de aragoneses",
+    "la nacionalidad española y la vecindad administrativa en Aragón"
+   ],
+   "c": 2,
+   "e": "Art. 9.2 EAA: se aplica a todos los que ostenten la vecindad civil aragonesa."
+  },
+  {
+   "n": "19",
+   "t": "Estatuto de Aragón",
+   "p": "Respecto de lo dispuesto en el art. 9.3 del Estatuto de Autonomía de Aragón:",
+   "o": [
+    "los extranjeros que adquieran la vecindad administrativa aragonesa quedarán sujetos a la vecindad civil, si en el momento de la adquisición tienen la nacionalidad española",
+    "los extranjeros que adquieran la nacionalidad española quedarán sujetos a la vecindad civil aragonesa, si en el momento de la adquisición tienen la vecindad administrativa en Aragón",
+    "los extranjeros que adquieran la nacionalidad española quedarán sujetos a la vecindad administrativa aragonesa, si en el momento de la adquisición tienen la vecindad civil aragonesa",
+    "ninguna es correcta"
+   ],
+   "c": 1,
+   "e": "Art. 9.3 EAA: los extranjeros que adquieran la nacionalidad española quedarán sujetos a la vecindad civil aragonesa si en ese momento tienen vecindad administrativa en Aragón (salvo voluntad en contrario)."
+  },
+  {
+   "n": "20",
+   "t": "Estatuto de Aragón",
+   "p": "El art. 10 del Estatuto de Autonomía de Aragón establece que podrán incorporarse a la Comunidad Autónoma de Aragón otros territorios o municipios, limítrofes o enclavados, mediante el cumplimiento de los siguientes requisitos (SEÑALA LA INCORRECTA)",
+   "o": [
+    "que soliciten la incorporación el Ayuntamiento o la mayoría de los Ayuntamientos interesados",
+    "que lo acuerden los habitantes de dichos municipios o territorios mediante consulta expresamente convocada al efecto y previa autorización competente",
+    "que los aprueben las Cortes de Aragón y, posteriormente, las Cortes Generales del Estado, mediante ley ordinaria",
+    "que se oiga a la Comunidad o provincia a la que pertenezcan los territorios o municipios a agregar"
+   ],
+   "c": 2,
+   "e": "Art. 10.c) EAA: las Cortes Generales lo aprueban «mediante ley orgánica», no ordinaria. Las demás sí son requisitos del art. 10."
+  }
+ ]
+}

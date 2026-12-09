@@ -1,0 +1,206 @@
+{
+ "titulo": "TEST LPAC (TÍTULO II) 4",
+ "archivo": "TEST LPAC (TÍTULO II) 4 PREGUNTAS.pdf",
+ "preg": [
+  {
+   "n": "1",
+   "p": "De acuerdo con lo establecido en el art. 26.2 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas (en adelante “LPAC”), para ser considerados válidos, los documentos electrónicos administrativos deberán:",
+   "o": [
+    "contener información de cualquier naturaleza archivada en un soporte electrónico sin seguir un formato determinado susceptible de identificación y tratamiento diferenciado",
+    "contener información de cualquier naturaleza archivada en un soporte electrónico según un formato determinado susceptible de identificación y tratamiento diferenciado",
+    "contener únicamente información en papel, sin posibilidad de identificación ni tratamiento electrónico",
+    "excluir información de cualquier naturaleza archivada en un soporte electrónico según un formato determinado susceptible de identificación y tratamiento diferenciado"
+   ]
+  },
+  {
+   "n": "2",
+   "p": "Según el art. 26.2 de la LPAC, para ser considerados válidos, los documentos electrónicos administrativos deberán:",
+   "o": [
+    "incorporar los datos de identificación que permitan su individualización, sin perjuicio de su posible incorporación a un expediente electrónico",
+    "disponer de una referencia temporal del momento en que han sido emitidos",
+    "contener los metadatos mínimos exigidos",
+    "incorporar las firmas electrónicas que correspondan de acuerdo con lo previsto en la normativa aplicable"
+   ]
+  },
+  {
+   "n": "3",
+   "p": "De conformidad con el art. 26.3 de la LPAC, no requerirán de firma electrónica:",
+   "o": [
+    "los documentos electrónicos emitidos por las Administraciones Públicas que se publiquen con carácter meramente informativo",
+    "los documentos electrónicos que formen parte de un expediente administrativo",
+    "los documentos electrónicos que no formen parte de un expediente administrativo",
+    "a y c son correctas"
+   ]
+  },
+  {
+   "n": "4",
+   "p": "A tenor de lo dispuesto en el art. 27.1 de la LPAC, quién determinará los órganos que tengan atribuidas las competencias de expedición de copias auténticas de los documentos públicos administrativos o privados:",
+   "o": [
+    "cada Administración Pública",
+    "el Gobierno central",
+    "el Ministerio de Justicia",
+    "el Tribunal Supremo"
+   ]
+  },
+  {
+   "n": "5",
+   "p": "Respecto a lo que establece el art. 27.1 de la LPAC, las copias auténticas de documentos privados realizadas por una Administración Pública:",
+   "o": [
+    "tienen validez exclusiva en la Administración que las expide",
+    "surten únicamente efectos administrativos",
+    "tendrán validez en las restantes Administraciones",
+    "b y c son correctas"
+   ]
+  },
+  {
+   "n": "6",
+   "p": "De acuerdo con lo establecido en el art. 27.1 de la LPAC, a estos efectos, la Administración General del Estado, las Comunidades Autónomas y las Entidades Locales:",
+   "o": [
+    "deberán realizar copias auténticas mediante funcionario habilitado o mediante actuación administrativa automatizada",
+    "podrán realizar copias auténticas mediante funcionario habilitado o mediante actuación administrativa automatizada",
+    "tendrán que realizar copias auténticas mediante funcionario habilitado o mediante actuación administrativa automatizada",
+    "solo podrán realizar copias auténticas mediante funcionario habilitado o mediante actuación administrativa automatizada"
+   ]
+  },
+  {
+   "n": "7",
+   "p": "Según el art. 27.1 de la LPAC, se deberá mantener actualizado un registro, u otro sistema equivalente, donde:",
+   "o": [
+    "constarán los funcionarios habilitados para la expedición de copias auténticas que deberán ser plenamente interoperables y estar interconectados con los de las restantes Administraciones Públicas, a los efectos de comprobar la validez de la citada habilitación",
+    "solo se debe mantener un registro interno sin necesidad de interconexión con otras Administraciones",
+    "constarán los funcionarios habilitados para la expedición de copias auténticas que podrán ser plenamente interoperables y estar interconectados con los de las restantes Administraciones Públicas, a los efectos de comprobar la validez de la citada habilitación",
+    "solo constarán los funcionarios habilitados para la expedición de copias auténticas que podrán ser plenamente interoperables y estar interconectados con los de las restantes Administraciones Públicas, a los efectos de comprobar la validez de la citada habilitación"
+   ]
+  },
+  {
+   "n": "8",
+   "p": "De conformidad con el art. 27.2 de la LPAC, tendrán la consideración de copia auténtica de un documento público administrativo o privado:",
+   "o": [
+    "las emitidas, cualquiera que sea su soporte, por los órganos competentes de las Administraciones Públicas en las que quede garantizada la identidad del órgano que ha realizado la copia y su contenido",
+    "las realizadas únicamente en soporte papel, por cualquier persona, sin necesidad de garantizar la identidad del órgano que ha realizado la copia ni su contenido",
+    "las realizadas, cualquiera que sea su soporte, por los órganos competentes de las Administraciones Públicas en las que quede garantizada la identidad del órgano que ha realizado la copia y su contenido",
+    "las realizadas únicamente por los órganos competentes de las Administraciones Públicas en las que se presuma la identidad del órgano que ha realizado la copia y su contenido"
+   ]
+  },
+  {
+   "n": "9",
+   "p": "A tenor de lo dispuesto en el art. 27.2 de la LPAC, los documentos originales de las copias auténticas tendrán:",
+   "o": [
+    "la misma autenticidad y eficacia",
+    "la misma validez y efectividad",
+    "la misma validez y eficacia",
+    "la misma autenticidad y efectividad"
+   ]
+  },
+  {
+   "n": "10",
+   "p": "Respecto a lo que establece el art. 27.3 de la LPAC, para garantizar la identidad y contenido de las copias electrónicas o en papel, y por tanto su carácter de copias auténticas, las Administraciones Públicas deberán ajustarse a lo previsto en el Esquema Nacional de Interoperabilidad, el Esquema Nacional de Seguridad y sus normas técnicas de desarrollo, así como a las siguientes reglas: (SEÑALA LA INCORRECTA)",
+   "o": [
+    "las copias electrónicas de un documento electrónico original o de una copia electrónica auténtica, si no cambian de formato, podrán incluir los metadatos que acrediten su condición de copia y que se visualicen al consultar el documento",
+    "las copias electrónicas de documentos en soporte papel o en otro soporte no electrónico susceptible de digitalización, requerirán que el documento haya sido digitalizado y deberán incluir los metadatos que acrediten su condición de copia y que se visualicen al consultar el documento",
+    "las copias en soporte papel de documentos electrónicos requerirán que en las mismas figure la condición de copia y contendrán un código generado electrónicamente u otro sistema de verificación, que permitirá contrastar la autenticidad de la copia mediante el acceso a los archivos electrónicos del órgano u Organismo público emisor",
+    "las copias en soporte papel de documentos originales emitidos en dicho soporte se proporcionarán mediante una copia auténtica en papel del documento electrónico que se encuentre en poder de la Administración o bien mediante una puesta de manifiesto electrónica conteniendo copia auténtica del documento original"
+   ]
+  },
+  {
+   "n": "11",
+   "p": "De acuerdo con lo establecido en el art. 27.4 de la LPAC, las Administraciones harán públicos, los códigos seguros de verificación u otro sistema de verificación utilizado:",
+   "o": [
+    "mediante correo electrónico a los interesados",
+    "a través de la sede electrónica correspondiente",
+    "publicándolos en el boletín oficial",
+    "todas son correctas"
+   ]
+  },
+  {
+   "n": "12",
+   "p": "Según el art. 27.4 de la LPAC, los interesados podrán solicitar, la expedición de copias auténticas de los documentos públicos administrativos que hayan sido válidamente emitidos por las Administraciones Públicas:",
+   "o": [
+    "solo durante el procedimiento administrativo en curso",
+    "únicamente antes de que finalice el expediente administrativo",
+    "en cualquier momento",
+    "solo dentro de los 30 días posteriores a la emisión del documento"
+   ]
+  },
+  {
+   "n": "13",
+   "p": "De conformidad con el art. 27.4 de la LPAC, las Administraciones Públicas respecto de cualquier documento en papel que presenten los interesados y que se vaya a incorporar a un expediente administrativo:",
+   "o": [
+    "pueden optar por expedir copias auténticas electrónicas si lo consideran conveniente",
+    "estarán obligadas a expedir copias auténticas electrónicas de dichos documentos",
+    "no están obligadas a expedir copias auténticas electrónicas de dichos documentos",
+    "estarán facultadas a expedir copias auténticas electrónicas de dichos documentos"
+   ]
+  },
+  {
+   "n": "14",
+   "p": "A tenor de lo dispuesto en el art. 27.6 de la LPAC, la expedición de copias auténticas de documentos públicos notariales, registrales y judiciales, así como de los diarios oficiales, se regirá:",
+   "o": [
+    "por la normativa general de archivo y documentación administrativa",
+    "por la Ley de Procedimiento Administrativo Común exclusivamente",
+    "por las instrucciones internas de cada órgano administrativo",
+    "por su legislación específica"
+   ]
+  },
+  {
+   "n": "15",
+   "p": "Respecto a lo que establece el art. 28.1 de la LPAC, los interesados deberán aportar al procedimiento administrativo:",
+   "o": [
+    "los datos y documentos exigidos por las Administraciones Públicas de acuerdo con lo dispuesto en la normativa aplicable, así como cualquier otro documento que estimen conveniente",
+    "los datos y documentos requeridos por las Administraciones Públicas de acuerdo con lo dispuesto en la normativa aplicable, así como cualquier otro documento que estimen conveniente",
+    "los datos y documentos solicitados por las Administraciones Públicas de acuerdo con lo dispuesto en la normativa aplicable, así como cualquier otro documento que estimen conveniente",
+    "los datos y documentos requeridos por las Administraciones Públicas de acuerdo con lo dispuesto en la normativa aplicable, incluyendo cualquier otro documento que estimen conveniente"
+   ]
+  },
+  {
+   "n": "16",
+   "p": "De acuerdo con lo establecido en el art. 28.2 de la LPAC, los interesados tienen derecho a:",
+   "o": [
+    "aportar obligatoriamente todos los documentos que incluso ya se encuentren en poder de la Administración actuante o hayan sido elaborados por cualquier otra Administración",
+    "no aportar documentos que ya se encuentren en poder de la Administración actuante o hayan sido entregados por cualquier otra Administración",
+    "no aportar documentos que ya se encuentren en poder de la Administración actuante o hayan sido elaborados por cualquier otra Administración",
+    "deben aportar todos documentos que incluso ya se encuentren en poder de la Administración actuante o hayan sido elaborados por cualquier otra Administración"
+   ]
+  },
+  {
+   "n": "17",
+   "p": "Según el art. 28.2 de la LPAC, cuando se trate de informes preceptivos ya elaborados por un órgano administrativo distinto al que tramita el procedimiento, estos deberán ser remitidos en el plazo de:",
+   "o": [
+    "cinco días a contar desde su solicitud",
+    "diez días a contar desde su solicitud",
+    "quince días a contar desde su solicitud",
+    "veinte días a contar desde su solicitud"
+   ]
+  },
+  {
+   "n": "18",
+   "p": "De conformidad con el art. 28.3 de la LPAC, las Administraciones no exigirán a los interesados:",
+   "o": [
+    "la presentación de documentos originales, siempre que, con carácter excepcional, la normativa reguladora aplicable establezca lo contrario",
+    "la presentación de documentos originales, salvo que, con carácter excepcional, la normativa reguladora aplicable establezca lo contrario",
+    "la presentación de documentos en papel, a menos que, con carácter excepcional, la normativa reguladora aplicable establezca lo contrario",
+    "la presentación de copias originales, a menos que, con carácter excepcional, la normativa reguladora aplicable establezca lo contrario"
+   ]
+  },
+  {
+   "n": "19",
+   "p": "A tenor de lo dispuesto en el art. 28.4 de la LPAC, cuando con carácter excepcional, y de acuerdo con lo previsto en esta Ley, la Administración solicitara al interesado la presentación de un documento original y éste estuviera en formato papel:",
+   "o": [
+    "el interesado deberá obtener una copia auténtica, según los requisitos establecidos en el artículo 27, con carácter previo a su presentación electrónica. La copia electrónica resultante reflejará expresamente esta circunstancia",
+    "el interesado podrá obtener una copia auténtica, según los requisitos establecidos en el artículo 27, con carácter previo a su presentación electrónica. La copia electrónica resultante reflejará expresamente esta circunstancia",
+    "el interesado tendrá que obtener una copia auténtica, siempre con los requisitos establecidos en el artículo 27, con carácter previo a su presentación electrónica. La copia electrónica resultante reflejará expresamente esta circunstancia",
+    "el interesado deberá obtener una copia auténtica, siempre con los requisitos establecidos en el artículo 27, tras su presentación electrónica. La copia electrónica resultante reflejará expresamente esta circunstancia"
+   ]
+  },
+  {
+   "n": "20",
+   "p": "Respecto a lo que establece el art. 28.5 de la LPAC, excepcionalmente, cuando la relevancia del documento en el procedimiento lo exija o existan dudas derivadas de la calidad de la copia, las Administraciones podrán solicitar:",
+   "o": [
+    "de manera justificada el cotejo de las copias aportadas por el interesado, para lo que podrán requerir la exhibición del documento o de la información original",
+    "de manera motivada el cotejo de las copias aportadas por el interesado, para lo que tendrán que requerir la exhibición del documento o de la información original",
+    "de manera motivada el cotejo de las copias aportadas por el interesado, para lo que podrán requerir la exhibición del documento o de la información original",
+    "de manera razonada el cotejo de las copias aportadas por el interesado, para lo que deberán requerir la exhibición del documento o de la información original"
+   ]
+  }
+ ]
+}

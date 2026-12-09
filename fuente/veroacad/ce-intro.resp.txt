@@ -1,0 +1,20 @@
+1|c|Se publicó en el BOE el 29 de diciembre de 1978 y entró en vigor ese mismo día (disposición final). El 6 de diciembre fue el referéndum y el 27 la sanción por el Rey.
+2|a|La Ley para la Reforma Política (Ley 1/1977) la impulsó el Gobierno de Adolfo Suárez.
+3|b|La Constitución tiene un Título Preliminar y diez títulos (I a X), además de disposiciones adicionales, transitorias, derogatoria y final.
+4|b|Título VIII: «De la organización territorial del Estado».
+5|a|Título I: «De los derechos y deberes fundamentales».
+6|c|Ningún título ni capítulo de la Constitución se llama así. El Capítulo 1.º del Título I es «De los españoles y los extranjeros» y el 2.º «Derechos y libertades».
+7|b|Título VI: «Del Poder Judicial». El IV es «Del Gobierno y de la Administración» y el VII «Economía y Hacienda».
+8|a|Art. 1.1 CE: «España se constituye en un Estado social y democrático de Derecho».
+9|c|Art. 1.1 CE: «…la libertad, la justicia, la igualdad y el pluralismo político».
+10|a|Art. 1.2 CE: «La soberanía nacional reside en el pueblo español, del que emanan los poderes del Estado».
+11|b|El art. 9.3 CE garantiza la «interdicción» (prohibición) de la arbitrariedad de los poderes públicos, no su garantía.
+12|a|Art. 9.3 CE: garantiza la jerarquía normativa y la IRRETROACTIVIDAD de las disposiciones sancionadoras no favorables.
+13|b|Al ejecutivo le corresponde ejecutar o hacer cumplir las leyes; hacerlas es del legislativo y sancionar su incumplimiento, del judicial.
+14|b|Sistema parlamentario: el Gobierno necesita la confianza del Congreso y responde ante él (arts. 99, 108 y 113 CE).
+15|a|La directiva obliga en cuanto al resultado y necesita trasposición; el reglamento es directamente aplicable. La «ley europea» no llegó a existir (estaba en el fallido Tratado Constitucional).
+16|a|Art. 1.1 del Código Civil: la ley, la costumbre y los principios generales del Derecho. La jurisprudencia solo complementa el ordenamiento (art. 1.6 CC).
+17|c|El Estado, las Comunidades Autónomas y las Entidades Locales (ordenanzas y reglamentos) tienen potestad reglamentaria.
+18|b|Dictan reglamentos y, si su Estatuto lo prevé, normas con rango de ley (decretos legislativos y decretos-leyes autonómicos). Nunca leyes orgánicas, que son de las Cortes Generales.
+19|c|Real Decreto Legislativo: requiere delegación de las Cortes mediante ley (arts. 82 a 85 CE).
+20|b|Real Decreto-ley: solo en caso de extraordinaria y urgente necesidad, y debe convalidarlo el Congreso en 30 días (art. 86 CE).

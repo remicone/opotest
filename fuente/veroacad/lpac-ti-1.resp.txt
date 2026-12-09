@@ -1,0 +1,20 @@
+1|c|Art. 3.a) LPAC: las personas físicas o jurídicas que ostenten capacidad de obrar con arreglo a las normas civiles.
+2|b|Art. 3.b) LPAC, literal: los menores de edad, para los derechos e intereses cuya actuación esté permitida sin la asistencia de quien ejerza la patria potestad, tutela o curatela.
+3|d|Art. 3.c) LPAC: cuando la Ley así lo declare expresamente, los grupos de afectados, las uniones y entidades sin personalidad jurídica y los patrimonios independientes o autónomos.
+4|c|Art. 4.1.c) LPAC: «…y se personen en el procedimiento en tanto no haya recaído resolución definitiva».
+5|b|Art. 4.1.b) LPAC: los que, sin haber iniciado el procedimiento, tengan derechos que puedan resultar afectados (no necesitan personarse).
+6|a|Art. 4.2 LPAC: las asociaciones y organizaciones representativas de intereses económicos y sociales.
+7|c|Art. 4.3 LPAC: el derecho-habiente sucederá en tal condición cualquiera que sea el estado del procedimiento.
+8|b|Art. 5.1 LPAC: «Los interesados con capacidad de obrar podrán actuar por medio de representante».
+9|a|Art. 5.2 LPAC: «Las personas físicas con capacidad de obrar y las personas jurídicas, siempre que ello esté previsto en sus Estatutos, podrán actuar en representación de otras». Lo de los Estatutos se refiere a las personas jurídicas.
+10|c|Es la incorrecta: para los actos y gestiones de mero trámite la representación se presume (art. 5.3 LPAC). Hay que acreditarla para formular solicitudes, presentar declaraciones responsables o comunicaciones, interponer recursos, desistir de acciones y renunciar a derechos.
+11|a|Art. 5.4 LPAC: la representación podrá acreditarse mediante cualquier medio válido en Derecho que deje constancia fidedigna de su existencia.
+12|c|Art. 5.5 LPAC: acreditación de la condición de representante y de los poderes que tiene reconocidos en dicho momento.
+13|d|Art. 5.6 LPAC: NO impedirá que se tenga por realizado el acto, siempre que se subsane en DIEZ días (o un plazo superior si las circunstancias lo requieren).
+14|b|Art. 6.1 LPAC: apud acta, presencial o electrónicamente, por quien ostente la condición de interesado a favor de representante, para actuar en su nombre ante las Administraciones Públicas.
+15|c|Art. 6.2 LPAC: deberán ser plenamente interoperables… interconexión, compatibilidad informática y transmisión telemática.
+16|d|Art. 6.3 LPAC: datos del poderdante (a), del apoderado (b), fecha de inscripción, periodo de validez y tipo de poder. La c) mezcla la fecha de inscripción con el periodo «por el cual se otorga el poder».
+17|d|Art. 6.4.a) LPAC, literal. La a) mezcla dos tipos («cualquier Administración u Organismo concreto»), la b) mete un «únicamente» que no va ahí, y la c) se deja el «únicamente… determinados trámites».
+18|d|Art. 6.5 LPAC: comparecencia electrónica en la sede electrónica con firma electrónica, o comparecencia personal en las oficinas de asistencia en materia de registros.
+19|d|Art. 6.6 LPAC: validez determinada máxima de cinco años desde la inscripción.
+20|d|Art. 6.7 LPAC: las solicitudes de inscripción del poder, de revocación, de prórroga o de denuncia.
