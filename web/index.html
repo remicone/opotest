@@ -196,8 +196,21 @@ const guardar = () => store.set('opotest:' + P.id, S);
 // Origen de las preguntas: 'todas', 'of' (solo de exámenes oficiales) o 'nuevas' (solo las creadas por Claude).
 const origen = () => S.origen || (S.soloOf ? 'of' : 'todas');
 const ORIGENES = [['of', '📝 Oficiales'], ['nuevas', '✨ Creadas por Claude'], ['todas', 'Todas']];
-const bancoPerfil = () => B.preguntas.filter(q => (P.ops.includes(q.op) && (S.op === 'ALL' || q.op === S.op)) || (P.comun || []).includes(q.op));
+// S.comun === false → sin la parte común (solo preguntas de la oposición elegida)
+const bancoPerfil = () => B.preguntas.filter(q => (P.ops.includes(q.op) && (S.op === 'ALL' || q.op === S.op)) || (S.comun !== false && (P.comun || []).includes(q.op)));
 const banco = () => { const o = origen(); return bancoPerfil().filter(q => o === 'todas' || (o === 'of' ? q.of : !q.of)); };
+function selectorOposicion() {
+  const nOp = c => B.preguntas.filter(q => c === 'ALL' ? P.ops.includes(q.op) : q.op === c).length;
+  const nCom = B.preguntas.filter(q => (P.comun || []).includes(q.op)).length;
+  return `<div class="card stack"><b>¿De qué oposición me examino?</b>
+    ${P.ops.length > 1 ? `<div class="seg" style="grid-template-columns:repeat(${Math.min(P.ops.length + 1, 4)},1fr)">${['ALL', ...P.ops].map(c => `<button data-op="${c}" class="${S.op === c ? 'on' : ''}">${c === 'ALL' ? 'Todas' : esc(c)}<br><span class="small">${nOp(c)}</span></button>`).join('')}</div>` : ''}
+    ${(P.comun || []).length ? `<label class="row" style="gap:10px;align-items:center;cursor:pointer"><input type="checkbox" id="concomun" ${S.comun !== false ? 'checked' : ''} style="width:20px;height:20px"><span>Incluir también la parte común <span class="muted small">(${nCom} preguntas de legislación)</span></span></label>` : ''}
+    <p class="muted small" style="margin:0">${S.op === 'ALL' ? 'Los exámenes mezclan todas tus oposiciones.' : `Todos los exámenes, repasos, temas y simulacros salen solo de <b>${esc((B.oposiciones[S.op] || {}).nombre || S.op)}</b>${S.comun !== false ? ' y la parte común' : ''}.`}</p></div>`;
+}
+function activarOposicion(volver) {
+  $app.querySelectorAll('[data-op]').forEach(b => b.onclick = () => { S.op = b.dataset.op; guardar(); volver(); });
+  const c = document.getElementById('concomun'); if (c) c.onchange = () => { S.comun = c.checked; guardar(); volver(); };
+}
 function selectorOrigen() {
   const bp = bancoPerfil(), nOf = bp.filter(q => q.of).length, cuenta = { of: nOf, nuevas: bp.length - nOf, todas: bp.length };
   return `<div class="card stack"><b>¿Con qué preguntas practico?</b>
@@ -328,15 +341,15 @@ function pantallaInicio() {
     document.getElementById('volver').onclick = cerrarSesion; return;
   }
   const st = stats(), lv = nivelDe(S.xp), racha = rachaViva(), hechoHoy = S.diario === hoy();
-  const idsBanco = new Set(banco().map(q => q.id)), idsTodas = new Set(B.preguntas.map(q => q.id));
+  const idsBanco = new Set(banco().map(q => q.id));
   const nFallos = Object.entries(S.q).filter(([id, s]) => s.f > 0 && s.b < 3 && idsBanco.has(id)).length;
-  const nSup = supuestosPerfil().length, nMarc = S.marcadas.filter(id => idsTodas.has(id)).length;
+  const nSup = supuestosPerfil().length, nMarc = S.marcadas.filter(id => idsBanco.has(id)).length;
   const ec = S.enCurso, ecHechas = ec ? ec.resp.filter(r => r !== null).length : 0;
   render(`<div class="stack">
     <div class="top"><button class="back" id="volver">⏻ Salir</button><button class="back" id="ajustes">Ajustes</button></div>
     <div><h1>${hechoHoy ? '¡Hoy ya has cumplido! ✅' : `Hola, ${esc(P.nombre)} ${P.emoji}`}</h1>
       <p class="muted">${hechoHoy ? 'Si te apetece, repasa fallos o haz otro test.' : 'Tu examen de hoy te está esperando.'}</p></div>
-    ${P.ops.length > 1 ? `<div class="chips">${['ALL', ...P.ops].map(c => `<button class="chip ${S.op === c ? 'on' : ''}" data-op="${c}">${esc(opNombre(c))}</button>`).join('')}</div>` : ''}
+    ${P.ops.length > 1 || (P.comun || []).length ? selectorOposicion() : ''}
     <div class="stats">
       <div class="stat"><b>${racha ? '🔥 ' + racha : '0'}</b><span>días seguidos</span></div>
       <div class="stat"><b>${st.dominadas}</b><span>dominadas de ${st.total}</span></div>
@@ -370,7 +383,7 @@ function pantallaInicio() {
   activarOrigen(pantallaInicio);
   on('supuestos', pantallaSupuestos);
   on('marcadas', () => nMarc ? empezar('marcadas') : toast('Durante un test, toca ☆ para guardar una pregunta'));
-  $app.querySelectorAll('[data-op]').forEach(b => b.onclick = () => { S.op = b.dataset.op; guardar(); pantallaInicio(); });
+  activarOposicion(pantallaInicio);
   on('diario', () => empezar('diario'));
   on('fallos', () => nFallos ? empezar('fallos') : toast('Sin fallos que repasar 👏'));
   on('top', () => empezar('top'));
@@ -388,7 +401,7 @@ function elegir(modo, extra) {
   if (modo === 'tema') return barajar(pool.filter(q => q.t === extra)).slice(0, 15);
   if (modo === 'repasoLista') return extra.map(id => B.preguntas.find(q => q.id === id)).filter(Boolean);
   if (modo === 'supuesto') return B.preguntas.filter(q => q.s === extra);
-  if (modo === 'marcadas') return barajar(S.marcadas.map(id => B.preguntas.find(q => q.id === id)).filter(Boolean)).slice(0, 30);
+  if (modo === 'marcadas') { const ids = new Set(pool.map(q => q.id)); return barajar(S.marcadas.filter(id => ids.has(id)).map(id => B.preguntas.find(q => q.id === id)).filter(Boolean)).slice(0, 30); }
   if (modo === 'fallos') return barajar(pool.filter(q => est(q.id) && est(q.id).f > 0 && est(q.id).b < 3)).sort((a, b) => est(b.id).f - est(a.id).f).slice(0, 20);
   if (modo === 'top') {
     const conFallos = pool.filter(q => est(q.id) && est(q.id).f > 0).sort((a, b) => (est(b.id).f - est(b.id).a * .5) - (est(a.id).f - est(a.id).a * .5));
