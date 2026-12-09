@@ -1,0 +1,20 @@
+1|c|Art. 44 LPAC: las notificaciones complementarias por otros medios de difusión «no excluirán la obligación de publicar el correspondiente anuncio en el BOE».
+2|d|Art. 45.1.a) LPAC: cuando la notificación a un solo interesado sea insuficiente para garantizar la notificación a todos, siendo en este caso adicional a la individual. La c) falla: es una pluralidad INDETERMINADA de personas.
+3|a|Art. 45.1.b) LPAC: actos integrantes de un procedimiento selectivo o de concurrencia competitiva de cualquier tipo.
+4|c|Art. 45.4 LPAC: la publicación de «actos y comunicaciones» que deba hacerse en tablón de anuncios o edictos se entiende cumplida con la del Diario oficial.
+5|b|Art. 46 LPAC: se publica en el Diario oficial una somera indicación del contenido del acto y del lugar donde comparecer para conocer el contenido íntegro.
+6|b|Art. 46 LPAC: formas complementarias facultativas por otros medios de difusión, que no excluyen la publicación en el Diario oficial.
+7|a|Art. 47.1.a) LPAC: son nulos de pleno derecho los actos que lesionen derechos y libertades susceptibles de amparo constitucional.
+8|c|Es la incorrecta: la infracción del ordenamiento jurídico, incluso la desviación de poder, es causa de ANULABILIDAD (art. 48.1 LPAC). Las demás son causas de nulidad del art. 47.1.
+9|d|Art. 47.2 LPAC: nulas las disposiciones que vulneren la Constitución, las leyes u otras de rango superior, las que regulen materias reservadas a la ley y las que establezcan la retroactividad de disposiciones sancionadoras no favorables o restrictivas de derechos.
+10|b|Art. 48.1 LPAC: son anulables los actos que incurran en cualquier infracción del ordenamiento jurídico, incluso la desviación de poder.
+11|a|Art. 48.2 LPAC: el defecto de forma solo anula si el acto carece de los requisitos formales indispensables para su fin o causa indefensión.
+12|d|Art. 48.3 LPAC: la actuación fuera de plazo solo implica anulabilidad cuando así lo imponga la naturaleza del término o plazo.
+13|d|Art. 49.1 LPAC: la nulidad o anulabilidad de un acto no implica la de los sucesivos que sean independientes del primero.
+14|b|Art. 49.2 LPAC: no afecta a las partes independientes, salvo que la parte viciada sea tan importante que sin ella el acto no se habría dictado.
+15|c|Art. 50 LPAC (conversión): los actos nulos o anulables que contengan los elementos constitutivos de otro distinto producirán los efectos de éste.
+16|a|Art. 51 LPAC (conservación): se conservan siempre los actos y trámites cuyo contenido se habría mantenido igual sin la infracción.
+17|b|Art. 52.1 LPAC: la Administración puede convalidar los actos anulables subsanando los vicios de que adolezcan.
+18|b|Art. 52.2 LPAC: la convalidación produce efecto desde su fecha, salvo lo dispuesto en el art. 39.3 sobre retroactividad.
+19|d|Art. 52.3 LPAC: la incompetencia no determinante de nulidad la convalida el órgano competente cuando sea superior jerárquico del que dictó el acto.
+20|c|Art. 52.4 LPAC: si falta una autorización, se convalida mediante su otorgamiento por el órgano competente.

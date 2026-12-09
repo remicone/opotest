@@ -1,0 +1,20 @@
+1|a|Art. 94.5 LPAC: «podrá limitar» los efectos del desistimiento o la renuncia al interesado y seguirá el procedimiento.
+2|c|Art. 95.1 LPAC: se le advierte de que, transcurridos tres meses, se producirá la caducidad.
+3|c|Art. 95.1 LPAC: contra la resolución que declare la caducidad procederán los recursos pertinentes.
+4|d|Art. 95.2 LPAC: no cabe caducidad por la simple inactividad en trámites que no sean indispensables para resolver; solo se pierde el derecho a ese trámite.
+5|b|Art. 95.3 LPAC: la caducidad no produce por sí sola la prescripción, pero los procedimientos caducados no interrumpen el plazo de prescripción.
+6|c|Art. 95.3 LPAC: «podrán incorporarse» al nuevo procedimiento los actos y trámites que se habrían mantenido igual sin la caducidad.
+7|d|Art. 95.3 LPAC: en el nuevo procedimiento hay que cumplimentar alegaciones, proposición de prueba y audiencia al interesado.
+8|a|Art. 95.4 LPAC: puede no aplicarse si la cuestión afecta al interés general o conviene sustanciarla para su definición y esclarecimiento.
+9|c|Art. 96.1 LPAC: de oficio o a solicitud del interesado, cuando razones de interés público «o» la falta de complejidad lo aconsejen.
+10|d|Art. 96.1 LPAC: en cualquier momento anterior a su resolución se puede volver a la tramitación ordinaria.
+11|a|Art. 96.2 LPAC: si algún interesado se opone expresamente, la Administración debe seguir la tramitación ordinaria.
+12|a|Art. 96.3 LPAC: podrá desestimarla en cinco días desde su presentación, sin recurso; pasado ese plazo se entiende desestimada.
+13|c|Art. 96.4 LPAC: relación de causalidad inequívoca, así como la valoración del daño y «el cálculo» de la cuantía de la indemnización.
+14|c|Art. 96.5 LPAC: infracción calificable como leve, sin que quepa la oposición expresa del interesado.
+15|d|Art. 96.6 LPAC: treinta días desde el siguiente a la notificación del acuerdo de tramitación simplificada, salvo que reste menos por la ordinaria.
+16|c|Art. 97.1 LPAC: ninguna actuación material de ejecución que limite derechos sin una resolución previa que le sirva de fundamento jurídico.
+17|b|Art. 97.2 LPAC: está obligado a «notificar» al interesado la resolución que autorice la actuación.
+18|b|Es la incorrecta: el art. 98.1.b) LPAC se refiere a una resolución de un procedimiento SANCIONADOR contra la que quepa algún recurso en vía administrativa, incluido el potestativo de reposición.
+19|c|Es la incorrecta: el art. 98.2 LPAC enumera tarjeta de crédito y débito, transferencia, domiciliación bancaria y otros autorizados por Hacienda. El cheque no figura.
+20|d|Art. 99 LPAC: «previo apercibimiento», salvo suspensión de la ejecución o cuando la Constitución o la ley exijan intervención judicial.

@@ -1,0 +1,20 @@
+1|a|Art. 63.2 LPAC: en ningún caso se podrá imponer una sanción sin haber tramitado el oportuno procedimiento.
+2|d|Art. 63.3 LPAC: con infracciones continuadas no se inician nuevos procedimientos hasta que recaiga una primera resolución sancionadora con carácter ejecutivo.
+3|b|Art. 64.1 LPAC: se comunica al instructor, con traslado de las actuaciones, y se notifica a los interesados, entendiendo en todo caso por tal al inculpado.
+4|a|Art. 64.1 LPAC: la incoación «se comunicará» al denunciante cuando las normas reguladoras del procedimiento así lo prevean.
+5|a|Art. 64.2.c) LPAC. La b) falla: «posible calificación» y sanciones que «pudieran corresponder»; la c): medidas PROVISIONALES; la d): personas «presuntamente responsables».
+6|c|Es la incorrecta: el art. 64.2.f) LPAC habla del DERECHO (no la obligación) a formular alegaciones y a la audiencia; y el acuerdo puede ser propuesta de resolución cuando contenga un pronunciamiento preciso sobre la responsabilidad.
+7|b|Art. 64.3 LPAC: excepcionalmente, la calificación «podrá» hacerse después mediante un Pliego de cargos, que «deberá» notificarse a los interesados.
+8|a|Art. 65.1 LPAC: hace falta que no haya prescrito el derecho a reclamar del interesado (art. 67).
+9|d|Art. 65.2 LPAC: se notifica a los presuntamente lesionados, con diez días para alegaciones, documentos y proposición de prueba.
+10|c|Art. 65.2 LPAC: se instruirá aunque los presuntamente lesionados no se personen en el plazo.
+11|c|Es la incorrecta: el art. 66.1.b) LPAC pide identificar el medio electrónico O, EN SU DEFECTO, el lugar físico para notificar; no es el único medio válido.
+12|a|Art. 66.1 LPAC: las oficinas de asistencia en materia de registros deben facilitar el código de identificación. Mantener el listado de códigos en la sede electrónica corresponde a las Administraciones, no a las oficinas.
+13|b|Art. 66.2 LPAC: «podrán» formularse en una única solicitud, salvo que las normas de los procedimientos específicos digan otra cosa.
+14|a|Art. 66.3 LPAC: podrán exigir el recibo que acredite la fecha y hora de presentación.
+15|d|Art. 66.4 LPAC: modelos y sistemas de presentación masiva, de uso voluntario, disponibles en las sedes electrónicas y en las oficinas de asistencia en materia de registros.
+16|d|Art. 66.5 LPAC: comprobaciones automáticas con datos propios o de otras Administraciones, u ofrecer el formulario ya cumplimentado para que el interesado lo verifique.
+17|d|Art. 66.6 LPAC: los modelos específicos establecidos expresamente para un procedimiento son de uso obligatorio.
+18|b|Art. 67.1 LPAC: prescribe al año de producido el hecho o acto o de manifestarse su efecto lesivo.
+19|b|Art. 67.1 LPAC: en daños físicos o psíquicos, desde la curación o la determinación del alcance de las secuelas.
+20|b|Art. 67.1 LPAC: al año de haberse notificado la resolución administrativa o la sentencia definitiva.

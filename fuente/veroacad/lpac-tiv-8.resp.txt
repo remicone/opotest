@@ -1,0 +1,20 @@
+1|d|Art. 85.2 LPAC: el pago voluntario antes de la resolución termina el procedimiento, salvo en lo relativo a la reposición de la situación alterada o a la indemnización por daños y perjuicios.
+2|d|Art. 85.3 LPAC: reducciones de, al menos, el 20 % sobre la sanción propuesta, acumulables entre sí.
+3|b|Art. 85.3 LPAC: deben figurar en la notificación de iniciación y su efectividad exige desistir o renunciar a cualquier acción o recurso en vía ADMINISTRATIVA.
+4|a|Art. 85.3 LPAC: el porcentaje «podrá ser incrementado reglamentariamente».
+5|c|Art. 86.1 LPAC: «acuerdos, pactos, convenios o contratos» con personas de Derecho público o privado.
+6|c|Art. 86.2 LPAC: partes, ámbito personal, funcional y territorial y plazo de vigencia; se publican o no según su naturaleza y destinatarios.
+7|a|Art. 86.3 LPAC: requieren «en todo caso» la aprobación expresa del Consejo de Ministros u órgano autonómico equivalente.
+8|d|Art. 86.4 LPAC: no alteran las competencias de los órganos administrativos ni las responsabilidades de autoridades y funcionarios.
+9|b|Art. 86.5 LPAC: cuantía y modo de indemnización según los criterios del art. 34 de la Ley 40/2015 (LRJSP).
+10|c|Art. 87 LPAC: «antes de dictar resolución», mediante acuerdo motivado.
+11|b|Art. 87 LPAC: siete días para alegaciones tras la finalización de las actuaciones complementarias.
+12|c|Art. 87 LPAC: deben practicarse en un plazo no superior a quince días.
+13|a|Art. 87 LPAC: el plazo para resolver queda suspendido hasta que terminen.
+14|d|Art. 88.1 LPAC: decidirá todas las cuestiones planteadas por los interesados y aquellas otras «derivadas» del mismo.
+15|b|Art. 88.1 LPAC: plazo no superior a quince días para alegaciones y, en su caso, «medios de prueba».
+16|c|Art. 88.2 LPAC: congruencia, sin agravar nunca la situación inicial y sin perjuicio de que la Administración pueda incoar de oficio otro procedimiento.
+17|d|Art. 88.3 LPAC: recursos procedentes, órgano administrativo o judicial ante el que presentarlos y plazo para interponerlos.
+18|c|Art. 88.4 LPAC: se dicta electrónicamente garantizando la identidad del órgano Y la autenticidad e integridad del documento.
+19|b|Art. 88.5 LPAC: en ningún caso puede la Administración abstenerse de resolver por silencio, oscuridad o insuficiencia de la ley.
+20|d|Art. 88.6 LPAC: la aceptación de informes o dictámenes sirve de motivación cuando se incorporen al texto de la resolución.

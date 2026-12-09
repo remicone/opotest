@@ -1,0 +1,20 @@
+1|d|Art. 21.4 LPAC: informarán del plazo máximo para resolver, del plazo para notificar los actos que pongan término al procedimiento y de los efectos del silencio.
+2|c|Art. 21.5 LPAC: podrán «habilitar los medios personales y materiales para cumplir con el despacho adecuado y en plazo».
+3|c|Art. 21.6 LPAC: el personal «que tenga a su cargo el despacho de los asuntos» y los titulares de los órganos competentes para instruir y resolver.
+4|c|Es la incorrecta: el art. 22.1.c) LPAC habla de un procedimiento NO finalizado en el ámbito de la Unión Europea. Las demás son las letras a), b) y e) del 22.1.
+5|d|Art. 22.1.f) y g) LPAC: negociaciones para un pacto o convenio y pronunciamiento previo de un órgano jurisdiccional. La b) es una suspensión obligatoria del art. 22.2.b).
+6|a|Art. 22.2.a) LPAC. La b) falla porque el órgano «decida» realizar la actuación y se suspende «desde el momento» en que se notifique; la c) porque la recusación cuenta «en cualquier momento».
+7|b|Art. 23.1 LPAC: la ampliación no puede superar el plazo establecido para la tramitación del procedimiento.
+8|d|Art. 23.2 LPAC: contra el acuerdo de ampliación no cabe recurso alguno.
+9|a|Art. 24.1 LPAC: regla general de silencio estimatorio, salvo norma con rango de ley, de Derecho de la UE o internacional que diga lo contrario.
+10|b|Art. 24.1 LPAC: el silencio es desestimatorio en el derecho de petición (art. 29 CE), dominio o servicio público, medio ambiente y responsabilidad patrimonial.
+11|a|Art. 24.1 LPAC: en impugnación de actos y disposiciones y en revisión de oficio a solicitud del interesado, el silencio también es desestimatorio.
+12|c|Art. 24.1 LPAC: el recurso de alzada contra una desestimación por silencio se entiende estimado si, llegado el plazo de resolución, no se dicta y notifica resolución expresa.
+13|b|Art. 24.2 LPAC: la estimación por silencio tiene la consideración de acto administrativo finalizador del procedimiento. Permitir recurrir es el efecto de la desestimación.
+14|b|Art. 24.3.a) LPAC: si el silencio es estimatorio, la resolución expresa posterior solo puede ser confirmatoria.
+15|a|Art. 24.3.b) LPAC: si el silencio es desestimatorio, la resolución expresa posterior se dicta sin vinculación al sentido del silencio.
+16|a|Art. 24.4 LPAC: «se podrán hacer valer tanto ante la Administración como ante cualquier persona física o jurídica, pública o privada».
+17|c|Art. 25.1.a) LPAC: en procedimientos de oficio favorables, los interesados que hayan comparecido pueden entender desestimadas sus pretensiones por silencio.
+18|b|Art. 25.2 LPAC: se interrumpe el cómputo si el procedimiento se paraliza por causa imputable al interesado.
+19|b|Art. 26.1 LPAC: documentos públicos administrativos son los válidamente emitidos por los órganos de las Administraciones Públicas.
+20|d|Art. 26.1 LPAC: «a menos que su naturaleza exija otra forma más adecuada de expresión y constancia».

@@ -19,7 +19,7 @@
     "deberá aceptar plenamente el desistimiento o la renuncia y declarar concluso el procedimiento"
    ],
    "c": 0,
-   "e": "Respuesta según la plantilla de la academia. Base: art. 94.5 de la LPAC."
+   "e": "Art. 94.5 LPAC: «podrá limitar» los efectos del desistimiento o la renuncia al interesado y seguirá el procedimiento."
   },
   {
    "n": "2",
@@ -32,7 +32,7 @@
     "le advertirá que, transcurridos seis meses, se producirá la caducidad del procedimiento"
    ],
    "c": 2,
-   "e": "Respuesta según la plantilla de la academia. Base: art. 95.1 de la LPAC."
+   "e": "Art. 95.1 LPAC: se le advierte de que, transcurridos tres meses, se producirá la caducidad."
   },
   {
    "n": "3",
@@ -45,7 +45,7 @@
     "se archivará el procedimiento sin posibilidad de recurso"
    ],
    "c": 2,
-   "e": "Respuesta según la plantilla de la academia. Base: art. 95.1 de la LPAC."
+   "e": "Art. 95.1 LPAC: contra la resolución que declare la caducidad procederán los recursos pertinentes."
   },
   {
    "n": "4",
@@ -58,7 +58,7 @@
     "no podrá acordarse por la simple inactividad del interesado en la cumplimentación de trámites, siempre que no sean indispensables para dictar resolución"
    ],
    "c": 3,
-   "e": "Respuesta según la plantilla de la academia. Base: art. 95.2 de la LPAC."
+   "e": "Art. 95.2 LPAC: no cabe caducidad por la simple inactividad en trámites que no sean indispensables para resolver; solo se pierde el derecho a ese trámite."
   },
   {
    "n": "5",
@@ -71,7 +71,7 @@
     "no producirá por sí sola la prescripción de las acciones del particular o de la Administración, pero los procedimientos caducados interrumpirán el plazo de prescripción"
    ],
    "c": 1,
-   "e": "Respuesta según la plantilla de la academia. Base: art. 95.3 de la LPAC."
+   "e": "Art. 95.3 LPAC: la caducidad no produce por sí sola la prescripción, pero los procedimientos caducados no interrumpen el plazo de prescripción."
   },
   {
    "n": "6",
@@ -84,7 +84,7 @@
     "deberán incorporarse a éste los actos y trámites cuyo contenido se hubiera mantenido igual de no haberse producido la caducidad"
    ],
    "c": 2,
-   "e": "Respuesta según la plantilla de la academia. Base: art. 95.3 de la LPAC."
+   "e": "Art. 95.3 LPAC: «podrán incorporarse» al nuevo procedimiento los actos y trámites que se habrían mantenido igual sin la caducidad."
   },
   {
    "n": "7",
@@ -97,7 +97,7 @@
     "todas son correctas"
    ],
    "c": 3,
-   "e": "Respuesta según la plantilla de la academia. Base: art. 95.3 de la LPAC."
+   "e": "Art. 95.3 LPAC: en el nuevo procedimiento hay que cumplimentar alegaciones, proposición de prueba y audiencia al interesado."
   },
   {
    "n": "8",
@@ -110,7 +110,7 @@
     "al interés general, aunque no resulte conveniente sustanciarla para su definición y esclarecimiento"
    ],
    "c": 0,
-   "e": "Respuesta según la plantilla de la academia. Base: art. 95.4 de la LPAC."
+   "e": "Art. 95.4 LPAC: puede no aplicarse si la cuestión afecta al interés general o conviene sustanciarla para su definición y esclarecimiento."
   },
   {
    "n": "9",
@@ -123,7 +123,7 @@
     "de oficio o a solicitud del interesado, cuando razones de interés público y la falta de complejidad del procedimiento así lo aconsejen"
    ],
    "c": 2,
-   "e": "Respuesta según la plantilla de la academia. Base: art. 96.1 de la LPAC."
+   "e": "Art. 96.1 LPAC: de oficio o a solicitud del interesado, cuando razones de interés público «o» la falta de complejidad lo aconsejen."
   },
   {
    "n": "10",
@@ -136,7 +136,7 @@
     "en cualquier momento del procedimiento anterior a su resolución"
    ],
    "c": 3,
-   "e": "Respuesta según la plantilla de la academia. Base: art. 96.1 de la LPAC."
+   "e": "Art. 96.1 LPAC: en cualquier momento anterior a su resolución se puede volver a la tramitación ordinaria."
   },
   {
    "n": "11",
@@ -149,7 +149,7 @@
     "deberá finalizarse el procedimiento sin continuar su tramitación"
    ],
    "c": 0,
-   "e": "Respuesta según la plantilla de la academia. Base: art. 96.2 de la LPAC."
+   "e": "Art. 96.2 LPAC: si algún interesado se opone expresamente, la Administración debe seguir la tramitación ordinaria."
   },
   {
    "n": "12",
@@ -162,7 +162,7 @@
     "deberá desestimar dicha solicitud, en el plazo de diez días desde su presentación, sin que exista posibilidad de recurso por parte del interesado"
    ],
    "c": 0,
-   "e": "Respuesta según la plantilla de la academia. Base: art. 96.3 de la LPAC."
+   "e": "Art. 96.3 LPAC: podrá desestimarla en cinco días desde su presentación, sin recurso; pasado ese plazo se entiende desestimada."
   },
   {
    "n": "13",
@@ -175,7 +175,7 @@
     "considera inequívoca la relación de causalidad entre el funcionamiento del servicio público y la lesión, así como la valoración del daño y la determinación de la cuantía de la indemnización"
    ],
    "c": 2,
-   "e": "Respuesta según la plantilla de la academia. Base: art. 96.4 de la LPAC."
+   "e": "Art. 96.4 LPAC: relación de causalidad inequívoca, así como la valoración del daño y «el cálculo» de la cuantía de la indemnización."
   },
   {
    "n": "14",
@@ -188,7 +188,7 @@
     "existen elementos de juicio suficientes para calificar la infracción como grave, sin que quepa la oposición expresa por parte del interesado"
    ],
    "c": 2,
-   "e": "Respuesta según la plantilla de la academia. Base: art. 96.5 de la LPAC."
+   "e": "Art. 96.5 LPAC: infracción calificable como leve, sin que quepa la oposición expresa del interesado."
   },
   {
    "n": "15",
@@ -201,7 +201,7 @@
     "deberán ser resueltos en treinta días, a contar desde el siguiente al que se notifique al interesado el acuerdo de tramitación simplificada del procedimiento"
    ],
    "c": 3,
-   "e": "Respuesta según la plantilla de la academia. Base: art. 96.6 de la LPAC."
+   "e": "Art. 96.6 LPAC: treinta días desde el siguiente a la notificación del acuerdo de tramitación simplificada, salvo que reste menos por la ordinaria."
   },
   {
    "n": "16",
@@ -214,7 +214,7 @@
     "que limite derechos de los particulares con carácter provisional hasta que sea adoptada la resolución que le sirva de fundamento jurídico"
    ],
    "c": 2,
-   "e": "Respuesta según la plantilla de la academia. Base: art. 97.1 de la LPAC."
+   "e": "Art. 97.1 LPAC: ninguna actuación material de ejecución que limite derechos sin una resolución previa que le sirva de fundamento jurídico."
   },
   {
    "n": "17",
@@ -227,7 +227,7 @@
     "poner en conocimiento del particular interesado la resolución mediante publicación oficial"
    ],
    "c": 1,
-   "e": "Respuesta según la plantilla de la academia. Base: art. 97.2 de la LPAC."
+   "e": "Art. 97.2 LPAC: está obligado a «notificar» al interesado la resolución que autorice la actuación."
   },
   {
    "n": "18",
@@ -240,7 +240,7 @@
     "se necesite aprobación o autorización superior"
    ],
    "c": 1,
-   "e": "Respuesta según la plantilla de la academia. Base: art. 98.1 de la LPAC."
+   "e": "Es la incorrecta: el art. 98.1.b) LPAC se refiere a una resolución de un procedimiento SANCIONADOR contra la que quepa algún recurso en vía administrativa, incluido el potestativo de reposición."
   },
   {
    "n": "19",
@@ -253,7 +253,7 @@
     "domiciliación bancaria"
    ],
    "c": 2,
-   "e": "Respuesta según la plantilla de la academia. Base: art. 98.2 de la LPAC."
+   "e": "Es la incorrecta: el art. 98.2 LPAC enumera tarjeta de crédito y débito, transferencia, domiciliación bancaria y otros autorizados por Hacienda. El cheque no figura."
   },
   {
    "n": "20",
@@ -266,7 +266,7 @@
     "previo apercibimiento, salvo en los supuestos en que se suspenda la ejecución de acuerdo con la Ley, o cuando la Constitución o la Ley exijan la intervención de un órgano judicial"
    ],
    "c": 3,
-   "e": "Respuesta según la plantilla de la academia. Base: art. 99 de la LPAC."
+   "e": "Art. 99 LPAC: «previo apercibimiento», salvo suspensión de la ejecución o cuando la Constitución o la ley exijan intervención judicial."
   }
  ]
 }

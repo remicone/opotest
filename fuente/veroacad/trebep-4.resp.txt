@@ -1,0 +1,20 @@
+1|c|Art. 33.1 TREBEP: legalidad, cobertura presupuestaria, obligatoriedad, buena fe negocial, publicidad y transparencia.
+2|b|Art. 33.1 TREBEP: también los sindicatos con el 10 % o más de los representantes en las elecciones a Delegados y Juntas de Personal de ese ámbito.
+3|b|Art. 33.2 TREBEP: órganos de naturaleza estrictamente técnica que las representan previas las instrucciones políticas, sin perjuicio de la ratificación de los acuerdos.
+4|a|Art. 34.1 TREBEP: una Mesa General de Negociación en la AGE y en cada comunidad autónoma, Ceuta, Melilla y entidad local.
+5|d|Art. 34.2 TREBEP: se reconoce la legitimación negocial de las asociaciones de municipios y de las entidades locales de ámbito supramunicipal.
+6|c|Art. 34.3 TREBEP: las materias relacionadas con condiciones de trabajo comunes a los funcionarios de su ámbito.
+7|b|Art. 34.4 TREBEP: Mesas Sectoriales, por las condiciones específicas de trabajo o las peculiaridades de sectores concretos y su número.
+8|b|Art. 34.5 TREBEP: temas comunes del sector no decididos por la Mesa General o que esta les reenvíe o delegue.
+9|c|Art. 34.6 TREBEP: a falta de acuerdo, en el plazo máximo de un mes desde que lo promueva la mayoría de una de las partes.
+10|a|Art. 34.7 TREBEP: buena fe y proporcionarse mutuamente la información que precisen.
+11|d|Art. 35.1 TREBEP: los sindicatos deben representar, como mínimo, la mayoría absoluta de los miembros de los órganos unitarios de representación.
+12|b|Art. 35.2 TREBEP: cada dos años desde la constitución inicial de las Mesas, con certificado de la Oficina Pública de Registro.
+13|b|Art. 35.3 TREBEP: la designan las partes negociadoras, que pueden contar con asesores con voz pero sin voto.
+14|b|Art. 35.4 TREBEP: ninguna de las partes puede superar quince miembros.
+15|b|Art. 36.1 TREBEP: presidida por la AGE, con representantes de las CCAA, Ceuta, Melilla y la FEMP según las materias.
+16|c|Art. 36.1 TREBEP: según los resultados en las elecciones a Delegados de Personal, Juntas de Personal y Comités de Empresa en el conjunto de las Administraciones.
+17|a|Art. 36.2 TREBEP: materias del art. 37 susceptibles de regulación estatal con carácter de norma básica.
+18|d|Art. 36.2 TREBEP: el incremento global de las retribuciones que se incluya en el Proyecto de Ley de Presupuestos de cada año.
+19|c|Art. 36.3 TREBEP: para las materias y condiciones comunes al personal funcionario, estatutario y laboral de cada Administración.
+20|b|Art. 36.3 TREBEP: si obtuvieron el 10 % de los representantes del personal funcionario o laboral en el ámbito de esa Mesa.

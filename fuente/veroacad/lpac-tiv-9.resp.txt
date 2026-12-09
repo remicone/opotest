@@ -1,0 +1,20 @@
+1|c|Art. 88.7 LPAC: será necesario que el instructor «eleve» al órgano competente para resolver una propuesta de resolución.
+2|a|Es la incorrecta: el art. 89.1.a) LPAC habla de la INEXISTENCIA de los hechos que pudieran constituir la infracción. Las demás son las letras b), c) y e).
+3|c|Art. 89.2 LPAC: concluida la instrucción, el instructor formula la propuesta de resolución, que debe notificarse a los interesados.
+4|b|Art. 89.2 LPAC: puesta de manifiesto del procedimiento y plazo para alegaciones y para presentar los documentos e informaciones «que se estimen pertinentes».
+5|d|Art. 89.3 LPAC: hechos probados y su exacta calificación jurídica, la infracción que constituyan, los responsables y la sanción «que se proponga».
+6|c|Art. 90.1 LPAC. La a) falla porque se valoran las pruebas, «en especial» las que fundamentan la decisión (no «únicamente»), y la b) porque los responsables se fijan «en su caso», no «en todo caso».
+7|b|Art. 90.2 LPAC: se notifica al inculpado para que alegue en el plazo de quince días.
+8|c|Art. 90.3 LPAC: es ejecutiva cuando no quepa contra ella ningún recurso ORDINARIO en vía administrativa.
+9|d|Art. 90.3 LPAC: la suspensión cautelar acaba en los tres casos: no recurrir en plazo, recurrir sin pedir la suspensión, o que el juez se pronuncie sobre ella.
+10|a|Art. 90.4 LPAC: se fija en un procedimiento complementario, cuya resolución es inmediatamente ejecutiva.
+11|c|Art. 91.1 LPAC: resolverá o someterá la propuesta de acuerdo para su formalización por el interesado y el órgano competente para suscribirlo.
+12|b|Art. 91.2 LPAC: relación de causalidad entre el servicio público y la lesión y, en su caso, valoración del daño, cuantía y modo de indemnización.
+13|b|Art. 91.3 LPAC: seis meses desde el inicio sin resolución expresa notificada ni acuerdo formalizado.
+14|a|Art. 92 LPAC: el Ministro respectivo o el Consejo de Ministros (en los casos del art. 32.3 LRJSP o cuando una ley lo disponga).
+15|d|Art. 92 LPAC: las normas de su régimen jurídico «podrán establecer» los órganos que resuelven; en su defecto se aplica este artículo.
+16|b|Art. 93 LPAC: la Administración puede desistir motivadamente, en los supuestos y con los requisitos de las leyes.
+17|c|Art. 94.1 LPAC: puede desistir siempre y renunciar a sus derechos cuando no lo prohíba el ordenamiento jurídico.
+18|c|Art. 94.2 LPAC: solo afecta a quienes lo hayan formulado.
+19|a|Art. 94.3 LPAC: tanto el desistimiento como la renuncia, por cualquier medio que permita su constancia y con las firmas que correspondan.
+20|b|Art. 94.4 LPAC: diez días desde que los terceros interesados fueron notificados del desistimiento o renuncia.

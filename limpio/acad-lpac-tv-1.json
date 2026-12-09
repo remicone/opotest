@@ -19,7 +19,7 @@
     "tras la finalización de la vía administrativa, únicamente a solicitud de interesado, y previo dictamen favorable del Consejo de Estado u órgano consultivo equivalente de la Comunidad Autónoma, si lo hubiere"
    ],
    "c": 1,
-   "e": "Respuesta según la plantilla de la academia. Base: art. 106.1 de la LPAC."
+   "e": "Art. 106.1 LPAC: «en cualquier momento», de oficio o a solicitud del interesado, con dictamen favorable del Consejo de Estado u órgano consultivo autonómico."
   },
   {
    "n": "2",
@@ -32,7 +32,7 @@
     "en cualquier momento, de oficio, y únicamente a través de un procedimiento extraordinario, previo dictamen favorable del Consejo de Estado u órgano consultivo equivalente"
    ],
    "c": 2,
-   "e": "Respuesta según la plantilla de la academia. Base: art. 106.2 de la LPAC."
+   "e": "Art. 106.2 LPAC: las disposiciones nulas (art. 47.2) se declaran solo de oficio, en cualquier momento y con dictamen favorable del órgano consultivo."
   },
   {
    "n": "3",
@@ -45,7 +45,7 @@
     "las mismas se basen en alguna de las causas de nulidad del artículo 47.2 o carezcan manifiestamente de fundamento, así como en el supuesto de que se hubieran desestimado en cuanto al fondo otras solicitudes sustancialmente iguales, sin necesidad de recabar Dictamen del Consejo de Estado u órgano consultivo de la Comunidad Autónoma"
    ],
    "c": 0,
-   "e": "Respuesta según la plantilla de la academia. Base: art. 106.3 de la LPAC."
+   "e": "Art. 106.3 LPAC: inadmisión motivada sin dictamen si la solicitud no se basa en una causa del art. 47.1, carece manifiestamente de fundamento o ya se desestimaron en cuanto al fondo otras sustancialmente iguales."
   },
   {
    "n": "4",
@@ -58,7 +58,7 @@
     "en la misma resolución, las indemnizaciones que deban reconocer a los interesados"
    ],
    "c": 2,
-   "e": "Respuesta según la plantilla de la academia. Base: art. 106.4 de la LPAC."
+   "e": "Art. 106.4 LPAC: «las indemnizaciones que proceda reconocer a los interesados»."
   },
   {
    "n": "5",
@@ -71,7 +71,7 @@
     "producirá la prescripción del mismo"
    ],
    "c": 2,
-   "e": "Respuesta según la plantilla de la academia. Base: art. 106.5 de la LPAC."
+   "e": "Art. 106.5 LPAC: si se inició de oficio, seis meses sin resolver producen la caducidad."
   },
   {
    "n": "6",
@@ -84,7 +84,7 @@
     "se podrá prorrogar por seis meses adicionales"
    ],
    "c": 1,
-   "e": "Respuesta según la plantilla de la academia. Base: art. 106.5 de la LPAC."
+   "e": "Art. 106.5 LPAC: si se inició a solicitud de interesado, se puede entender desestimada por silencio."
   },
   {
    "n": "7",
@@ -97,7 +97,7 @@
     "anulables conforme a lo dispuesto en el artículo 48, previa su declaración de lesividad para el interés público"
    ],
    "c": 3,
-   "e": "Respuesta según la plantilla de la academia. Base: art. 107.1 de la LPAC."
+   "e": "Art. 107.1 LPAC: actos favorables ANULABLES (art. 48), previa declaración de lesividad para el interés público. Los nulos se revisan de oficio por el art. 106."
   },
   {
    "n": "8",
@@ -110,7 +110,7 @@
     "una vez transcurridos seis meses desde la notificación del acto administrativo y exigirá la previa audiencia de cuantos aparezcan como interesados en el mismo"
    ],
    "c": 0,
-   "e": "Respuesta según la plantilla de la academia. Base: art. 107.2 de la LPAC."
+   "e": "Art. 107.2 LPAC: no puede adoptarse pasados cuatro años desde que se DICTÓ el acto, y exige audiencia previa de los interesados."
   },
   {
    "n": "9",
@@ -123,7 +123,7 @@
     "será susceptible de recurso únicamente ante el orden jurisdiccional contencioso-administrativo"
    ],
    "c": 0,
-   "e": "Respuesta según la plantilla de la academia. Base: art. 107.2 de la LPAC."
+   "e": "Art. 107.2 LPAC: no es recurrible, aunque puede notificarse a los interesados a meros efectos informativos."
   },
   {
    "n": "10",
@@ -136,7 +136,7 @@
     "un año"
    ],
    "c": 2,
-   "e": "Respuesta según la plantilla de la academia. Base: art. 107.3 de la LPAC."
+   "e": "Art. 107.3 LPAC: caducidad a los seis meses desde la iniciación."
   },
   {
    "n": "11",
@@ -149,7 +149,7 @@
     "el Consejo de Estado o el órgano consultivo equivalente de la Comunidad Autónoma"
    ],
    "c": 0,
-   "e": "Respuesta según la plantilla de la academia. Base: art. 107.4 de la LPAC."
+   "e": "Art. 107.4 LPAC: el órgano de cada Administración competente en la materia."
   },
   {
    "n": "12",
@@ -162,7 +162,7 @@
     "el Consejo de Estado o, en defecto de éste, por el órgano consultivo equivalente de la Comunidad Autónoma"
    ],
    "c": 0,
-   "e": "Respuesta según la plantilla de la academia. Base: art. 107.5 de la LPAC."
+   "e": "Art. 107.5 LPAC: el Pleno de la Corporación o, en su defecto, el órgano colegiado superior de la entidad."
   },
   {
    "n": "13",
@@ -175,7 +175,7 @@
     "suspender la ejecución del acto, cuando ésta pudiera causar perjuicios de imposible o difícil reparación"
    ],
    "c": 3,
-   "e": "Respuesta según la plantilla de la academia. Base: art. 108 de la LPAC."
+   "e": "Art. 108 LPAC: podrá suspender la ejecución si puede causar perjuicios de imposible o difícil reparación."
   },
   {
    "n": "14",
@@ -188,7 +188,7 @@
     "mientras no haya transcurrido el plazo caducidad del acto administrativo"
    ],
    "c": 2,
-   "e": "Respuesta según la plantilla de la academia. Base: art. 109.1 de la LPAC."
+   "e": "Art. 109.1 LPAC: los actos de gravamen o desfavorables se pueden revocar mientras no haya transcurrido el plazo de prescripción."
   },
   {
    "n": "15",
@@ -201,7 +201,7 @@
     "en cualquier momento, de oficio o a instancia de los interesados"
    ],
    "c": 3,
-   "e": "Respuesta según la plantilla de la academia. Base: art. 109.2 de la LPAC."
+   "e": "Art. 109.2 LPAC: «en cualquier momento», de oficio o a instancia de los interesados."
   },
   {
    "n": "16",
@@ -214,7 +214,7 @@
     "por la caducidad del procedimiento, por el plazo máximo de resolución o por otras circunstancias, su ejercicio resulte contrario a la equidad, a la buena fe, al derecho de los particulares o a las leyes"
    ],
    "c": 1,
-   "e": "Respuesta según la plantilla de la academia. Base: art. 110 de la LPAC."
+   "e": "Art. 110 LPAC: no cabe revisar cuando sea contrario a la equidad, a la buena fe, al derecho de los particulares o a las leyes."
   },
   {
    "n": "17",
@@ -227,7 +227,7 @@
     "el Consejo de Estado"
    ],
    "c": 1,
-   "e": "Respuesta según la plantilla de la academia. Base: art. 111 de la LPAC."
+   "e": "Art. 111.a) LPAC: el Consejo de Ministros, respecto de sus propios actos y de los de los Ministros."
   },
   {
    "n": "18",
@@ -240,7 +240,7 @@
     "el Consejo de Estado"
    ],
    "c": 0,
-   "e": "Respuesta según la plantilla de la academia. Base: art. 111 de la LPAC."
+   "e": "Art. 111.b).1.º LPAC: los Ministros, respecto de los actos de los Secretarios de Estado y de los órganos directivos no dependientes de una Secretaría de Estado."
   },
   {
    "n": "19",
@@ -253,7 +253,7 @@
     "los máximos órganos rectores de los Organismos públicos y entidades de derecho público"
    ],
    "c": 2,
-   "e": "Respuesta según la plantilla de la academia. Base: art. 111 de la LPAC."
+   "e": "Art. 111.c).1.º LPAC: los órganos a los que estén adscritos, respecto de los actos del máximo órgano rector."
   },
   {
    "n": "20",
@@ -266,7 +266,7 @@
     "los Ministros"
    ],
    "c": 1,
-   "e": "Respuesta según la plantilla de la academia. Base: art. 111 de la LPAC."
+   "e": "Art. 111.c).2.º LPAC: los máximos órganos rectores, respecto de los actos de los órganos de ellos dependientes."
   }
  ]
 }

@@ -19,7 +19,7 @@
     "multa coercitiva"
    ],
    "c": 2,
-   "e": "Respuesta según la plantilla de la academia. Base: art. 100.1 de la LPAC."
+   "e": "Es la incorrecta: el art. 100.1 LPAC enumera apremio sobre el patrimonio, ejecución subsidiaria, multa coercitiva y compulsión sobre las personas. El desahucio administrativo no es uno de esos medios."
   },
   {
    "n": "2",
@@ -32,7 +32,7 @@
     "se elegirá el que implique una menor duración del procedimiento"
    ],
    "c": 2,
-   "e": "Respuesta según la plantilla de la academia. Base: art. 100.2 de la LPAC."
+   "e": "Art. 100.2 LPAC: se elegirá el menos restrictivo de la libertad individual."
   },
   {
    "n": "3",
@@ -45,7 +45,7 @@
     "obtener el consentimiento del mismo o, en su defecto, la oportuna autorización judicial"
    ],
    "c": 3,
-   "e": "Respuesta según la plantilla de la academia. Base: art. 100.3 de la LPAC."
+   "e": "Art. 100.3 LPAC: consentimiento del titular o, en su defecto, la oportuna autorización judicial."
   },
   {
    "n": "4",
@@ -58,7 +58,7 @@
     "se seguirá el procedimiento previsto en las normas reguladoras del procedimiento de ejecución subsidiaria"
    ],
    "c": 0,
-   "e": "Respuesta según la plantilla de la academia. Base: art. 101.1 de la LPAC."
+   "e": "Art. 101.1 LPAC: se sigue el procedimiento de apremio."
   },
   {
    "n": "5",
@@ -71,7 +71,7 @@
     "que estuviese prevista en una resolución administrativa firme"
    ],
    "c": 1,
-   "e": "Respuesta según la plantilla de la academia. Base: art. 101.2 de la LPAC."
+   "e": "Art. 101.2 LPAC: no puede imponerse una obligación pecuniaria que no esté establecida con arreglo a una norma de rango legal."
   },
   {
    "n": "6",
@@ -84,7 +84,7 @@
     "que por no ser personalísimos puedan ser realizados por sujeto distinto del obligado"
    ],
    "c": 3,
-   "e": "Respuesta según la plantilla de la academia. Base: art. 102.1 de la LPAC."
+   "e": "Art. 102.1 LPAC: actos que, por no ser personalísimos, puedan ser realizados por sujeto distinto del obligado."
   },
   {
    "n": "7",
@@ -97,7 +97,7 @@
     "por sí o a través de las personas que determine el obligado, a su costa"
    ],
    "c": 2,
-   "e": "Respuesta según la plantilla de la academia. Base: art. 102.2 de la LPAC."
+   "e": "Art. 102.2 LPAC: la Administración lo realiza por sí o a través de las personas que determine, a costa del obligado."
   },
   {
    "n": "8",
@@ -110,7 +110,7 @@
     "será asumido directamente por la Administración Pública"
    ],
    "c": 0,
-   "e": "Respuesta según la plantilla de la academia. Base: art. 102.3 de la LPAC."
+   "e": "Art. 102.3 LPAC: el importe se exige conforme al artículo anterior (101, apremio sobre el patrimonio)."
   },
   {
    "n": "9",
@@ -123,7 +123,7 @@
     "podrá liquidarse de forma definitiva y realizarse antes de la ejecución, a reserva de una liquidación posterior"
    ],
    "c": 2,
-   "e": "Respuesta según la plantilla de la academia. Base: art. 102.4 de la LPAC."
+   "e": "Art. 102.4 LPAC: puede liquidarse de forma provisional y realizarse antes de la ejecución, a reserva de la liquidación definitiva."
   },
   {
    "n": "10",
@@ -136,7 +136,7 @@
     "imponer multas coercitivas, reiteradas por lapsos de tiempo inferiores al necesario para cumplir lo ordenado"
    ],
    "c": 2,
-   "e": "Respuesta según la plantilla de la academia. Base: art. 103.1 de la LPAC."
+   "e": "Art. 103.1 LPAC: multas coercitivas reiteradas por lapsos de tiempo suficientes para cumplir lo ordenado."
   },
   {
    "n": "11",
@@ -149,7 +149,7 @@
     "actos que impliquen exclusivamente el pago de una cantidad líquida"
    ],
    "c": 3,
-   "e": "Respuesta según la plantilla de la academia. Base: art. 103.1 de la LPAC."
+   "e": "Es la incorrecta: el pago de cantidad líquida se ejecuta por apremio sobre el patrimonio (art. 101). Los supuestos de multa coercitiva del art. 103.1 son los de a), b) y c)."
   },
   {
    "n": "12",
@@ -162,7 +162,7 @@
     "es independiente de las sanciones que puedan imponerse con tal carácter y compatible con ellas"
    ],
    "c": 3,
-   "e": "Respuesta según la plantilla de la academia. Base: art. 103.2 de la LPAC."
+   "e": "Art. 103.2 LPAC: es independiente de las sanciones y compatible con ellas."
   },
   {
    "n": "13",
@@ -175,7 +175,7 @@
     "en los casos en que así lo determine el órgano administrativo competente, respetando los derechos reconocidos en la Constitución"
    ],
    "c": 1,
-   "e": "Respuesta según la plantilla de la academia. Base: art. 104.1 de la LPAC."
+   "e": "Art. 104.1 LPAC: cuando la ley lo autorice «expresamente», respetando siempre la dignidad y los derechos constitucionales."
   },
   {
    "n": "14",
@@ -188,7 +188,7 @@
     "deberá resarcir los daños y perjuicios, cuya liquidación y cobro corresponderán exclusivamente a la vía judicial"
    ],
    "c": 1,
-   "e": "Respuesta según la plantilla de la academia. Base: art. 104.2 de la LPAC."
+   "e": "Art. 104.2 LPAC: deberá resarcir los daños y perjuicios, que se liquidan y cobran en vía administrativa."
   },
   {
    "n": "15",
@@ -201,7 +201,7 @@
     "se admitirán a trámite cuando no se haya seguido el procedimiento legalmente establecido"
    ],
    "c": 2,
-   "e": "Respuesta según la plantilla de la academia. Base: art. 105 de la LPAC."
+   "e": "Art. 105 LPAC: no se admitirán a trámite acciones posesorias contra actuaciones administrativas competentes y ajustadas al procedimiento."
   }
  ]
 }

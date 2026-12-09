@@ -1,0 +1,20 @@
+1|b|Art. 106.1 LPAC: «en cualquier momento», de oficio o a solicitud del interesado, con dictamen favorable del Consejo de Estado u órgano consultivo autonómico.
+2|c|Art. 106.2 LPAC: las disposiciones nulas (art. 47.2) se declaran solo de oficio, en cualquier momento y con dictamen favorable del órgano consultivo.
+3|a|Art. 106.3 LPAC: inadmisión motivada sin dictamen si la solicitud no se basa en una causa del art. 47.1, carece manifiestamente de fundamento o ya se desestimaron en cuanto al fondo otras sustancialmente iguales.
+4|c|Art. 106.4 LPAC: «las indemnizaciones que proceda reconocer a los interesados».
+5|c|Art. 106.5 LPAC: si se inició de oficio, seis meses sin resolver producen la caducidad.
+6|b|Art. 106.5 LPAC: si se inició a solicitud de interesado, se puede entender desestimada por silencio.
+7|d|Art. 107.1 LPAC: actos favorables ANULABLES (art. 48), previa declaración de lesividad para el interés público. Los nulos se revisan de oficio por el art. 106.
+8|a|Art. 107.2 LPAC: no puede adoptarse pasados cuatro años desde que se DICTÓ el acto, y exige audiencia previa de los interesados.
+9|a|Art. 107.2 LPAC: no es recurrible, aunque puede notificarse a los interesados a meros efectos informativos.
+10|c|Art. 107.3 LPAC: caducidad a los seis meses desde la iniciación.
+11|a|Art. 107.4 LPAC: el órgano de cada Administración competente en la materia.
+12|a|Art. 107.5 LPAC: el Pleno de la Corporación o, en su defecto, el órgano colegiado superior de la entidad.
+13|d|Art. 108 LPAC: podrá suspender la ejecución si puede causar perjuicios de imposible o difícil reparación.
+14|c|Art. 109.1 LPAC: los actos de gravamen o desfavorables se pueden revocar mientras no haya transcurrido el plazo de prescripción.
+15|d|Art. 109.2 LPAC: «en cualquier momento», de oficio o a instancia de los interesados.
+16|b|Art. 110 LPAC: no cabe revisar cuando sea contrario a la equidad, a la buena fe, al derecho de los particulares o a las leyes.
+17|b|Art. 111.a) LPAC: el Consejo de Ministros, respecto de sus propios actos y de los de los Ministros.
+18|a|Art. 111.b).1.º LPAC: los Ministros, respecto de los actos de los Secretarios de Estado y de los órganos directivos no dependientes de una Secretaría de Estado.
+19|c|Art. 111.c).1.º LPAC: los órganos a los que estén adscritos, respecto de los actos del máximo órgano rector.
+20|b|Art. 111.c).2.º LPAC: los máximos órganos rectores, respecto de los actos de los órganos de ellos dependientes.

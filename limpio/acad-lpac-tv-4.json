@@ -19,7 +19,7 @@
     "en cualquier momento a partir del día siguiente a aquel en que, de acuerdo con su normativa específica, se produzcan los efectos del silencio administrativo"
    ],
    "c": 3,
-   "e": "Respuesta según la plantilla de la academia. Base: art. 122.1 de la LPAC."
+   "e": "Art. 122.1 LPAC: si el acto no es expreso, la alzada cabe en cualquier momento desde el día siguiente a que se produzcan los efectos del silencio."
   },
   {
    "n": "2",
@@ -32,7 +32,7 @@
     "seis meses"
    ],
    "c": 2,
-   "e": "Respuesta según la plantilla de la academia. Base: art. 122.2 de la LPAC."
+   "e": "Art. 122.2 LPAC: tres meses para dictar y notificar la resolución del recurso de alzada."
   },
   {
    "n": "3",
@@ -45,7 +45,7 @@
     "estimado el recurso"
    ],
    "c": 2,
-   "e": "Respuesta según la plantilla de la academia. Base: art. 122.2 de la LPAC."
+   "e": "Art. 122.2 LPAC: se puede entender desestimado, salvo el caso del art. 24.1, tercer párrafo (alzada contra una desestimación por silencio)."
   },
   {
    "n": "4",
@@ -58,7 +58,7 @@
     "no cabrá ningún otro recurso administrativo, sin perjuicio del recurso de reposición"
    ],
    "c": 1,
-   "e": "Respuesta según la plantilla de la academia. Base: art. 122.3 de la LPAC."
+   "e": "Art. 122.3 LPAC: no cabe ningún otro recurso administrativo, salvo el extraordinario de revisión (art. 125.1)."
   },
   {
    "n": "5",
@@ -71,7 +71,7 @@
     "solo pueden recurrirse mediante recurso extraordinario de revisión"
    ],
    "c": 0,
-   "e": "Respuesta según la plantilla de la academia. Base: art. 123.1 de la LPAC."
+   "e": "Art. 123.1 LPAC: reposición potestativa ante el mismo órgano o impugnación directa ante la jurisdicción contencioso-administrativa."
   },
   {
    "n": "6",
@@ -84,7 +84,7 @@
     "sea resuelto tácitamente o se haya producido la desestimación presunta del recurso de reposición interpuesto"
    ],
    "c": 2,
-   "e": "Respuesta según la plantilla de la academia. Base: art. 123.2 de la LPAC."
+   "e": "Art. 123.2 LPAC: no se puede ir al contencioso hasta que la reposición se resuelva expresamente o se desestime de forma presunta."
   },
   {
    "n": "7",
@@ -97,7 +97,7 @@
     "de tres meses, si el acto no fuera expreso"
    ],
    "c": 0,
-   "e": "Respuesta según la plantilla de la academia. Base: art. 124.1 de la LPAC."
+   "e": "Art. 124.1 LPAC: un mes si el acto es expreso."
   },
   {
    "n": "8",
@@ -110,7 +110,7 @@
     "únicamente podrá interponerse recurso contencioso-administrativo, sin perjuicio, en su caso, de la procedencia del recurso extraordinario de revisión"
    ],
    "c": 3,
-   "e": "Respuesta según la plantilla de la academia. Base: art. 124.1 de la LPAC."
+   "e": "Art. 124.1 LPAC: pasado ese plazo, solo cabe el contencioso-administrativo, sin perjuicio del recurso extraordinario de revisión."
   },
   {
    "n": "9",
@@ -123,7 +123,7 @@
     "deberán interponer directamente recurso contencioso-administrativo sin necesidad de agotar la vía administrativa"
    ],
    "c": 1,
-   "e": "Respuesta según la plantilla de la academia. Base: art. 124.1 de la LPAC."
+   "e": "Art. 124.1 LPAC: si el acto no es expreso, en cualquier momento desde el día siguiente a que se produzca el acto presunto."
   },
   {
    "n": "10",
@@ -136,7 +136,7 @@
     "seis meses"
    ],
    "c": 0,
-   "e": "Respuesta según la plantilla de la academia. Base: art. 124.2 de la LPAC."
+   "e": "Art. 124.2 LPAC: un mes para dictar y notificar la resolución del recurso de reposición."
   },
   {
    "n": "11",
@@ -149,7 +149,7 @@
     "no cabrá ningún otro recurso administrativo, salvo el recurso extraordinario de revisión"
    ],
    "c": 0,
-   "e": "Respuesta según la plantilla de la academia. Base: art. 124.3 de la LPAC."
+   "e": "Art. 124.3 LPAC: contra la resolución de un recurso de reposición no puede interponerse de nuevo dicho recurso."
   },
   {
    "n": "12",
@@ -162,7 +162,7 @@
     "podrá interponerse recurso de reposición ante el órgano superior jerárquico"
    ],
    "c": 2,
-   "e": "Respuesta según la plantilla de la academia. Base: art. 125.1 de la LPAC."
+   "e": "Art. 125.1 LPAC: recurso extraordinario de revisión ante el órgano que dictó el acto firme, que también es el competente para resolverlo."
   },
   {
    "n": "13",
@@ -175,7 +175,7 @@
     "al dictarlos se hubiera incurrido en error de hecho, apreciable en la interpretación normativa"
    ],
    "c": 1,
-   "e": "Respuesta según la plantilla de la academia. Base: art. 125.1 de la LPAC."
+   "e": "Art. 125.1.a) LPAC: error de HECHO que resulte de los propios documentos incorporados al expediente."
   },
   {
    "n": "14",
@@ -188,7 +188,7 @@
     "aparezcan documentos posteriores a la resolución, siempre que hayan sido emitidos por órganos judiciales"
    ],
    "c": 2,
-   "e": "Respuesta según la plantilla de la academia. Base: art. 125.1 de la LPAC."
+   "e": "Art. 125.1.b) LPAC: documentos de valor esencial que, aunque sean posteriores, evidencien el error de la resolución."
   },
   {
    "n": "15",
@@ -201,7 +201,7 @@
     "a y b son correctas"
    ],
    "c": 3,
-   "e": "Respuesta según la plantilla de la academia. Base: art. 125.1 de la LPAC."
+   "e": "Art. 125.1.c) y d) LPAC: documentos o testimonios declarados falsos por sentencia firme, y prevaricación, cohecho, violencia, maquinación fraudulenta u otra conducta punible declarada por sentencia firme."
   },
   {
    "n": "16",
@@ -214,7 +214,7 @@
     "dentro del plazo de cuatro años siguientes a la fecha de la notificación de la resolución impugnada"
    ],
    "c": 3,
-   "e": "Respuesta según la plantilla de la academia. Base: art. 125.2 de la LPAC."
+   "e": "Art. 125.2 LPAC: por la causa a), dentro de los cuatro años siguientes a la notificación de la resolución impugnada."
   },
   {
    "n": "17",
@@ -227,7 +227,7 @@
     "de seis meses"
    ],
    "c": 2,
-   "e": "Respuesta según la plantilla de la academia. Base: art. 125.2 de la LPAC."
+   "e": "Art. 125.2 LPAC: en los demás casos, tres meses desde el conocimiento de los documentos o desde la firmeza de la sentencia."
   },
   {
    "n": "18",
@@ -240,7 +240,7 @@
     "cuando el recurso se interponga fuera de plazo o no se ajuste a las formalidades de presentación establecidas en la ley"
    ],
    "c": 1,
-   "e": "Respuesta según la plantilla de la academia. Base: art. 126.1 de la LPAC."
+   "e": "Art. 126.1 LPAC: inadmisión sin dictamen si no se funda en las causas del art. 125.1 o si ya se desestimaron en cuanto al fondo recursos sustancialmente iguales."
   },
   {
    "n": "19",
@@ -253,7 +253,7 @@
     "únicamente sobre el fondo de la cuestión resuelta por el acto recurrido, sin perjuicio de que deba pronunciarse asimismo sobre la procedencia del recurso"
    ],
    "c": 2,
-   "e": "Respuesta según la plantilla de la academia. Base: art. 126.2 de la LPAC."
+   "e": "Art. 126.2 LPAC: se pronuncia no solo sobre la procedencia del recurso, sino también, en su caso, sobre el fondo."
   },
   {
    "n": "20",
@@ -266,7 +266,7 @@
     "seis meses"
    ],
    "c": 2,
-   "e": "Respuesta según la plantilla de la academia. Base: art. 126.3 de la LPAC."
+   "e": "Art. 126.3 LPAC: tres meses sin resolver y notificar, se entiende desestimado y queda expedita la vía contencioso-administrativa."
   }
  ]
 }

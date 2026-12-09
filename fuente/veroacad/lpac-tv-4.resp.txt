@@ -1,0 +1,20 @@
+1|d|Art. 122.1 LPAC: si el acto no es expreso, la alzada cabe en cualquier momento desde el día siguiente a que se produzcan los efectos del silencio.
+2|c|Art. 122.2 LPAC: tres meses para dictar y notificar la resolución del recurso de alzada.
+3|c|Art. 122.2 LPAC: se puede entender desestimado, salvo el caso del art. 24.1, tercer párrafo (alzada contra una desestimación por silencio).
+4|b|Art. 122.3 LPAC: no cabe ningún otro recurso administrativo, salvo el extraordinario de revisión (art. 125.1).
+5|a|Art. 123.1 LPAC: reposición potestativa ante el mismo órgano o impugnación directa ante la jurisdicción contencioso-administrativa.
+6|c|Art. 123.2 LPAC: no se puede ir al contencioso hasta que la reposición se resuelva expresamente o se desestime de forma presunta.
+7|a|Art. 124.1 LPAC: un mes si el acto es expreso.
+8|d|Art. 124.1 LPAC: pasado ese plazo, solo cabe el contencioso-administrativo, sin perjuicio del recurso extraordinario de revisión.
+9|b|Art. 124.1 LPAC: si el acto no es expreso, en cualquier momento desde el día siguiente a que se produzca el acto presunto.
+10|a|Art. 124.2 LPAC: un mes para dictar y notificar la resolución del recurso de reposición.
+11|a|Art. 124.3 LPAC: contra la resolución de un recurso de reposición no puede interponerse de nuevo dicho recurso.
+12|c|Art. 125.1 LPAC: recurso extraordinario de revisión ante el órgano que dictó el acto firme, que también es el competente para resolverlo.
+13|b|Art. 125.1.a) LPAC: error de HECHO que resulte de los propios documentos incorporados al expediente.
+14|c|Art. 125.1.b) LPAC: documentos de valor esencial que, aunque sean posteriores, evidencien el error de la resolución.
+15|d|Art. 125.1.c) y d) LPAC: documentos o testimonios declarados falsos por sentencia firme, y prevaricación, cohecho, violencia, maquinación fraudulenta u otra conducta punible declarada por sentencia firme.
+16|d|Art. 125.2 LPAC: por la causa a), dentro de los cuatro años siguientes a la notificación de la resolución impugnada.
+17|c|Art. 125.2 LPAC: en los demás casos, tres meses desde el conocimiento de los documentos o desde la firmeza de la sentencia.
+18|b|Art. 126.1 LPAC: inadmisión sin dictamen si no se funda en las causas del art. 125.1 o si ya se desestimaron en cuanto al fondo recursos sustancialmente iguales.
+19|c|Art. 126.2 LPAC: se pronuncia no solo sobre la procedencia del recurso, sino también, en su caso, sobre el fondo.
+20|c|Art. 126.3 LPAC: tres meses sin resolver y notificar, se entiende desestimado y queda expedita la vía contencioso-administrativa.

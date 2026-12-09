@@ -1,0 +1,20 @@
+1|a|Art. 117.5 LPAC: la suspensión se publica en el periódico oficial en que se insertó el acto.
+2|d|Art. 118.1 LPAC: plazo no inferior a diez días ni superior a quince para alegar y presentar documentos.
+3|c|Art. 118.1 LPAC: no se tienen en cuenta si, habiendo podido aportarlos en el trámite de alegaciones, el recurrente no lo hizo.
+4|b|Art. 118.1 LPAC: no pueden pedirse pruebas cuya falta de práctica en el procedimiento original sea imputable al interesado.
+5|d|Art. 118.2 LPAC: a los otros interesados se les da traslado del recurso en el mismo plazo, de diez a quince días.
+6|c|Art. 118.3 LPAC: no son documentos nuevos el recurso, los informes y las propuestas, ni los aportados al expediente ANTES de la resolución impugnada.
+7|d|Art. 119.1 LPAC: estimará en todo o en parte, desestimará o declarará la inadmisión.
+8|c|Art. 119.2 LPAC: retroacción al momento del vicio, sin perjuicio de la convalidación (art. 52).
+9|a|Art. 119.3 LPAC: si se resuelven cuestiones no alegadas, se oye antes a los interesados; la resolución es congruente y nunca agrava la situación inicial.
+10|b|Art. 120.1 LPAC: podrá suspender el plazo para resolver hasta que recaiga el pronunciamiento judicial.
+11|c|Art. 120.2 LPAC: el acuerdo de suspensión debe notificarse a los interesados, que pueden recurrirlo.
+12|d|Art. 120.2 LPAC: el recurso de un interesado no afecta a los demás procedimientos suspendidos.
+13|a|Art. 120.3 LPAC: «podrá» resolver sin trámites adicionales, salvo el de audiencia cuando proceda.
+14|b|Art. 121.1 LPAC: si no ponen fin a la vía administrativa, caben en alzada ante el superior jerárquico del que los dictó.
+15|d|Art. 121.1 LPAC: dependen del órgano al que estén adscritos o, en su defecto, del que nombró a su presidente.
+16|b|Art. 121.2 LPAC: ante el órgano que dictó el acto o ante el competente para resolver.
+17|b|Art. 121.2 LPAC: lo remite en diez días con su informe y copia completa y ordenada del expediente.
+18|c|Art. 121.2 LPAC: el titular del órgano que dictó el acto recurrido es el responsable directo.
+19|a|Art. 122.1 LPAC: un mes si el acto es expreso. Si no lo es, en cualquier momento desde que se produzcan los efectos del silencio.
+20|d|Art. 122.1 LPAC: pasado el plazo sin recurrir, la resolución es firme a todos los efectos.

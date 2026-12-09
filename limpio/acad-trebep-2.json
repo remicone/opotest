@@ -19,7 +19,7 @@
     "funcionarios de carrera"
    ],
    "c": 2,
-   "e": "Respuesta según la plantilla de la academia. Base: art. 10.1 del TREBEP."
+   "e": "Art. 10.1 TREBEP: definición de funcionario interino (necesidad y urgencia, carácter temporal, funciones propias de funcionarios de carrera)."
   },
   {
    "n": "2",
@@ -32,7 +32,7 @@
     "igualdad, mérito y capacidad"
    ],
    "c": 0,
-   "e": "Respuesta según la plantilla de la academia. Base: art. 10.2 del TREBEP."
+   "e": "Art. 10.2 TREBEP: igualdad, mérito, capacidad, publicidad y celeridad, con la finalidad de cubrir el puesto de inmediato."
   },
   {
    "n": "3",
@@ -45,7 +45,7 @@
     "todas son correctas"
    ],
    "c": 2,
-   "e": "Respuesta según la plantilla de la academia. Base: art. 10.3 del TREBEP."
+   "e": "Art. 10.3.c) TREBEP: por la finalización del plazo autorizado expresamente recogido en su nombramiento."
   },
   {
    "n": "4",
@@ -58,7 +58,7 @@
     "cuatro años"
    ],
    "c": 2,
-   "e": "Respuesta según la plantilla de la academia. Base: art. 10.4 del TREBEP."
+   "e": "Art. 10.4 TREBEP: transcurridos tres años desde el nombramiento, salvo que el proceso selectivo quede desierto o se haya convocado la plaza dentro de ese plazo."
   },
   {
    "n": "5",
@@ -71,7 +71,7 @@
     "ninguna es correcta"
    ],
    "c": 2,
-   "e": "Respuesta según la plantilla de la academia. Base: art. 11.1 del TREBEP."
+   "e": "Art. 11.1 TREBEP: definición de personal laboral (contrato por escrito, en cualquier modalidad laboral, servicios retribuidos)."
   },
   {
    "n": "6",
@@ -84,7 +84,7 @@
     "funcionario, interino o eventual"
    ],
    "c": 1,
-   "e": "Respuesta según la plantilla de la academia. Base: art. 11.1 del TREBEP."
+   "e": "Art. 11.1 TREBEP: fijo, por tiempo indefinido o temporal."
   },
   {
    "n": "7",
@@ -97,7 +97,7 @@
     "el órgano de contratación según sus necesidades internas"
    ],
    "c": 0,
-   "e": "Respuesta según la plantilla de la academia. Base: art. 11.2 del TREBEP."
+   "e": "Art. 11.2 TREBEP: lo establecen las leyes de Función Pública que desarrollen el Estatuto, respetando el art. 9.2."
   },
   {
    "n": "8",
@@ -110,7 +110,7 @@
     "igualdad, mérito, capacidad, necesidad y urgencia"
    ],
    "c": 1,
-   "e": "Respuesta según la plantilla de la academia. Base: art. 11.3 del TREBEP."
+   "e": "Art. 11.3 TREBEP: igualdad, mérito y capacidad (y, para el temporal, también celeridad)."
   },
   {
    "n": "9",
@@ -123,7 +123,7 @@
     "personal laboral"
    ],
    "c": 2,
-   "e": "Respuesta según la plantilla de la academia. Base: art. 12.1 del TREBEP."
+   "e": "Art. 12.1 TREBEP: definición de personal eventual (confianza o asesoramiento especial, no permanente)."
   },
   {
    "n": "10",
@@ -136,7 +136,7 @@
     "todas son correctas"
    ],
    "c": 3,
-   "e": "Respuesta según la plantilla de la academia. Base: art. 12.2 del TREBEP."
+   "e": "Art. 12.2 TREBEP: las leyes determinan qué órganos de gobierno pueden tenerlo; el número máximo lo fijan esos órganos, y el número y las retribuciones son públicos."
   },
   {
    "n": "11",
@@ -149,7 +149,7 @@
     "por la finalización de la causa que dio lugar a su nombramiento"
    ],
    "c": 1,
-   "e": "Respuesta según la plantilla de la academia. Base: art. 12.3 del TREBEP."
+   "e": "Art. 12.3 TREBEP: cesa en todo caso cuando cesa la autoridad a la que presta la confianza o el asesoramiento."
   },
   {
    "n": "12",
@@ -162,7 +162,7 @@
     "podrá constituir mérito para el acceso a la Función Pública pero no para la promoción interna"
    ],
    "c": 0,
-   "e": "Respuesta según la plantilla de la academia. Base: art. 12.4 del TREBEP."
+   "e": "Art. 12.4 TREBEP: no puede ser mérito para acceder a la Función Pública ni para la promoción interna."
   },
   {
    "n": "13",
@@ -175,7 +175,7 @@
     "el régimen laboral común establecido en el Estatuto de los Trabajadores"
    ],
    "c": 1,
-   "e": "Respuesta según la plantilla de la academia. Base: art. 12.5 del TREBEP."
+   "e": "Art. 12.5 TREBEP: se le aplica, en lo adecuado, el régimen general de los funcionarios de carrera."
   },
   {
    "n": "14",
@@ -188,7 +188,7 @@
     "personal eventual"
    ],
    "c": 2,
-   "e": "Respuesta según la plantilla de la academia. Base: art. 13.1 del TREBEP."
+   "e": "Art. 13.1 TREBEP: definición de personal directivo profesional."
   },
   {
    "n": "15",
@@ -201,7 +201,7 @@
     "a la libertad sindical"
    ],
    "c": 3,
-   "e": "Respuesta según la plantilla de la academia. Base: art. 14 del TREBEP."
+   "e": "Es la incorrecta: la libertad sindical es un derecho individual que se ejerce de forma COLECTIVA (art. 15.a TREBEP). Las demás son derechos individuales del art. 14."
   },
   {
    "n": "16",
@@ -214,7 +214,7 @@
     "a las vacaciones, descansos, permisos y licencias"
    ],
    "c": 2,
-   "e": "Respuesta según la plantilla de la academia. Base: art. 15 del TREBEP."
+   "e": "Art. 15.c) TREBEP: huelga, con la garantía de los servicios esenciales de la comunidad."
   },
   {
    "n": "17",
@@ -227,7 +227,7 @@
     "el personal eventual"
    ],
    "c": 0,
-   "e": "Respuesta según la plantilla de la academia. Base: art. 16.1 del TREBEP."
+   "e": "Art. 16.1 TREBEP: los funcionarios de carrera tienen derecho a la promoción profesional."
   },
   {
    "n": "18",
@@ -240,7 +240,7 @@
     "el conjunto ordenado de oportunidades de progreso y expectativas de objetivo profesional conforme a los principios de igualdad, mérito y capacidad"
    ],
    "c": 1,
-   "e": "Respuesta según la plantilla de la academia. Base: art. 16.2 del TREBEP."
+   "e": "Art. 16.2 TREBEP: definición de carrera profesional."
   },
   {
    "n": "19",
@@ -253,7 +253,7 @@
     "el ascenso desde un cuerpo o escala de un Subgrupo, o Grupo de clasificación profesional en el supuesto de que éste no tenga Subgrupo, a otro superior, de acuerdo con lo dispuesto en el artículo 18"
    ],
    "c": 0,
-   "e": "Respuesta según la plantilla de la academia. Base: art. 16.3 del TREBEP."
+   "e": "Art. 16.3.b) TREBEP: carrera vertical, ascenso en la estructura de puestos por los procedimientos de provisión."
   },
   {
    "n": "20",
@@ -266,7 +266,7 @@
     "el ascenso desde un cuerpo o escala de un Subgrupo, o Grupo de clasificación profesional en el supuesto de que éste no tenga Subgrupo, a otro superior, de acuerdo con lo dispuesto en el artículo 18"
    ],
    "c": 2,
-   "e": "Respuesta según la plantilla de la academia. Base: art. 16.3 del TREBEP."
+   "e": "Art. 16.3.a) TREBEP: carrera horizontal, progresión de grado, categoría o escalón sin cambiar de puesto."
   }
  ]
 }

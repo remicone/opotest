@@ -1,0 +1,15 @@
+1|c|Es la incorrecta: el art. 100.1 LPAC enumera apremio sobre el patrimonio, ejecución subsidiaria, multa coercitiva y compulsión sobre las personas. El desahucio administrativo no es uno de esos medios.
+2|c|Art. 100.2 LPAC: se elegirá el menos restrictivo de la libertad individual.
+3|d|Art. 100.3 LPAC: consentimiento del titular o, en su defecto, la oportuna autorización judicial.
+4|a|Art. 101.1 LPAC: se sigue el procedimiento de apremio.
+5|b|Art. 101.2 LPAC: no puede imponerse una obligación pecuniaria que no esté establecida con arreglo a una norma de rango legal.
+6|d|Art. 102.1 LPAC: actos que, por no ser personalísimos, puedan ser realizados por sujeto distinto del obligado.
+7|c|Art. 102.2 LPAC: la Administración lo realiza por sí o a través de las personas que determine, a costa del obligado.
+8|a|Art. 102.3 LPAC: el importe se exige conforme al artículo anterior (101, apremio sobre el patrimonio).
+9|c|Art. 102.4 LPAC: puede liquidarse de forma provisional y realizarse antes de la ejecución, a reserva de la liquidación definitiva.
+10|c|Art. 103.1 LPAC: multas coercitivas reiteradas por lapsos de tiempo suficientes para cumplir lo ordenado.
+11|d|Es la incorrecta: el pago de cantidad líquida se ejecuta por apremio sobre el patrimonio (art. 101). Los supuestos de multa coercitiva del art. 103.1 son los de a), b) y c).
+12|d|Art. 103.2 LPAC: es independiente de las sanciones y compatible con ellas.
+13|b|Art. 104.1 LPAC: cuando la ley lo autorice «expresamente», respetando siempre la dignidad y los derechos constitucionales.
+14|b|Art. 104.2 LPAC: deberá resarcir los daños y perjuicios, que se liquidan y cobran en vía administrativa.
+15|c|Art. 105 LPAC: no se admitirán a trámite acciones posesorias contra actuaciones administrativas competentes y ajustadas al procedimiento.

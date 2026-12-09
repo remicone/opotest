@@ -1,0 +1,20 @@
+1|c|Art. 10.1 TREBEP: definición de funcionario interino (necesidad y urgencia, carácter temporal, funciones propias de funcionarios de carrera).
+2|a|Art. 10.2 TREBEP: igualdad, mérito, capacidad, publicidad y celeridad, con la finalidad de cubrir el puesto de inmediato.
+3|c|Art. 10.3.c) TREBEP: por la finalización del plazo autorizado expresamente recogido en su nombramiento.
+4|c|Art. 10.4 TREBEP: transcurridos tres años desde el nombramiento, salvo que el proceso selectivo quede desierto o se haya convocado la plaza dentro de ese plazo.
+5|c|Art. 11.1 TREBEP: definición de personal laboral (contrato por escrito, en cualquier modalidad laboral, servicios retribuidos).
+6|b|Art. 11.1 TREBEP: fijo, por tiempo indefinido o temporal.
+7|a|Art. 11.2 TREBEP: lo establecen las leyes de Función Pública que desarrollen el Estatuto, respetando el art. 9.2.
+8|b|Art. 11.3 TREBEP: igualdad, mérito y capacidad (y, para el temporal, también celeridad).
+9|c|Art. 12.1 TREBEP: definición de personal eventual (confianza o asesoramiento especial, no permanente).
+10|d|Art. 12.2 TREBEP: las leyes determinan qué órganos de gobierno pueden tenerlo; el número máximo lo fijan esos órganos, y el número y las retribuciones son públicos.
+11|b|Art. 12.3 TREBEP: cesa en todo caso cuando cesa la autoridad a la que presta la confianza o el asesoramiento.
+12|a|Art. 12.4 TREBEP: no puede ser mérito para acceder a la Función Pública ni para la promoción interna.
+13|b|Art. 12.5 TREBEP: se le aplica, en lo adecuado, el régimen general de los funcionarios de carrera.
+14|c|Art. 13.1 TREBEP: definición de personal directivo profesional.
+15|d|Es la incorrecta: la libertad sindical es un derecho individual que se ejerce de forma COLECTIVA (art. 15.a TREBEP). Las demás son derechos individuales del art. 14.
+16|c|Art. 15.c) TREBEP: huelga, con la garantía de los servicios esenciales de la comunidad.
+17|a|Art. 16.1 TREBEP: los funcionarios de carrera tienen derecho a la promoción profesional.
+18|b|Art. 16.2 TREBEP: definición de carrera profesional.
+19|a|Art. 16.3.b) TREBEP: carrera vertical, ascenso en la estructura de puestos por los procedimientos de provisión.
+20|c|Art. 16.3.a) TREBEP: carrera horizontal, progresión de grado, categoría o escalón sin cambiar de puesto.

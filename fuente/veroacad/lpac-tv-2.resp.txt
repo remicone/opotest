@@ -1,0 +1,20 @@
+1|d|Art. 112.1 LPAC: contra resoluciones y actos de trámite cualificados caben los recursos de alzada y potestativo de reposición, fundados en cualquier motivo de nulidad o anulabilidad (arts. 47 y 48).
+2|b|Art. 112.2 LPAC: impugnación, reclamación, conciliación, mediación y arbitraje ante órganos colegiados o comisiones específicas no sometidas a instrucciones jerárquicas.
+3|d|Art. 112.3 LPAC: contra las disposiciones administrativas de carácter general no cabe recurso en vía administrativa.
+4|b|Art. 112.3 LPAC: los recursos fundados solo en la nulidad de una disposición general pueden interponerse directamente ante el órgano que la dictó.
+5|a|Art. 112.4 LPAC: las reclamaciones económico-administrativas se rigen por su legislación específica.
+6|b|Art. 113 LPAC: contra actos firmes solo cabe el recurso extraordinario de revisión, en los casos del art. 125.1.
+7|b|Art. 114.1.a) LPAC: ponen fin a la vía administrativa las resoluciones de los recursos de alzada.
+8|c|Es la incorrecta: las resoluciones sancionadoras no figuran en el art. 114.1 LPAC. Sí figuran la resolución del procedimiento complementario del art. 90.4 y las demás de a), b) y d).
+9|d|Art. 114.1.e), f) y g) LPAC: responsabilidad patrimonial, procedimiento complementario sancionador del art. 90.4 y las que disponga una norma legal o reglamentaria.
+10|a|Art. 114.2.a) LPAC. La b) falla porque son los Ministros y Secretarios de Estado, y la c) porque es el nivel de Director general o superior, no Jefe de Servicio.
+11|d|Es la incorrecta: el art. 115.1.d) LPAC habla del «órgano, centro o unidad administrativa» al que se dirige y su código de identificación, no de un órgano superior o unidad central.
+12|c|Art. 115.2 LPAC: no es obstáculo para tramitarlo, siempre que se deduzca su verdadero carácter.
+13|a|Art. 115.3 LPAC: no pueden alegarlos quienes los hubieren causado.
+14|b|Es la incorrecta: la causa de inadmisión del art. 116.c) LPAC es tratarse de un acto NO susceptible de recurso.
+15|a|Art. 117.1 LPAC: salvo disposición en contrario, el recurso no suspende la ejecución.
+16|d|Art. 117.2 LPAC: perjuicios de imposible o difícil reparación, o impugnación fundada en una causa de nulidad del art. 47.1.
+17|a|Art. 117.3 LPAC: se entiende suspendida si en un mes desde la entrada de la solicitud no se dicta y notifica resolución expresa.
+18|c|Art. 117.4 LPAC: pueden adoptarse las medidas cautelares necesarias para proteger el interés público o de terceros y la eficacia del acto.
+19|b|Art. 117.4 LPAC: si el interesado lo pidió antes, existe medida cautelar y sus efectos se extienden a la vía contencioso-administrativa.
+20|d|Art. 117.4 LPAC: si interpone recurso contencioso-administrativo pidiendo la suspensión, esta se mantiene hasta el pronunciamiento judicial.
