@@ -7,5 +7,5 @@ Formato .md: cabecera `titulo:` y `temas: A; B` (nombres exactos de q.t), intro 
 Para escribir una ficha: `node <scratchpad>/dump.mjs "Tema|Otro tema" 120` vuelca enunciado → correcta | explicación;
 comprobar a qué sección iría cada pregunta: `node <scratchpad>/secc.mjs <id>` (ninguna ≤ 10 %).
 
-HECHAS: carpinteria, fontaneria, ofimatica, electricidad, albanileria (+ Pintura), prevencion, incendios, programacion, redes, sistemas, bases-de-datos.
-PENDIENTES por nº de preguntas: Seguridad (TAI), Atención al ciudadano, Medio ambiente y residuos, Instalaciones térmicas (RITE) + Calefacción y climatización + Gas, Iluminación, Hardware y CPD, Urbanismo, Tráfico, Sonido e imagen, Cerrajería (+ y soldadura), Alta tensión, Archivo, Psicotécnicos, Virtualización y cloud, Energías renovables, Ascensores…
+HECHAS: carpinteria, fontaneria, ofimatica, electricidad, albanileria (+ Pintura), prevencion, incendios, programacion, redes, sistemas, bases-de-datos, seguridad (+ virtualización), climatizacion (RITE, gas, renovables, eficiencia), atencion (+ archivo), medioambiente, iluminacion, hardware.
+PENDIENTES: Urbanismo, Tráfico, Sonido e imagen, Cerrajería (+ y soldadura), Alta tensión, Psicotécnicos, Actividades y espectáculos, Ascensores y alarmas, Protección civil, Mantenimiento…
