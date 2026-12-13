@@ -4,33 +4,118 @@ temas: Urbanismo; Actividades y espectáculos; Tráfico; Protección civil y eme
 ---
 Ley de Urbanismo de Aragón (TRLUA) y PGOU de Zaragoza, licencias de actividad, ingeniería de tráfico y autoprotección.
 
-## Urbanismo: normas y planes
-- Estatal: **RDL 7/2015**, Ley de Suelo y Rehabilitación Urbana; situaciones básicas: **suelo rural y suelo urbanizado**. Aragón: **TRLUA, Decreto Legislativo 1/2014**; ordenación del territorio: DL 2/2015.
-- Principios del TRLUA: entre otros, **participación ciudadana**.
-- **Plan General de Ordenación Urbana (PGOU)**: **clasifica** el suelo en **urbano** (consolidado y no consolidado), **urbanizable** (delimitado y no delimitado) y **no urbanizable** (genérico y especial).
-- **Plan parcial**: desarrolla el plan general con la ordenación detallada de un sector. **Plan especial**: actuaciones concretas (protección, infraestructuras, reforma interior). **Estudio de detalle**: alineaciones, rasantes y volúmenes. **Proyecto de urbanización**: proyecto de **obras** para ejecutar el planeamiento (no cambia la ordenación).
-- **Edificabilidad**: m² de techo / m² de suelo. **Informe de evaluación del edificio (IEE)**: conservación, accesibilidad y eficiencia energética.
+## Urbanismo: qué norma manda
+- **Aragón**: **Decreto Legislativo 1/2014**, texto refundido de la Ley de Urbanismo de Aragón (**TRLUA**). {#u-trlua}
+- **Estado**: RDLeg 7/2015, Ley de Suelo y Rehabilitación Urbana. Su **Título I** son las **condiciones básicas de la igualdad en los derechos y deberes constitucionales**. {#u-titulo1}
+- La ley estatal solo distingue **dos situaciones del suelo: rural y urbanizado**. {#u-situ}
+- **Ordenación del Territorio de Aragón** (DL 2/2015): la organización está en el **Título I**. {#u-terr}
+- **Objeto del TRLUA**: regular la actividad urbanística y el régimen del suelo. **No es su objeto «establecer condiciones de calidad de vida equivalentes»**; eso es ordenación del territorio. {#u-objeto}
+- **Principio de la actividad urbanística**: **participación ciudadana**. {#u-princ}
+
+## Clases de suelo
+- **Las tres clases**: **urbano, urbanizable y no urbanizable**. {#k-tres}
+- Las clases de suelo las establece **el Plan General de Ordenación Urbana**; ningún otro plan clasifica suelo. {#k-pgou}
+- **Urbano**: **consolidado y no consolidado**. {#k-urbano}
+- **Urbanizable**: delimitado y no delimitado.
+- **No urbanizable genérico**: **el que el plan general clasifica así como clase residual**. El especial es el protegido o con riesgos. {#k-generico}
+- **Urbano no consolidado**: el plan general puede ordenarlo al detalle o remitirlo a otro planeamiento. **Es falso que «siempre» fije la ordenación pormenorizada**. {#k-nocons}
+- **Edificabilidad**: **m² de techo por m² de suelo**. {#k-edif}
+
+## Planes y proyectos
+- **Plan General**: lo aprueba definitivamente **el Consejo Provincial de Urbanismo**. {#p-aprob}
+- **Plan parcial**: **desarrolla el plan general con la ordenación pormenorizada de sectores enteros, en urbano no consolidado y urbanizable**. {#p-parcial}
+- Documentos del plan parcial: memoria, planos, normas, plan de etapas, documentación ambiental. **No lleva la memoria económica de los conjuntos de interés cultural**. {#p-parcdoc}
+- **Reserva para espacios libres en sectores industriales o terciarios**: **8 %** de la superficie. {#p-8}
+- **Plan especial**: **contiene las determinaciones necesarias para desarrollar las directrices o el plan general o, en su defecto, las propias de su finalidad**. {#p-especial}
+- Una finalidad del plan especial: **desarrollar los sistemas generales**. No puede clasificar suelo. {#p-sistemas}
+- **Plan especial de reforma interior**: **actuaciones integradas en suelo ya edificado, para descongestionar, renovar usos, crear dotaciones o sanear barrios**. {#p-reforma}
+- **Estudio de detalle**: **concreta alineaciones, rasantes y volúmenes**. {#p-detalle}
+- **Proyecto de urbanización**: **proyecto de obras que hace posible la ejecución material del planeamiento**. {#p-urban}
+- **No puede modificar el planeamiento** y se tramita como los estudios de detalle. {#p-urbtram}
+- **Actuaciones aisladas**: se gestionan con **proyectos de obras ordinarias**. {#p-aislada}
 
 ## Licencias urbanísticas
-- Sujetos a licencia: obras de edificación, construcción e implantación de nueva planta, ampliación, demolición… (otros actos: **declaración responsable** o comunicación previa, arts. 226-227 TRLUA). Las otorga el **Alcalde**.
-- Se otorgan **salvo el derecho de propiedad y sin perjuicio de terceros**.
-- **Licencia de primera ocupación / inicio de actividad**: comprobar que lo ejecutado se ajusta a la licencia.
+- **Quién la da** (art. 226 TRLUA): **el Alcalde**. {#l-alcalde}
+- **Cómo se otorga**: **salvo el derecho de propiedad y sin perjuicio de terceros**. {#l-terceros}
+- **Necesitan licencia** (art. 226): **obras de nueva planta, salvo las de declaración responsable**. {#l-nueva}
+- También necesitan licencia **los movimientos de tierras, parcelaciones y las obras pequeñas si son de uso residencial**. {#l-tipos}
+- **Declaración responsable** (art. 227): **nueva planta de escasa entidad y sencillez técnica, sin uso residencial ni público y en una sola planta**. {#l-declar}
+- **Suspender licencias** para estudiar un cambio de planes: **el Ayuntamiento Pleno**. {#l-suspen}
+- **Primera ocupación**: **comprueba que la obra se ajusta a la licencia y se puede usar**. {#l-ocupa}
+- **Informe de evaluación del edificio (IEE)**: **conservación, accesibilidad y certificación energética**. {#l-iee}
 
-## Actividades y espectáculos
-- **Ley 11/2014** de prevención y protección ambiental de Aragón: **licencia ambiental de actividades clasificadas** (molestas, insalubres, nocivas, peligrosas; anexo V, p. ej. **bares musicales**); las de menor impacto (anexo VI, p. ej. **oficinas**) no la necesitan. Modificación sustancial: art. 74. AAI para grandes instalaciones (anexo IV).
-- **Ley 11/2005** de espectáculos públicos, actividades recreativas y establecimientos públicos de Aragón; catálogo en el **Decreto 143/2018**.
-- Zaragoza: ordenanza de **distancias mínimas y zonas saturadas** para actividades reguladas (bares, discotecas).
-- Evaluación ambiental estatal: **Ley 21/2013**.
+## Normas del PGOU de Zaragoza
+- **Tendidos aéreos** (arts. 2.5.8 y 2.5.9): **prohibidos con carácter permanente si usan los edificios como soporte**. {#z-aereo}
+- El Ayuntamiento **puede autorizar a precario tramos provisionales**. Las conducciones al aire libre van por fachadas interiores. {#z-precario}
+- **Suelo no urbanizable**: **título sexto** de las Normas Urbanísticas. {#z-sexto}
+- **Zona A-1, grado 2**: industrias, talleres y almacenes **en planta baja, hasta 400 m² y 20 CV**. {#z-a1}
+- **Usos productivos en urbano consolidado**: zonas **AG6**. {#z-ag6}
 
-## Tráfico y movilidad
-- **RDL 6/2015**: Ley sobre Tráfico; **RD 1428/2003**: Reglamento General de Circulación. Vías urbanas de un carril por sentido: **30 km/h** (reforma de 2021); plataforma única 20 km/h; dos o más carriles por sentido 50 km/h.
-- **IMD**: vehículos que pasan por una sección en un año / 365 (**vehículos/día**). **Intensidad**: vehículos/hora. **Densidad**: vehículos/km de carril. **Capacidad**: intensidad máxima. Hora de proyecto: la **30.ª hora** del año.
-- **Niveles de servicio** (HCM): de **A** (circulación libre) a **F** (flujo forzado, congestión).
-- Semáforos: **fase** (combinación de indicaciones que da paso a unos movimientos), **ciclo** (suma de todas las fases), **tiempo de despeje**; **actuado** (según la demanda detectada por espiras o pulsadores); **onda verde** (coordinando desfases); regulador centralizado.
-- **Glorieta**: prioridad de los que circulan por el anillo.
-- Señalización: **8.1-IC** vertical (advertencia de peligro, reglamentación, indicación), **8.2-IC** marcas viales, **8.3-IC** obras. Distintivo **ECO**: híbridos no enchufables, gas y enchufables con poca autonomía. **PMUS**: plan de movilidad urbana sostenible.
+## Licencias ambientales de actividad (Ley 11/2014 de Aragón)
+- **Finalidad de la licencia de actividades clasificadas** (art. 73): **prevenir y reducir en origen las emisiones, y comprobar que se adecua a las ordenanzas**. Las dos. {#a-73}
+- **Modificación sustancial**: **artículo 74**. {#a-74}
+- **Necesitan licencia**: por ejemplo, los **bares musicales**. {#a-bares}
+- **La hostelería del epígrafe II.2 no está exenta**. {#a-hostel}
+- **Oficinas**: **no la necesitan**; están en la lista de actividades exentas. {#a-ofic}
+- **Autorización ambiental integrada (AAI)** en Aragón: actividades **del anejo IV, grandes instalaciones industriales y ganaderas**. {#a-aai}
+- En la norma estatal: **instalaciones del anexo de prevención y control integrados de la contaminación**. {#a-ippc}
+- **Antes de pedir la AAI**: se solicita al ayuntamiento un **informe de compatibilidad urbanística**. La tramita el INAGA. {#a-compat}
+- **Licencia de inicio de actividad**: **verifica que lo ejecutado se ajusta a la licencia y a las medidas correctoras**. {#a-inicio}
+- **Evaluación ambiental estatal**: **Ley 21/2013**. {#a-21}
+
+## Espectáculos y bares en Aragón
+- **Ley 11/2005, de 28 de diciembre**: espectáculos públicos, actividades recreativas y establecimientos públicos. {#e-11}
+- **Catálogo**: **Decreto 143/2018**. {#e-143}
+- **Actividad recreativa**: el público acude **a participar en ella o a recibir servicios de ocio**. En el espectáculo, presencia. {#e-recrea}
+- **Aparato de música** (art. 4 de la ordenanza de distancias): más de **75 dB(A) medidos a 3 metros** de los altavoces. {#e-75}
+- **Cafetería y restaurante sin música, o hasta 75 dB(A)**: **ninguna distancia mínima** entre ellos. {#e-dist}
+- **Bar con música de 82 dB(A)**: aislamiento de **63 dB (D125 de 57) y de 36 dB en fachada (D125 de 30)**. {#e-63}
+
+## Tráfico: normas, límites y ordenanza
+- **Ley de Tráfico**: **RDLeg 6/2015**. {#t-ley}
+- **Reglamento General de Circulación**: **RD 1428/2003**. {#t-rgc}
+- **Velocidad en ciudad**: plataforma única, 20 km/h; **un carril por sentido, 30**; dos o más, 50. {#t-30}
+- **Señales verticales** (Norma 8.1-IC): **advertencia de peligro, reglamentación e indicación**. {#t-81}
+- **Marcas viales**: Norma **8.2-IC**. Obras: 8.3-IC. {#t-82}
+- **Distintivo ECO**: **híbridos no enchufables, de gas y enchufables con menos de 40 km de autonomía eléctrica**. {#t-eco}
+- **Plan de movilidad urbana sostenible (PMUS)**: **actuaciones para desplazarse de forma más sostenible**. {#t-pmus}
+- **Ordenanza de Zaragoza, prohibido parar**: en **las zonas exclusivas del transporte público urbano**. {#t-parar}
+- **Calle de tráfico restringido**: **limita los vehículos a una minoría y no limita a los peatones**. {#t-restr}
+- **Estacionamiento limitado**: **tres modalidades: rotación (ESRO), residentes (ESRE) y combinado**. {#t-esro}
+- **Vehículos de más de 12,5 t**: circulan por zonas prohibidas con **permiso anual o diario**. {#t-125}
+- **Zonas 30**: el peatón puede cruzar **fuera de las zonas señalizadas, si lo hace sin riesgo**. {#t-zona30}
+
+## Ingeniería de tráfico
+- **IMD**: **total de vehículos que pasan por una sección en un año, dividido por 365**. {#i-imd}
+- La IMD se expresa en **vehículos/día**. {#i-vehdia}
+- **Densidad**: **vehículos por kilómetro de carril**. Intensidad: vehículos por hora. {#i-dens}
+- **Capacidad**: **intensidad máxima que puede pasar por una sección en un periodo**. {#i-capac}
+- **Velocidad media local**: **media aritmética de las velocidades de los vehículos que atraviesan una sección**. {#i-vmedia}
+- **Hora de proyecto**: **la trigésima hora de más intensidad del año**. {#i-30h}
+- **24 × intensidad de la hora máxima / IMD**: **mayor o igual a 1**, porque la hora punta supera a la media. {#i-24}
+- **Tráfico uniforme todo el año**: lo favorece **el carácter industrial de la zona**. {#i-indus}
+- **Niveles de servicio**: **de la A a la F**. {#i-af}
+- **Nivel A**: **circulación libre, muy baja densidad**. F es congestión. {#i-a}
+- **En una intersección**, el nivel depende del **índice de congestión**, según la plantilla. {#i-congest}
+- **Glorieta**: **prioridad de quien circula por el anillo**. {#i-glor}
+
+## Semáforos
+- **Fase**: **combinación de indicaciones que permite uno o varios movimientos a la vez**. {#s-fase}
+- **Ciclo**: **tiempo de una secuencia completa de todas las fases**. {#s-ciclo}
+- **Tiempo de despeje**: **deja salir a los que ya han entrado antes de dar verde a otros**. {#s-despeje}
+- **Semáforo actuado**: **ajusta sus tiempos a la demanda detectada**. {#s-actuado}
+- **Onda verde**: **semáforos coordinados ajustando el desfase**. {#s-onda}
+- **Regulador centralizado**: **controla y coordina los semáforos a distancia**. {#s-central}
 
 ## Protección civil y autoprotección
-- **Ley 17/2015** del Sistema Nacional de Protección Civil; Aragón: **Ley 30/2002**; plan territorial **PLATEAR**. El plan municipal (PEMU, en Zaragoza **PEMZ**) se integra en el territorial. **112**: emergencias en toda la UE.
-- **Riesgo**: probabilidad de que ocurra un suceso con consecuencias negativas.
-- **Norma Básica de Autoprotección, RD 393/2007**: los titulares de las actividades de su anexo elaboran un **Plan de Autoprotección** (prevenir y controlar riesgos y dar respuesta a emergencias). **Simulacro una vez al año**; revisión del plan como máximo **cada 3 años**.
+- **Ley 17/2015**: Sistema Nacional de Protección Civil. {#v-17}
+- **Aragón**: **Ley 30/2002, de 17 de diciembre**. {#v-30}
+- **PLATEAR**: plan territorial de protección civil de Aragón. {#v-platear}
+- El plan municipal se integra **en el plan territorial de la comunidad autónoma**. {#v-pemu}
+- **Riesgo** (plan de Zaragoza, PEMZ): **probabilidad de que ocurra un suceso con consecuencias negativas**. {#v-riesgo}
+- **112**: emergencias en toda la Unión Europea. {#v-112}
+- **RD 393/2007**, Norma Básica de Autoprotección: los titulares de las actividades del anexo I elaboran un **Plan de Autoprotección**. {#v-plan}
+- **Objeto del plan**: **prevenir y controlar los riesgos y dar respuesta a las emergencias**. {#v-objeto}
+- **La Norma Básica de Autoprotección se aplica** a **las actividades del anexo I, y de forma supletoria a las que tienen normativa propia**. {#v-ambito}
+- **Simulacro**: al menos **una vez al año**. {#v-simul}
+- **Revisión del plan**: en un plazo **no superior a tres años**. {#v-revis}

@@ -5,37 +5,55 @@ temas: Iluminación; Supuesto · Alumbrado exterior
 Magnitudes fotométricas, color y calidad de la luz, lámparas, alumbrado interior (UNE-EN 12464-1, CTE DB-HE 3) y alumbrado exterior (RD 1890/2008).
 
 ## Magnitudes y unidades
-| Magnitud | Símbolo | Unidad |
+| Magnitud | Qué es | Símbolo y unidad |
 |---|---|---|
-| Flujo luminoso | **Φ** | **Lumen** (lm) |
-| Intensidad luminosa | I | **Candela** (cd) |
-| Iluminancia | E | **Lux** (lm/m²) |
-| Luminancia (sensación de brillo) | L | **cd/m²** |
-| Eficacia luminosa | — | **lm/W** |
-- **E = Φ / S**: 10.000 lm sobre 100 m² = 100 lux. **Ley de la inversa del cuadrado**: la iluminancia baja con el cuadrado de la distancia.
-- **Factor de mantenimiento**: depreciación del flujo y ensuciamiento.
+| Flujo luminoso | Toda la luz que emite la fuente | **Φ**, en lúmenes (lm) | {#m-flujo}
+| Intensidad luminosa | Luz en una dirección | I, en **candelas (cd)** | {#m-inten}
+| Iluminancia | **Flujo que incide por unidad de superficie** | E, en **lux** (lm/m²) | {#m-ilum}
+| Luminancia | Sensación de brillo de una superficie | L, en **cd/m²** | {#m-lumin}
+| Eficacia o rendimiento luminoso | Luz que se obtiene por cada vatio | **lm/W** | {#m-efic}
+- La iluminancia va en **lux** tanto si es horizontal como **vertical**. {#m-vert}
+- **E = Φ / S**. 10.000 lm sobre 100 m² = **100 lux**. {#m-100lux}
+- **Ley de la inversa del cuadrado**: la iluminancia es **inversamente proporcional al cuadrado de la distancia**. Al doble de distancia, la cuarta parte. {#m-inversa}
+- **Factor de mantenimiento**: cuenta **la depreciación del flujo de las lámparas y la suciedad de las luminarias**. {#m-mant}
 
 ## Color y calidad de la luz
-- **Temperatura de color**: cálida **2.700-3.000 K**; **neutra 4.000 K**; fría 5.000-6.500 K.
-- **IRC (Ra)**: fidelidad en la reproducción de los colores (0-100; ≥ 80 en interiores de trabajo).
-- Código de lámparas **«930», «840»**: la 1.ª cifra es el **IRC** (9 = 90 o más; 8 = 80) y las dos siguientes, la temperatura (30 = 3.000 K; 40 = 4.000 K). Para reponer, se mezclan las de la misma temperatura de color.
-- **UGR**: deslumbramiento molesto en interiores (oficinas y aulas < 19). En vías: **TI** (incremento de umbral).
+- **Temperatura de color cálida**: **2.700-3.000 K**. {#c-calida}
+- **Neutra**: **4.000 K**. Fría: 5.000-6.500 K. {#c-neutra}
+- **Índice de reproducción cromática (IRC o Ra)**: **con qué fidelidad reproduce la fuente los colores frente a una referencia**. Va de 0 a 100. {#c-irc}
+- **Código de los fluorescentes** («930», «840»): la **primera cifra es el IRC** (9 = 90 o más; 8 = 80). {#c-930}
+- En un fluorescente, las **dos últimas cifras son la temperatura**: 40 = 4.000 K, 30 = 3.000 K. Si faltan tubos, se mezclan los de **igual temperatura: 940 con 840**. {#c-mezcla}
+- **UGR**: índice de **deslumbramiento molesto en interiores**. {#c-ugr}
+- **UGR alto**: **deslumbra y baja el confort visual**. {#c-ugralto}
+- **TI (incremento de umbral)**: deslumbramiento **en alumbrado vial**. {#c-ti}
 
-## Lámparas
-- **LED**: más de 100 lm/W, encendido instantáneo, buen IRC, regulable; necesita driver. Al cambiar fluorescentes por tubos LED, recablear la luminaria (quitar reactancia y cebador).
-- Fluorescentes: mercurio a baja presión y polvos de **fósforo** (tri o pentafósforos). Sodio de alta presión: luz amarilla, mal IRC (se sustituye por LED).
-- Casquillos: Edison **E27/E14**, bayoneta B15d/B22d, bipin **G13** (tubos T8), G53, GU10.
+## Lámparas y casquillos
+- **LED en lugar de sodio de alta presión**: **más eficacia, mejor IRC, encendido instantáneo y regulable**. {#l-led}
+- **Cambiar fluorescentes por tubos LED**: **recablear la luminaria** (quitar reactancia y cebador) y después poner los tubos. {#l-recab}
+- **Dentro de un fluorescente**: vapor de mercurio, gas inerte y recubrimiento de **trifósforos o pentafósforos**. {#l-penta}
+- **Casquillos que existen**: E27, E14, B15d, B22d, G13, G53, GU10. **«B22t» no existe**. {#l-b22t}
 
 ## Alumbrado interior
-- **UNE-EN 12464-1**: oficinas (escribir, leer) **500 lux**, UGR < 19, IRC ≥ 80. Aulas: 4.000 K e IRC 80-85 con UGR 19.
-- **CTE DB-HE 3**: **VEEI** = P · 100 / (S · Em), valor de eficiencia energética de la instalación (W/m² por cada 100 lux).
-- **Emergencia** (CTE DB-SUA 4): **1 lux** en recorridos de evacuación; 5 lux en equipos de incendios y cuadros.
-- Ámbito laboral (RD 486/1997): 100 / 200 / 500 / 1.000 lux según exigencia visual.
+- **Oficinas, escribir y leer** (UNE-EN 12464-1): **500 lux**, UGR ≤ 19 y Ra ≥ 80. {#i-500}
+- **Aulas con UGR 19**: **luz neutra de 4.000 K e IRC de 80 o más**. {#i-aula}
+- **VEEI** (CTE DB-HE 3): **eficiencia de la instalación, en W/m² por cada 100 lux**. VEEI = P × 100 / (S × Em). {#i-veei}
+- **Emergencia** (CTE DB-SUA 4): **1 lux** en el eje de los recorridos de evacuación; 5 lux en equipos de seguridad y cuadros. {#i-emer}
 
 ## Alumbrado exterior (RD 1890/2008)
-- Reglamento de eficiencia energética en alumbrado exterior con ITC-EA-01 a 07.
-- **Eficiencia energética** = (superficie iluminada × iluminancia media en servicio) / potencia. Calificación **de A a G** (índice de eficiencia).
-- Zonas de protección contra la **contaminación luminosa**: **E1** (entornos oscuros: espacios naturales), E2, E3, E4 (centros urbanos). **FHS** (flujo hemisférico superior, luz hacia el cielo): en **E3 < 15 %**.
-- Encendido y apagado con **reloj astronómico** (o célula); **regulación de flujo** a ciertas horas para ahorrar.
-- Inspecciones periódicas: cada **5 años** si P > 5 kW.
-- Supuestos de alumbrado vial: cálculo manual de luminancia con el **método de los nueve puntos**; comprobación en calzada con **luminancímetro**; calzadas anchas para la altura del báculo: disposición **bilateral al tresbolillo** o pareada.
+- **Objeto**: **eficiencia y ahorro con menos emisiones, y limitar el resplandor nocturno y la luz intrusa**. Las dos cosas. No fija niveles mínimos de luz. {#x-objeto}
+- **Eficiencia energética**: **superficie × iluminancia media en servicio / potencia activa total instalada** (ε = S × Em / P). {#x-efic}
+- **La eficiencia mínima** en vial funcional depende de **la iluminancia media en servicio**. {#x-min}
+- **Calificación energética**: letras **de la A a la G**. {#x-ag}
+- **Zona E1**: **entornos oscuros**, como observatorios y espacios naturales. E2, brillo bajo; E3, medio; E4, alto. {#x-e1}
+- **FHS**: **flujo hemisférico superior, la luz que va por encima de la horizontal**. {#x-fhs}
+- Límite de FHS: E1, 1 %; E2, 5 %; **E3, 15 %**; E4, 25 %. {#x-e3}
+- **Más de 5 kW, encendido**: con **reloj astronómico** o sistema equivalente. {#x-reloj}
+- **Más de 5 kW, inspección**: **cada 5 años**. {#x-5a}
+- **Regular el flujo** de madrugada: **ahorra energía sin perder un nivel adecuado**. {#x-regul}
+
+## Alumbrado vial: cálculo e instalación
+- **Calzada ancha para la altura del báculo**: **bilateral al tresbolillo**, a ambos lados y alternados. {#v-tresb}
+- **Comprobar los niveles en la calzada**: **luminancímetro**, porque se proyecta por luminancia. {#v-lumi}
+- **Cálculo manual de luminancia y uniformidad**: **método de los nueve puntos**. {#v-nueve}
+- **Conductores** (ITC-BT-09): 6 mm² es la sección mínima en redes subterráneas; **no se exige baja emisión de humos ni canalización blindada**. {#v-cond}
+- **Tierra del báculo**: conductor de cobre de **16 mm²**. {#v-16}

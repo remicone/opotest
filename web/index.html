@@ -119,6 +119,7 @@ abbr.sg{text-decoration:underline dotted;text-underline-offset:3px;text-decorati
 .ficha .linea.auto{background:none;outline-style:dashed}
 .ficha tr.linea{outline-offset:-2px}.ficha tr.linea td{background:color-mix(in srgb,var(--warn) 30%,transparent)}
 .opt .por,.ans .por{display:block;font-size:13.5px;font-weight:500;opacity:.85;margin-top:6px;line-height:1.35}
+code.ic{font:.92em ui-monospace,Menlo,Consolas,monospace;background:var(--chip);border-radius:5px;padding:1px 4px;overflow-wrap:anywhere}
 .clave{margin-top:10px;padding:10px 12px;border-radius:12px;background:var(--warnbg);border-left:4px solid var(--warn);font-size:14.5px}
 .clave .small{color:var(--warn);margin-bottom:2px}.clave b{display:inline;margin:0}.clave ul{margin:4px 0 0;padding-left:18px}.clave p{margin:4px 0 0}.clave table{border-collapse:collapse;font-size:13px;margin-top:4px}.clave td{border:1px solid var(--line);padding:3px 6px}
 .ficha .aqui .pista{font-size:12.5px;color:var(--warn);font-weight:700;margin:10px 0 -6px}
@@ -284,7 +285,10 @@ function teoria(q, antes = false) {
 let TEORIA = null;
 function mdHTML(md) {
   const h = []; let lista = false, sub = false, tabla = null;
-  const inl = t => esc(t).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>');
+  const inl = t => { // el código entre acentos graves se aparta primero: sus ** no son negrita
+    const cs = []; const x = esc(t).replace(/`([^`]+)`/g, (_, c) => '\u0001' + (cs.push(c) - 1) + '\u0002').replace(/\*\*(.+?)\*\*/g, '<b>$1</b>');
+    return x.replace(/\u0001(\d+)\u0002/g, (_, i) => `<code class="ic">${cs[i]}</code>`);
+  };
   const idA = a => a ? ` id="a-${esc(a)}"` : '';
   const cerrar = () => {
     if (sub) { h.push('</ul>'); sub = false; } if (lista) { h.push('</li></ul>'); lista = false; }

@@ -55,7 +55,7 @@ La protección contra incendios en España se reparte entre varias normas que **
 ### Tipos
 - **BIE de 25 mm**: manguera **semirrígida** de hasta **30 m**, enrollada en devanadera. **Se puede usar sin desenrollarla del todo** y la maneja **una sola persona**: por eso es la habitual en edificios nuevos (**más fácil manejo**, no por dar más caudal ni por tener manguera más larga). {#b-25}
 - **BIE de 45 mm**: manguera **plana** de hasta **20 m**, plegada. Da **más caudal**, pero hay que **desplegarla entera** antes de abrir el agua y conviene usarla entre dos personas. {#b-45}
-- Solo hay estos dos diámetros normalizados: **25 y 45 mm**. {#b-tipos}
+- Las BIE solo tienen dos diámetros normalizados: **25 y 45 mm**. {#b-tipos}
 ### Dónde se ponen (RIPCI 2017)
 - **Radio de acción** de una BIE = **longitud de su manguera + 5 m** (los 5 m son el alcance del chorro). Todo el área protegida tiene que quedar dentro del radio de acción de alguna BIE. {#b-radio}
 - **Separación máxima entre una BIE y la más cercana: 50 m.** (El reglamento de 1993 añadía que ningún punto quedase a más de 25 m de una BIE: no confundir los 25 m con la separación entre BIE.) {#b-50}
@@ -71,14 +71,14 @@ La protección contra incendios en España se reparte entre varias normas que **
 
 ## 5. Hidrantes y columna seca
 ### Hidrantes
-- Son tomas de agua de la red pública para los bomberos. Tipos admitidos: **de columna** (sobre el suelo, secos o húmedos) **y bajo tierra** (enterrados en **arqueta**). {#h-tipos}
+- Los hidrantes son tomas de agua de la red pública para los bomberos. Tipos admitidos: **de columna** (sobre el suelo, secos o húmedos) **y bajo tierra** (enterrados en **arqueta**). {#h-tipos}
 - **RIPCI**: se colocan de forma que la **distancia de recorrido real, medida en horizontal, desde cualquier punto hasta un hidrante sea inferior a 100 m en zona urbana** (y a 40 m fuera de ella). Si ningún punto puede quedar a más de 100 m de un hidrante, los hidrantes acaban separados entre sí unos **200 m** como máximo, que es justo lo que fija la Ordenanza de Zaragoza. {#h-100}
 - **Caudal**: cada boca debe dar como mínimo **500 l/min** de forma ininterrumpida. {#h-500}
 - Presión mínima en la boca (dato de la plantilla oficial de 2022): **1 kg/cm² en zona urbana y 5 kg/cm² en el resto**. {#h-presion}
 - **Cuándo los exige el CTE** (DB-SI 4, caso general): si la **altura de evacuación descendente excede de 28 m** o la **ascendente de 6 m**. {#h-cte}
 - En la Ordenanza de Zaragoza: **bajo rasante con arqueta accesible**, en lugares **fácilmente accesibles** fuera de la zona de circulación y aparcamiento, y como máximo a **200 m entre sí medidos por espacios públicos** (detalle en el apartado 11). {#h-zgz}
 ### Columna seca
-- Tubería vacía que los bomberos llenan desde la calle. La **toma de fachada y las salidas en planta**, con el centro de las bocas a **0,90 m** del suelo (no confundir con el 1,50 m de las BIE ni con el 1,20 m de los extintores). {#c-090}
+- Columna seca: tubería vacía que los bomberos llenan desde la calle. La **toma de fachada y las salidas en planta**, con el centro de las bocas a **0,90 m** del suelo (no confundir con el 1,50 m de las BIE ni con el 1,20 m de los extintores). {#c-090}
 
 ## 6. Detección, alarma, rociadores y alumbrado
 - **Pulsadores manuales de alarma**: de color **rojo**; al pulsarlos avisan a la central de incendios. {#d-pulsador}
@@ -88,7 +88,7 @@ La protección contra incendios en España se reparte entre varias normas que **
 - **Rociadores automáticos (sprinklers)**: cada rociador tiene una **ampolla** o fusible **termosensible** que se rompe al alcanzar su temperatura (la ampolla roja, unos **68 °C**), y **solo descargan los rociadores afectados** por el calor, no todos. No los activa el humo, un pulsador ni un temporizador. {#d-rociador}
 - **Sistema de control de temperatura y evacuación de humos (SCTEH)**: exigido por el DB-SI 3 en **aparcamientos no abiertos**, **centros comerciales**, atrios y recintos grandes de pública concurrencia; en aparcamientos puede sustituirse por la ventilación forzada del DB-HS 3. {#d-scteh}
 - **Alumbrado de emergencia** (CTE DB-SUA 4): **1 lux en el eje** de los recorridos de evacuación y **5 lux** donde haya equipos de protección contra incendios de uso manual y cuadros de alumbrado. {#d-1lux}
-- Se prueba **cortando la alimentación** y comprobando que se enciende y mantiene su **autonomía** (la batería envejece; si no se prueba, puede fallar justo en la emergencia). {#d-prueba}
+- El alumbrado de emergencia se prueba **cortando la alimentación** y comprobando que se enciende y mantiene su **autonomía** (la batería envejece; si no se prueba, puede fallar justo en la emergencia). {#d-prueba}
 - Las instalaciones de **climatización** (suelo radiante, etc.) **no son instalaciones de protección contra incendios**; las del SI 4 son extintores, BIE, columna seca, detección y alarma, extinción automática, hidrantes… {#d-si4}
 
 ## 7. Señalización
@@ -113,7 +113,7 @@ Son dos cosas distintas y el examen las cruza: la **resistencia** es de los **el
 - **Aparcamiento** integrado en un edificio con otros usos: **sector de incendio diferenciado**, y cualquier comunicación con el resto se hace **a través de un vestíbulo de independencia**. {#x-aparc}
 - **Puertas de paso entre sectores** (tabla 1.2): **EI2 t-C5**, siendo **t la mitad** del tiempo exigido a la pared en la que están, o **la cuarta parte** si el paso es a través de un **vestíbulo de independencia** con dos puertas (dos puertas en serie suman protección). Las puertas cortafuegos deben estar **cerradas**, o **retenidas abiertas solo con un dispositivo que las libere automáticamente** al detectar el incendio; **nunca calzadas con una cuña**, porque eso anula la compartimentación. {#x-puertas}
 ### Locales de riesgo especial (SI 1, tabla 2.1)
-- Se clasifican en riesgo **bajo, medio o alto** según el uso y la superficie. Ejemplos de riesgo bajo: **aparcamientos de una vivienda unifamiliar o de hasta 100 m²** (siempre bajo); trasteros de 50-100 m²; almacenes de residuos de 5-15 m². Los trasteros y los almacenes de residuos **dependen de su superficie**, por eso no son «en todo caso» de riesgo bajo. {#x-riesgo}
+- Los locales de riesgo especial se clasifican en riesgo **bajo, medio o alto** según el uso y la superficie. Ejemplos de riesgo bajo: **aparcamientos de una vivienda unifamiliar o de hasta 100 m²** (siempre bajo); trasteros de 50-100 m²; almacenes de residuos de 5-15 m². Los trasteros y los almacenes de residuos **dependen de su superficie**, por eso no son «en todo caso» de riesgo bajo. {#x-riesgo}
 ### Evacuación (SI 3)
 - **Ocupación**: se calcula con densidades de la tabla 2.1; **oficinas: 10 m²/persona**; público sentado: 1 persona por asiento. {#v-ocup}
 - **Una sola salida** de planta o de recinto es posible si la **ocupación no excede de 100 personas**, **salvo** que **más de 50 personas** tengan que salvar en **sentido ascendente** una altura de evacuación **mayor de 2 m** (subir es más lento y peligroso). Con una salida, el recorrido máximo es de **25 m** en general. {#v-unasalida}
@@ -127,7 +127,7 @@ Son dos cosas distintas y el examen las cruza: la **resistencia** es de los **el
 - **Tipo B**: ocupa **totalmente un edificio adosado** a otro o **a menos de 3 m**. **Tipo C**: ocupa totalmente un edificio **separado más de 3 m** de otros. {#i-tipoc}
 - **Tipo D**: al aire libre, **sin cubierta** o con cubierta que no tapa más del 50 %. **Tipo E**: al aire libre con cubierta de más del 50 %.
 ### Nivel de riesgo intrínseco
-- Se determina por la **densidad de carga de fuego ponderada y corregida, Qs, en MJ/m²** (no por la altura, la cubierta ni el número de trabajadores): Qs = Σ(Gi·qi·Ci)·Ra / A, con Ci = peligrosidad de cada combustible y Ra = riesgo de activación. {#i-qs}
+- El nivel de riesgo intrínseco se determina por la **densidad de carga de fuego ponderada y corregida, Qs, en MJ/m²** (no por la altura, la cubierta ni el número de trabajadores): Qs = Σ(Gi·qi·Ci)·Ra / A, con Ci = peligrosidad de cada combustible y Ra = riesgo de activación. {#i-qs}
 | Nivel | Subnivel | Qs (MJ/m²) |
 |---|---|---|
 | **Bajo** | 1 / 2 | **≤ 425 / ≤ 850** | {#i-bajo}

@@ -4,26 +4,46 @@ temas: Sonido e imagen; Audiovisuales
 ---
 Sonido y megafonía, conectores, proyectores y pantallas, y antenas.
 
-## Sonido
-- **Intensidad** (amplitud): volumen. **Frecuencia**: tono; alta frecuencia = **agudos**, baja = graves. Timbre: lo que distingue dos fuentes.
-- Altavoces: **woofer** (y subwoofer) para graves, tweeter para agudos. Impedancia en **ohmios** (4, 8, 16 Ω), compatible con el amplificador.
-- Micrófonos: dinámico (sin alimentación) y de **condensador** (necesita **phantom 48 V** o pila).
-- **Mesa de mezclas**: combina varias señales. **Ganancia (gain)**: nivel de entrada de cada canal.
-- **Acople** (pitido): el micrófono capta los altavoces y se realimenta. Se evita alejando el micrófono, sin apuntar a los altavoces, o bajando la ganancia.
-- Orden de encendido: **fuentes (CD) → mesa → amplificadores/altavoces al final**; apagado al revés.
-- DAT: cinta de audio digital. FF: avance rápido.
+## El sonido
+- **Intensidad** (amplitud): es **lo que percibimos como volumen**. Se mide en decibelios. {#s-inten}
+- **Frecuencia**: es el tono. **Alta frecuencia, agudos**; baja frecuencia, graves. {#s-agudo}
+- **Timbre**: lo que distingue una fuente de otra.
 
-## Conectores
-- **XLR** (canon), 3 pines: micrófonos y audio **balanceado** (rechaza ruido en tiradas largas); también jack TRS. RCA y jack mono: no balanceado.
-- Vídeo: **VGA** analógico; **HDMI** vídeo y audio digitales; DisplayPort, DVI. **Euroconector = SCART** (Peritel), 21 pines.
-- Red: **RJ45** (8 contactos; RJ11 teléfono). Cat 5e 1 Gbps; **Cat 6** 1 Gbps (10 Gbps en distancias cortas). Antena: coaxial.
+## Megafonía y equipos de sonido
+- **Mezclador o mesa de mezclas**: **combina dos o más señales de distintas fuentes**. {#m-mezcla}
+- **Ganancia (gain)**: ajusta **el nivel de entrada de la señal** en cada canal. {#m-gain}
+- **Woofer**: altavoz de **bajas frecuencias** (graves). Tweeter, de agudos. {#m-woofer}
+- **Impedancia de los altavoces**: en **ohmios** (4, 8 o 16 Ω). Debe ser compatible con el amplificador. {#m-ohm}
+- **Micrófono de condensador**: necesita **alimentación, phantom de 48 V o pila**. El dinámico, no. {#m-phantom}
+- **Acople** (pitido): **el micrófono capta los altavoces y vuelve a amplificar ese sonido**. {#m-acople}
+- El acople se corta **alejando el micrófono de los altavoces o bajando la ganancia**. {#m-acoplesol}
+- **Encender**: reproductor, mesa y, **por último, el amplificador**. **Apagar**: al revés, **primero el amplificador**. Así los golpes de corriente no llegan a los altavoces. {#m-orden}
+- **DAT**: **Digital Audio Tape**, cinta de audio digital. {#m-dat}
+- **FF**: **avance rápido** (Fast Forward). REW es rebobinar. {#m-ff}
+
+## Cables y conectores
+- **XLR** de tres pines: **micrófonos y audio balanceado**. {#c-xlr}
+- **Audio balanceado** (XLR o jack TRS): **rechaza mejor el ruido en tiradas largas**. {#c-balan}
+- **Vídeo**: **VGA es analógico y HDMI, digital**. {#c-vgahdmi}
+- **HDMI**: **vídeo y audio digitales por el mismo cable**. {#c-hdmi}
+- **Euroconector**: también se llama **SCART** o Peritel; tiene 21 pines. {#c-scart}
+- El euroconector unía el televisor con el **reproductor VHS**. {#c-vhs}
+- **RJ45**: conector del **cable de red Ethernet**, con 8 contactos. El RJ11 es de teléfono. {#c-rj45}
+- **Cat 6**: hasta **1 Gbps, y 10 Gbps en distancias cortas** (unos 55 m). {#c-cat6}
 
 ## Proyectores y pantallas
-- Luminosidad en **lúmenes**. Lo que más afecta: la **luz ambiente**. Contraste bajo → peor imagen.
-- **LCD**: cristal líquido. **DLP**: chip de **microespejos**. **Zoom**: ajusta el tamaño de la imagen. **Corrección trapezoidal (keystone)**: imagen en trapecio.
-- Proyector de opacos: sala muy oscura. Retroproyector: si falla el ventilador, se funde la lámpara.
-- Resoluciones: HD 1280×720; **Full HD 1920×1080**; 4K 3840×2160. Formato **16:9** (ancho:alto).
-- Al prestar un proyector: mando, cable de corriente y cable de señal.
+- **Luminosidad**: en **lúmenes**. {#p-lum}
+- **Lo que más afecta** a la proyección: **la luz ambiente**. {#p-ambiente}
+- **Contraste bajo**: **peor imagen**. {#p-contr}
+- **LCD**: **cristal líquido**. {#p-lcd}
+- **DLP**: **microespejos**. {#p-dlp}
+- **Zoom**: **ajusta el tamaño de la imagen**. El foco ajusta la nitidez. {#p-zoom}
+- **Corrección trapezoidal (keystone)**: arregla la imagen en forma de trapecio. {#p-keyst}
+- **Proyector de opacos**: exige **la sala muy oscura**. {#p-opacos}
+- **Proyector de transparencias**: si falla el ventilador, **la lámpara se funde por calor**. {#p-vent}
+- **Full HD**: **1920 × 1080** píxeles. HD, 1280 × 720; 4K, 3840 × 2160. {#p-fullhd}
+- **16:9**: **relación entre ancho y alto**. {#p-169}
+- **Al prestar un proyector** para un ordenador: **mando, cable de corriente y cable VGA** (hoy, HDMI). {#p-prestar}
 
 ## Antenas
-- **TDT** (terrestre): orientar hacia el repetidor o centro emisor de la zona. Satélite: parabólica.
+- **TDT**: es terrestre y se orienta **al repetidor o centro emisor de la zona**. La parabólica, al satélite. {#a-tdt}

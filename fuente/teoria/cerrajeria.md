@@ -5,35 +5,59 @@ temas: Cerrajería; Cerrajería y soldadura
 Cerraduras y bombillos, puertas de evacuación, persianas, herramientas de taller metálico, metales y soldadura.
 
 ## Cerraduras y bombillos
-- Partes: **palastro** (caja del mecanismo), **cerradero** (placa del marco; se marca con la puerta cerrada), **escudo** (envuelve el bombillo por fuera), **falleba** (varilla con extremos acodados que cierra arriba y abajo al girar).
-- **Bombillo europeo 30×40**: distancia desde el centro de la leva a cada extremo. Para desmontarlo: quitar el **tornillo de fijación** del canto, meter la llave y girarla un poco para alinear la leva.
-- **Doble embrague**: abre desde fuera aunque haya llave puesta dentro. **Antibumping**: contra las llaves de golpe. **Amaestramiento**: una llave maestra abre varias cerraduras con llaves propias.
-- Cerraduras de sobreponer: **derecha o izquierda** según el sentido de la puerta.
-- Lubricar el bombillo con **grafito** o lubricante seco (el aceite atrapa polvo).
+- **Palastro**: **la caja que encierra el mecanismo** de la cerradura. {#c-palas}
+- **Cerradero**: placa del marco donde entra el pestillo. Su posición se marca **con la puerta cerrada**. {#c-cerrad}
+- **Escudo**: pieza que **envuelve la parte del bombín que sobresale de la puerta**. {#c-escudo}
+- **Falleba**: **varilla de hierro acodillada en los extremos y sujeta en anillos, que asegura puertas o ventanas**. {#c-falleba}
+- **Bombillo europeo 30×40**: **longitud desde el centro de la leva hacia cada lado**. {#c-3040}
+- **Desmontar el bombín**: **quitar el tornillo del canto de la puerta y girar la llave hasta alinear la leva**. {#c-desm}
+- **Doble embrague**: **abre desde fuera aunque haya una llave puesta por dentro**. {#c-embr}
+- **Antibumping**: protege de **la apertura con llaves de golpe**. {#c-bump}
+- **Amaestramiento**: **una llave maestra abre varias cerraduras que tienen llaves distintas**. {#c-amaes}
+- **Cerradura de sobreponer**: tiene mano. Puerta que cierra a la derecha, **cerradura derecha (D)**. {#c-mano}
+- **Lubricar el bombillo**: **grafito o lubricante seco**. El aceite atrapa polvo. {#c-graf}
 
-## Puertas de evacuación y cierrapuertas
-- **Barra antipánico**: abrir empujando desde dentro, sin llave (CTE). Las salidas de emergencia deben abrirse desde dentro sin llave.
-- **Cierrapuertas** aéreo con válvulas de velocidad de cierre y golpe final. Puertas cortafuegos: cierrapuertas o retenedor electromagnético conectado a la detección.
-- Barandillas y pasamanos (CTE DB-SUA 1): pasamanos separado **40 mm** de la pared como mínimo; en escaleras, aberturas que no dejen pasar una esfera de 10 cm.
+## Puertas de evacuación, cierrapuertas y barandillas
+- **Barra antipánico**: **se abre empujando desde dentro, sin llave**. {#p-barra}
+- **Cerradura de una salida de emergencia**: **se abre desde el interior sin llave**, con barra o manilla. {#p-salida}
+- **Puerta cortafuegos**: **cierrapuertas, o retenedor electromagnético conectado a la detección**. Nunca se calza abierta. {#p-cortaf}
+- **Regular el cierrapuertas**: **velocidad controlada y que encaje en el pestillo al final**. {#p-muelle}
+- **Pasamanos** (CTE DB-SUA 1): separado de la pared **40 mm** como mínimo. {#p-pasam}
+- **Barandilla de escalera**: entre su parte inferior y la línea de inclinación, **5 cm** como máximo. {#p-5cm}
 
 ## Persianas y ventanas
-- **Enrollable** (de tambor): eje o rodillo en el cajón, **cinta** y recogedor, lamas, **guías**. Tipos según accionamiento: de cinta, de torno con cable (manivela), motorizadas. **Tirantes**: unen la lama superior al eje. **Conteras**: piezas de los extremos de las lamas. **Monoblock**: sale montada de taller con el cajón.
-- Cinta rota: abrir el cajón, cambiar la cinta y fijarla al tambor y al recogedor. Lamas que se atascan: limpiar las guías.
-- Ventanas de aluminio: **felpas** y juntas en buen estado.
+- **Tipos según el accionamiento**: **de eje vertical normal y arrollables (de tambor)**, según la plantilla. {#v-tipos}
+- **Rodillo, polea, cable y torno**: es **de accionamiento mecánico**, distinto de la cinta o el motor. {#v-torno}
+- **Monoblock**: **sale montada del taller en un solo bloque con la ventana**. {#v-mono}
+- **Tirantes**: unen **la lama superior con el eje**. {#v-tirant}
+- **Contera o cápsula**: **pieza de cada extremo del eje, que lo apoya en los soportes**. {#v-contera}
+- **Cinta rota**: **abrir el cajón, cambiar la cinta y fijarla al tambor y al recogedor**. {#v-cinta}
+- **Sin atascos**: las lamas deben **deslizar por las guías limpias**. {#v-guias}
+- **Limpiar en altura**: **desde dentro**: se levanta para limpiar las lamas bajas con un paño húmedo y después se abre el cajón para las demás. {#v-limpiar}
+- **Ventana de aluminio**: cierra bien con **las felpas y juntas en buen estado y bien asentadas**. {#v-felpas}
 
-## Herramientas
-- **Pie de rey**: apreciación = 1 mm / divisiones del nonio (20 divisiones → 0,05 mm). **Goniómetro**: medir ángulos.
-- **Machos**: roscas interiores; **terraja**: exteriores. **Escariador**: repasar y calibrar agujeros. **Rasqueta triangular**: superficies cóncavas.
-- **Cincelado o burilado**: cortar chapa o perfiles. **Moleteado o grafilado**: dibujo en relieve en superficies cilíndricas (agarre).
-- **Llave de uña articulada**: tuercas redondas con muescas. **Buterola**: formar la segunda cabeza de un remache o roblón.
-- Amoladora: **disco de corte para metal**, respetando la velocidad máxima.
+## Herramientas y operaciones
+- **Goniómetro**: **mide y traslada ángulos**; las dos opciones de la pregunta valen. {#h-gonio}
+- **Pie de rey**: apreciación = 1 mm / divisiones del nonio. Con 20 divisiones, **0,05 mm**. {#h-pie}
+- **Machos**: **rosca interior**. La terraja, exterior. {#h-machos}
+- **Escariador**: **repasa los agujeros de los taladros** y los deja a medida. {#h-escar}
+- **Rasqueta triangular**: **rascar superficies cóncavas**. {#h-rasq}
+- **Cincelado o burilado**: **cortar trozos de chapa o perfiles sin arrancar viruta**. {#h-cinc}
+- **Moleteado o grafilado**: **dibujo grabado en una superficie cilíndrica para que sea rugosa** y agarre. {#h-molet}
+- **Llave de uña articulada**: **tuercas redondas con muesca**. {#h-una}
+- **Buterola**: **da forma a la segunda cabeza del roblón**. {#h-buter}
+- **Cortar un perfil con la amoladora**: **disco de corte para metal**. {#h-disco}
 
 ## Metales y tratamientos
-- **Aluminio**: forma una capa de **óxido** protectora → gran resistencia a la corrosión; ligero. Anodizado: capa de óxido controlada.
-- **Galvanizado en caliente**: baño de **cinc** fundido a unos 450 °C. Recubrimientos de conversión: fosfatado, cromatado.
+- **Aluminio**: ligero, buen conductor y con **alta resistencia a la corrosión**. {#m-alum}
+- El aluminio se oxida **por el oxígeno**: forma una capa fina de alúmina que lo protege. {#m-oxig}
+- **Galvanizado en caliente**: baño de **cinc** fundido a unos 450 °C. {#m-cinc}
+- **Recubrimientos de conversión del acero**: **fosfatado y pavonado**, los dos. {#m-conv}
 
 ## Soldadura y oxicorte
-- **Electrodo revestido** (arco): pantalla o careta con filtro, guantes y mandil.
-- **MIG/MAG**: hilo continuo con gas (MIG inerte, argón; MAG activo, CO₂ o mezclas).
-- **TIG**: electrodo de **tungsteno no consumible** y gas inerte (**argón**); material de aporte aparte.
-- **Oxicorte**: soplete con llamas de precalentamiento y chorro de oxígeno. **Manorreductores**: bajan la presión de la botella (unos 150 atm) a la de trabajo. Válvulas antirretroceso de llama.
+- **Electrodo revestido** (arco): protección de los ojos, **pantalla o careta con filtro adecuado**. {#s-careta}
+- **MIG/MAG**: **hilo continuo como electrodo y gas de protección** (MIG, inerte; MAG, activo). {#s-mig}
+- **TIG**: **electrodo de tungsteno que no se consume y gas inerte**. {#s-tig}
+- Gas habitual en TIG: **argón**. {#s-argon}
+- **Corte con oxicombustible (oxicorte)**: llama de precalentamiento y chorro de oxígeno puro. {#s-oxi}
+- **Manorreductores**: **bajan la presión de la botella (150 atm) a la de trabajo** y la mantienen constante. {#s-mano}

@@ -2,58 +2,173 @@
 titulo: Calefacción, climatización (RITE), gas y energía
 temas: Instalaciones térmicas (RITE); Calefacción y climatización; Calefacción; Gas; Energías renovables; Eficiencia energética; Supuesto · Instalaciones térmicas; Supuesto · Calefacción y climatización; Supuesto · Calefacción; Supuesto · Energía solar fotovoltaica; Mecánica de fluidos; Termotecnia; Energía y eficiencia
 ---
-El RITE, la calefacción por agua y sus averías, aire acondicionado y bomba de calor, gas (RD 919/2006), solar y autoconsumo, y eficiencia energética.
+Cómo funciona una calefacción y qué le pasa cuando falla, el aire acondicionado, lo que exige el RITE, el gas y la energía (renovables y eficiencia).
 
-## RITE (RD 1027/2007)
-- Instrucciones técnicas: **IT 1** diseño y dimensionado (bienestar, eficiencia, seguridad); IT 2 montaje; **IT 3 mantenimiento y uso**; IT 4 inspección.
-- Documentación: **5-70 kW**: **memoria técnica** (puede firmarla el instalador); **más de 70 kW**: **proyecto**. Menos de 5 kW: nada.
-- **Bienestar** (IT 1.1): verano **23-25 °C** con humedad 45-60 %; invierno 21-23 °C con 40-50 %. Limitación en edificios administrativos (IT 3.8): calefacción como máximo **21 °C** y refrigeración como mínimo 26 °C.
-- **Calidad del aire interior**: **IDA 1** óptima (hospitales, guarderías), **IDA 2** buena (**oficinas**, aulas, residencias), IDA 3 media (comercios, cines), IDA 4 baja. No se exige «calidad del aire exterior».
-- Recuperación de calor si el aire expulsado supera **0,5 m³/s**. Free-cooling: enfriar con aire exterior. Aislamiento de tuberías (IT 1.2.4.2.1); con fluidos fríos, barrera de vapor.
-- Sala de máquinas (> 70 kW): uso exclusivo, ventilada, acceso restringido (UNE 60601 para gas).
-- Mantenimiento: empresa mantenedora; evaluación periódica del rendimiento (generadores de frío de 70 a 1.000 kW, cada 3 meses…); inspecciones periódicas según potencia y combustible. Responsables: titulares, mantenedores **y usuarios**.
+## Calefacción por agua: piezas y para qué sirve cada una
+- En la calefacción por agua, el fluido que lleva el calor es el **agua**. {#c-agua}
+- **Circulador (bomba)**: **mueve el agua por el circuito**. {#c-bomba}
+- **Radiadores**: emisores que **transfieren el calor a las habitaciones**. {#c-radi}
+- **Temperatura del agua**: **depende del tipo de emisor**. Radiadores convencionales, unos 70-80 °C; baja temperatura y suelo radiante, 35-50 °C. {#c-temp}
+- **Suelo radiante**: agua **más fría que la de los radiadores, unos 35-45 °C**. {#c-suelo}
+- **Vaso de expansión**: **absorbe el aumento de volumen del agua al calentarse**. {#c-vaso}
+- **Detentor**: cerrado junto con la llave, **permite desmontar el radiador sin parar la calefacción**. {#c-deten}
+- **Equilibrar los radiadores**: hacen falta **llave y detentor**. El purgador no sirve para eso, así que las opciones «purgador y…» fallan todas. {#c-equil}
+- **Válvula termostática**: **regula el caudal según la temperatura del local**. {#c-termos}
+- La válvula termostática se ajusta **a la temperatura que se quiere en cada estancia y no se tapa** con muebles o cortinas. {#c-termosaj}
+- **Termostato**: **regula la temperatura**. La sobrepresión es cosa de la válvula de seguridad. {#c-termo}
+- **Termostato de la caldera mixta**: controla **la temperatura del agua de impulsión a los radiadores**. {#c-termocal}
+- **Válvula de 3 vías**: **regula la temperatura de impulsión y reduce el consumo de energía primaria**. {#c-3vias}
+- **Purgador automático de boya**: va en **el punto más alto** de la instalación. {#c-boya}
+- **Manguito de rosca derecha-izquierda**: **une entre sí los elementos de un radiador**. {#c-mang}
+- **Monotubo**: radiadores en serie. El agua llega cada vez más fría; es **falso que la temperatura sea la misma en cada emisor**. {#c-mono}
+- **Acero galvanizado**: no se usa en calefacción **por problemas de corrosión**; el cinc se degrada por encima de unos 60 °C. {#c-galv}
+- **Caldera de condensación**: aprovecha **el calor latente del vapor de agua de los humos**. {#c-cond}
 
-## Calefacción por agua
-- Caldera → circulador (bomba) → emisores (**radiadores**, suelo radiante a 35-45 °C, fancoils) → retorno. Fluido: **agua**.
-- Presión en frío **1-1,5 bar**; por debajo de 1 bar, rellenar con la llave de llenado. **10 m.c.a. = 1 kg/cm²**. Se mira en el **manómetro**.
-- **Vaso de expansión**: absorbe la dilatación del agua; sin aire en la cámara, sube la presión y salta la válvula de seguridad.
-- **Purgador automático** en el punto más alto. Purgado manual con radiadores a distintas alturas: según la plantilla del examen, empezando por los situados **a menos altura**.
-- **Detentor**: junto con la llave, aísla el radiador para desmontarlo sin vaciar. **Válvula termostática**: regula según la temperatura del local. Válvula de **3 vías**: regula la temperatura de impulsión.
-- Averías: **frío arriba** → aire, purgar; **frío abajo** → lodos. No vaciar la instalación cada temporada (solo para reparar).
-- Monotubo: radiadores en serie, el agua llega cada vez más fría. Manguitos de rosca derecha-izquierda: unir elementos del radiador. No se mezclan cobre y galvanizado (corrosión).
-- **Caldera de condensación**: aprovecha el calor latente del vapor de los humos. CO alto en el análisis de combustión: combustión incompleta. PCS incluye la condensación del vapor; PCI no.
+## Presión, purgado y averías de la calefacción
+- **Presión en frío** de una instalación doméstica: **de 1 a 1,5 bar**. {#v-pres}
+- **Si la presión de la calefacción baja de 1 bar**: **rellenar con la llave de llenado hasta 1-1,5 bar**. {#v-rell}
+- La presión de la calefacción se mira en el **manómetro**. {#v-mano}
+- **10 m.c.a. = 1 kg/cm²**, más o menos 1 bar. {#v-mca}
+- **Frío por arriba y caliente por abajo**: hay aire; **purgar**. {#v-aire}
+- Un radiador se purga abriendo el purgador, normalmente **con un destornillador de punta plana**. {#v-purga}
+- **Orden del purgado manual**: **por los radiadores de menos altura**, según la plantilla. {#v-orden}
+- **Frío por abajo y caliente por arriba**: **lodos acumulados**. {#v-lodos}
+- **Vaso sin aire en la cámara**: **sube la presión al calentar y dispara la válvula de seguridad**. {#v-vaso}
+- **Fin de temporada**: no se vacía. **Solo si una reparación lo necesita**. {#v-vaciar}
+- **Antes de la temporada**: **purgar, comprobar la presión y revisar la caldera**. {#v-antes}
+- **Gasóleo de los colegios públicos de Zaragoza**: lo gestiona la **Unidad de Energía e Instalaciones**. {#v-gasoleo}
 
 ## Aire acondicionado y bomba de calor
-- **Bomba de calor**: ciclo frigorífico reversible (válvula de cuatro vías). En calor, el **evaporador** (unidad exterior) toma el calor del aire. En frío, la unidad exterior es el **condensador**.
-- **COP**: calor útil / electricidad (instantáneo); **EER** en frío; **SCOP** y **SEER**, estacionales. **Aerotermia**: energía del aire; geotermia: del terreno.
-- Split: limpiar **filtros**; gotea por dentro → desagüe de condensados obstruido; hielo → filtros sucios o falta de gas. Gases fluorados: **certificación personal** (RD 115/2017).
-- **Fancoil**: ventilador y batería de agua (2 o 4 tubos). **Recuperador**: pasa energía del aire extraído al impulsado. Filtros: UNE-EN ISO 16890 (ePM1…). **BMS**: gestión centralizada.
-- Legionela (RD 487/2022): torres de refrigeración y condensadores evaporativos son de alto riesgo; ACS a 60 °C acumulada y 50 °C en el punto más alejado.
+- **Ciclo de compresión**: **evaporador, condensador, compresor y válvula de expansión**. {#b-ciclo}
+- **Split en frío**: la unidad exterior es el **condensador, que expulsa el calor**. La interior es el evaporador. {#b-split}
+- **Bomba de calor en modo calor**: el **evaporador** extrae el calor del medio exterior. {#b-evap}
+- **Bomba de calor reversible**: **da frío y calor invirtiendo el ciclo** con una válvula de cuatro vías. {#b-rev}
+- **Aerotermia**: **energía del aire exterior con bomba de calor**. La del terreno es geotermia. {#b-aero}
+- **COP**: **calor útil / energía eléctrica consumida**, en calefacción. En frío se llama EER. {#b-cop}
+- **SCOP**: rendimiento **estacional en calefacción**. SEER, en refrigeración. {#b-scop}
+- **Elemento de producción** en climatización: la **bomba de calor aire-agua**. El fancoil o el inductor son terminales. {#b-prod}
+- **Calor a baja temperatura**: lo más eficiente son las **bombas de calor agua-agua** (COP de 4 o 5). {#b-agua}
+- **Fancoil**: **unidad terminal con ventilador y batería de agua**. {#b-fancoil}
+- **Geotermia, sus elementos**: **bomba de calor agua-agua, intercambiadores y fancoils**. {#b-geo}
+- La bomba de calor es **energía renovable en parte: geotermia con rendimiento superior a 2,5**. {#b-geo25}
+- **Rendimiento** = energía térmica / eléctrica. 3.800 / 1.000 = **3,8**. {#b-38}
+- **Mantenimiento del split**: lo que más influye es **limpiar los filtros**. {#b-filtros}
+- **Gotea la unidad interior**: **desagüe de condensados obstruido o mal inclinado**. {#b-gotea}
+- **Hielo en la unidad interior**: **filtros muy sucios o falta de gas**. {#b-hielo}
+- **Gases fluorados**: hace falta **certificación personal específica** (RD 115/2017). {#b-fluor}
+- **R-22**: prohibido recargarlo desde 2015, y tampoco se puede meter R-410 en ese equipo. Por eso **ninguna de las opciones es correcta**. {#b-r22}
+- **Filtros de aire**: norma **UNE-EN ISO 16890** (ePM1, ePM2,5, ePM10). {#b-16890}
 
-## Gas (RD 919/2006)
-- **Gas natural**: **metano**, más ligero que el aire → ventilación y detectores **arriba**. Se odoriza (THT) para detectar fugas. LIE ≈ **5 %**.
-- **GLP** (butano, propano): **más pesado** → ventilación **abajo**; prohibido en sótanos.
-- Baja presión hasta **0,05 bar**; ITC-ICG 07: instalaciones receptoras hasta 5 bar.
-- **Instalación común**: entre la llave del edificio y las llaves de usuario. **Llave de usuario**: corta una instalación individual.
-- Proyecto en instalaciones individuales de más de **70 kW**; certificado de instalación con pruebas. Revisión periódica cada **5 años** por la distribuidora. Empresas instaladoras de categorías **A, B y C**.
-- Calderas: revisiones por empresa habilitada.
+## RITE: documentación y responsables
+- El RITE es el **RD 1027/2007**, modificado por el RD 178/2021. {#r-rd}
+- **Instrucciones técnicas**: IT 1, diseño y dimensionado; IT 2, montaje; **IT 3, mantenimiento y uso**; IT 4, inspección. {#r-it3}
+- **Más de 70 kW**: **proyecto de técnico competente**. {#r-proy}
+- **De 5 a 70 kW**: **memoria técnica**, del **instalador habilitado o de un técnico**. Menos de 5 kW, nada. {#r-mem}
+- **Responsables de cumplirlo**: agentes de diseño, ejecución, mantenimiento e inspección, entidades de visado, titulares **y también los usuarios**. {#r-resp}
+- **ACS**: su diseño cumple **el RITE y el CTE**, los dos. {#r-acs}
+- **Energía renovable o residual** para parte de la demanda: en **edificios nuevos o sometidos a reforma**. {#r-renov}
 
-## Solar, autoconsumo y renovables
-- **Fotovoltaica**: módulos (monocristalino 20-23 %), **inversor** (continua → alterna), **regulador** y **baterías** en aisladas. **kWp**: potencia en condiciones estándar (1.000 W/m², 25 °C). En **serie** se suman tensiones; en paralelo, corrientes. Orientación **sur**. En Zaragoza, unos 1.400-1.500 kWh por kWp y año.
-- **Autoconsumo**: **RD 244/2019**; sin excedentes (sistema **antivertido**) o con excedentes (compensación simplificada en la factura).
-- Solar térmica para ACS (colectores, bomba circuladora) con apoyo cuando no llega a la temperatura. Biomasa: renovable por el ciclo del CO₂. Aerogeneradores de eje vertical en edificios.
+## RITE: bienestar y calidad del aire
+- **Bienestar e higiene** (IT 1.1): calidad térmica, aire interior, higiene y ruido. **La calidad del aire exterior no es un requisito**. {#i-ext}
+- **Temperatura de diseño en verano**: **23-25 °C**. En invierno, 21-23 °C. {#i-verano}
+- **Humedad relativa**: **45-60 % en verano y 40-50 % en invierno**. {#i-hum}
+- **Límites de uso en edificios administrativos** (IT 3.8): calefacción, **no más de 21 °C**. {#i-21}
+- Límites del RITE en edificios administrativos: **21 °C como máximo en calefacción y 26 °C como mínimo en refrigeración**. {#i-2126}
+- **IDA 1** (óptima): **hospitales, clínicas, laboratorios y guarderías**. {#i-ida1}
+- **IDA 2** (buena): **oficinas, aulas, residencias y museos**. IDA 3 (media): comercios, cines y restaurantes. IDA 4, baja. {#i-ida2}
 
-## Eficiencia energética
-- **Certificado de eficiencia energética**: **RD 390/2021**; letras A-G por emisiones de CO₂ y consumo de energía primaria no renovable; válido **10 años** (5 si es G).
-- **Auditorías energéticas** (RD 56/2016) cada 4 años en grandes empresas.
-- **EECN**: edificio de consumo casi nulo. CTE DB-HE 0: consumo en **kWh/m²·año**. Zaragoza: zona climática **D3**.
-- **Transmitancia U** en **W/m²·K** (conductividad λ en W/m·K). **Puente térmico**: zona donde se reduce el aislamiento (forjados, pilares, cajas de persiana). El ahorro depende sobre todo del **espesor del aislante**.
-- Caudal: Q = P / (c · ΔT) → 10 kW con ΔT 10 °C ≈ 0,24 l/s.
+## RITE: eficiencia, sala de máquinas y mantenimiento
+- **Aislamiento de tuberías**: está en la **IT 1.2.4.2.1**. {#e-it}
+- **Cuándo se aísla**: si el fluido está **más frío que el ambiente**, o a **más de 40 °C en locales no calefactados**. Las dos son verdaderas. {#e-40}
+- **Fluido más frío que el ambiente**: **espesor adecuado y barrera de vapor**. {#e-barr}
+- **Recuperar calor del aire expulsado**: obligatorio con más de **0,5 m³/s**. {#e-05}
+- **Recuperador**: **pasa energía del aire de extracción al de impulsión**. {#e-recup}
+- **Free-cooling**: **refrigerar con aire exterior, sin compresor**. {#e-free}
+- **Sala de máquinas** (más de 70 kW): **uso exclusivo, ventilada, con acceso restringido y segura**. {#e-sala}
+- **Sala de riesgo alto**: las de **edificios institucionales o de pública concurrencia**. {#e-riesgo}
+- **Salas con calderas de gas** de más de 70 kW: norma **UNE 60601**. {#e-60601}
+- **Mantenimiento preventivo** en instalaciones de más de 70 kW: **mensual**, según la plantilla. {#e-mens}
+- **Generadores de frío**: se evalúa su rendimiento (COP o EER instantáneo) **cada 3 meses entre 70 y 1.000 kW**; por encima, cada mes. {#e-3m}
+- **Generadores de calor**: lo evalúa **la empresa mantenedora, según la tabla 3.2**. {#e-calor}
+- **Inspección periódica** de más de 70 kW: **según el combustible y la potencia**; por ejemplo, 5 años en las de gas. {#e-insp}
+- **Revisión de la caldera de gas**: **empresa instaladora o mantenedora habilitada**. {#e-habil}
 
-## Termotecnia, fluidos y cálculos de supuestos
-- **1 kWh = 3,6 MJ ≈ 860 kcal**. Calentar agua: Q = m · c · ΔT (c = 4,186 kJ/kg·K): 1.000 l de 10 a 60 °C ≈ **58 kWh**.
-- Depósitos: volumen = superficie × altura (6 m² × 3 m = 18 m³ = 18.000 l); consumo diario = litros gastados / días; autonomía = capacidad / consumo diario.
-- **Rendimiento estacional (SPF)** de una bomba de calor = energía térmica útil / energía eléctrica consumida. **Geotermia**: bomba de calor agua-agua con el terreno (renovable). Componentes del ciclo: **evaporador, condensador, compresor y válvula de expansión**. El **R-22** (HCFC) no se puede recargar desde 2015.
-- **Reynolds**: laminar por debajo de **2.300**, turbulento por encima de unos 4.000. **Darcy-Weisbach**: pérdidas de carga por rozamiento. **Cavitación**: se evita con NPSH disponible **mayor** que el requerido.
-- Fotovoltaica aislada: baterías C (Ah) = consumo diario (Wh) × días de autonomía / (tensión × profundidad de descarga). **Potencia pico**: la máxima en condiciones estándar.
-- Gestión energética: facturas, curvas de carga y contadores de energía térmica. **PVPC**: tarifa regulada de electricidad para potencias de hasta 10 kW.
+## Legionela
+- Norma vigente sobre legionela: **RD 487/2022**, que sustituyó al RD 865/2003. {#l-rd}
+- **Mayor riesgo**: **torres de refrigeración y condensadores evaporativos**. {#l-torres}
+- **ACS en el punto más alejado**: **50 °C** como mínimo. Acumulada, 60 °C. {#l-50}
+
+## Gas: propiedades y seguridad
+- **Gas natural**: casi todo **metano**. {#g-metano}
+- El gas natural pesa menos que el aire: los **detectores van cerca del techo**. {#g-techo}
+- **GLP** (butano y propano): **más pesado que el aire, se acumula abajo**. {#g-glp}
+- El GLP pesa más que el aire: su **ventilación va en la parte inferior**. {#g-glpvent}
+- **Ventilación directa** con aparatos de circuito abierto: **aporta aire para la combustión y evacúa fugas**. {#g-vent}
+- **Odorizante** (THT): sirve para **detectar fugas por el olfato**. {#g-olor}
+- **Límite inferior de explosividad** del gas natural: **5 %** en volumen. {#g-lie}
+- **CO alto en los humos**: **combustión incompleta**, por falta de aire o quemador sucio. {#g-co}
+- **PCS frente a PCI**: el superior **incluye el calor de condensación del vapor de los humos**. {#g-pcs}
+
+## Gas: reglamento (RD 919/2006)
+- **Instalación común**: **desde la llave del edificio (excluida) hasta las llaves de usuario (incluidas)**. {#n-comun}
+- **Llave de usuario**: **corta una sola instalación individual**. {#n-llave}
+- **Baja presión**: **hasta 0,05 bar**. Media, hasta 4; alta, más de 4. {#n-baja}
+- **ITC-ICG 07**: instalaciones receptoras **de hasta 5 bar**. {#n-icg07}
+- **Proyecto obligatorio**: **individuales de más de 70 kW**; comunes y acometidas interiores de más de 2.000 kW. {#n-proy}
+- El proyecto es obligatorio también **siempre que la red suministre a más de 5 bar**, sea cual sea el uso y la potencia. {#n-proy5}
+- **Revisión periódica** de la instalación receptora: la distribuidora, cada **5 años**. {#n-5a}
+- **Prueba de estanquidad**: su resultado va **en el certificado de instalación**. {#n-certi}
+- **Empresas instaladoras**: categorías **A, B y C**. {#n-abc}
+- **Es falso que las instalaciones de distribución por canalización requieran siempre autorización administrativa previa**. {#n-autor}
+- **Puesta en servicio de redes** (ITC-ICG 01): en esa pregunta, **ninguna de las afirmaciones es válida**. {#n-icg01}
+
+## Solar fotovoltaica y térmica
+- **Componentes**: **regulador, inversor y baterías**, además de los módulos. Colector y bomba son de la solar térmica. {#s-comp}
+- **Inversor**: **convierte la corriente continua en alterna**. {#s-inv}
+- **Inversor híbrido**: **gestiona a la vez paneles, baterías y red**. {#s-hibr}
+- **Potencia pico (kWp)**: **la máxima en condiciones estándar de medida (1.000 W/m² y 25 °C)**. {#s-kwp}
+- **Módulos en serie**: **se suman las tensiones** con la misma corriente. En paralelo, se suman las corrientes. {#s-serie}
+- **Rendimiento del monocristalino**: **20-23 %**. {#s-rend}
+- **Orientación** en Zaragoza: **sur**. {#s-sur}
+- **Producción** en Zaragoza: unos 1.400-1.500 kWh por kWp al año. Un panel de 450 W, **600-700 kWh**. {#s-prod}
+- **Pérdidas por orientación e inclinación**: **10 %** como máximo en el caso general. {#s-perd}
+- **Caída de tensión** hasta la red (ITC-BT-40): **1,5 %**. {#s-cdt}
+- **Baterías en aislada**: **C (Ah) = consumo diario × días de autonomía / (tensión × profundidad de descarga)**. {#s-bat}
+- **Solar térmica, apoyo**: entra **cuando el sol no llega a la temperatura de uso**, sin calentar el acumulador solar. {#s-apoyo}
+
+## Autoconsumo y otras renovables
+- **Autoconsumo**: **RD 244/2019**. {#o-244}
+- **Autoconsumo sin excedentes**: exige un **sistema antivertido**. {#o-antiv}
+- **Con excedentes y compensación simplificada**: la energía vertida **se compensa en la factura, hasta el valor de la consumida**. {#o-comp}
+- **Biomasa**: renovable porque **el CO₂ que emite lo absorbió la planta al crecer**. {#o-biom}
+- **Aerogeneradores del edificio CIEM**: de eje **vertical**. {#o-ciem}
+
+## Eficiencia energética de los edificios
+- **Certificación**: **RD 390/2021**, que sustituyó al RD 235/2013. {#f-390}
+- La certificación energética es **el proceso que verifica la calificación obtenida con las herramientas reconocidas**; el certificado lo firma un técnico competente. {#f-proc}
+- **Validez**: **10 años** (5 si la letra es G). {#f-10}
+- **Letras A a G**: según **las emisiones de CO₂ y el consumo de energía primaria no renovable**. {#f-letras}
+- **Indicadores**: **energía final, energía primaria y emisiones de CO₂, todos por m² y año**. {#f-indic}
+- **DB-HE 0**: el consumo se expresa en **kWh/m²·año**. {#f-kwh}
+- **Zona climática de Zaragoza**: **D3**. La letra es el invierno y el número, el verano. {#f-d3}
+- **Transmitancia (U)**: en **W/m²·K**. Cuanto menor, mejor aísla. {#f-u}
+- **Ahorro de una envolvente**: depende del **espesor del aislante** (R = espesor / conductividad). {#f-espesor}
+- **Puente térmico**: zona donde **se interrumpe o reduce el aislamiento**. {#f-puente}
+- **Edificio de consumo casi nulo**: **muy eficiente y con su poca demanda cubierta en gran parte con renovables**. {#f-eecn}
+- **Auditoría cada 4 años** (RD 56/2016): **grandes empresas**, no PYME. {#f-audit}
+- La auditoría energética incluye, como mínimo, **el inventario de equipos y el desglose del consumo por sistemas**. {#f-auditc}
+- **BMS**: **supervisa y controla de forma centralizada** climatización, iluminación y demás. {#f-bms}
+- **Para gestionar la energía**: **facturas, curva de consumo cada 15 minutos y contador de energía térmica**. {#f-datos}
+- **PVPC**: tarifa eléctrica **regulada hasta 10 kW**. {#f-pvpc}
+
+## Cálculos y fluidos
+- **1 kWh = 3,6 MJ**, unas 860 kcal. {#x-mj}
+- **Calentar agua**: Q = m · c · ΔT. 1.000 l de 10 a 60 °C: 1.000 × 4,186 × 50 = 209.300 kJ ≈ **58 kWh**. {#x-58}
+- **Caudal**: P / (c · ΔT). 10 kW con 10 °C de salto: 10 / 41,86 = **0,24 l/s**. {#x-024}
+- **Depósito**: base × altura. 6 m² × 3 m = 18 m³ = **18.000 l**. {#x-dep}
+- **Consumo por bajada de nivel**: 6 m² × 2 m = **12.000 l**. {#x-baja}
+- **Consumo diario**: 12.000 / 20 días = **600 l**. {#x-diario}
+- **Autonomía**: 18.000 / 600 = **30 días**. {#x-auton}
+- **Régimen laminar**: Reynolds por debajo de **2.300**. Turbulento, por encima de 4.000. {#x-reyn}
+- **Darcy-Weisbach**: **pérdidas de carga por rozamiento**. {#x-darcy}
+- **Sin cavitación**: **NPSH disponible mayor que el requerido**. {#x-npsh}

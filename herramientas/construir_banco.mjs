@@ -93,6 +93,10 @@ for (const f of fichas) {
 // x va en el orden en que la app muestra las opciones (después de barajar las generadas).
 const PORQUE = path.join(RAIZ, 'fuente', 'porque'), porque = {};
 for (const f of fs.existsSync(PORQUE) ? fs.readdirSync(PORQUE).filter(f => f.endsWith('.json')) : []) Object.assign(porque, JSON.parse(fs.readFileSync(path.join(PORQUE, f), 'utf8')));
+// Solo el punto exacto (sin «por qué no»), señalado a mano en bloque con herramientas/anclar.mjs: fuente/anclas/<ficha>.json → { id: ancla }
+const DANCLAS = path.join(RAIZ, 'fuente', 'anclas');
+for (const f of fs.existsSync(DANCLAS) ? fs.readdirSync(DANCLAS).filter(f => f.endsWith('.json')) : [])
+  for (const [id, a] of Object.entries(JSON.parse(fs.readFileSync(path.join(DANCLAS, f), 'utf8')))) (porque[id] ||= {}).a ||= a;
 // Ancla automática solo si la línea contiene de verdad la respuesta: las palabras propias de la opción correcta (las que no están ya en el enunciado),
 // con todos sus números. Si no hay ninguna línea así, la pregunta se queda sin «está aquí» (mejor nada que mandar a un sitio equivocado).
 const VACIAS = new Set('para como sobre entre desde hasta cuando donde segun según este esta estos estas todo todos toda todas cada otro otra otros otras unos unas debe deben sera será seran serán puede pueden tiene tienen solo sólo mismo misma mismos mismas siempre nunca ningun ninguna ninguno caso casos forma manera parte mediante respuesta respuestas correcta correctas anterior anteriores dicho dicha'.split(' '));
