@@ -1,11 +1,36 @@
-# Fichas de teoría (petición de Adrián, 2026-12-09)
+# Fichas de teoría (petición de Adrián, 2026-12-09; rehecho el 2026-12-13)
 En cada pregunta: «📖 BOE · art. N LEY» (herramientas/leyes.mjs detecta ley y artículo; se puede forzar con "bo" en el JSON)
-y «📘 Teoría: tema» si hay ficha para su tema (fuente/teoria/<id>.md → web/datos/teoria.json, la app abre la sección más parecida).
+y «📘 Teoría: tema» si hay ficha para su tema (fuente/teoria/<id>.md → web/datos/teoria.json).
 Adrián eligió: BOE para leyes + fichas escritas por Claude para los temas técnicos (los apuntes de JORGE NO: repo público y son de otros).
 
-Formato .md: cabecera `titulo:` y `temas: A; B` (nombres exactos de q.t), intro y secciones `## …` (listas «- », `### `, **negrita**, tablas).
-Para escribir una ficha: `node <scratchpad>/dump.mjs "Tema|Otro tema" 120` vuelca enunciado → correcta | explicación;
-comprobar a qué sección iría cada pregunta: `node <scratchpad>/secc.mjs <id>` (ninguna ≤ 10 %).
+## Lo que pidió el 2026-12-13 (y por qué se rehízo)
+La app le mandaba a una sección «👉 Lo de tu pregunta está aquí» que no tenía nada de la pregunta (se elegía por palabras sueltas),
+y las fichas eran frases sueltas sin base. Quiere: teoría con fundamento, el punto exacto remarcado y por qué NO son las otras opciones.
+Ya NO se adivina nada en la app. Hay tres casos:
+- Ancla revisada a mano (fuente/porque/<ficha>.json, campo "a"): la corrección cita la línea («📌 Lo que dice la teoría»), la ficha la
+  abre remarcada y dice «👉 Lo de tu pregunta está aquí».
+- Ancla automática (construir_banco.mjs: la línea contiene las palabras propias de la respuesta correcta y todos sus números, y además
+  trata del asunto del enunciado): solo «🔎 parece relacionado (sin revisar)». Fallan ~1 de cada 5: no se citan en la corrección.
+- Sin ancla: la ficha se abre sin pista y avisa de que esa pregunta aún no tiene su punto señalado.
 
-HECHAS: carpinteria, fontaneria, ofimatica, electricidad, albanileria (+ Pintura), prevencion, incendios, programacion, redes, sistemas, bases-de-datos, seguridad (+ virtualización), climatizacion (RITE, gas, renovables, eficiencia), atencion (+ archivo), medioambiente, iluminacion, hardware, cerrajeria, urbanismo (+ actividades, tráfico, protección civil), audiovisuales, altatension (+ ascensores, alarmas, mantenimiento, herramientas), psicotecnicos.
-PENDIENTES: ninguna pregunta sin teoría (diciembre 2026). Al añadir exámenes nuevos, revisar temas nuevos.
+## Formato
+.md: cabecera `titulo:` y `temas: A; B` (nombres exactos de q.t), intro y secciones `## …`; listas «- » (subviñetas «  - »), `### `,
+**negrita**, tablas. Ancla al final de la línea: `- Texto … {#nombre}` (también en filas de tabla). La cita de una fila lleva su
+cabecera y la de una viñeta, sus subviñetas. Las demás líneas reciben un ancla automática `{#_s3_7}`.
+fuente/porque/<ficha>.json: { "id-pregunta": { "a": "ancla", "x": ["por qué no a", null, "por qué no c", …], "e": "explicación mejor (opcional)" } }
+- x en el ORDEN EN QUE LA APP MUESTRA las opciones (las generadas se barajan: mirar web/datos/banco.json, no limpio/). null en la correcta.
+- El build se para si x no cuadra (longitud o null fuera de la correcta) o si el ancla no existe.
+- Escribir la ficha como teoría: qué es, por qué, qué norma y artículo; los números del examen en negrita; las trampas típicas
+  (número cruzado, condición que falta, «igual o superior» frente a «superior») dichas expresamente.
+
+## Estado
+REHECHAS CON ANCLAS Y «POR QUÉ NO» (todas sus preguntas revisadas a mano):
+- incendios (106 preguntas). Ordenanza de Zaragoza (OMPCIZ) completa por anexos, con el texto oficial
+  (zaragoza.es/cont/paginas/normativa/textos/orde_proteccion_civil_2011.html).
+PENDIENTES DE REHACER (la cifra «sin señalar» la saca construir_banco.mjs): todas las demás. Por orden de prioridad para Adrián (ITI y OM
+oficiales primero): electricidad, fontaneria, albanileria, carpinteria, climatizacion, prevencion, altatension, administracion-local,
+urbanismo, iluminacion, cerrajeria, medioambiente; luego TAI (programacion, redes, sistemas, bases-de-datos, seguridad, hardware,
+ofimatica) y las comunes.
+
+Correcciones hechas por el camino (preguntas generadas por Claude que estaban mal según el CTE): gen-iti-4-13 (hoja de puerta: 0,60 m,
+no 0,80) y gen-iti-4-28 (puertas entre sectores: t/2, o t/4 con vestíbulo).

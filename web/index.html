@@ -72,7 +72,11 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
 .opt.sel{border-color:var(--brand)} .opt.sel .l{background:var(--brand);color:#fff}
 .opt.ok{border-color:var(--ok);background:var(--okbg)} .opt.ok .l{background:var(--ok);color:#fff}
 .opt.ko{border-color:var(--ko);background:var(--kobg)} .opt.ko .l{background:var(--ko);color:#fff}
-.opt:disabled{opacity:1;cursor:default}
+.opt:disabled,.opt.fin{opacity:1;cursor:default}
+a.btn{text-decoration:none;display:block;text-align:center}
+abbr.sg{text-decoration:underline dotted;text-underline-offset:3px;text-decoration-thickness:1.5px;cursor:help}
+.burbuja{position:fixed;z-index:99;background:var(--ink);color:var(--bg);border-radius:12px;padding:10px 12px;font-size:14.5px;line-height:1.4;box-shadow:0 8px 30px rgba(0,0,0,.25);animation:up .15s ease}
+.burbuja b{margin-right:4px}
 .expl{border-radius:14px;padding:14px;margin:6px 0 12px;background:var(--chip);font-size:15px}
 .expl b{display:block;margin-bottom:4px}
 .aviso{border-radius:12px;padding:10px 12px;background:var(--warnbg);color:var(--warn);font-size:14px;margin-top:8px}
@@ -111,6 +115,12 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
 .ficha h2{border-top:1px solid var(--line);padding-top:16px}
 .ficha .aqui{background:var(--warnbg);border-radius:14px;padding:2px 12px 10px;margin:0 -12px}
 .ficha .aqui>h2{border:0}
+.ficha .linea{background:color-mix(in srgb,var(--warn) 30%,transparent);border-radius:6px;outline:2px solid var(--warn);outline-offset:3px}
+.ficha .linea.auto{background:none;outline-style:dashed}
+.ficha tr.linea{outline-offset:-2px}.ficha tr.linea td{background:color-mix(in srgb,var(--warn) 30%,transparent)}
+.opt .por,.ans .por{display:block;font-size:13.5px;font-weight:500;opacity:.85;margin-top:6px;line-height:1.35}
+.clave{margin-top:10px;padding:10px 12px;border-radius:12px;background:var(--warnbg);border-left:4px solid var(--warn);font-size:14.5px}
+.clave .small{color:var(--warn);margin-bottom:2px}.clave b{display:inline;margin:0}.clave ul{margin:4px 0 0;padding-left:18px}.clave p{margin:4px 0 0}.clave table{border-collapse:collapse;font-size:13px;margin-top:4px}.clave td{border:1px solid var(--line);padding:3px 6px}
 .ficha .aqui .pista{font-size:12.5px;color:var(--warn);font-weight:700;margin:10px 0 -6px}
 .ficha ul{padding-left:20px;margin:6px 0}.ficha li{margin:3px 0}
 .ficha table{border-collapse:collapse;font-size:14px;margin:8px 0;width:100%}
@@ -265,46 +275,111 @@ function teoria(q, antes = false) {
     if (l) out.push(`<a href="https://www.boe.es/buscar/act.php?id=${l.id}${art ? '#a' + art : ''}" target="_blank" rel="noopener">📖 BOE · ${art ? 'art. ' + esc(art) + ' ' : ''}${esc(k === 'EBEP' ? 'TREBEP' : k)}</a>`);
   }
   const f = (B.teoria || {})[q.t];
-  if (f) out.push(`<button data-ficha="${esc(f)}" data-q="${esc(q.id)}"${antes ? ' data-antes="1"' : ''}>📘 Teoría: ${esc(q.t.replace(/^Supuesto · /, ''))}</button>`);
-  return out.length ? `<div class="teo">${out.join('')}</div>` : '';
+  if (f) out.push(`<button data-ficha="${esc(f)}" data-q="${esc(q.id)}"${antes ? ' data-antes="1"' : ''}>📘 ${!antes && q.ta && !q.tauto ? 'Ver en la ficha' : 'Teoría'}: ${esc(q.t.replace(/^Supuesto · /, ''))}</button>`);
+  // «Lo que dice la teoría»: la línea exacta de la ficha, solo al corregir y solo si está revisada a mano
+  const l = !antes && f && q.ta && !q.tauto && ((B.anclas || {})[f] || {})[q.ta];
+  const clave = l ? `<div class="clave"><div class="small"><b>📌 Lo que dice la teoría</b> · ${esc(l.s)}</div>${mdHTML(l.t)}</div>` : '';
+  return clave + (out.length ? `<div class="teo">${out.join('')}</div>` : '');
 }
 let TEORIA = null;
 function mdHTML(md) {
-  const h = []; let lista = false, tabla = null;
+  const h = []; let lista = false, sub = false, tabla = null;
   const inl = t => esc(t).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>');
+  const idA = a => a ? ` id="a-${esc(a)}"` : '';
   const cerrar = () => {
-    if (lista) { h.push('</ul>'); lista = false; }
-    if (tabla) { h.push('<table>' + tabla.map((r, i) => '<tr>' + r.map(c => i ? `<td>${inl(c)}</td>` : `<th>${inl(c)}</th>`).join('') + '</tr>').join('') + '</table>'); tabla = null; }
+    if (sub) { h.push('</ul>'); sub = false; } if (lista) { h.push('</li></ul>'); lista = false; }
+    if (tabla) { h.push('<table>' + tabla.map((r, i) => `<tr${idA(r.a)}>` + r.map(c => i ? `<td>${inl(c)}</td>` : `<th>${inl(c)}</th>`).join('') + '</tr>').join('') + '</table>'); tabla = null; }
   };
   for (const l of md.split(/\r?\n/)) {
-    const t = l.trim();
-    if (/^\|.*\|$/.test(t)) { if (/^\|[\s:|-]+\|$/.test(t)) continue; if (lista) cerrar(); (tabla ||= []).push(t.slice(1, -1).split('|').map(c => c.trim())); continue; }
+    const m = l.match(/\s*\{#([\w-]+)\}\s*$/), a = m && m[1], t = (m ? l.slice(0, m.index) : l).trim();
+    if (/^\|.*\|$/.test(t)) { if (/^\|[\s:|-]+\|$/.test(t)) continue; if (lista) cerrar(); const r = t.slice(1, -1).split('|').map(c => c.trim()); r.a = a; (tabla ||= []).push(r); continue; }
     if (tabla) cerrar();
-    if (/^[-•] /.test(t)) { if (!lista) { h.push('<ul>'); lista = true; } h.push(`<li>${inl(t.slice(2))}</li>`); continue; }
+    if (/^[-•] /.test(t) && lista && /^\s{2,}[-•] /.test(l)) { if (!sub) { h.push('<ul>'); sub = true; } h.push(`<li${idA(a)}>${inl(t.slice(2))}</li>`); continue; } // subviñeta
+    if (/^[-•] /.test(t)) { if (sub) { h.push('</ul>'); sub = false; } if (lista) h.push('</li>'); else { h.push('<ul>'); lista = true; } h.push(`<li${idA(a)}>${inl(t.slice(2))}`); continue; }
     cerrar();
-    if (/^### /.test(t)) h.push(`<h3>${inl(t.slice(4))}</h3>`); else if (t) h.push(`<p>${inl(t)}</p>`);
+    if (/^### /.test(t)) h.push(`<h3>${inl(t.slice(4))}</h3>`); else if (t) h.push(`<p${idA(a)}>${inl(t)}</p>`);
   }
   cerrar(); return h.join('');
 }
-// la sección de la ficha más parecida a la pregunta (palabras del enunciado, la respuesta correcta y la explicación)
-const palabras = s => new Set(s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').match(/[a-z0-9ñ]{4,}/g) || []);
 async function abrirFicha(id, qid, antes = false) {
   if (!TEORIA) { try { TEORIA = await (await fetch('datos/teoria.json')).json(); } catch { alert('No se pudo cargar la teoría. Ábrela con conexión una vez.'); return; } }
   const f = TEORIA.fichas.find(x => x.id === id); if (!f) return;
   const q = B.preguntas.find(x => x.id === qid);
-  let mejor = -1, best = 0;
-  if (q) {
-    const w = palabras(antes ? q.p + ' ' + q.o.join(' ') : q.p + ' ' + q.o[q.c] + ' ' + (q.e || ''));
-    f.secciones.forEach((s, i) => { const sw = palabras(s.t + ' ' + s.md); let n = 0; for (const x of w) if (sw.has(x)) n++; const sc = n / Math.sqrt(sw.size + 30); if (n >= 3 && sc > best) { best = sc; mejor = i; } });
-  }
+  // sin adivinar: la sección que contiene el ancla de la pregunta (revisada a mano, o automática si la línea contiene la respuesta)
+  const a = q && q.ta, mejor = a ? f.secciones.findIndex(s => s.md.includes(`{#${a}}`)) : -1, auto = q && q.tauto;
+  const pista = antes ? '<p class="pista">👉 Empieza a buscar por aquí</p>' : auto ? '<p class="pista">🔎 Esto parece relacionado (localizado automáticamente, sin revisar)</p>' : '<p class="pista">👉 Lo de tu pregunta está aquí</p>';
   const z = document.createElement('div'); z.className = 'ficha';
   z.innerHTML = `<button class="cerrar">✕ Volver a la pregunta</button><div class="in"><p class="muted small">📘 Ficha de teoría · resumen escrito por Claude. Ante la duda, manda la norma o el temario oficial.</p><h1>${esc(f.titulo)}</h1>${mdHTML(f.intro || '')}
-    ${f.secciones.map((s, i) => `<section id="fs${i}" class="${i === mejor ? 'aqui' : ''}">${i === mejor ? (antes ? '<p class="pista">👉 Empieza a buscar por aquí</p>' : '<p class="pista">👉 Lo de tu pregunta está aquí</p>') : ''}<h2>${esc(s.t)}</h2>${mdHTML(s.md)}</section>`).join('')}</div>`;
+    ${!antes && q && mejor < 0 ? '<p class="aviso">Esta pregunta todavía no tiene señalado su punto exacto en la ficha: guíate por la explicación y, si hace falta, por la norma.</p>' : ''}
+    ${f.secciones.map((s, i) => `<section id="fs${i}" class="${i === mejor ? 'aqui' : ''}">${i === mejor ? pista : ''}<h2>${esc(s.t)}</h2>${mdHTML(s.md)}</section>`).join('')}</div>`;
   z.querySelector('.cerrar').onclick = () => z.remove();
   document.body.appendChild(z);
-  if (mejor >= 0) z.scrollTop = z.querySelector('#fs' + mejor).offsetTop - 60;
+  siglar(z.querySelector('.in'));
+  // antes de responder no se marca la línea (daría la respuesta); después, sí
+  const lin = !antes && a && z.querySelector('#a-' + CSS.escape(a));
+  if (lin) lin.classList.add('linea', ...(auto ? ['auto'] : []));
+  const ir = lin || (mejor >= 0 && z.querySelector('#fs' + mejor));
+  if (ir) { let y = 0; for (let e = ir; e && e !== z; e = e.offsetParent) y += e.offsetTop; z.scrollTop = Math.max(0, y - 110); }
 }
 document.addEventListener('click', e => { const b = e.target.closest('[data-ficha]'); if (b) { e.preventDefault(); abrirFicha(b.dataset.ficha, b.dataset.q, !!b.dataset.antes); } });
+
+// ---------- siglas: se subrayan con puntos y al tocarlas sale su significado ----------
+let SG = null;   // { re: RegExp con un grupo por sigla, def: [[sigla, significado]] }
+function motorSiglas() {
+  if (SG || !B.siglas) return SG;
+  const L = 'A-Za-z0-9ÁÉÍÓÚÜÑáéíóúüñ', esc2 = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  const lista = B.siglas.slice().sort((a, b) => b[0].length - a[0].length);
+  SG = { def: lista, re: new RegExp(lista.map(([s, , re]) => `(${re || `(?<![${L}])${esc2(s)}(?![${L}])`})`).join('|'), 'g') };
+  return SG;
+}
+// envuelve las siglas del texto de «root» en <abbr class="sg">; no toca botones de teoría, código ni lo ya marcado
+function siglar(root) {
+  const M = motorSiglas(); if (!M || !root) return;
+  const w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, { acceptNode: n => n.parentElement.closest('abbr,code,a,script,style,textarea,[data-ficha],.cerrar,.marca,.tag') ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT });
+  const nodos = []; while (w.nextNode()) nodos.push(w.currentNode);
+  for (const n of nodos) {
+    const t = n.nodeValue; M.re.lastIndex = 0; let m, ult = 0; const frag = document.createDocumentFragment(); let hay = false;
+    while ((m = M.re.exec(t))) {
+      if (!m[0]) { M.re.lastIndex++; continue; }
+      const g = m.slice(1).findIndex(x => x !== undefined); if (g < 0) continue;
+      hay = true; frag.append(t.slice(ult, m.index));
+      const ab = document.createElement('abbr'); ab.className = 'sg'; ab.dataset.sg = g; ab.textContent = m[0]; frag.append(ab);
+      ult = m.index + m[0].length;
+    }
+    if (hay) { frag.append(t.slice(ult)); n.replaceWith(frag); }
+  }
+}
+// en una pregunta sin corregir no se marcan las opciones (podría dar la respuesta), ni nada si la pregunta va de qué significan unas siglas
+const preguntaDeSiglas = q => /sigla|acr[oó]nim|abreviatura|signific|denominaci[oó]n|corresponde/i.test(q.p);
+document.addEventListener('click', e => {
+  const ab = e.target.closest('abbr.sg'); document.querySelectorAll('.burbuja').forEach(x => x.remove());
+  if (!ab) return;
+  e.preventDefault(); e.stopPropagation();
+  const [s, d] = SG.def[+ab.dataset.sg];
+  const b = document.createElement('div'); b.className = 'burbuja'; b.innerHTML = `<b>${esc(s)}</b> ${esc(d)}`;
+  document.body.appendChild(b);
+  const r = ab.getBoundingClientRect(), bw = Math.min(320, innerWidth - 24);
+  b.style.width = bw + 'px'; b.style.left = Math.max(12, Math.min(innerWidth - bw - 12, r.left + r.width / 2 - bw / 2)) + 'px';
+  const arriba = r.bottom + b.offsetHeight + 12 > innerHeight;
+  b.style.top = (arriba ? r.top - b.offsetHeight - 8 : r.bottom + 8) + 'px';
+}, true);
+addEventListener('scroll', () => document.querySelectorAll('.burbuja').forEach(x => x.remove()), true);
+
+function pantallaSiglas(volver = pantallaInicio) {
+  const M = motorSiglas(); if (!M) return;
+  const lista = M.def.map(([s, d]) => [s, d]).sort((a, b) => a[0].localeCompare(b[0], 'es'));
+  render(`<div class="stack"><div class="top"><button class="back" id="volver">‹ Volver</button></div>
+    <h1>Siglas</h1><p class="muted">Las ${lista.length} siglas que salen en las preguntas y en la teoría. Durante los tests, las siglas van subrayadas con puntos: tócalas y verás qué significan.</p>
+    <input class="campo" id="busca" placeholder="Busca una sigla o una palabra (p. ej. BIE, presión)" autocomplete="off">
+    <div class="card" style="padding:4px 16px" id="lista"></div></div>`);
+  const pinta = () => {
+    const f = document.getElementById('busca').value.trim().toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
+    const v = lista.filter(([s, d]) => !f || (s + ' ' + d).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').includes(f)).sort((x, y) => (y[0].toLowerCase().startsWith(f) ? 1 : 0) - (x[0].toLowerCase().startsWith(f) ? 1 : 0));
+    document.getElementById('lista').innerHTML = v.map(([s, d]) => `<div class="trow"><span><b>${esc(s)}</b><br><span class="small">${esc(d)}</span></span></div>`).join('') || '<p class="muted">No hay ninguna con eso.</p>';
+  };
+  document.getElementById('busca').oninput = pinta; pinta();
+  document.getElementById('volver').onclick = () => volver();
+}
 
 // ---------- supuestos prácticos, imágenes y marcadas ----------
 const SUP = () => B.supuestos || {};
@@ -426,6 +501,7 @@ function pantallaInicio() {
       <div class="lvl" style="margin:0"><i style="width:${Math.max(3, ecHechas / ec.ids.length * 100)}%"></i></div>
       <div class="row"><button class="btn primary" id="seguir" style="flex:2;padding:14px">Continuar</button><button class="btn" id="descartar" style="flex:1">Descartar</button></div></div>` : ''}
     ${selectorOrigen()}
+    ${S.aviso ? '' : `<div class="card row between" style="gap:10px"><span class="small"><b>⏰ ¿Te aviso cada día en el iPhone?</b><br><span class="muted">Una notificación a la hora que quieras para no saltarte el examen.</span></span><button class="btn small" id="irAviso" style="flex:0 0 auto;width:auto">Configurar</button></div>`}
     <button class="btn primary" id="diario">${hechoHoy ? '🎯 Otro examen de 20' : '🎯 Examen del día · 20 preguntas'}</button>
     <div class="menu">
       <button class="tile" id="fallos"><span class="ic">🩹</span><b>Repaso de fallos</b><span>${nFallos ? nFallos + ' preguntas que se te resisten' : 'Aún no tienes fallos'}</span></button>
@@ -436,6 +512,7 @@ function pantallaInicio() {
       ${nSup ? `<button class="tile" id="supuestos"><span class="ic">📐</span><b>Supuestos prácticos</b><span>${nSup} casos con su enunciado, planos y esquemas</span></button>` : ''}
       <button class="tile" id="marcadas"><span class="ic">⭐</span><b>Mis marcadas</b><span>${nMarc ? nMarc + ' preguntas que guardaste' : 'Marca con ⭐ las que quieras repasar'}</span></button>
       <button class="tile" id="rapido"><span class="ic">⚡</span><b>Test rápido</b><span>10 preguntas al azar</span></button>
+      ${(B.siglas || []).length ? `<button class="tile" id="siglas"><span class="ic">🔤</span><b>Siglas</b><span>Qué significan las ${B.siglas.length} siglas del temario</span></button>` : ''}
       <button class="tile" id="hist"><span class="ic">📈</span><b>Mi progreso</b><span>${S.hist.length} tests hechos · mejor racha ${S.racha.max || 0}</span></button>
     </div>
     <p class="muted small" style="text-align:center">Corrección: <b>${S.corr === 'instante' ? 'al instante' : S.corr === 'final' ? 'al final' : 'automática'}</b> · se cambia en Ajustes</p>
@@ -456,6 +533,8 @@ function pantallaInicio() {
   on('oficial', pantallaOficiales);
   on('academia', pantallaAcademia);
   on('rapido', () => empezar('rapido'));
+  on('siglas', () => pantallaSiglas());
+  on('irAviso', () => { pantallaAjustes.irAviso = true; pantallaAjustes(); });
   on('hist', pantallaProgreso);
 }
 
@@ -547,7 +626,7 @@ function pantallaPregunta() {
       <span class="row" style="gap:12px">${T.alMomento ? '' : `<span class="muted small" id="reloj">⏱ ${reloj(tiempoTest())}</span>`}
       ${T.alMomento ? `<span class="muted small">${T.i + 1} / ${T.qs.length}</span>` : `<button class="back small" id="hoja">${T.i + 1} / ${T.qs.length} ▦</button>`}</span></div>
     <div class="prog"><i style="width:${(T.alMomento ? T.i : T.resp.filter(x => x !== null).length) / T.qs.length * 100}%"></i></div>
-    <div class="row between" style="align-items:flex-start"><div class="qmeta"><span class="tag">${esc(q.t)}</span><span class="tag">${esc(opNombre(q.op))}</span><span class="tag">${q.of ? 'Oficial ' + esc((ex.fecha || '').slice(0, 4)) : q.ac ? (ex.plantilla && !/sin plantilla/.test(ex.plantilla) ? 'Academia · plantilla de la academia' : 'Academia · respuesta de Claude') : 'Nueva · no oficial'}</span></div>
+    <div class="row between" style="align-items:flex-start"><div class="qmeta"><span class="tag">${esc(q.t)}</span><span class="tag">${esc(opNombre(q.op))}</span><span class="tag">${q.of ? 'Oficial ' + esc((ex.fecha || '').slice(0, 4)) : q.ac ? (ex.plantilla && !/sin plantilla/.test(ex.plantilla) ? 'Academia · plantilla de la academia' : 'Academia · respuesta de Claude') : q.vf ? 'Nueva · comprobada con la norma' : 'Nueva · sin comprobar todavía'}</span></div>
       <button class="marca ${S.marcadas.includes(q.id) ? 'on' : ''}" id="marca">${S.marcadas.includes(q.id) ? '★ Marcada' : '☆ Marcar'}</button></div>
     ${bloqueSupuesto(q, T.supAbierto !== q.s)}
     <div class="qtext">${esc(q.p)}${q.cod ? `<code>${esc(q.cod)}</code>` : ''}</div>
@@ -556,10 +635,11 @@ function pantallaPregunta() {
       let cl = '';
       if (corr) { if (k === q.c) cl = 'ok'; else if (k === r) cl = 'ko'; }
       else if (k === r) cl = 'sel';
-      return `<button class="opt ${cl}" data-k="${k}" ${corr ? 'disabled' : ''}><span class="l">${LETRAS[k]}</span><span>${esc(o)}</span></button>`;
+      const por = corr && q.x && q.x[k] ? `<span class="por">✗ ${esc(q.x[k])}</span>` : '';
+      return `<button class="opt ${cl}${corr ? ' fin' : ''}" data-k="${k}"${corr ? ' aria-disabled="true"' : ''}><span class="l">${LETRAS[k]}</span><span>${esc(o)}${por}</span></button>`;
     }).join('')}
     ${!corr && teoria(q, true) ? `<details class="consulta"><summary>📚 Consultar la teoría antes de responder ▾</summary>${teoria(q, true)}</details>` : ''}
-    ${corr ? `<div class="expl"><b>${r === q.c ? '✅ ¡Bien!' : r === -1 ? '🤷 En blanco' : '❌ Fallo'} · La correcta es la ${LETRAS[q.c]})</b>${esc(q.e)}${q.aviso ? `<div class="aviso">⚠️ ${esc(q.aviso)}</div>` : ''}${teoria(q)}</div>` : ''}
+    ${corr ? `<div class="expl"><b>${r === q.c ? '✅ ¡Bien!' : r === -1 ? '🤷 En blanco' : '❌ Fallo'} · La correcta es la ${LETRAS[q.c]})</b>${esc(q.e)}${q.aviso ? `<div class="aviso">⚠️ ${esc(q.aviso)}</div>` : ''}${q.vf ? `<p class="small muted" style="margin:8px 0 0">🔎 Comprobada con: ${esc(q.vf)}</p>` : ''}${teoria(q)}</div>` : ''}
     <div class="bar">${corr
       ? `<div class="row">${ant}<button class="btn primary" id="sig" style="flex:2">${T.i + 1 < T.qs.length ? 'Siguiente →' : 'Ver resultado'}</button></div>`
       : `<div class="row">${ant}<button class="btn" id="blanco" style="flex:1;white-space:nowrap">No lo sé</button>${T.alMomento ? '' : `<button class="btn primary" id="sig" style="flex:2;${r === null ? 'opacity:.45' : ''}" ${r === null ? 'disabled' : ''}>${T.i + 1 < T.qs.length ? 'Siguiente →' : 'Terminar'}</button>`}</div>`}
@@ -571,6 +651,8 @@ function pantallaPregunta() {
   // el enunciado del supuesto se muestra desplegado la primera vez; luego recuerda si lo has plegado
   const det = $app.querySelector('details.sup'); if (det) det.ontoggle = () => { T.supAbierto = det.open ? null : q.s; };
   activarZoom();
+  // siglas: tras corregir, en todo; antes, solo en el enunciado (y nada si la pregunta va de siglas)
+  if (corr) siglar($app.firstElementChild); else if (!preguntaDeSiglas(q)) { siglar($app.querySelector('.qtext')); siglar($app.querySelector('details.sup')); }
   if (!corr) $app.querySelectorAll('.opt').forEach(b => b.onclick = () => responder(+b.dataset.k));
   const bl = document.getElementById('blanco'); if (bl) bl.onclick = () => responder(-1);
   const sg = document.getElementById('sig'); if (sg) sg.onclick = siguiente;
@@ -637,7 +719,7 @@ function pantallaResultado(R) {
       ${bloqueSupuesto(q, false)}
       <p style="font-weight:600;white-space:pre-wrap">${esc(q.p)}</p>${q.cod ? `<div class="qtext" style="margin:0"><code>${esc(q.cod)}</code></div>` : ''}
       ${q.img ? `<img class="qimg" src="datos/${esc(q.img)}" alt="" data-zoom>` : ''}
-      ${r === -1 ? '<p class="ans k">Lo dejaste en blanco</p>' : `<p class="ans k">✗ Tú: ${LETRAS[r]}) ${esc(q.o[r])}</p>`}
+      ${r === -1 ? '<p class="ans k">Lo dejaste en blanco</p>' : `<p class="ans k">✗ Tú: ${LETRAS[r]}) ${esc(q.o[r])}${q.x && q.x[r] ? `<span class="por">Por qué no: ${esc(q.x[r])}</span>` : ''}</p>`}
       <p class="ans o">✓ Correcta: ${LETRAS[q.c]}) ${esc(q.o[q.c])}</p>
       <div class="expl" style="margin-bottom:0"><b>Por qué</b>${esc(q.e)}${q.aviso ? `<div class="aviso">⚠️ ${esc(q.aviso)}</div>` : ''}${teoria(q)}</div>
     </div>`).join('')}` : ''}
@@ -645,6 +727,7 @@ function pantallaResultado(R) {
   </div>`);
   const rp = document.getElementById('repasar'); if (rp) rp.onclick = () => empezar('repasoLista', fallos.map(x => x.q.id));
   document.getElementById('inicio').onclick = pantallaInicio;
+  $app.querySelectorAll('.fallo').forEach(siglar);
   $app.querySelectorAll('[data-m]').forEach(b => b.onclick = () => { marcar(b.dataset.m); const on = S.marcadas.includes(b.dataset.m); b.classList.toggle('on', on); b.textContent = on ? '★ Marcada' : '☆ Marcar'; });
   activarZoom();
 }
@@ -717,9 +800,13 @@ function pantallaAjustes() {
     <div class="card stack"><b>🔒 Tu cuenta</b>
       <p class="muted small">Usuario: <b>${esc((credDe(P.id) || {}).u || '—')}</b>. La contraseña es la misma en todos los móviles; para cambiarla, pídeselo a Adrián.</p>
       <div class="row"><button class="btn small" id="salirCuenta">Cerrar sesión</button></div></div>
-    <div class="card stack"><b>⏰ Recordatorio diario</b>
-      <p class="muted small">Añade a tu Calendario un aviso todos los días a las 20:00 con el enlace a la app. Después puedes cambiar la hora en el propio Calendario.</p>
-      <a class="btn" href="recordatorio.ics">Añadir recordatorio al Calendario</a></div>
+    <div class="card stack" id="avisoCard"><b>⏰ Aviso diario en el iPhone</b>
+      <p class="muted small" style="margin:0">Te llega una notificación todos los días a la hora que elijas para hacer el examen del día. Va por el Calendario del iPhone, así que avisa aunque la app esté cerrada.</p>
+      <label class="small">Hora del aviso <select class="campo" id="avisoH" style="padding:10px;margin-top:6px">${Array.from({ length: 17 }, (_, i) => i + 7).map(h => `<option value="${h}" ${(S.avisoH || 20) === h ? 'selected' : ''}>${String(h).padStart(2, '0')}:00</option>`).join('')}</select></label>
+      <a class="btn primary" id="avisoBtn" target="_blank" rel="noopener" href="avisos/aviso-${String(S.avisoH || 20).padStart(2, '0')}.ics">Crear el aviso diario</a>
+      <ol class="small muted" style="margin:0;padding-left:20px"><li>Toca «Crear el aviso diario»: se abre el evento.</li><li>Toca «Añadir al calendario» (o «Añadir todo»).</li><li>Comprueba en Ajustes del iPhone › Calendario › Notificaciones que están <b>activadas</b>.</li></ol>
+      <p class="muted small" style="margin:0">${S.aviso ? `✅ Ya creaste uno a las ${String(S.aviso).padStart(2, '0')}:00. Para cambiar la hora, borra ese evento en el Calendario y crea otro.` : 'Para quitarlo, borra el evento «Examen del día (Opotest)» en el Calendario.'}</p></div>
+    <div class="card stack"><b>🔤 Siglas</b><p class="muted small" style="margin:0">En los tests y en la teoría, las siglas van subrayadas con puntos: tócalas para ver qué significan. Aquí tienes la lista entera.</p><button class="btn small" id="siglasA">Ver todas las siglas</button></div>
     ${selectorOrigen()}
     <div class="card stack"><b>💾 Copia de seguridad</b>
       <p class="muted small">Tu progreso se guarda solo en este móvil. Copia este texto y guárdalo en Notas de vez en cuando; si cambias de móvil o se borra, lo pegas aquí y lo recuperas.</p>
@@ -734,6 +821,11 @@ function pantallaAjustes() {
   $app.querySelectorAll('[data-c]').forEach(b => b.onclick = () => { S.corr = b.dataset.c; guardar(); pintaCorr(); });
   pintaCorr();
   document.getElementById('salirCuenta').onclick = cerrarSesion;
+  const aH = document.getElementById('avisoH'), aB = document.getElementById('avisoBtn');
+  aH.onchange = () => { S.avisoH = +aH.value; guardar(); aB.href = 'avisos/aviso-' + aH.value.padStart(2, '0') + '.ics'; };
+  aB.onclick = () => { S.aviso = +aH.value; guardar(); };
+  document.getElementById('siglasA').onclick = () => pantallaSiglas(pantallaAjustes);
+  if (pantallaAjustes.irAviso) { pantallaAjustes.irAviso = false; document.getElementById('avisoCard').scrollIntoView({ block: 'center' }); }
   activarOrigen(pantallaAjustes);
   document.getElementById('copiar').onclick = async () => { const t = document.getElementById('copia'); try { await navigator.clipboard.writeText(t.value); toast('Copiado'); } catch { t.select(); document.execCommand('copy'); toast('Copiado'); } };
   document.getElementById('restaurar').onclick = () => {

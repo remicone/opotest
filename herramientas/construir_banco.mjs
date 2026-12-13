@@ -66,8 +66,85 @@ for (const f of fs.existsSync(TEORIA) ? fs.readdirSync(TEORIA).filter(f => f.end
   for (const t of temas) { if (!temasBanco.has(t)) console.log(`  ⚠ teoría ${f}: el tema «${t}» no existe en el banco`); if (teoria[t]) throw new Error(`tema «${t}» en dos fichas`); teoria[t] = id; }
   fichas.push({ id, titulo: cab.titulo, intro: partes[0].trim(), secciones: partes.slice(1).map(p => { const i = p.indexOf('\n'); return { t: p.slice(0, i).trim(), md: p.slice(i + 1).trim() }; }) });
 }
+
+// ---- Dónde lo dice la teoría: cada línea de contenido de una ficha (viñeta, fila de tabla, párrafo) tiene un ancla.
+// Las que escribe Claude a mano van al final de la línea: «- Texto … {#nombre}». Al resto se les pone una automática «{#_s3_7}».
+const ANCLA = /\s*\{#([\w-]+)\}\s*$/;
+const anclas = {}; // ficha → ancla → { s: título de la sección, t: la línea en markdown }
+for (const f of fichas) {
+  anclas[f.id] = {};
+  f.secciones.forEach((s, si) => {
+    let n = 0, cab = null; const ls = s.md.split('\n');
+    s.md = ls.map((l, li) => {
+      const t = l.trim(); if (!t || /^###? /.test(t) || /^\|[\s:|-]+\|$/.test(t)) return l;
+      if (/^\|[\s:|-]+\|$/.test((ls[li + 1] || '').trim())) { cab = t + '\n' + ls[li + 1].trim(); return l; } // cabecera de tabla (la sigue la línea |---|)
+      n++; const m = t.match(ANCLA), a = m ? m[1] : `_s${si}_${n}`;
+      if (anclas[f.id][a]) throw new Error(`teoría ${f.id}: ancla repetida {#${a}}`);
+      // lo que se cita en la pregunta: la fila con la cabecera de su tabla; la viñeta con sus subviñetas («  - »)
+      let txt = t.replace(ANCLA, '');
+      if (/^\|/.test(t) && cab) txt = cab + '\n' + txt;
+      else if (/^[-•] /.test(t)) for (let k = li + 1; k < ls.length && /^\s{2,}[-•] /.test(ls[k]); k++) txt += '\n  ' + ls[k].trim().replace(ANCLA, '');
+      anclas[f.id][a] = { s: s.t, t: txt };
+      return m ? l : l.replace(/\s*$/, ` {#${a}}`);
+    }).join('\n');
+  });
+}
+// ---- «Por qué no las otras» y ancla exacta, escritos a mano: fuente/porque/<ficha>.json → { id: { a: ancla, x: [motivo por opción, null en la correcta], e?: explicación mejor } }
+// x va en el orden en que la app muestra las opciones (después de barajar las generadas).
+const PORQUE = path.join(RAIZ, 'fuente', 'porque'), porque = {};
+for (const f of fs.existsSync(PORQUE) ? fs.readdirSync(PORQUE).filter(f => f.endsWith('.json')) : []) Object.assign(porque, JSON.parse(fs.readFileSync(path.join(PORQUE, f), 'utf8')));
+// Ancla automática solo si la línea contiene de verdad la respuesta: las palabras propias de la opción correcta (las que no están ya en el enunciado),
+// con todos sus números. Si no hay ninguna línea así, la pregunta se queda sin «está aquí» (mejor nada que mandar a un sitio equivocado).
+const VACIAS = new Set('para como sobre entre desde hasta cuando donde segun según este esta estos estas todo todos toda todas cada otro otra otros otras unos unas debe deben sera será seran serán puede pueden tiene tienen solo sólo mismo misma mismos mismas siempre nunca ningun ninguna ninguno caso casos forma manera parte mediante respuesta respuestas correcta correctas anterior anteriores dicho dicha'.split(' '));
+const tokens = s => new Set((s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/(\d)\.(\d{3})/g, '$1$2').match(/[a-zñ]{4,}|\d+(?:,\d+)?/g) || []).filter(w => !VACIAS.has(w)));
+let nCur = 0, nAuto = 0; const sinAncla = {};
+for (const q of preguntas) {
+  const fid = teoria[q.t], pq = porque[q.id];
+  if (pq) {
+    if (pq.x) {
+      if (pq.x.length !== q.o.length) throw new Error(`porque ${q.id}: ${pq.x.length} motivos para ${q.o.length} opciones`);
+      if (pq.x.findIndex(v => v === null) !== q.c || pq.x.filter(v => v === null).length !== 1) throw new Error(`porque ${q.id}: el null no está en la opción correcta (${'abcd'[q.c]})`);
+      q.x = pq.x;
+    }
+    if (pq.e) q.e = pq.e;
+    if (pq.a) { if (!fid || !anclas[fid][pq.a]) throw new Error(`porque ${q.id}: el ancla {#${pq.a}} no existe en la ficha ${fid}`); q.ta = pq.a; nCur++; continue; }
+  }
+  if (!fid) continue;
+  const ok = q.o[q.c];
+  if (/anterior|todas|ninguna|ambas|las dos|correctas|[a-d]\) y [a-d]\)/i.test(ok)) { sinAncla[fid] = (sinAncla[fid] || 0) + 1; continue; }
+  const enun = tokens(q.p), K = [...tokens(ok)].filter(w => !enun.has(w)), nums = K.filter(w => /\d/.test(w));
+  let mejor = null, best = 0;
+  if (K.length) for (const [a, l] of Object.entries(anclas[fid])) {
+    const lw = tokens(l.t); if (nums.some(w => !lw.has(w))) continue;
+    const dentro = K.filter(w => lw.has(w)).length; if (dentro < Math.min(2, K.length) || dentro / K.length < 0.6) continue;
+    // y además tiene que tratar del mismo asunto que el enunciado (si la respuesta es un número o una palabra suelta, con más motivo)
+    const tema = [...enun].filter(w => !/\d/.test(w) && lw.has(w)).length; if (tema < (K.filter(w => !/\d/.test(w)).length >= 2 ? 1 : 2)) continue;
+    const sc = dentro / K.length + tema / 100;
+    if (sc > best) { best = sc; mejor = a; }
+  }
+  if (mejor) { q.ta = mejor; q.tauto = 1; nAuto++; } else sinAncla[fid] = (sinAncla[fid] || 0) + 1;
+}
+for (const id of Object.keys(porque)) if (!preguntas.some(q => q.id === id)) console.log(`  ⚠ porque: la pregunta ${id} no existe`);
+// Preguntas redactadas por Claude ya comprobadas contra la norma: fuente/verificadas/*.json = { id: "norma y artículo con que se comprobó" }
+const VERIF = path.join(RAIZ, 'fuente', 'verificadas'), verif = {};
+for (const f of fs.existsSync(VERIF) ? fs.readdirSync(VERIF).filter(f => f.endsWith('.json')) : []) Object.assign(verif, JSON.parse(fs.readFileSync(path.join(VERIF, f), 'utf8')));
+for (const [id, fu] of Object.entries(verif)) {
+  const q = preguntas.find(x => x.id === id);
+  if (!q) throw new Error(`verificadas: la pregunta ${id} no existe`);
+  if (!fu || typeof fu !== 'string') throw new Error(`verificadas: ${id} sin fuente`);
+  q.vf = fu;
+}
+const nGen = preguntas.filter(q => !q.of && !q.ac).length;
+console.log(`Redactadas por Claude: ${nGen} · verificadas contra la norma: ${preguntas.filter(q => !q.of && !q.ac && q.vf).length}`);
 fs.writeFileSync(path.join(RAIZ, 'web', 'datos', 'teoria.json'), JSON.stringify({ fichas }));
-fs.writeFileSync(SALIDA, JSON.stringify({ version: new Date().toISOString().slice(0, 16), perfiles, oposiciones, examenes, supuestos, preguntas, teoria, leyes: Object.fromEntries(Object.entries(LEYES).map(([k, l]) => [k, { id: l.id, n: l.n }])) }));
+// Glosario de siglas: { SIGLA: "significado" | { d, re } } → [[sigla, significado, re?]]
+const siglas = Object.entries(JSON.parse(fs.readFileSync(path.join(RAIZ, 'fuente', 'siglas.json'), 'utf8')))
+  .filter(([k, v]) => !k.startsWith('_') && v)
+  .map(([k, v]) => { const d = typeof v === 'string' ? v : v.d; const re = typeof v === 'string' ? '' : v.re; if (re) new RegExp(re); return re ? [k, d, re] : [k, d]; });
+console.log(`Siglas en el glosario: ${siglas.length}`);
+fs.writeFileSync(SALIDA, JSON.stringify({ version: new Date().toISOString().slice(0, 16), perfiles, oposiciones, examenes, supuestos, preguntas, teoria, anclas, siglas, leyes: Object.fromEntries(Object.entries(LEYES).map(([k, l]) => [k, { id: l.id, n: l.n }])) }));
+console.log(`Dónde lo dice la teoría: ${nCur} señaladas a mano, ${nAuto} automáticas (la línea contiene la respuesta), sin señalar por ficha:`, sinAncla);
+console.log(`Por qué no las otras: ${preguntas.filter(q => q.x).length} preguntas`);
 const porOp = {}; for (const q of preguntas) porOp[q.op] = (porOp[q.op] || 0) + 1;
 const letras = {}; for (const q of preguntas.filter(q => !q.of)) letras['abcd'[q.c]] = (letras['abcd'[q.c]] || 0) + 1;
 console.log('Teoría:', fichas.length, 'fichas para', Object.keys(teoria).length, 'temas ·', preguntas.filter(q => teoria[q.t]).length, 'preguntas con ficha ·', preguntas.filter(q => q.bo).length, 'con enlace al BOE');
