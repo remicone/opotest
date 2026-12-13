@@ -501,7 +501,6 @@ function pantallaInicio() {
       <div class="lvl" style="margin:0"><i style="width:${Math.max(3, ecHechas / ec.ids.length * 100)}%"></i></div>
       <div class="row"><button class="btn primary" id="seguir" style="flex:2;padding:14px">Continuar</button><button class="btn" id="descartar" style="flex:1">Descartar</button></div></div>` : ''}
     ${selectorOrigen()}
-    ${S.aviso ? '' : `<div class="card row between" style="gap:10px"><span class="small"><b>⏰ ¿Te aviso cada día en el iPhone?</b><br><span class="muted">Una notificación a la hora que quieras para no saltarte el examen.</span></span><button class="btn small" id="irAviso" style="flex:0 0 auto;width:auto">Configurar</button></div>`}
     <button class="btn primary" id="diario">${hechoHoy ? '🎯 Otro examen de 20' : '🎯 Examen del día · 20 preguntas'}</button>
     <div class="menu">
       <button class="tile" id="fallos"><span class="ic">🩹</span><b>Repaso de fallos</b><span>${nFallos ? nFallos + ' preguntas que se te resisten' : 'Aún no tienes fallos'}</span></button>
@@ -534,7 +533,6 @@ function pantallaInicio() {
   on('academia', pantallaAcademia);
   on('rapido', () => empezar('rapido'));
   on('siglas', () => pantallaSiglas());
-  on('irAviso', () => { pantallaAjustes.irAviso = true; pantallaAjustes(); });
   on('hist', pantallaProgreso);
 }
 
