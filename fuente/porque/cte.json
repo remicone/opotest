@@ -1,0 +1,13 @@
+{
+"0-40": {"a":"s-normal","x":["La iluminancia se mide en lux, no en lúmenes.","20 lux es el mínimo en zonas exteriores.","La iluminancia se mide en lux, no en lúmenes.",null]},
+"gen-iti-3-28": {"a":"d-hr","x":["Es el de salubridad.","Es el de ahorro de energía.",null,"Es el de seguridad de utilización y accesibilidad."]},
+"gen-iti-3-29": {"a":"s-rampa","x":["Vale para rampas de menos de 6 m.","Es el límite a partir del cual un itinerario se considera rampa.",null,"Vale para rampas de menos de 3 m."]},
+"gen-iti-4-15": {"a":"s-emer","x":[null,"El mínimo es una hora.","No hace falta tanto: basta una hora.","No hace falta tanto: basta una hora."]},
+"gen-iti-4-16": {"a":"s-rayo","x":["Regula la iluminación.","Regula la intervención de los bomberos.","No existe esa sección; la SE trata la estructura.",null]},
+"gen-iti-6-26": {"a":"s-barand","x":["No llega ni al mínimo general.",null,"No se exige tanto.","Vale solo hasta 6 m de desnivel."]},
+"gen-iti-6-27": {"a":"s-itiner","x":["No se exige tanto.","No cabe una silla de ruedas con holgura: el mínimo es 1,20 m.","Es la anchura mínima de las puertas.",null]},
+"gen-iti-7-26": {"a":"e-he3","x":[null,"Sí exige sistemas de control y regulación.","El interruptor manual hace falta, pero no basta.","Es lo contrario de ahorrar energía."]},
+"gen-iti-7-27": {"a":"h-hs3","x":["Es la HS 4.","Es la HS 2.",null,"Es la HS 5."]},
+"gen-iti-7-28": {"a":"h-radon","x":["El apéndice B incluye municipios de las tres provincias aragonesas.","Solo los del apéndice B.","Depende del terreno, no de la costa.",null]},
+"gen-iti-3-30": {"a":"e-he5","x":[null,"Limita el consumo energético.","Trata la energía renovable para agua caliente.","Trata la iluminación."]}
+}

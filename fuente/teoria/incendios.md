@@ -9,9 +9,9 @@ La protección contra incendios en España se reparte entre varias normas que **
 | Norma | Qué regula |
 |---|---|
 | **CTE DB-SI** (Código Técnico, RD 314/2006) | Cómo debe **proyectarse un edificio** para que, si arde, no se propague el fuego, la gente salga y los bomberos puedan intervenir. Edificios **no industriales**. |
-| **RSCIEI**, RD **2267/2004** | Lo mismo pero para **establecimientos industriales** (naves, almacenes). | {#n-rsciei}
+| **RSCIEI**, RD **164/2025** | Lo mismo pero para **establecimientos industriales** (naves, almacenes). **Sustituyó en 2025 al RD 2267/2004**, que es el que citan los exámenes anteriores. | {#n-rsciei}
 | **RIPCI**, RD **513/2017** | Las **instalaciones de protección activa** (extintores, BIE, hidrantes, detección, rociadores…): diseño, instalación, **mantenimiento e inspección**. Sustituyó al RD **1942/1993**. | {#n-ripci}
-| **NBA**, RD **393/2007** | Norma Básica de **Autoprotección**: planes de autoprotección y simulacros. |
+| **NBA**, RD **393/2007** | Norma Básica de **Autoprotección**: planes de autoprotección y simulacros. Desde el 10-10-2026 la sustituye la **Directriz Básica** de la Orden INT/1068/2026. |
 | **OMPCIZ** (BOPZ 7-1-2011) | Ordenanza de Zaragoza: completa a las anteriores dentro del término municipal, sin sustituirlas. |
 - **Ámbito del DB-SI**: el del CTE en general (art. 2 de la Parte I), **excluyendo los edificios, establecimientos y zonas de uso industrial**, que van por el RSCIEI. Los hospitales **sí** están dentro del DB-SI (tienen su propio uso, «Hospitalario»). {#n-ambito}
 - **Protección pasiva** (la del propio edificio: sectores, muros, puertas, resistencia de la estructura, recorridos de evacuación) frente a **protección activa** (los equipos que detectan o apagan el fuego). El RIPCI trata solo la activa.
@@ -41,7 +41,7 @@ La protección contra incendios en España se reparte entre varias normas que **
 ### Dónde se ponen (CTE DB-SI 4)
 - En cada planta, extintores de eficacia **21A-113B** de forma que el **recorrido hasta alguno, desde todo origen de evacuación, no supere 15 m**. {#e-15m}
 - En **locales de riesgo especial**: uno **en el exterior, junto a la puerta**, y dentro los necesarios para que el recorrido hasta alguno (contando el de fuera) no pase de **15 m en riesgo bajo o medio** ni de **10 m en riesgo alto**. {#e-riesgo}
-- **Altura** (RIPCI 2017): la **parte superior del extintor, como máximo a 1,20 m** del suelo. El reglamento antiguo (1993) admitía hasta **1,70 m**, por eso 1,70 aparece como opción trampa. {#e-altura}
+- **Altura del extintor** (RIPCI): su **parte superior queda entre 80 cm y 1,20 m** del suelo. El reglamento antiguo (1993) admitía hasta **1,70 m**, por eso 1,70 aparece como opción trampa. {#e-altura}
 - Señalizados y siempre visibles y accesibles. En la OMPCIZ, si la escalera es protegida, fuera del recinto de la escalera (ver apartado 11).
 ### Mantenimiento (RIPCI, RD 513/2017)
 | Quién | Cada | Qué |
@@ -63,7 +63,8 @@ La protección contra incendios en España se reparte entre varias normas que **
 - Boquilla, válvula y apertura del armario a **1,50 m como máximo** del suelo (no 2 m). {#b-altura}
 - Red de tuberías **metálica**: **acero negro** o galvanizado, porque tiene que resistir el fuego (el polipropileno u otros plásticos no sirven en zonas expuestas). {#b-tuberia}
 ### Presiones y pruebas
-- **Presión dinámica mínima en punta de lanza: 2 bar**, con las **dos BIE hidráulicamente más desfavorables** abiertas a la vez durante **1 hora**. {#b-2bar}
+- **Presión dinámica mínima de las BIE en la respuesta del examen (reglamento de 1993): 2 bar en la punta de lanza**, con las **dos BIE más desfavorables** abiertas a la vez durante **1 hora**. {#b-2bar}
+- **Presión y caudal de las BIE hoy** (RIPCI, cambiado en 2025): la de **25 mm**, 85 l/min y **4 bar a la entrada**; la de **45 mm**, 160 l/min y **3,5 bar a la entrada**. Máximo, 9 bar. Se calcula también con las dos más desfavorables durante 1 hora.
 - **Prueba de la red** antes de ponerla en servicio: a la **presión máxima de servicio y como mínimo 980 kPa (10 kg/cm²)**, durante **2 horas**, sin fugas. {#b-prueba}
 - **Mangueras**: prueba de presión **cada 5 años** por la empresa mantenedora. En el reglamento antiguo (RD 1942/1993) esa prueba era a **15 kg/cm²**. {#b-manguera}
 ### Cuándo son obligatorias (CTE DB-SI 4, ejemplos)
@@ -121,29 +122,32 @@ Son dos cosas distintas y el examen las cruza: la **resistencia** es de los **el
 - **Puertas**: el paso tiene que medir **A ≥ P/200 y al menos 0,80 m**, pero **cada hoja** de puerta debe medir **entre 0,60 m y 1,23 m**. {#v-hoja}
 - Abren **en el sentido de la evacuación** las puertas previstas para **más de 50 ocupantes del recinto**, o para el paso de más de 100 personas (200 en residencial vivienda). La Ordenanza de Zaragoza lo fija directamente en **más de 50 ocupantes** (ver apartado 11). {#v-sentido}
 
-## 10. Establecimientos industriales (RSCIEI)
+## 10. Establecimientos industriales (RSCIEI, RD 164/2025)
+- **Cambio de 2025**: el RD 164/2025 derogó el RD 2267/2004. Se aplica a los establecimientos nuevos; los que ya existían siguen con su norma, salvo en mantenimiento, inspecciones y sanciones. {#i-cambio}
 ### Configuración del establecimiento (anexo I)
-- **Tipo A**: ocupa **parcialmente un edificio** que tiene además **otros establecimientos** (naves nido, locales en un edificio compartido). {#i-tipoa}
+- **Tipo A**: ocupa **parcialmente un edificio** que tiene además **otros establecimientos**. Desde 2025 se divide en **AV** (unos encima de otros) y **AH** (unos al lado de otros, como las naves nido). {#i-tipoa}
 - **Tipo B**: ocupa **totalmente un edificio adosado** a otro o **a menos de 3 m**. **Tipo C**: ocupa totalmente un edificio **separado más de 3 m** de otros. {#i-tipoc}
-- **Tipo D**: al aire libre, **sin cubierta** o con cubierta que no tapa más del 50 %. **Tipo E**: al aire libre con cubierta de más del 50 %.
+- **Tipo D**: espacio abierto, descubierto o cubierto sin cerramientos laterales. El **tipo E** (abierto con cubierta parcial) era de 2004 y **ya no existe**.
 ### Nivel de riesgo intrínseco
-- El nivel de riesgo intrínseco se determina por la **densidad de carga de fuego ponderada y corregida, Qs, en MJ/m²** (no por la altura, la cubierta ni el número de trabajadores): Qs = Σ(Gi·qi·Ci)·Ra / A, con Ci = peligrosidad de cada combustible y Ra = riesgo de activación. {#i-qs}
+- El nivel de riesgo intrínseco se determina por la **densidad de carga de fuego ponderada y corregida, Qs, en MJ/m²** (no por la altura, la cubierta ni el número de trabajadores): Qs = Σ(Gi·qi·Ci)·R / A. Ci es la peligrosidad de cada combustible y R, la de la actividad. {#i-qs}
 | Nivel | Subnivel | Qs (MJ/m²) |
 |---|---|---|
 | **Bajo** | 1 / 2 | **≤ 425 / ≤ 850** | {#i-bajo}
 | **Medio** | 3 / 4 / 5 | ≤ 1.275 / ≤ 1.700 / **≤ 3.400** |
 | **Alto** | 6 / 7 / 8 | ≤ 6.800 / ≤ 13.600 / > 13.600 |
 ### Sectores (anexo II)
-- La superficie máxima de un sector depende de la **configuración** y del **nivel de riesgo**. Ejemplos: en tipo A, riesgo bajo 1 → 2.000 m², bajo 2 → 1.000 m²; en tipo B, bajo 2 → 4.000 m²; en tipo C el riesgo bajo 1 no tiene límite. Si se instalan **rociadores automáticos sin ser obligatorios**, la superficie máxima de sector **se puede duplicar** (por eso hacen falta menos sectores). {#i-sectores}
-- **Sectores no permitidos**: riesgo **alto en tipo A**; riesgo **medio o alto en tipo B cuando la fachada accesible mide menos de 5 m**; riesgo alto **8** en tipo B. El riesgo alto en tipo C y el alto 7 en tipo B **sí** se admiten (con superficie limitada). {#i-noperm}
+- **Superficie máxima de un sector industrial según el RD 2267/2004** (el de los exámenes): tipo A, bajo 1 → 2.000 m², **bajo 2 → 1.000 m²**; tipo B, bajo 2 → 4.000 m². **Con rociadores que no sean obligatorios, se duplica**, y hacen falta menos sectores. {#i-sectores}
+- **Superficie máxima de un sector industrial hoy** (RD 164/2025), en riesgo bajo 2: **AV, 1.000 m²; AH, 4.000; B, 8.000; C, 12.000**. Con rociadores en todo el sector, el doble. {#i-sect25}
+- **Sectores industriales no permitidos**: riesgo **medio o alto en tipo B (y AH) si la fachada accesible mide menos de 5 m**; alto 8 en tipo B o AH; alto en tipo AV. El riesgo alto en tipo C y el alto 7 en tipo B **sí** se admiten. {#i-noperm}
 - Propagación exterior: **lucernarios** de cubierta de sectores distintos, si la distancia vertical entre ellos es menor de 5 m, deben separarse **más de 2,5 m** en proyección horizontal. {#i-lucern}
 - **Ocupación** a efectos de evacuación: si el número de trabajadores **p < 100**, **P = 1,10 · p** (30 trabajadores → 33 personas). Con más trabajadores el coeficiente baja (110 + 1,05·(p − 100), etc.). {#i-ocup}
 ### Instalaciones (anexo III)
-- **Los sistemas de protección dependen de tres cosas a la vez**: la **configuración** del edificio (tipo A-E), el **nivel de riesgo intrínseco** y la **superficie del sector**. No del número de salidas. {#i-sistemas}
-- **Pulsadores manuales de alarma**: obligatorios en sectores de actividades de **producción, montaje, transformación, reparación** u otras distintas del almacenamiento **si su superficie total construida es de 1.000 m² o más**, o si no se exige detección automática. Ningún punto a más de 25 m de un pulsador. {#i-pulsador}
+- **Los sistemas de protección industriales dependen de tres cosas a la vez**: la **configuración** del edificio (tipo A, B, C o D), el **nivel de riesgo intrínseco** y la **superficie del sector**. No del número de salidas. {#i-sistemas}
+- **Pulsadores manuales de alarma según el RD 2267/2004** (el de los exámenes): en producción, montaje, transformación o reparación, **si la superficie total es de 1.000 m² o más**, o si no se exige detección automática. {#i-pulsador}
+- **Pulsadores manuales de alarma hoy** (RD 164/2025): en los sectores de **400 m² o más** en los que no se exija detección automática. Ningún punto a más de 25 m de un pulsador. {#i-puls25}
 ### Inspecciones periódicas
 - **RIPCI**: los establecimientos **no sujetos a una reglamentación específica** que lo prevea pasan inspección de sus instalaciones por un **organismo de control cada 10 años**. {#i-10}
-- **RSCIEI** (establecimientos industriales): inspección cada **5 años** en riesgo bajo, **3** en medio y **2** en alto.
+- **Establecimientos industriales** (RD 164/2025, art. 13): inspección **cada 5 años**, sea cual sea el riesgo. Con la norma de 2004 eran 5 años en riesgo bajo, 3 en medio y 2 en alto. {#i-insp}
 
 ## 11. Ordenanza municipal de Zaragoza (OMPCIZ)
 Ordenanza de **Protección contra Incendios de Zaragoza**, aprobada en diciembre de 2010 (BOPZ 7 de enero de 2011). Se aplica **además** del CTE, el RSCIEI y el RIPCI: solo añade o endurece. Tiene un articulado (objeto, actuaciones de bomberos, documentación y sanciones) y **cinco anexos**: **I** disposiciones comunes · **II** uso industrial · **III** edificios de gran altura · **IV** plan de autoprotección · **V** circos, carpas y recintos feriales.
@@ -196,7 +200,7 @@ El Cuerpo de Bomberos emite informes e inspecciona: {#z-art4}
 - Extinción automática en todas las plantas; reserva de agua para rociadores y BIE durante 2 h, con dos depósitos (uno por encima de 45 m), bomba eléctrica con grupo electrógeno y otra diésel.
 - Al menos dos fachadas accesibles (50 % del perímetro); **ascensor de emergencia** con vestíbulo de 6 m²; cada **8 plantas**, zona segura de 25 m² EI 180; estructura **R 180**; desde 28 m, **cada planta un sector**.
 ### Anexo IV: plan de autoprotección
-- Además de los casos del RD 393/2007, plan obligatorio en: viviendas con altura de evacuación **≥ 50 m**; **docente** (primaria a universidad) siempre; hospitales; guarderías, residencias y centros de día con **20 o más** personas; residencial público con **más de 20 plazas**; comercial, administrativo y pública concurrencia de **más de 500 m²**; **aparcamientos públicos** de cualquier tamaño; actividades al aire libre de **10.000** asistentes o más; industria de riesgo medio con 200 o más personas y de riesgo alto siempre.
+- Además de los casos de la norma estatal de autoprotección, plan obligatorio en: viviendas con altura de evacuación **≥ 50 m**; **docente** (primaria a universidad) siempre; hospitales; guarderías, residencias y centros de día con **20 o más** personas; residencial público con **más de 20 plazas**; comercial, administrativo y pública concurrencia de **más de 500 m²**; **aparcamientos públicos** de cualquier tamaño; actividades al aire libre de **10.000** asistentes o más; industria de riesgo medio con 200 o más personas y de riesgo alto siempre.
 - Lo firma un técnico competente y el titular; **tres ejemplares** e **informe preceptivo de bomberos**; otro ejemplar en el acceso. Los **simulacros** se comunican a bomberos con **10 días** de antelación.
 ### Anexo V: circos, carpas y recintos feriales
 - **Extintores 21A-113B: uno cada 100 m²** o fracción, y uno de **CO₂ de 5 kg** junto al cuadro eléctrico. Cocinas a más de **3 m** de materiales que no sean M0/A1.

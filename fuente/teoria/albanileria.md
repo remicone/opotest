@@ -23,7 +23,7 @@ Primero los materiales (cemento, yeso, morteros, hormigón), luego lo que se hac
 - **Letra M**: resistencia a compresión en **N/mm²**. M1 = **1 N/mm²**; M5 = 5. {#m-m1}
 - **Morteros para fábricas** (DB-SE-F): **ordinarios, de junta delgada y ligeros**. {#m-tipos}
 - **Junta delgada**: para juntas **de 1 a 3 mm**. {#m-delgada}
-- **Resistencia mínima** de los de junta delgada y los ligeros: la plantilla oficial da **M4**. {#m-m4}
+- **Resistencia mínima** de los de junta delgada y los ligeros: **M4**. El ordinario, M1. {#m-m4}
 - **Mortero seco**: viene dosificado de fábrica y **se amasa en la obra**, con agua. {#m-seco}
 - **Mortero hidrófugo**: sus aditivos químicos **evitan o reducen la absorción de agua**. {#m-hidro}
 - **Cemento cola**: para **baldosas y azulejos en capa fina**. {#m-cola}
@@ -86,7 +86,7 @@ Primero los materiales (cemento, yeso, morteros, hormigón), luego lo que se hac
 - **Armadura de tendel**: recubrimiento de mortero de **2 mm como mínimo**, por encima y por debajo. {#f-tendel}
 - **Tolerancias**: desplome en la altura total, **50 mm**; planeidad en 10 m, **20 mm**. {#f-toler}
 - **Juntas de movimiento** en fábrica de piedra natural: cada **30 m** como máximo. {#f-30m}
-- **Roza vertical**: hasta **1/5 del espesor**, según la plantilla (30 mm en un muro de 15 cm). {#f-roza}
+- **Roza vertical** en un muro: **30 mm de profundidad** como máximo. En un muro de 15 cm es **1/5 del espesor**. {#f-roza}
 
 ## Replanteo, herramientas y tabiquería
 - **Plomada**: comprueba la **verticalidad**. El nivel, la horizontalidad. {#t-plom}

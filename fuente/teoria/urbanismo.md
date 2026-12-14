@@ -22,13 +22,13 @@ Ley de Urbanismo de Aragón (TRLUA) y PGOU de Zaragoza, licencias de actividad, 
 - **Edificabilidad**: **m² de techo por m² de suelo**. {#k-edif}
 
 ## Planes y proyectos
-- **Plan General**: lo aprueba definitivamente **el Consejo Provincial de Urbanismo**. {#p-aprob}
+- **Plan General**: lo aprueba definitivamente **el Consejo Provincial de Urbanismo** (art. 49). El plan parcial lo aprueba el Pleno. {#p-aprob}
 - **Plan parcial**: **desarrolla el plan general con la ordenación pormenorizada de sectores enteros, en urbano no consolidado y urbanizable**. {#p-parcial}
 - Documentos del plan parcial: memoria, planos, normas, plan de etapas, documentación ambiental. **No lleva la memoria económica de los conjuntos de interés cultural**. {#p-parcdoc}
-- **Reserva para espacios libres en sectores industriales o terciarios**: **8 %** de la superficie. {#p-8}
+- **Reserva en sectores industriales o terciarios** (art. 54 TRLUA): **8 %** de la superficie, para equipamientos o espacios libres. En residencial, 10 % para parques y 15 m² por vivienda para equipamientos (10 m² hasta 50 viviendas). {#p-8}
 - **Plan especial**: **contiene las determinaciones necesarias para desarrollar las directrices o el plan general o, en su defecto, las propias de su finalidad**. {#p-especial}
 - Una finalidad del plan especial: **desarrollar los sistemas generales**. No puede clasificar suelo. {#p-sistemas}
-- **Plan especial de reforma interior**: **actuaciones integradas en suelo ya edificado, para descongestionar, renovar usos, crear dotaciones o sanear barrios**. {#p-reforma}
+- **Plan especial de reforma interior** (art. 65): **actuaciones integradas en suelo ya edificado, para descongestionar, renovar usos, crear dotaciones o sanear barrios**. Solo en suelo urbano **no consolidado**. {#p-reforma}
 - **Estudio de detalle**: **concreta alineaciones, rasantes y volúmenes**. {#p-detalle}
 - **Proyecto de urbanización**: **proyecto de obras que hace posible la ejecución material del planeamiento**. {#p-urban}
 - **No puede modificar el planeamiento** y se tramita como los estudios de detalle. {#p-urbtram}
@@ -41,8 +41,8 @@ Ley de Urbanismo de Aragón (TRLUA) y PGOU de Zaragoza, licencias de actividad, 
 - También necesitan licencia **los movimientos de tierras, parcelaciones y las obras pequeñas si son de uso residencial**. {#l-tipos}
 - **Declaración responsable** (art. 227): **nueva planta de escasa entidad y sencillez técnica, sin uso residencial ni público y en una sola planta**. {#l-declar}
 - **Suspender licencias** para estudiar un cambio de planes: **el Ayuntamiento Pleno**. {#l-suspen}
-- **Primera ocupación**: **comprueba que la obra se ajusta a la licencia y se puede usar**. {#l-ocupa}
-- **Informe de evaluación del edificio (IEE)**: **conservación, accesibilidad y certificación energética**. {#l-iee}
+- **Primera ocupación**: **comprueba que la obra se ajusta a la licencia y se puede usar**. Desde 2021 se tramita con **declaración responsable** (art. 227 TRLUA). {#l-ocupa}
+- **Informe de evaluación del edificio (IEE)**, art. 29 del RDLeg 7/2015: **conservación, accesibilidad y eficiencia energética**. {#l-iee}
 
 ## Normas del PGOU de Zaragoza
 - **Tendidos aéreos** (arts. 2.5.8 y 2.5.9): **prohibidos con carácter permanente si usan los edificios como soporte**. {#z-aereo}
@@ -53,9 +53,9 @@ Ley de Urbanismo de Aragón (TRLUA) y PGOU de Zaragoza, licencias de actividad, 
 
 ## Licencias ambientales de actividad (Ley 11/2014 de Aragón)
 - **Finalidad de la licencia de actividades clasificadas** (art. 73): **prevenir y reducir en origen las emisiones, y comprobar que se adecua a las ordenanzas**. Las dos. {#a-73}
-- **Modificación sustancial**: **artículo 74**. {#a-74}
+- **Modificación sustancial de una actividad clasificada**: **artículo 74** de la Ley 11/2014. {#a-74}
 - **Necesitan licencia**: por ejemplo, los **bares musicales**. {#a-bares}
-- **La hostelería del epígrafe II.2 no está exenta**. {#a-hostel}
+- **La hostelería del epígrafe II.2 no está exenta** de licencia ambiental, según la plantilla de 2022. El anexo V solo exime la de hasta 25 kW y menos de 250 m², y nunca la que tiene equipo de sonido. {#a-hostel}
 - **Oficinas**: **no la necesitan**; están en la lista de actividades exentas. {#a-ofic}
 - **Autorización ambiental integrada (AAI)** en Aragón: actividades **del anejo IV, grandes instalaciones industriales y ganaderas**. {#a-aai}
 - En la norma estatal: **instalaciones del anexo de prevención y control integrados de la contaminación**. {#a-ippc}
@@ -65,7 +65,7 @@ Ley de Urbanismo de Aragón (TRLUA) y PGOU de Zaragoza, licencias de actividad, 
 
 ## Espectáculos y bares en Aragón
 - **Ley 11/2005, de 28 de diciembre**: espectáculos públicos, actividades recreativas y establecimientos públicos. {#e-11}
-- **Catálogo**: **Decreto 143/2018**. {#e-143}
+- **Catálogo de espectáculos y establecimientos de Aragón**: **Decreto 220/2006**. El Decreto 143/2018 regula los espectáculos **ocasionales y extraordinarios**. {#e-143}
 - **Actividad recreativa**: el público acude **a participar en ella o a recibir servicios de ocio**. En el espectáculo, presencia. {#e-recrea}
 - **Aparato de música** (art. 4 de la ordenanza de distancias): más de **75 dB(A) medidos a 3 metros** de los altavoces. {#e-75}
 - **Cafetería y restaurante sin música, o hasta 75 dB(A)**: **ninguna distancia mínima** entre ellos. {#e-dist}
@@ -109,13 +109,13 @@ Ley de Urbanismo de Aragón (TRLUA) y PGOU de Zaragoza, licencias de actividad, 
 
 ## Protección civil y autoprotección
 - **Ley 17/2015**: Sistema Nacional de Protección Civil. {#v-17}
-- **Aragón**: **Ley 30/2002, de 17 de diciembre**. {#v-30}
+- **Protección civil en Aragón**: **Ley 4/2024, de 28 de junio**, que derogó la Ley 30/2002. {#v-30}
 - **PLATEAR**: plan territorial de protección civil de Aragón. {#v-platear}
-- El plan municipal se integra **en el plan territorial de la comunidad autónoma**. {#v-pemu}
+- **El plan de emergencia municipal** se integra **en el plan territorial de la comunidad autónoma**. Es obligatorio con más de 20.000 habitantes; lo aprueba el Pleno, tras homologarlo el Consejo de Protección Civil de Aragón (Ley 4/2024, arts. 54 y 59). {#v-pemu}
 - **Riesgo** (plan de Zaragoza, PEMZ): **probabilidad de que ocurra un suceso con consecuencias negativas**. {#v-riesgo}
 - **112**: emergencias en toda la Unión Europea. {#v-112}
-- **RD 393/2007**, Norma Básica de Autoprotección: los titulares de las actividades del anexo I elaboran un **Plan de Autoprotección**. {#v-plan}
-- **Objeto del plan**: **prevenir y controlar los riesgos y dar respuesta a las emergencias**. {#v-objeto}
-- **La Norma Básica de Autoprotección se aplica** a **las actividades del anexo I, y de forma supletoria a las que tienen normativa propia**. {#v-ambito}
-- **Simulacro**: al menos **una vez al año**. {#v-simul}
-- **Revisión del plan**: en un plazo **no superior a tres años**. {#v-revis}
+- **Norma de autoprotección vigente**: **Directriz Básica de 2026** (Orden INT/1068/2026), en vigor desde octubre de 2026. Sustituye al **RD 393/2007**, la Norma Básica de Autoprotección. Los titulares de las actividades del anexo I elaboran un **Plan de Autoprotección**. {#v-plan}
+- **Objeto del plan de autoprotección**: **prevenir y controlar los riesgos y dar respuesta a las emergencias**. {#v-objeto}
+- **La norma de autoprotección se aplica** a **las actividades del anexo I, y de forma supletoria a las que tienen normativa propia**. Igual en el RD 393/2007 y en la directriz de 2026. {#v-ambito}
+- **Simulacro de autoprotección**: al menos **una vez al año**. No ha cambiado. {#v-simul}
+- **Revisión del plan de autoprotección**: hoy, **cada cinco años como máximo** (directriz de 2026). Con el RD 393/2007 era **no superior a tres años**: es lo que piden los exámenes anteriores a octubre de 2026. {#v-revis}

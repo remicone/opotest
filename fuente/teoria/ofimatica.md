@@ -106,7 +106,7 @@ Word / Writer, Excel / Calc, Access / Base, Outlook y correo, Windows y atajos, 
 - **MODA**: el valor **más repetido**. En 7, 5, 8, 1, 7, 4, 3, 2, 2, 7 es el **7**. MEDIANA da el central. {#f-moda}
 - **MAX**: **el valor más alto del rango**. MIN, el más bajo. {#f-max}
 - **CONTAR.SI**: **cuenta las celdas que cumplen una condición**. CONTARA cuenta las no vacías y SUMAR.SI suma. {#f-contarsi}
-- **BUSCARV**: **busca en la primera columna y devuelve un dato de la misma fila**. En algunas versiones de LibreOffice se llama CONSULTAV. BUSCARH busca en la primera fila. {#f-buscarv}
+- **BUSCARV**: **busca en la primera columna y devuelve un dato de la misma fila**. Se llama igual en Excel y en LibreOffice. BUSCARH busca en la primera fila. {#f-buscarv}
 - **REDONDEAR(número; 2)**: **redondea a 2 decimales**. {#f-redon}
 - **Al copiar hacia abajo**, el factor va fijo: **`=REDONDEAR(B2*$B$7;2)`**. {#f-redonabs}
 - **TRUNCAR(número; 2)**: **deja los dos primeros decimales sin redondear**. {#f-trunc}
@@ -212,7 +212,7 @@ Word / Writer, Excel / Calc, Access / Base, Outlook y correo, Windows y atajos, 
 - **Carpeta Ciudadana**: **área personalizada de cada interesado** en su relación con el sector público estatal (reglamento del RD 203/2021). {#s-carpeta}
 - **GEISER**: servicio de **registro**. FACe es de facturas; PAG, el Punto de Acceso General, y SIA, el inventario de procedimientos. {#s-geiser}
 - **Canales de atención del Gobierno de Aragón**: **correo electrónico, teléfono y presencial**. {#s-canales}
-- **Documentos e impresos accesibles** (RD 366/2007): lenguaje simple, versiones simplificadas y fondos con buen contraste. **No deben llevar siglas ni abreviaturas**. Ojo: el examen pedía «la correcta» y su plantilla dio **«Se utilizarán siglas o abreviaturas»**, que es justo la falsa. {#s-impresos}
+- **Documentos e impresos accesibles** (RD 366/2007): lenguaje simple, versiones simplificadas y fondos con buen contraste. **No deben llevar siglas ni abreviaturas**. Ojo: el examen pedía «la correcta» y su plantilla dio **«Se utilizarán siglas o abreviaturas»**, que es justo la falsa. Desde el 2-1-2027 el artículo 13 remite al reglamento de accesibilidad cognitiva (RD 707/2026). {#s-impresos}
 
 ## Fotocopiadora y papel
 - **Cristal de copia**: **donde se coloca el original**. {#r-cristal}

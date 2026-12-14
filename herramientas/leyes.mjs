@@ -23,6 +23,18 @@ export const LEYES = {
   RDSEN: { id: 'BOE-A-1997-8668', n: 'RD 485/1997 (Señalización de seguridad)', r: /485\/1997/ },
   RDLT: { id: 'BOE-A-1997-8669', n: 'RD 486/1997 (Lugares de trabajo)', r: /486\/1997/ },
   CTE: { id: 'BOE-A-2006-5515', n: 'Código Técnico de la Edificación (RD 314/2006)', r: /\bCTE\b|C[oó]digo T[eé]cnico de la Edificaci[oó]n|314\/2006/ },
+  LJCA: { id: 'BOE-A-1998-16718', n: 'Ley 29/1998 (Jurisdicción Contencioso-administrativa)', r: /\bLJCA\b|29\/1998/ },
+  LINC: { id: 'BOE-A-1985-151', n: 'Ley 53/1984 (Incompatibilidades)', r: /53\/1984/ },
+  LPAP: { id: 'BOE-A-2003-20254', n: 'Ley 33/2003 (Patrimonio de las AA. PP.)', r: /\bLPAP\b|33\/2003/ },
+  LGP: { id: 'BOE-A-2003-21614', n: 'Ley 47/2003 (General Presupuestaria)', r: /\bLGP\b|47\/2003/ },
+  RDSPE: { id: 'BOE-A-2021-5032', n: 'RD 203/2021 (Sector público por medios electrónicos)', r: /203\/202[13]/ },
+  RGI: { id: 'BOE-A-1995-8729', n: 'RD 364/1995 (Ingreso y provisión de puestos)', r: /364\/1995/ },
+  RRFL: { id: 'BOE-A-1986-10798', n: 'RD 861/1986 (Retribuciones de funcionarios locales)', r: /861\/1986/ },
+  RSFL: { id: 'BOE-A-1991-15126', n: 'RD 896/1991 (Selección de funcionarios locales)', r: /896\/1991/ },
+  LMRFP: { id: 'BOE-A-1984-17387', n: 'Ley 30/1984 (Reforma de la Función Pública)', r: /30\/1984/ },
+  LTAR: { id: 'BOE-A-2015-5332', n: 'Ley 8/2015 (Transparencia de Aragón)', r: /Ley 8\/2015/ },
+  LIAR: { id: 'BOE-A-2018-11932', n: 'Ley 7/2018 (Igualdad en Aragón)', r: /Ley 7\/2018/ },
+  LSPA: { id: 'BOE-A-2021-12701', n: 'Ley 5/2021 (Sector Público Autonómico de Aragón)', r: /Ley 5\/2021/ },
 };
 // leyes sin artículos numerados que sirvan de ancla (el artículo se queda sin ancla, se abre la norma)
 const SIN_ANCLA = new Set(['CTE', 'RITE', 'RIPCI']);
@@ -34,7 +46,8 @@ function enTexto(s) {
   const leyes = Object.entries(LEYES).filter(([, l]) => l.r.test(s)).map(([k]) => k);
   for (const m of s.matchAll(ART)) {
     const tras = s.slice(m.index, m.index + m[0].length + 70);
-    const k = Object.keys(LEYES).find(k => LEYES[k].r.test(tras)) || (leyes.length === 1 ? leyes[0] : null);
+    const cerca = Object.keys(LEYES).map(k => [k, tras.search(LEYES[k].r)]).filter(x => x[1] >= 0).sort((a, b) => a[1] - b[1])[0]; // la ley nombrada justo detrás del artículo
+    const k = (cerca && cerca[0]) || (leyes.length === 1 ? leyes[0] : null);
     if (k) return { ley: k, art: SIN_ANCLA.has(k) ? null : m[1] + (m[2] ? m[2].toLowerCase() : '') };
   }
   return leyes.length === 1 ? { ley: leyes[0], art: null } : null;

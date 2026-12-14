@@ -20,7 +20,7 @@ Igualdad entre mujeres y hombres (leyes, Plan de Igualdad y protocolo de acoso d
 ## LO 3/2007: obligaciones
 - **Composición equilibrada**: cada sexo, **ni más del 60 % ni menos del 40 %**. {#o-6040}
 - **Tribunales de selección** (art. 53): **composición equilibrada, salvo razones fundadas y objetivas**. {#o-tribunal}
-- **Informe de impacto de género** (art. 19): **obligatorio en planes y disposiciones de especial relevancia económica, social o cultural**. {#o-impacto}
+- **Informe de impacto de género** (art. 19): **obligatorio en los proyectos de disposiciones generales y en los planes de especial relevancia económica, social, cultural y artística** que van al Consejo de Ministros. {#o-impacto}
 - **Lenguaje no sexista**: **expresiones que no invisibilicen ni discriminen** a mujeres u hombres. {#o-lengua}
 - **RTVE y EFE** (arts. 37.2 y 38.2): deben promover que haya mujeres en puestos de responsabilidad; es **verdadero** para las dos. {#o-rtve}
 - **Conciliación** (art. 44): se reconoce **fomentando la corresponsabilidad**. {#o-concil}
@@ -29,7 +29,7 @@ Igualdad entre mujeres y hombres (leyes, Plan de Igualdad y protocolo de acoso d
 
 ## Violencia de género y libertad sexual
 - **LO 1/2004**: medidas de protección integral contra la violencia de género. {#v-1}
-- La LO 1/2004 creó los **Juzgados de Violencia sobre la Mujer**. {#v-juzgados}
+- La LO 1/2004 creó los **Juzgados de Violencia sobre la Mujer**. Con la LO 1/2025 pasan a ser Secciones de los Tribunales de Instancia. {#v-juzgados}
 - **Derechos de la trabajadora víctima**: **reducir o reordenar la jornada, movilidad geográfica y suspensión del contrato con reserva de puesto**. {#v-derechos}
 - **016**: teléfono de atención a las víctimas, gratuito y sin rastro en la factura. {#v-016}
 - **LO 10/2022**: **garantía integral de la libertad sexual**. {#v-10}
@@ -73,6 +73,7 @@ Igualdad entre mujeres y hombres (leyes, Plan de Igualdad y protocolo de acoso d
 - **ISO 9001**: **gestión de la calidad**. {#n-9001}
 - La norma que certifica la calidad en el Ayuntamiento de Zaragoza: **UNE-EN-ISO 9001**. {#n-9001zgz}
 - En 2014 regía la versión de la ISO 9001 de **2008**. {#n-2008}
+- La versión vigente de la ISO 9001 es la de **2026**, publicada en septiembre de 2026 (UNE-EN ISO 9001:2026). La de 2015 sigue valiendo durante la transición.
 - La ISO 9001 de 2015 trajo **el pensamiento basado en riesgos y la estructura de alto nivel**, común a otras normas ISO. {#n-2015}
 - **ISO 14001**: **gestión ambiental**. {#n-14001}
 - Norma que certifica la gestión ambiental del Ayuntamiento: **UNE-EN-ISO 14001**; «14000» es la familia. {#n-14001zgz}

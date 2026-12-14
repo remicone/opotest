@@ -1,6 +1,6 @@
 ---
 titulo: Electricidad y Reglamento de Baja Tensión (REBT)
-temas: Electricidad; Electricidad (REBT); Electrotecnia; Supuesto · Electricidad; Reglamento BT; Protecciones; Supuesto · Redes subterráneas (ITC-BT-07); Máquinas eléctricas; Líneas aéreas; Electricidad (tarifas); Automatización
+temas: Electricidad; Electricidad (REBT); Supuesto · Cuadros de distribución (ITC-BT-17/28); Electrotecnia; Supuesto · Electricidad; Reglamento BT; Protecciones; Supuesto · Redes subterráneas (ITC-BT-07); Máquinas eléctricas; Líneas aéreas; Electricidad (tarifas); Automatización
 ---
 De lo básico (qué es la corriente y cómo se calcula) a lo que pide el reglamento. El REBT es el **RD 842/2002**: un reglamento corto más las instrucciones técnicas complementarias, las **ITC-BT**, que son las que traen los números.
 
@@ -149,7 +149,8 @@ De lo básico (qué es la corriente y cómo se calcula) a lo que pide el reglame
 - **Coeficiente de simultaneidad**: para **10 viviendas, 8,5** (la carga es 8,5 × 5.750 W, no 10 ×). {#q-simul}
 - **Caída en el interior de una vivienda** (ITC-BT-19): **3 % para cualquier circuito**. En otras instalaciones interiores, 3 % alumbrado y 5 % el resto. {#q-cdt3}
 - **Industria con alta tensión y transformador propio**: **4,5 % para alumbrado** y 6,5 % para los demás usos. {#q-cdt45}
-- **Derivación individual** (ITC-BT-15): 0,5 % con contadores totalmente concentrados, 1 % con centralización parcial y **1,5 % para un único usuario sin LGA**. {#q-cdtdi}
+- **Caída de tensión en la derivación individual** (ITC-BT-15): 1 % con los contadores totalmente concentrados, 0,5 % si están concentrados en más de un lugar y **1,5 % para un único usuario sin LGA**. {#q-cdtdi}
+- **Caída de tensión en la LGA** (ITC-BT-14), al revés: 0,5 % con contadores totalmente centralizados y 1 % con centralizaciones parciales.
 - **Alumbrado exterior** (ITC-BT-09): **3 %** como máximo entre el origen y cualquier punto (menor o igual). {#q-cdt09}
 
 ## Instalación de enlace
@@ -200,6 +201,7 @@ De lo básico (qué es la corriente y cómo se calcula) a lo que pide el reglame
 - **Neutro** con fases de 25 mm²: **16 mm²** como mínimo. {#d-neutro16}
 - **Intensidad admisible en cables enterrados**: las condiciones tipo son **profundidad** (0,70 m), **resistividad térmica** y **temperatura del terreno** (25 °C). {#d-tipo}
 - **Cruzamientos**: los cables eléctricos van, si se puede, **por encima de las canalizaciones de agua**; distancia mínima a **agua o gas, 0,2 m**; a otros cables, 0,25 m con alta tensión y 0,10 m con baja. Las tres afirmaciones son correctas. {#d-cruce}
+- **Cuadro de distribución**: lleva en cabecera un **interruptor general de corte omnipolar**. Se conecta a tierra aunque tenga diferenciales. {#d-cabecera}
 - **Armarios de distribución**: **todas las líneas de salida dispondrán de una protección adecuada** a su sección. {#d-adu}
 - **Flecha** de un vano: f = p · a² / (8 · T). Es **inversamente proporcional a la tensión horizontal** y crece con el peso y con el cuadrado del vano. {#d-flecha}
 - **Forro metálico en la base de los apoyos**: **protección antiescalo**, para que nadie trepe. {#d-antiesc}
@@ -301,5 +303,5 @@ De lo básico (qué es la corriente y cómo se calcula) a lo que pide el reglame
 - **Peaje 2.0TD** (Circular 3/2020 de la CNMC): **tensión no superior a 1 kV y potencia contratada ≤ 15 kW en todos los periodos**. {#k-20}
 - **Peaje 3.0TD**: **tensión no superior a 1 kV y más de 15 kW en alguno de los seis periodos**. 6.1TD y siguientes, alta tensión. {#k-30}
 - **Antes de la Circular 3/2020** (RD 1164/2001), por encima de 1 kV se aplicaban las tarifas **3.1A y 6**. {#k-31}
-- **Autoconsumo**: **RD 244/2019**. {#k-244}
+- **Autoconsumo**: **RD 244/2019**, reformado en noviembre de 2026. {#k-244}
 - **Gestión técnica de edificios**: protocolos **Modbus, BACnet, LON** y KNX. {#k-modbus}

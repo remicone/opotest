@@ -81,7 +81,7 @@ Cómo funciona una calefacción y qué le pasa cuando falla, el aire acondiciona
 - **Aislamiento de tuberías**: está en la **IT 1.2.4.2.1**. {#e-it}
 - **Cuándo se aísla**: si el fluido está **más frío que el ambiente**, o a **más de 40 °C en locales no calefactados**. Las dos son verdaderas. {#e-40}
 - **Fluido más frío que el ambiente**: **espesor adecuado y barrera de vapor**. {#e-barr}
-- **Recuperar calor del aire expulsado**: obligatorio con más de **0,5 m³/s**. {#e-05}
+- **Recuperar calor del aire expulsado**: obligatorio si el aire que se expulsa con ventilador pasa de **0,28 m³/s** (IT 1.2.4.5.2). Hasta la reforma del RD 178/2021 eran 0,5 m³/s. {#e-05}
 - **Recuperador**: **pasa energía del aire de extracción al de impulsión**. {#e-recup}
 - **Free-cooling**: **refrigerar con aire exterior, sin compresor**. {#e-free}
 - **Sala de máquinas** (más de 70 kW): **uso exclusivo, ventilada, con acceso restringido y segura**. {#e-sala}
@@ -90,7 +90,7 @@ Cómo funciona una calefacción y qué le pasa cuando falla, el aire acondiciona
 - **Mantenimiento preventivo** en instalaciones de más de 70 kW: **mensual**, según la plantilla. {#e-mens}
 - **Generadores de frío**: se evalúa su rendimiento (COP o EER instantáneo) **cada 3 meses entre 70 y 1.000 kW**; por encima, cada mes. {#e-3m}
 - **Generadores de calor**: lo evalúa **la empresa mantenedora, según la tabla 3.2**. {#e-calor}
-- **Inspección periódica** de más de 70 kW: **según el combustible y la potencia**; por ejemplo, 5 años en las de gas. {#e-insp}
+- **Inspección periódica de eficiencia energética** (IT 4.3), en instalaciones de más de 70 kW: **cada 4 años**, tanto calefacción como aire acondicionado. La instalación completa, cada 15 años. {#e-insp}
 - **Revisión de la caldera de gas**: **empresa instaladora o mantenedora habilitada**. {#e-habil}
 
 ## Legionela
@@ -116,7 +116,7 @@ Cómo funciona una calefacción y qué le pasa cuando falla, el aire acondiciona
 - **ITC-ICG 07**: instalaciones receptoras **de hasta 5 bar**. {#n-icg07}
 - **Proyecto obligatorio**: **individuales de más de 70 kW**; comunes y acometidas interiores de más de 2.000 kW. {#n-proy}
 - El proyecto es obligatorio también **siempre que la red suministre a más de 5 bar**, sea cual sea el uso y la potencia. {#n-proy5}
-- **Revisión periódica** de la instalación receptora: la distribuidora, cada **5 años**. {#n-5a}
+- **Inspección periódica** de la instalación receptora conectada a la red: cada **5 años**; se encarga la distribuidora o una empresa instaladora habilitada. {#n-5a}
 - **Prueba de estanquidad**: su resultado va **en el certificado de instalación**. {#n-certi}
 - **Empresas instaladoras**: categorías **A, B y C**. {#n-abc}
 - **Es falso que las instalaciones de distribución por canalización requieran siempre autorización administrativa previa**. {#n-autor}
@@ -137,7 +137,7 @@ Cómo funciona una calefacción y qué le pasa cuando falla, el aire acondiciona
 - **Solar térmica, apoyo**: entra **cuando el sol no llega a la temperatura de uso**, sin calentar el acumulador solar. {#s-apoyo}
 
 ## Autoconsumo y otras renovables
-- **Autoconsumo**: **RD 244/2019**. {#o-244}
+- **Autoconsumo**: **RD 244/2019**, reformado en noviembre de 2026, que añade la modalidad «con excedentes compartidos». {#o-244}
 - **Autoconsumo sin excedentes**: exige un **sistema antivertido**. {#o-antiv}
 - **Con excedentes y compensación simplificada**: la energía vertida **se compensa en la factura, hasta el valor de la consumida**. {#o-comp}
 - **Biomasa**: renovable porque **el CO₂ que emite lo absorbió la planta al crecer**. {#o-biom}
@@ -150,7 +150,7 @@ Cómo funciona una calefacción y qué le pasa cuando falla, el aire acondiciona
 - **Letras A a G**: según **las emisiones de CO₂ y el consumo de energía primaria no renovable**. {#f-letras}
 - **Indicadores**: **energía final, energía primaria y emisiones de CO₂, todos por m² y año**. {#f-indic}
 - **DB-HE 0**: el consumo se expresa en **kWh/m²·año**. {#f-kwh}
-- **Zona climática de Zaragoza**: **D3**. La letra es el invierno y el número, el verano. {#f-d3}
+- **Zona climática de la ciudad de Zaragoza**: **D3**. La letra es el invierno y el número, el verano. En la provincia manda la altitud: C3 hasta 200 m, D3 hasta 650 m y E1 por encima. {#f-d3}
 - **Transmitancia (U)**: en **W/m²·K**. Cuanto menor, mejor aísla. {#f-u}
 - **Ahorro de una envolvente**: depende del **espesor del aislante** (R = espesor / conductividad). {#f-espesor}
 - **Puente térmico**: zona donde **se interrumpe o reduce el aislamiento**. {#f-puente}

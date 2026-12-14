@@ -11,8 +11,8 @@ Identificación y firma electrónica, servicios comunes de la Administración, i
 
 ## Identificación
 - **Sistemas para identificarse** (Ley 39/2015, art. 9.2): **certificados electrónicos cualificados, clave concertada (como Cl@ve)** u otros que la Administración considere válidos. {#i-sistemas}
-- **Cl@ve**: **sistema común de identificación de las Administraciones, con claves concertadas**: Cl@ve PIN, Cl@ve permanente y Cl@ve móvil. No exige certificado. {#i-clave}
-- **Cl@ve PIN**: **contraseña de un solo uso y validez limitada en el tiempo**. {#i-pin}
+- **Cl@ve**: **sistema común de identificación de las Administraciones, con claves concertadas**: Cl@ve Móvil (antes, Cl@ve PIN) y Cl@ve Permanente, con usuario y contraseña. No exige certificado. {#i-clave}
+- **Cl@ve Móvil**: sustituyó a Cl@ve PIN. **Se confirma el acceso desde el móvil, sin recordar contraseña**: código QR, aviso en la aplicación Cl@ve o un PIN por SMS. {#i-pin}
 - **Certificado cualificado de persona física**: lo emite **un prestador cualificado de servicios de confianza**. {#i-prest}
 - El certificado de persona física más usado es el de **la Fábrica Nacional de Moneda y Timbre (FNMT-RCM)**. El DNI electrónico también lleva certificados. {#i-fnmt}
 - **Registro Electrónico de Apoderamientos** (Ley 39/2015, art. 6): **inscribe las representaciones** que los interesados otorgan para actuar ante la Administración. {#i-apoder}
@@ -47,7 +47,7 @@ Identificación y firma electrónica, servicios comunes de la Administración, i
 ## Interoperabilidad y seguridad
 - **Esquema Nacional de Interoperabilidad (ENI)**, RD 4/2010: **criterios para que los sistemas de las Administraciones puedan intercambiar información y servicios**. {#n-eni}
 - **Ley 40/2015, art. 156.1**: el **ENI** es el conjunto de **criterios y recomendaciones** de seguridad, conservación y normalización de la información, los formatos y las aplicaciones. El ENS está en el apartado 2. {#n-156}
-- **Dimensiones**: **organizativa, semántica y técnica**. El ENI trata aparte la dimensión temporal, que es la conservación. {#n-dimens}
+- **Dimensiones** (RD 4/2010, art. 6): **organizativa, semántica y técnica**. El ENI trata aparte la dimensión temporal, que es la conservación. {#n-dimens}
 - **Normas Técnicas de Interoperabilidad**: **desarrollan el ENI** (documento, expediente, digitalización, copiado auténtico…). {#n-nti}
 - **Licencia recomendada** para reutilizar aplicaciones (art. 16): **EUPL**, la licencia pública de la Unión Europea. {#n-eupl}
 - **Esquema Nacional de Seguridad (ENS)**: **RD 311/2022**. Sustituyó al RD 3/2010. {#n-ens}

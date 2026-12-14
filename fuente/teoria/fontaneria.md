@@ -33,7 +33,7 @@ Caudal instantáneo mínimo (tabla 2.1 del DB-HS 4), en dm³/s:
 | Urinario con grifo temporizado | 0,15 | — |
 | Vertedero | 0,20 | **no se establece** | {#q-vert}
 
-- **Temperatura del ACS** en los puntos de consumo: **entre 50 y 65 °C** (salvo uso exclusivo de vivienda). {#p-temp}
+- **Temperatura del ACS** en los puntos de consumo: **entre 50 y 65 °C**, salvo en edificios de uso exclusivo de vivienda. {#p-temp}
 - En instalaciones centralizadas, el ACS debe llegar a **50 °C** como mínimo al punto de consumo más alejado. {#p-temp50}
 
 ## HS 4: cómo se disponen las tuberías
@@ -100,7 +100,7 @@ Caudal instantáneo mínimo (tabla 2.1 del DB-HS 4), en dm³/s:
 - **Sifón individual** obligatorio en **fregaderos, lavaderos, lavadoras y lavavajillas**. {#e-sifind}
 - **Nunca dos cierres hidráulicos en serie**: conectar a un bote sifónico un lavabo que ya tiene sifón **es un error**, no mejora la estanqueidad. {#e-serie}
 - **Sumidero sifónico**: recoge el agua del suelo **con cierre hidráulico contra olores**. Si no se usa, se seca. {#e-sumid}
-- **Ventilación primaria**: **prolongar la bajante por encima de la cubierta**. {#e-vent}
+- **Ventilación primaria**: **prolongar la bajante por encima de la cubierta**: 1,30 m como mínimo, o 2 m si la cubierta es transitable. {#e-vent}
 - La ventilación de las bajantes sirve para **evitar que los sifones se vacíen por depresión** y que suban olores. {#e-ventfin}
 - **Válvula de aireación**: **deja entrar aire pero no salir**. {#e-aire}
 - **Pequeña evacuación** (3.3.1.1), todo a la vez: bote sifónico a **2 m** como mucho de la bajante, derivaciones de **2,50 m** como mucho con pendiente del 2 al 4 % y **sin desagües enfrentados** en una tubería común. {#e-peq}

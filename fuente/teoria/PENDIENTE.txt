@@ -23,9 +23,11 @@ fuente/porque/<ficha>.json: { "id-pregunta": { "a": "ancla", "x": ["por qué no 
 - Escribir la ficha como teoría: qué es, por qué, qué norma y artículo; los números del examen en negrita; las trampas típicas
   (número cruzado, condición que falta, «igual o superior» frente a «superior») dichas expresamente.
 
-## Estado (2026-12-13)
-LAS 26 FICHAS ESTÁN REHECHAS y sus 3.233 preguntas apuntan a su línea, señalada a mano (0 automáticas, 0 sin señalar).
-Las otras 1.455 preguntas (Constitución, LPAC, EBEP…) no tienen ficha: llevan el enlace al BOE.
+## Estado (2026-12-14)
+COMPLETO: 33 fichas; las 4.688 preguntas tienen ficha, punto exacto señalado a mano y «por qué no» de cada opción,
+y las 1.599 escritas por Claude llevan la norma o fuente con la que se comprobaron (fuente/verificadas/).
+Al añadir preguntas: node herramientas/comprobar.mjs estado (dice qué falta) · ver <ficha> [parte] · aplicar <ficha> <notas.txt>
+(formato en la cabecera del archivo). leyes.mjs tiene ya también LJCA, incompatibilidades, patrimonio, LGP, RD 203/2021 y leyes de Aragón.
 
 Cómo se señala (fuente/anclas/<ficha>.json, {id: ancla}; fuente/porque/ manda si la pregunta está en los dos):
 - node herramientas/anclar.mjs ver <ficha>          preguntas numeradas de la ficha
@@ -36,10 +38,15 @@ Al añadir preguntas nuevas, los números cambian: usar los de «ver» en ese mo
 así que tiene que decir de qué habla (nada de «Se usa en…» o «Para cambiarla…»).
 Textos de limpio/: node herramientas/retocar.mjs <retoques.txt> (formato en la cabecera del propio archivo).
 
+## Normas que han cambiado (ojo al repasar)
+- Incendios en industria: RD 164/2025 sustituye al RD 2267/2004. Ascensores: RD 355/2024. Neumáticos: RD 712/2025.
+- Autoprotección: Orden INT/1068/2026 (revisión a los 5 años). Protección civil en Aragón: Ley 4/2024.
+- TREBEP arts. 48 y 49: cambiados el 26-11-2026 (RDL 42/2026). Cl@ve PIN es ahora Cl@ve Móvil.
+- RD 707/2026 (accesibilidad cognitiva en impresos): desde el 2-1-2027.
+
 ## Pendiente
-- «Por qué no» de cada opción: solo está en incendios (106 preguntas). Faltan las otras 25 fichas.
-- Comprobar contra la norma las 1.599 preguntas escritas por Claude y las fichas (fuente/verificadas/LEEME.md): 0 comprobadas.
-  Importa: gen-aux-4-8 se inventaba una ley (Ley 5/2023 de Función Pública de Aragón). Corregida: rige el DLeg 1/1991.
+- Comprobado solo citando la fuente, sin abrirla (de pago o bloqueada): normas ISO/IEC/IEEE/TIA, algunas ITC del REBT, HCM,
+  Normas 3.1-IC y 8.2-IC, anexos del RGV, manual de atención del Ayuntamiento y las de «técnica del oficio».
 - Dudas: grosor mínimo de mortero M4 en junta delgada (CTE DB-SE-F) y profundidad de roza de 1/5 del grosor.
 - Plantillas oficiales que parecen equivocadas (se respeta la respuesta y se avisa): aux-estado-2025-2, preguntas 2, 29 y 30.
 

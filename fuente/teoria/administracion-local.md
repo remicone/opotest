@@ -8,7 +8,7 @@ El municipio y sus órganos (LRBRL y LOREG), el régimen especial de Zaragoza (L
 - **Entidades locales territoriales** (art. 3): **municipio, provincia e isla** en los archipiélagos. {#m-entid}
 - **Elementos del municipio** (art. 11.2): **territorio, población y organización**. {#m-elem}
 - **Término municipal** (art. 12.2): cada municipio **pertenece a una sola provincia**. {#m-prov}
-- **Crear un municipio** (art. 13.2): núcleo diferenciado de **al menos 5.000 habitantes**. {#m-5000}
+- **Crear un municipio** (art. 13.2): núcleo de población diferenciado de **al menos 4.000 habitantes**. Antes de diciembre de 2023 la ley pedía 5.000, y así sale en exámenes anteriores. {#m-5000}
 - Un municipio nuevo debe ser, además, **financieramente sostenible, con recursos suficientes y sin que baje la calidad de los servicios**. {#m-sosten}
 - **Fusión** (art. 13.4): municipios **colindantes dentro de la misma provincia**. {#m-fusion}
 - **Cambio de nombre** (art. 14): es oficial cuando **se anota en el Registro estatal de entidades locales y se publica en el BOE**. El nombre puede ir en castellano, en otra lengua oficial o en ambas. {#m-nombre}
@@ -79,7 +79,7 @@ El municipio y sus órganos (LRBRL y LOREG), el régimen especial de Zaragoza (L
 
 ## Personal de la Administración local
 - **Habilitación de carácter nacional** (art. 92 bis): subescalas de **Secretaría, Intervención-tesorería y Secretaría-intervención**. {#e-habil}
-- **Sin habilitación nacional** (Ley 7/1999, art. 234): **escalas de Administración general y de Administración especial**. {#e-escalas}
+- **Sin habilitación nacional** (Ley 7/1999, art. 244; en un examen citaron el 234): **escalas de Administración general y de Administración especial**. {#e-escalas}
 - **Técnicos superiores, medios y auxiliares**: son **la Subescala Técnica de Administración Especial**. {#e-tecnica}
 - **Personal eventual** en ayuntamientos de más de 500.000 habitantes: **0,7 % de la plantilla** como máximo. {#e-event}
 
@@ -87,7 +87,7 @@ El municipio y sus órganos (LRBRL y LOREG), el régimen especial de Zaragoza (L
 - **Gobierno y administración de la provincia**: **la Diputación Provincial**. {#v-dipu}
 - **Órganos de la Diputación Provincial** (art. 32): **Presidente, Vicepresidentes, Junta de Gobierno y Pleno**. {#v-organos}
 - **Competencia propia** (art. 36): **asistencia y cooperación jurídica, económica y técnica a los municipios**. {#v-asist}
-- **Entorno de Zaragoza**: **Delimitación Comarcal de Zaragoza**, la única de las 33 que no es comarca. {#v-comarca}
+- **Comarca del entorno de Zaragoza**: la **Comarca Central**, creada por la Ley 8/2019, con capital en Utebo. Zaragoza está en ella con un régimen especial. {#v-comarca}
 
 ## Régimen especial de Zaragoza (Ley 10/2017)
 - **Ley 10/2017**: régimen especial de Zaragoza **como capital de Aragón**. {#z-ley}
@@ -146,7 +146,7 @@ El municipio y sus órganos (LRBRL y LOREG), el régimen especial de Zaragoza (L
 
 ## Patrimonio del Estado (Ley 33/2003)
 - **Dominio público estatal en todo caso** (art. 5): **los bienes del artículo 132.2 de la Constitución**, como las playas y la zona marítimo-terrestre. {#j-132}
-- **Herencia a favor del Estado o de sus órganos** (art. 20.2): pasa a **la Administración General del Estado**; para las cargas remite al **apartado 4 del artículo 21**. {#j-heren}
+- **Herencia a favor del Estado o de sus órganos** (art. 20.4): pasa a **la Administración General del Estado**; para las cargas remite al **apartado 4 del artículo 21**. {#j-heren}
 
 ## Haciendas locales: recursos y tributos (TRLRHL)
 - **Recursos** (art. 2): tributos propios y, entre otros, **participación en los tributos del Estado y de las comunidades autónomas**. {#h-recur}
@@ -174,7 +174,7 @@ El municipio y sus órganos (LRBRL y LOREG), el régimen especial de Zaragoza (L
 - El tipo del IBI de Zaragoza, 0,4 %, es **el mínimo legal para los urbanos**. {#i-ibimin}
 - **IBI, exentos** (art. 62): **bienes comunales y montes vecinales en mano común**. {#i-ibiex2}
 - **IBI, cuotas pequeñas** (art. 62.4): **el ayuntamiento puede eximirlas y fija la cuantía**. {#i-ibipeq}
-- **IBI, vivienda desocupada** (art. 72.4): recargo de **hasta el 50 %** de la cuota líquida. {#i-ibidesoc}
+- **IBI, vivienda desocupada** (art. 72.4 bis): recargo de **hasta el 50 %** de la cuota líquida si lleva más de dos años vacía, y de hasta el 100 % si lleva más de tres. {#i-ibidesoc}
 - **IAE**: exentas **las personas físicas**, y quien facture menos de un millón de euros. {#i-iae}
 - **IVTM, devengo**: **1 de enero, o el día de la compra si es nuevo**. {#i-ivtmdev}
 - **IVTM, bonificación** (art. 95.6): **hasta el 75 % según el motor y su efecto en el medio ambiente**. {#i-ivtmbon}
@@ -210,7 +210,7 @@ El municipio y sus órganos (LRBRL y LOREG), el régimen especial de Zaragoza (L
 - **Ejercicio presupuestario**: **coincide con el año natural**. {#w-anual}
 - **El Gobierno los presenta** al Congreso **al menos tres meses antes de que expiren los anteriores**. {#w-tres}
 - **Si los Presupuestos del Estado no se aprueban**: **se prorrogan los del año anterior**. {#w-prorr}
-- **Fases del gasto (ADOP)**: **aprobación, compromiso, reconocimiento de la obligación y propuesta de pago**. {#w-adop}
+- **Fases del gasto (ADOP)**: **aprobación, compromiso, reconocimiento de la obligación y ordenación del pago**. Después, el pago material. {#w-adop}
 
 ## Contratos públicos (Ley 9/2017): tipos y cuantías
 - **Norma vigente**: **Ley 9/2017, de 8 de noviembre**. {#k-ley}
@@ -238,7 +238,7 @@ El municipio y sus órganos (LRBRL y LOREG), el régimen especial de Zaragoza (L
 - **Acta de comprobación del replanteo**: **máximo un mes desde la formalización; marca el inicio**. {#x-replant}
 - **Responsable del contrato** (art. 62): **supervisa la ejecución y da las instrucciones**. {#x-respon}
 - **Certificaciones mensuales**: **valoran la obra hecha en cada periodo; son abonos a cuenta**. {#x-certif}
-- **Revisión de precios** (art. 103.5): con el 20 % ejecutado y **2 años** pasados. {#x-2a}
+- **Revisión de precios** (art. 103.5): con el **20 % ejecutado** y **1 año** desde la formalización. Hasta mayo de 2023 eran 2 años. {#x-2a}
 - La revisión de precios se calcula con **las fórmulas del RD 1359/2011**. {#x-formulas}
 - **Certificado final de obra**: **el director de obra y el director de ejecución**. {#x-final}
 - **Recepción**: **acta, dentro del mes siguiente a la terminación**. {#x-recep}

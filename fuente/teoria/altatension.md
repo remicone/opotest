@@ -41,12 +41,12 @@ Alta tensión y centros de transformación, ascensores, alarmas, mantenimiento (
 ## Ascensores
 - **Definición** (RD 203/2016): aparato de elevación que **sirve niveles específicos, con un habitáculo que se mueve por guías rígidas inclinadas más de 15° sobre la horizontal, o por un recorrido fijo aunque no use guías**. {#s-defin}
 - **RD 203/2016**: comercialización de ascensores nuevos. Traspone la **Directiva 2014/33/UE**. {#s-dir}
-- **ITC AEM 1**: mantenimiento e inspección. La aprobó el **RD 88/2013**. {#s-aem1}
-- **El reglamento de ascensores se aplica** a **todo aparato instalado permanentemente en edificios que sirva niveles definidos, con habitáculo sobre guías rígidas de más de 15° de inclinación**. {#s-ambito}
+- **ITC AEM 1**: mantenimiento e inspección. La vigente la aprobó el **RD 355/2024**, en vigor desde el **1 de julio de 2024**. Antes era la del RD 88/2013, ya derogado. {#s-aem1}
+- **Ámbito de la ITC AEM 1** en el texto de 2013: **todo aparato instalado permanentemente en edificios que sirva niveles definidos, con habitáculo sobre guías rígidas de más de 15° de inclinación**. La de 2024 dice **guías «rígidas o no»** y mantiene los 15°. {#s-ambito}
 - **Responsable de mantenerlo en buen estado**: **el titular**. {#s-titular}
 - El titular del ascensor **contrata el mantenimiento con una empresa conservadora habilitada y lo somete a las inspecciones periódicas**. {#s-contrata}
 - **Quien lo mantiene**: la **empresa conservadora**. Quien lo inspecciona: el organismo de control. {#s-conserv}
-- **Inspección cada 2 años**: edificios industriales y **de pública concurrencia**. {#s-2a}
+- **Inspección cada 2 años**: edificios industriales y **de pública concurrencia** (ITC AEM 1, art. 11.4). {#s-2a}
 - **Inspección cada 4 años**: edificios de **más de 20 viviendas o más de 4 plantas servidas**. {#s-4a}
 - **Inspección cada 6 años**: el resto.
 - **Paracaídas**: **frena la cabina sobre las guías si baja demasiado deprisa; lo acciona el limitador de velocidad**. {#s-paraca}
@@ -78,7 +78,7 @@ Alta tensión y centros de transformación, ascensores, alarmas, mantenimiento (
 - **Ley 21/1992, de Industria**: norma básica estatal de seguridad industrial. {#i-21}
 - **Organismos de control (OCA)**: **verifican con inspecciones que las instalaciones cumplen los reglamentos**. {#i-oca}
 - **Marcado CE**: **el fabricante declara que el producto cumple las normas europeas que le tocan**. {#i-ce}
-- **Máquinas** (comercialización y marcado CE): **RD 1644/2008**. {#i-maq}
+- **Máquinas** (comercialización y marcado CE): **RD 1644/2008** (Directiva 2006/42/CE). El Reglamento (UE) 2023/1230 sustituye a la directiva desde el 20 de enero de 2027. {#i-maq}
 - **Equipos a presión**: **RD 809/2021**. {#i-809}
 - Un **compresor de aire con depósito** entra en ese reglamento. {#i-compr}
 - **Almacenamiento de productos químicos (APQ)**: **RD 656/2017**. {#i-apq}

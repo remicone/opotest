@@ -9,7 +9,7 @@
  "nota": "Test de academia · con plantilla",
  "preg": [
   {
-   "n": "1",
+   "n": "1","bo":"EAA:1",
    "t": "Estatuto de Aragón",
    "p": "Según el artículo 1 del Estatuto de Autonomía de Aragón, la Comunidad Autónoma de Aragón ejerce su derecho a la autonomía",
    "o": [
@@ -139,7 +139,7 @@
    "e": "El art. 3 EAA solo regula como símbolos la bandera y el escudo (además de capital y Día de Aragón). El himno existe (Ley 3/1989), pero no está en el Estatuto, así que la a) no es lo que dice la norma."
   },
   {
-   "n": "11",
+   "n": "11","bo":"EAA:6",
    "t": "Estatuto de Aragón",
    "p": "De acuerdo al artículo 6 del Estatuto de Autonomía de Aragón, los poderes públicos aragoneses están vinculados por",
    "o": [
