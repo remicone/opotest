@@ -107,6 +107,7 @@ abbr.sg{text-decoration:underline dotted;text-underline-offset:3px;text-decorati
 .sup .txt{white-space:pre-wrap;margin-top:8px;line-height:1.5}
 .sup img,.qimg{display:block;max-width:100%;margin-top:10px;border-radius:10px;border:1px solid var(--line);background:#fff;cursor:zoom-in}
 .teo{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.pdfo{display:inline-block;margin:2px 0 12px;font-size:13.5px;font-weight:650;padding:7px 12px;border-radius:99px;background:var(--card);border:1px solid var(--line);color:inherit;text-decoration:none}
 .consulta{margin:4px 0 12px}.consulta summary{cursor:pointer;font-size:14px;font-weight:650;color:var(--muted,#888);padding:6px 2px;list-style:none}.consulta summary::-webkit-details-marker{display:none}.consulta .teo{margin-top:4px}
 .teo a,.teo button{font-size:13.5px;font-weight:650;padding:7px 12px;border-radius:99px;background:var(--card);border:1px solid var(--line);color:inherit;text-decoration:none}
 .ficha{position:fixed;inset:0;background:var(--bg);z-index:10;overflow:auto;-webkit-overflow-scrolling:touch}
@@ -282,6 +283,13 @@ function teoria(q, antes = false) {
   const clave = l ? `<div class="clave"><div class="small"><b>📌 Lo que dice la teoría</b> · ${esc(l.s)}</div>${mdHTML(l.t)}</div>` : '';
   return clave + (out.length ? `<div class="teo">${out.join('')}</div>` : '');
 }
+// «📄 Examen original»: el PDF del examen oficial del que sale la pregunta, por si hace falta un dato o un dibujo del enunciado
+function pdfOriginal(q, antes = false) {
+  const u = (B.pdfs || {})[q.ex]; if (!u) return '';
+  const avisa = antes && (B.pdfMarcas || []).includes(q.ex) ? ' data-marcas="1"' : '';
+  return `<a class="pdfo" href="${esc(u)}" target="_blank" rel="noopener"${avisa}>📄 Examen original (PDF)${/^\d+$/.test(q.n) ? ' · pregunta ' + esc(q.n) : ''}</a>`;
+}
+document.addEventListener('click', e => { const a = e.target.closest('a[data-marcas]'); if (a && !confirm('Esta copia del examen trae las respuestas marcadas a mano. ¿Abrirla igualmente?')) e.preventDefault(); });
 let TEORIA = null;
 function mdHTML(md) {
   const h = []; let lista = false, sub = false, tabla = null;
@@ -640,6 +648,7 @@ function pantallaPregunta() {
       const por = corr && q.x && q.x[k] ? `<span class="por">✗ ${esc(q.x[k])}</span>` : '';
       return `<button class="opt ${cl}${corr ? ' fin' : ''}" data-k="${k}"${corr ? ' aria-disabled="true"' : ''}><span class="l">${LETRAS[k]}</span><span>${esc(o)}${por}</span></button>`;
     }).join('')}
+    ${pdfOriginal(q, !corr)}
     ${!corr && teoria(q, true) ? `<details class="consulta"><summary>📚 Consultar la teoría antes de responder ▾</summary>${teoria(q, true)}</details>` : ''}
     ${corr ? `<div class="expl"><b>${r === q.c ? '✅ ¡Bien!' : r === -1 ? '🤷 En blanco' : '❌ Fallo'} · La correcta es la ${LETRAS[q.c]})</b>${esc(q.e)}${q.aviso ? `<div class="aviso">⚠️ ${esc(q.aviso)}</div>` : ''}${q.vf ? `<p class="small muted" style="margin:8px 0 0">🔎 Comprobada con: ${esc(q.vf)}</p>` : ''}${teoria(q)}</div>` : ''}
     <div class="bar">${corr
@@ -723,7 +732,7 @@ function pantallaResultado(R) {
       ${q.img ? `<img class="qimg" src="datos/${esc(q.img)}" alt="" data-zoom>` : ''}
       ${r === -1 ? '<p class="ans k">Lo dejaste en blanco</p>' : `<p class="ans k">✗ Tú: ${LETRAS[r]}) ${esc(q.o[r])}${q.x && q.x[r] ? `<span class="por">Por qué no: ${esc(q.x[r])}</span>` : ''}</p>`}
       <p class="ans o">✓ Correcta: ${LETRAS[q.c]}) ${esc(q.o[q.c])}</p>
-      <div class="expl" style="margin-bottom:0"><b>Por qué</b>${esc(q.e)}${q.aviso ? `<div class="aviso">⚠️ ${esc(q.aviso)}</div>` : ''}${teoria(q)}</div>
+      <div class="expl" style="margin-bottom:0"><b>Por qué</b>${esc(q.e)}${q.aviso ? `<div class="aviso">⚠️ ${esc(q.aviso)}</div>` : ''}${teoria(q)}${pdfOriginal(q) ? `<div style="margin-top:10px">${pdfOriginal(q)}</div>` : ''}</div>
     </div>`).join('')}` : ''}
     <p class="muted small" style="text-align:center">Las explicaciones las ha redactado Claude; la respuesta correcta es siempre la de la plantilla oficial.</p>
   </div>`);

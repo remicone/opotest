@@ -20,6 +20,15 @@ const oposiciones = {
 };
 
 const examenes = [], preguntas = [], supuestos = {};
+// «📄 Examen original»: PDF recortado (web/pdf/<ex>.pdf, lo hace herramientas/pdfs_examenes.mjs) o enlace oficial de zaragoza.es
+const pdfs = {}, pdfMarcas = [];
+for (const [ex, m] of Object.entries(JSON.parse(fs.readFileSync(path.join(RAIZ, 'fuente', 'pdfs.json'), 'utf8')))) {
+  if (ex === '_') continue;
+  if (m.marcas) pdfMarcas.push(ex);
+  if (m.url) pdfs[ex] = m.url;
+  else if (fs.existsSync(path.join(RAIZ, 'web', 'pdf', ex + '.pdf'))) pdfs[ex] = 'pdf/' + ex + '.pdf';
+  else throw new Error('Falta web/pdf/' + ex + '.pdf: node herramientas/pdfs_examenes.mjs ' + ex);
+}
 // «📖 Ver en el BOE»: ley y artículo de la pregunta (bo: 'LPAC:53' o solo 'CTE'); se puede fijar a mano con "bo" en el JSON
 const ley = q => { if (q.bo !== undefined) return q.bo ? { bo: q.bo } : {}; const r = detectar(q); return r ? { bo: r.art ? `${r.ley}:${r.art}` : r.ley } : {}; };
 const existeImg = f => { if (!fs.existsSync(path.join(RAIZ, 'web', 'datos', f))) throw new Error('Falta la imagen web/datos/' + f); return f; };
@@ -146,7 +155,7 @@ const siglas = Object.entries(JSON.parse(fs.readFileSync(path.join(RAIZ, 'fuente
   .filter(([k, v]) => !k.startsWith('_') && v)
   .map(([k, v]) => { const d = typeof v === 'string' ? v : v.d; const re = typeof v === 'string' ? '' : v.re; if (re) new RegExp(re); return re ? [k, d, re] : [k, d]; });
 console.log(`Siglas en el glosario: ${siglas.length}`);
-fs.writeFileSync(SALIDA, JSON.stringify({ version: new Date().toISOString().slice(0, 16), perfiles, oposiciones, examenes, supuestos, preguntas, teoria, anclas, siglas, leyes: Object.fromEntries(Object.entries(LEYES).map(([k, l]) => [k, { id: l.id, n: l.n }])) }));
+fs.writeFileSync(SALIDA, JSON.stringify({ version: new Date().toISOString().slice(0, 16), perfiles, oposiciones, examenes, pdfs, pdfMarcas, supuestos, preguntas, teoria, anclas, siglas, leyes: Object.fromEntries(Object.entries(LEYES).map(([k, l]) => [k, { id: l.id, n: l.n }])) }));
 console.log(`Dónde lo dice la teoría: ${nCur} señaladas a mano, ${nAuto} automáticas (la línea contiene la respuesta), sin señalar por ficha:`, sinAncla);
 console.log(`Por qué no las otras: ${preguntas.filter(q => q.x).length} preguntas`);
 const porOp = {}; for (const q of preguntas) porOp[q.op] = (porOp[q.op] || 0) + 1;
