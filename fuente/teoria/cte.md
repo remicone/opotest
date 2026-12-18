@@ -18,6 +18,7 @@ El CTE (RD 314/2006) fija lo que debe cumplir un edificio. Cada exigencia tiene 
 - **Barreras de protección, altura mínima** (SUA 1): **0,90 m si el desnivel no pasa de 6 m; 1,10 m si pasa**. En huecos de escalera de menos de 40 cm de ancho, 0,90 m. {#s-barand}
 - **Pendiente máxima de una rampa accesible** (SUA 1): **10 % si mide menos de 3 m, 8 % si mide menos de 6 m y 6 % en el resto**. Cada tramo, 9 m como máximo. {#s-rampa}
 - **Itinerario accesible, anchura libre de paso** (anejo A): **1,20 m; en zonas comunes de viviendas, 1,10 m**. Puertas, 0,80 m. Espacio para giro, 1,50 m de diámetro. {#s-itiner}
+- **Mecanismos de apertura de una puerta accesible** (DB-SUA, anejo A): a una altura **entre 0,80 y 1,20 m**. {#s-mecan}
 - **Alumbrado normal en zonas de circulación** (SUA 4): **100 lux en interiores**, 50 lux en aparcamientos interiores y 20 lux en exteriores, a nivel del suelo. {#s-normal}
 - **Alumbrado de emergencia** (SUA 4): **funciona una hora como mínimo**. En las vías de evacuación llega al 50 % en 5 s y al 100 % en 60 s. {#s-emer}
 - **Protección contra el rayo**: **SUA 8**. Es obligatoria si la frecuencia esperada de impactos (Ne) supera el riesgo admisible (Na), y siempre con más de 43 m de altura o con sustancias peligrosas. {#s-rayo}

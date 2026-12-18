@@ -99,6 +99,7 @@ De la madera en bruto al mueble terminado: cómo es el tronco, por qué la mader
 - **Cinta con dientes proyectados**, corte longitudinal en madera blanda: ángulo de ataque **entre 10° y 30°**. {#h-ataque}
 - **Berbiquí**: **hace agujeros**; es un taladro manual de manivela. {#h-berb}
 - **Botador**: **hunde la cabeza de la punta** para que no sobresalga. {#h-botador}
+- **Pie de cabra**: extremo curvo y hendido para **levantar clavos, grapas y tachuelas**. {#h-piecabra}
 - **Chaira**: repasa **el filo de las cuchillas de raspar**. {#h-chaira}
 
 ## Cepillos, lijas y herramientas de trazar

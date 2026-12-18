@@ -98,6 +98,7 @@ El municipio y sus órganos (LRBRL y LOREG), el régimen especial de Zaragoza (L
 - **Dictar bandos es indelegable**. {#z-bandos}
 - **Gobierno de Zaragoza** (art. 14): **competencias ejecutivas y de gestión del patrimonio municipal**. {#z-patrim}
 - **Las deliberaciones del Gobierno de Zaragoza son secretas, excepto en las atribuciones delegadas por el Pleno** (art. 13.5). {#z-secretas}
+- **Miembros del Gobierno de Zaragoza** (art. 13): **los nombra el Alcalde**, no el Pleno. {#z-nombra}
 - **Presupuesto**: el Gobierno aprueba el **proyecto**; el Pleno, el presupuesto. Ninguna de las opciones de la pregunta lo reparte bien. {#z-presup}
 - **Ordenanzas fiscales** (art. 49): **proyecto, el Gobierno; aprobación inicial, la Comisión plenaria; aprobación, el Pleno**. {#z-fiscal}
 - **Grupos políticos** (art. 48): presentan una ordenanza **mediante proposición**. {#z-propos}
@@ -105,11 +106,22 @@ El municipio y sus órganos (LRBRL y LOREG), el régimen especial de Zaragoza (L
 
 ## Participación ciudadana en Zaragoza
 - **Barrio rural**: su presidente se llama **Alcalde del Barrio**. {#c-barrio}
+- **Alcalde de Barrio**: **lo eligen los vecinos del barrio**. {#c-eligen}
 - **Ceder un espacio en un centro cívico**: la entidad **debe estar en el Censo Municipal, y la declaración de interés ciudadano da preferencia**. {#c-censo}
 - **Unión Vecinal Cesaraugusta y Federación de Asociaciones de Barrios**: tienen reconocida **la declaración de interés público municipal**. {#c-interes}
 
 ## El Ayuntamiento por dentro: datos que han caído
 - **Teléfonos de información**: 010 y 976 721 234. **El 976 010 no existe**. {#d-tel}
+- **010, horario**: **de lunes a viernes**. {#d-010}
+- **Oficina de Relaciones con la Ciudadanía**: **plaza del Pilar, 18**. El edificio Seminario está en Vía Hispanidad, 20. {#d-orc}
+- **CEIP Gascón y Marín**: **plaza de los Sitios**. {#d-gascon}
+- **Áreas del Ayuntamiento** (examen de mayo de 2026): existen **Economía, Transformación Digital y Transparencia** y **Presidencia, Relaciones Institucionales y Seguridad Ciudadana**. **«Hacienda y Movilidad» no existe**. {#d-areas}
+- **Reparar la llave de paso de la toma de agua**: la autorización se pide también en las **Juntas Vecinales**. {#d-llave}
+- **Desplazar una farola o un semáforo por obras**: se pide también en las **Juntas Municipales y las Juntas Vecinales**. {#d-semaf}
+- **Casa de Amparo, Dirección** (art. 5): aplicar las normas de la residencia, apoyar al Servicio de Acción Social, jefatura de personal y organizar el funcionamiento. **Proponer actividades socioculturales no es suyo: es de la Asamblea General y de la Junta de Participación**. {#d-casamp}
+- **Albergue Municipal, admisión** (reglamento de 1994, arts. 5 y 6): **no estar empadronado ni residir en Zaragoza, desarraigo y falta de recursos; y además ser mayor de edad, valerse por sí mismo y no padecer enfermedad psíquica que necesite atención periódica**. En abril de 2026 se anunció un reglamento nuevo. {#d-albreq}
+- **Centros cívicos, infracciones** (art. 54): **mal trato de palabra u obra, grave**. Tratar incorrectamente, leve. Obstruir el funcionamiento del centro, muy grave. {#d-ccgrave}
+- **Escenarios portátiles** (ordenanza fiscal 24.23): módulos de **2 × 1 m en planta y 1 m o 0,50 m de altura**. Sobrecarga máxima, **1.000 kg/m²**, y 500 kg por pie. {#d-escen}
 - **Plan de Igualdad vigente en 2024**: el **II**. {#d-igual}
 - **Centro de Protección Animal (perrera)**, 2024: Área de **Medio Ambiente y Movilidad**. {#d-perrera}
 - **Casa de las Culturas**: **calle Palafox**. {#d-culturas}

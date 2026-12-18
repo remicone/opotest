@@ -100,6 +100,7 @@ De lo básico (qué es la corriente y cómo se calcula) a lo que pide el reglame
 - **Fases**: **negro, marrón o gris**. {#c-fase}
 - **Neutro**: **azul claro**. {#c-neutro}
 - **Protección (tierra)**: **verde-amarillo**; no se puede usar para otra cosa. {#c-tierra}
+- **Conectar un cable en una borna de empalme**: con un **destornillador plano** pequeño. {#c-borna}
 - **Conductores activos** en alterna: **los de fase y el neutro, si existe**. El de protección no es activo. {#c-activos}
 - **Motores trifásicos**: necesitan las tres fases más el conductor de protección. **No** se pueden alimentar con un cable de fase, neutro y tierra, que es monofásico. {#c-trif}
 - Cable **RV-K 0,6/1 kV**: **R, aislamiento de XLPE**; **V, cubierta de PVC**; **K, conductor flexible de clase 5**. RZ1-K (AS) es el libre de halógenos. {#c-rvk}

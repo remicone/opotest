@@ -6,10 +6,12 @@ Cerraduras y bombillos, puertas de evacuación, persianas, herramientas de talle
 
 ## Cerraduras y bombillos
 - **Palastro**: **la caja que encierra el mecanismo** de la cerradura. {#c-palas}
+- **Nuez**: pieza giratoria con **agujero cuadrado**; la manilla la hace girar y **retira el pestillo**. {#c-nuez}
 - **Cerradero**: placa del marco donde entra el pestillo. Su posición se marca **con la puerta cerrada**. {#c-cerrad}
 - **Escudo**: pieza que **envuelve la parte del bombín que sobresale de la puerta**. {#c-escudo}
 - **Falleba**: **varilla de hierro acodillada en los extremos y sujeta en anillos, que asegura puertas o ventanas**. {#c-falleba}
 - **Bombillo europeo 30×40**: **longitud desde el centro de la leva hacia cada lado**. {#c-3040}
+- **Leva del bombillo**: en puertas de madera, casi siempre **larga, de 15 mm**. La corta es de 13,2 mm. No son intercambiables. {#c-leva}
 - **Desmontar el bombín**: **quitar el tornillo del canto de la puerta y girar la llave hasta alinear la leva**. {#c-desm}
 - **Doble embrague**: **abre desde fuera aunque haya una llave puesta por dentro**. {#c-embr}
 - **Antibumping**: protege de **la apertura con llaves de golpe**. {#c-bump}
@@ -32,6 +34,10 @@ Cerraduras y bombillos, puertas de evacuación, persianas, herramientas de talle
 - **Tirantes**: unen **la lama superior con el eje**. {#v-tirant}
 - **Contera o cápsula**: **pieza de cada extremo del eje, que lo apoya en los soportes**. {#v-contera}
 - **Cinta rota**: **abrir el cajón, cambiar la cinta y fijarla al tambor y al recogedor**. {#v-cinta}
+- **Cinta estándar (ancha)**: **22 mm**. {#v-22}
+- **Sube torcida y se atasca**: ha fallado un lado. Puede ser **el tirante o fleje roto, o el tambor descolgado** de ese lado. {#v-atasca}
+- **Lamas que se corren hacia los lados**: se ponen **topes en los dos extremos, una lama sí y otra no**. {#v-topes}
+- **Motorizar**: se mide **el tubo (forma, diámetro o entre planos, y largo) y la superficie de la persiana, para calcular el peso**. {#v-motor}
 - **Sin atascos**: las lamas deben **deslizar por las guías limpias**. {#v-guias}
 - **Limpiar en altura**: **desde dentro**: se levanta para limpiar las lamas bajas con un paño húmedo y después se abre el cajón para las demás. {#v-limpiar}
 - **Ventana de aluminio**: cierra bien con **las felpas y juntas en buen estado y bien asentadas**. {#v-felpas}
@@ -47,6 +53,7 @@ Cerraduras y bombillos, puertas de evacuación, persianas, herramientas de talle
 - **Llave de uña articulada**: **tuercas redondas con muesca**. {#h-una}
 - **Buterola**: **da forma a la segunda cabeza del roblón**. {#h-buter}
 - **Cortar un perfil con la amoladora**: **disco de corte para metal**. {#h-disco}
+- **Amoladora**, radial o rotaflex: motor con **disco giratorio, protector y empuñadura lateral**, para cortar y desbastar. {#h-amol}
 
 ## Metales y tratamientos
 - **Aluminio**: ligero, buen conductor y con **alta resistencia a la corrosión**. {#m-alum}

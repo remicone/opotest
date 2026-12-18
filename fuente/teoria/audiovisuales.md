@@ -19,6 +19,9 @@ Sonido y megafonía, conectores, proyectores y pantallas, y antenas.
 - El acople se corta **alejando el micrófono de los altavoces o bajando la ganancia**. {#m-acoplesol}
 - **Encender**: reproductor, mesa y, **por último, el amplificador**. **Apagar**: al revés, **primero el amplificador**. Así los golpes de corriente no llegan a los altavoces. {#m-orden}
 - **DAT**: **Digital Audio Tape**, cinta de audio digital. {#m-dat}
+- **WAV**: **sin comprimir**, calidad original y archivo grande. **MP3**: **comprimido con pérdida**, archivo pequeño. {#m-wav}
+- **MP4**: el formato de **vídeo** más usado: buena calidad y poco peso. JPG es de fotos y GIF, de animaciones sin sonido. {#m-mp4}
+- **Bluetooth**: su límite es **el alcance, unos 10 metros sin obstáculos**. No necesita Internet. {#m-bt}
 - **FF**: **avance rápido** (Fast Forward). REW es rebobinar. {#m-ff}
 
 ## Cables y conectores

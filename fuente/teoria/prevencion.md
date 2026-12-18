@@ -44,6 +44,7 @@ La norma madre es la **Ley 31/1995 (LPRL)**; los reales decretos la concretan po
 ## Obligaciones del trabajador (art. 29)
 - **Velar por su propia seguridad y por la de aquellos a quienes afecte su actividad**, según sus posibilidades. {#o-velar}
 - **Utilizar correctamente los EPI facilitados** por el empresario. {#o-epi}
+- **EPI, obligaciones del trabajador** (RD 773/1997, art. 10): **usarlos y cuidarlos, colocarlos en su sitio después de usarlos e informar de inmediato de cualquier defecto o daño**. {#o-epi10}
 - El trabajador usa los EPI **según las instrucciones recibidas, no «como considere oportuno»**; esa frase es la incorrecta. {#o-oport}
 - **Cooperar con el empresario** para que las condiciones sean seguras. {#o-coop}
 - **Ante una situación de riesgo** (Manual municipal): **informar al jefe inmediato, avisar por escrito al Servicio de Prevención e informar a los Delegados**. {#o-avisar}
@@ -156,6 +157,7 @@ La norma madre es la **Ley 31/1995 (LPRL)**; los reales decretos la concretan po
 
 ## Cargas
 - **Peso máximo recomendado**: **25 kg** en condiciones ideales (15 para proteger a la mayoría). Por encima hay **riesgo dorsolumbar no tolerable**. {#g-25}
+- **Manipular cargas a mano**: **una de las causas más frecuentes de accidente laboral**. {#g-oit}
 - **Levantar**: **rodillas dobladas, espalda recta y carga pegada al cuerpo**. {#g-levantar}
 - Los pies, separados. **No se deben juntar lo más posible**. {#g-pies}
 - **Siempre que se pueda, medios mecánicos**. {#g-mecan}
@@ -163,6 +165,8 @@ La norma madre es la **Ley 31/1995 (LPRL)**; los reales decretos la concretan po
 ## Riesgo eléctrico
 - **Cinco reglas de oro** (RD 614/2001): **abrir con corte efectivo, enclavar o bloquear, verificar la ausencia de tensión, poner a tierra y en cortocircuito, y delimitar y señalizar**. {#r-oro}
 - **Persona en contacto con la corriente**: lo primero, **cortar la corriente o separarla con algo aislante, sin tocarla**. Después, 112. {#r-electro}
+- **Regla PAS**, en este orden: **Proteger** (a uno mismo y el entorno), **Avisar** (112) y **Socorrer**. {#r-pas}
+- **Teléfonos de emergencia**: **112** para todo; **080**, bomberos; 061, sanitarias. {#r-080}
 - **Tetanización**: contracción muscular que **impide separarse del punto de contacto**. {#r-tetan}
 - **Quemadura eléctrica**: no tocar al electrocutado sin cortar la corriente ni arrancar la ropa pegada. **Las dos opciones de la pregunta son falsas**. {#r-quem}
 - **Herramientas eléctricas**: **cables protegidos, flexibles y resistentes; en lugares muy conductores, 24 V como máximo** o transformador de separación. {#r-herram}

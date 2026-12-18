@@ -20,6 +20,7 @@ Cómo funciona una calefacción y qué le pasa cuando falla, el aire acondiciona
 - **Válvula de 3 vías**: **regula la temperatura de impulsión y reduce el consumo de energía primaria**. {#c-3vias}
 - **Purgador automático de boya**: va en **el punto más alto** de la instalación. {#c-boya}
 - **Manguito de rosca derecha-izquierda**: **une entre sí los elementos de un radiador**. {#c-mang}
+- **Letra en el tapón del radiador**: **S, rosca a izquierdas** (se aprieta en sentido antihorario). **D**, a derechas. {#c-tapon}
 - **Monotubo**: radiadores en serie. El agua llega cada vez más fría; es **falso que la temperatura sea la misma en cada emisor**. {#c-mono}
 - **Acero galvanizado**: no se usa en calefacción **por problemas de corrosión**; el cinc se degrada por encima de unos 60 °C. {#c-galv}
 - **Caldera de condensación**: aprovecha **el calor latente del vapor de agua de los humos**. {#c-cond}

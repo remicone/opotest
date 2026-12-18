@@ -24,6 +24,8 @@ Primero los materiales (cemento, yeso, morteros, hormigón), luego lo que se hac
 - **Morteros para fábricas** (DB-SE-F): **ordinarios, de junta delgada y ligeros**. {#m-tipos}
 - **Junta delgada**: para juntas **de 1 a 3 mm**. {#m-delgada}
 - **Resistencia mínima** de los de junta delgada y los ligeros: **M4**. El ordinario, M1. {#m-m4}
+- **Mortero y hormigón de relleno**: se usan **antes de que empiece el fraguado**. {#m-fragua}
+- **Mortero por dosificación**: se fijan las **proporciones**, y de ellas se suponen sus propiedades. **Por resistencia**: se fija la resistencia que debe dar. {#m-dosif}
 - **Mortero seco**: viene dosificado de fábrica y **se amasa en la obra**, con agua. {#m-seco}
 - **Mortero hidrófugo**: sus aditivos químicos **evitan o reducen la absorción de agua**. {#m-hidro}
 - **Cemento cola**: para **baldosas y azulejos en capa fina**. {#m-cola}
@@ -90,6 +92,7 @@ Primero los materiales (cemento, yeso, morteros, hormigón), luego lo que se hac
 
 ## Replanteo, herramientas y tabiquería
 - **Plomada**: comprueba la **verticalidad**. El nivel, la horizontalidad. {#t-plom}
+- **Teodolito**: **instrumento óptico** de medida. La **garlopa** es un cepillo de carpintero y la **artesa**, el cajón donde se amasa. {#t-teod}
 - **Escuadra con lienza**: un triángulo 3-4-5 da un ángulo recto; también sus proporciones, como **1,5 – 2 – 2,5 m**. {#t-345}
 - **Corte a inglete**: a **45 grados**. {#t-inglete}
 - **Maestras**: **franjas aplomadas que guían la regla**. {#t-maestras}

@@ -30,6 +30,7 @@ Magnitudes fotométricas, color y calidad de la luz, lámparas, alumbrado interi
 ## Lámparas y casquillos
 - **LED en lugar de sodio de alta presión**: **más eficacia, mejor IRC, encendido instantáneo y regulable**. {#l-led}
 - **Cambiar fluorescentes por tubos LED**: **recablear la luminaria** (quitar reactancia y cebador) y después poner los tubos. {#l-recab}
+- **Sensor de luminosidad**: **regula las luminarias según la luz natural que entra**. El luxómetro solo mide. {#l-sensor}
 - **Dentro de un fluorescente**: vapor de mercurio, gas inerte y recubrimiento de **trifósforos o pentafósforos**. {#l-penta}
 - **Casquillos que existen**: E27, E14, B15d, B22d, G13, G53, GU10. **«B22t» no existe**. {#l-b22t}
 

@@ -83,6 +83,8 @@ Ley de Urbanismo de Aragón (TRLUA) y PGOU de Zaragoza, licencias de actividad, 
 - **Calle de tráfico restringido**: **limita los vehículos a una minoría y no limita a los peatones**. {#t-restr}
 - **Estacionamiento limitado**: **tres modalidades: rotación (ESRO), residentes (ESRE) y combinado**. {#t-esro}
 - **Vehículos de más de 12,5 t**: circulan por zonas prohibidas con **permiso anual o diario**. {#t-125}
+- **Carga y descarga nocturna** (Ordenanza de Movilidad, art. 98): **entre las 21:00 y las 7:00 hace falta un permiso especial**. {#t-noct}
+- **Permisos de obras en la vía pública** (Ordenanza de Movilidad): **acera o zonas peatonales; vías ciclistas; acera y calzada, de sentido único o de doble sentido; carril bus; y canalización longitudinal**. No hay ninguno de «zanjas transversales». {#t-permisos}
 - **Zonas 30**: el peatón puede cruzar **fuera de las zonas señalizadas, si lo hace sin riesgo**. {#t-zona30}
 
 ## Ingeniería de tráfico

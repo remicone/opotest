@@ -131,6 +131,7 @@ Caudal instantáneo mínimo (tabla 2.1 del DB-HS 4), en dm³/s:
 - **Aireador** con cal: **chorro irregular y menos caudal**. Se limpia con vinagre. {#r-cal}
 - Si el agua sale mal y salpica en todas direcciones: **cambiar el aireador**. {#r-aire}
 - **Llave de escuadra**: la llave de corte de **cada aparato**, bajo el lavabo o junto a la cisterna. {#r-escuadra}
+- **Herramientas de fontanero**: **tenaza de sifón, llave de lavabo**, grifa y llave inglesa. El botador es de carpintero. {#r-herram}
 - Medidas de la llave de escuadra de un sanitario: **½" en la pared y ⅜" en el latiguillo**. {#r-escmed}
 - **Grifo temporizado** (pulsador): **se cierra solo al cabo de un tiempo**. {#r-tempo}
 - **Dónde poner las llaves de corte de ACS** en un aseo: **en la derivación al cuarto húmedo y en cada lavabo**. Los inodoros no llevan agua caliente. {#r-llaves}
@@ -140,9 +141,11 @@ Caudal instantáneo mínimo (tabla 2.1 del DB-HS 4), en dm³/s:
 - **No hace falta desmontar la cisterna**: el descargador moderno va con un sistema de clic y **sale girándolo**. {#i-desc}
 - **Pérdida continua hacia la taza**: falla la **junta del descargador o el flotador**. {#i-perd}
 - **Grifo flotador** (válvula de llenado): **corta la entrada de agua al llegar al nivel**. {#i-flot}
+- **Flotador bloqueado arriba**: no entra agua y la cisterna no pierde. **Cambiar el descargador no lo arregla**: hay que reparar el flotador. {#i-flotdesc}
 - **Cambiar la llave que alimenta la cisterna**: **cerrar el suministro, vaciar la tubería, desmontar la vieja, montar la nueva y reabrir comprobando** que no pierde. {#i-cambllave}
 - **Fluxor**: **llave temporizada de cierre automático** que, al accionarla, da un gran caudal al inodoro **directamente de la red, sin cisterna**. {#i-fluxor}
 - **Fluxor o fluxómetro que no corta**: **suciedad o desgaste del émbolo o la membrana**. {#i-fluxav}
+- **Fluxor que pierde por el racor de salida**: **soltar el fluxor, desenroscar la base y cambiar la junta**. {#i-fluxjunta}
 - **Desatascar un inodoro**: primero, **ventosa**. Los químicos agresivos, nunca de entrada. {#i-vent}
 - **Muelle o sonda**: se mete **por el registro o la boca del desagüe, girándolo** para romper el tapón. {#i-muelle}
 - **Sifón de botella atascado**: **cubo debajo y desenroscar el vaso**. {#i-botella}
@@ -176,6 +179,7 @@ Caudal instantáneo mínimo (tabla 2.1 del DB-HS 4), en dm³/s:
 - **Quick & easy (Wirsbo)** en PEX: se expande el tubo, entra el accesorio y el tubo se contrae sobre él con un anillo (en ese examen, la **imagen 3**). {#m-qe}
 - **Electrofusión**: **manguito con espiras en ambos lados por las que pasa corriente a baja tensión (24-40 V)**, que funde cada tubo con el manguito. {#m-electro}
 - **Multicapa**: **polietileno con una capa intermedia de aluminio**. {#m-multi}
+- **Fuga en una unión prensada de multicapa empotrada**: **cortar a los dos lados y poner tubo nuevo con uniones prensadas**. No se suelda. {#m-prensa}
 - **Acero galvanizado**: roscas **cónicas**. {#m-conica}
 - **Cobre y galvanizado**: **las tuberías de cobre no se colocan antes de las de acero galvanizado** según el sentido del agua, porque lo corroen. {#m-incomp}
 - **Acero inoxidable con galvanizado**: **sí se puede acoplar**, así que la frase «no se podrán acoplar al galvanizado elementos de inoxidable» es la **incorrecta**. {#m-inox}

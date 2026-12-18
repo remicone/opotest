@@ -1,0 +1,672 @@
+{
+ "ex": "om-2026-tl-1",
+ "op": "OM",
+ "fecha": "2026-05-24",
+ "plantilla": "definitiva",
+ "titulo": "Oficial de Mantenimiento · Turno libre (conv. 1710) · 1º ejercicio",
+ "nota": "Plantilla definitiva rectificada (2 de julio de 2026). Ninguna pregunta anulada.",
+ "preg": [
+  {
+   "n": "1",
+   "t": "Constitución",
+   "p": "¿Qué título de la Constitución española de 1978 tiene como epígrafe «De las Cortes Generales»?",
+   "o": [
+    "El Título II",
+    "El Título III",
+    "El Título IV"
+   ],
+   "c": 1,
+   "e": "El Título III (arts. 66 a 96) es «De las Cortes Generales»."
+  },
+  {
+   "n": "2",
+   "t": "Constitución",
+   "p": "Según el artículo 6 de la Constitución española de 1978:",
+   "o": [
+    "Los partidos políticos son instrumento único para la participación política",
+    "Los partidos políticos son instrumento fundamental para la participación política",
+    "Ninguna de las respuestas anteriores es correcta"
+   ],
+   "c": 1,
+   "e": "Art. 6: los partidos son «instrumento fundamental para la participación política»."
+  },
+  {
+   "n": "3",
+   "t": "Constitución",
+   "p": "De acuerdo con el artículo 141.1 de la Constitución española de 1978:",
+   "o": [
+    "La provincia es una entidad local con personalidad jurídica propia, determinada por la agrupación de municipios",
+    "La provincia es una división territorial para el cumplimiento de las actividades del Estado",
+    "Las respuestas a) y b) son correctas"
+   ],
+   "c": 2,
+   "e": "El art. 141.1 dice las dos cosas: entidad local formada por municipios y división territorial para las actividades del Estado."
+  },
+  {
+   "n": "4",
+   "t": "Estatuto de Aragón",
+   "p": "El artículo 1.1 del Estatuto de Autonomía de Aragón califica a Aragón como:",
+   "o": [
+    "Una nacionalidad histórica",
+    "Una región",
+    "Una nacionalidad"
+   ],
+   "c": 0,
+   "e": "Art. 1.1: Aragón es una «nacionalidad histórica»."
+  },
+  {
+   "n": "5",
+   "t": "Estatuto de Aragón",
+   "p": "De acuerdo con los artículos 59 y 60 del Estatuto de Autonomía de Aragón, el Justicia de Aragón:",
+   "o": [
+    "Es elegido por las Cortes de Aragón",
+    "Rinde cuentas de su gestión ante el Tribunal Superior de Justicia de Aragón",
+    "Las dos respuestas anteriores son correctas"
+   ],
+   "c": 0,
+   "e": "Lo eligen las Cortes de Aragón, y también ante ellas rinde cuentas."
+  },
+  {
+   "n": "6",
+   "t": "Procedimiento administrativo",
+   "p": "Según el artículo 54 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, los procedimientos:",
+   "o": [
+    "Deberán iniciarse de oficio",
+    "Deberán iniciarse a solicitud del interesado",
+    "Ninguna de las respuestas anteriores es correcta"
+   ],
+   "c": 2,
+   "e": "Art. 54: pueden iniciarse de oficio o a solicitud del interesado. Ninguna de las dos vías es obligatoria."
+  },
+  {
+   "n": "7",
+   "t": "Procedimiento administrativo",
+   "p": "Según el artículo 80.1 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas:",
+   "o": [
+    "Los informes serán preceptivos y no vinculantes",
+    "Salvo disposición expresa en contrario, los informes serán preceptivos y no vinculantes",
+    "Ninguna de las respuestas anteriores es correcta"
+   ],
+   "c": 2,
+   "e": "Art. 80.1: salvo disposición expresa en contrario, los informes son FACULTATIVOS y no vinculantes. Las dos opciones dicen «preceptivos»."
+  },
+  {
+   "n": "8",
+   "t": "Organización municipal",
+   "p": "De acuerdo con el artículo 13 de la Ley 10/2017, de 30 de noviembre, de régimen especial del municipio de Zaragoza como capital de Aragón, el nombramiento de los miembros del Gobierno de Zaragoza corresponde:",
+   "o": [
+    "Al Pleno",
+    "Al Alcalde",
+    "Al Pleno, que puede delegar en el Alcalde"
+   ],
+   "c": 1,
+   "e": "Al Alcalde: es quien forma su equipo de gobierno."
+  },
+  {
+   "n": "9",
+   "t": "Haciendas locales",
+   "p": "Según el artículo 59 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales, es un impuesto municipal:",
+   "o": [
+    "El Impuesto sobre el Incremento de Valor de los Terrenos de Naturaleza Rústica",
+    "El Impuesto sobre el Incremento de Valor de los Terrenos de Naturaleza Urbana",
+    "El Impuesto sobre el Incremento de Valor de los Terrenos de Naturaleza Rústica y Urbana"
+   ],
+   "c": 1,
+   "e": "La plusvalía municipal solo grava terrenos urbanos."
+  },
+  {
+   "n": "10",
+   "t": "Haciendas locales",
+   "p": "Según el artículo 59 del Real Decreto Legislativo 2/2004, de 5 de marzo (Haciendas Locales), es un impuesto municipal:",
+   "o": [
+    "El Impuesto Especial sobre determinados Medios de Transporte",
+    "El Impuesto sobre Vehículos de Tracción Mecánica",
+    "Las respuestas a) y b) son correctas"
+   ],
+   "c": 1,
+   "e": "El de vehículos de tracción mecánica (IVTM) es municipal y obligatorio."
+  },
+  {
+   "n": "11",
+   "t": "Carpintería",
+   "p": "¿Cómo se llama la herramienta manual de carpintero que presenta una pequeña oreja curva diseñada para levantar grapas, clavos y tachuelas de tapicero?",
+   "o": [
+    "Pie de cabra",
+    "Botador",
+    "Bruñidor"
+   ],
+   "c": 0,
+   "e": "El pie de cabra tiene el extremo curvo y hendido para hacer palanca y sacar clavos."
+  },
+  {
+   "n": "12",
+   "t": "CTE · Seguridad de utilización",
+   "p": "En España, para que una puerta sea considerada accesible (por ejemplo, en edificios públicos o zonas comunes), ¿a qué altura deben estar situados los mecanismos de apertura, según el CTE, Documento Básico de Seguridad de Utilización y Accesibilidad (DB-SUA)?",
+   "o": [
+    "A una altura de 105 cm desde el suelo terminado",
+    "A una altura comprendida entre 80 y 120 cm desde el suelo terminado",
+    "A una altura de 105 cm desde el umbral de la puerta"
+   ],
+   "c": 1,
+   "e": "El DB-SUA da un intervalo: entre 0,80 y 1,20 m."
+  },
+  {
+   "n": "13",
+   "t": "Carpintería",
+   "p": "Según la norma EN 204 para adhesivos en madera, ¿a qué categoría corresponde la definición: «Uso exterior total. Resistente a la exposición directa al agua, cambios climáticos y condensación persistente»?",
+   "o": [
+    "D1",
+    "D3",
+    "D4"
+   ],
+   "c": 2,
+   "e": "D4 es la más resistente al agua: uso al aire libre."
+  },
+  {
+   "n": "14",
+   "t": "Cerrajería",
+   "p": "En una cerradura, ¿cómo se llama el elemento realizado en fundición de acero, bronce y, actualmente en algunas de ellas, plásticos de alto impacto, que actúa como un eje rotatorio y sirve para accionar el pestillo de empuje por medio de una manija o picaporte? Suele tener un orificio cuadrado en el centro.",
+   "o": [
+    "Guarda",
+    "Pomo",
+    "Nuez"
+   ],
+   "c": 2,
+   "e": "La nuez: por su agujero cuadrado pasa el cuadradillo de la manilla."
+  },
+  {
+   "n": "15",
+   "t": "Cerrajería",
+   "p": "¿Cuál sería el tipo de leva, y la medida para el bombillo de una cerradura de embutir al canto en una puerta de madera?",
+   "o": [
+    "En la mayoría de casos sería de leva larga (15 mm)",
+    "Siempre tiene que ser de leva corta (13,2 mm)",
+    "Cualquiera de los dos tipos de leva (corta y larga) se puede usar sin ningún tipo de problema"
+   ],
+   "c": 0,
+   "e": "Lo habitual en puertas de madera es la leva larga, de 15 mm."
+  },
+  {
+   "n": "16",
+   "t": "Organización municipal",
+   "p": "Según el reglamento de la Casa de Amparo, ¿cuál de las siguientes funciones NO corresponde a la Dirección del Centro?",
+   "o": [
+    "Aplicar el conjunto de las disposiciones reguladoras del funcionamiento de la Residencia",
+    "Proponer programas de actividades socioculturales",
+    "Prestar apoyo y asesoramiento al Servicio de Acción Social por medio de todos los recursos de la Residencia"
+   ],
+   "c": 1,
+   "e": "Proponer actividades socioculturales es de la Asamblea General (art. 9) y de la Junta de Participación (art. 10), no de la Dirección (art. 5)."
+  },
+  {
+   "n": "17",
+   "t": "Organización municipal",
+   "p": "¿Qué condición es necesaria para ser admitido en el Albergue Municipal?",
+   "o": [
+    "Ser mayor de edad, no precisar ayuda para el normal desenvolvimiento y no padecer enfermedad psíquica que requiera atención periódica de profesionales",
+    "Personas que, sin estar empadronadas ni tener establecida su residencia en la ciudad de Zaragoza, estén en situación de desarraigo y carezcan de recursos personales y económicos para afrontar su situación",
+    "Hay que reunir todas las condiciones enunciadas en las dos respuestas anteriores"
+   ],
+   "c": 2,
+   "e": "Reglamento de 1994, art. 6: hay que cumplir lo del art. 5 (la b) y además lo de la a).",
+   "aviso": "La respuesta sigue el reglamento de 1994. En abril de 2026 el Ayuntamiento anunció un reglamento nuevo: comprueba cuál está vigente antes de tu examen."
+  },
+  {
+   "n": "18",
+   "t": "Organización municipal",
+   "p": "Según el reglamento de Centros Cívicos, ¿qué consideración de infracción tendría, por parte de un usuario del centro, el mal trato de palabra u obra a otros usuarios o personal dependiente del Centro?",
+   "o": [
+    "Infracción leve",
+    "Infracción grave",
+    "Infracción muy grave"
+   ],
+   "c": 1,
+   "e": "Art. 54.2 b): el mal trato de palabra u obra es infracción grave."
+  },
+  {
+   "n": "19",
+   "t": "Organización municipal",
+   "p": "¿Cuál de los siguientes Centros de Educación Infantil y Primaria está ubicado en la Plaza de los Sitios número 4?",
+   "o": [
+    "C.E.I.P. Joaquín Costa",
+    "C.E.I.P. Gascón y Marín",
+    "C.E.I.P. Gustavo Adolfo Bécquer"
+   ],
+   "c": 1,
+   "e": "El CEIP Gascón y Marín está en la plaza de los Sitios."
+  },
+  {
+   "n": "20",
+   "t": "Cerrajería",
+   "p": "¿Cuál es la medida del ancho más común de una cinta de persiana (estándar/ancha), en España y gran parte de Europa, para una persiana enrollable de aluminio, en una ventana de madera, cuyo recogedor está empotrado en la pared?",
+   "o": [
+    "Cinta de 19 mm",
+    "Cinta de 22 mm",
+    "Cinta de 25 mm"
+   ],
+   "c": 1,
+   "e": "La cinta ancha estándar es de 22 mm."
+  },
+  {
+   "n": "21",
+   "t": "Electricidad",
+   "p": "¿Qué unidad de medida se utiliza para expresar la potencia eléctrica (la cantidad de energía consumida o generada por unidad de tiempo)?",
+   "o": [
+    "Voltio",
+    "Ohmio",
+    "Vatio"
+   ],
+   "c": 2,
+   "e": "La potencia se mide en vatios (W)."
+  },
+  {
+   "n": "22",
+   "t": "Electricidad",
+   "p": "En una luminaria fluorescente, si el tubo intenta encenderse repetidamente (parpadea) pero no llega a quedarse iluminado, ¿qué elemento suele estar agotado o defectuoso?",
+   "o": [
+    "El cebador",
+    "El luxómetro",
+    "El condensador de filtrado"
+   ],
+   "c": 0,
+   "e": "El cebador da el impulso de arranque; si falla, el tubo lo intenta una y otra vez."
+  },
+  {
+   "n": "23",
+   "t": "Electricidad",
+   "p": "Según el Reglamento Electrotécnico de Baja Tensión (REBT), ¿de qué color debe ser obligatoriamente el aislamiento del conductor de protección (toma de tierra)?",
+   "o": [
+    "Azul",
+    "Negro",
+    "Amarillo-verde"
+   ],
+   "c": 2,
+   "e": "El conductor de protección siempre es verde-amarillo, y ese color no se usa para otra cosa."
+  },
+  {
+   "n": "24",
+   "t": "Mantenimiento",
+   "p": "¿Cómo se denomina al mantenimiento que consiste en el seguimiento de parámetros (vibraciones, temperatura, etc.) para intervenir justo antes de que el equipo falle?",
+   "o": [
+    "Mantenimiento preventivo",
+    "Mantenimiento correctivo",
+    "Mantenimiento predictivo"
+   ],
+   "c": 2,
+   "e": "Predictivo: se vigila el estado del equipo y se actúa cuando los datos avisan."
+  },
+  {
+   "n": "25",
+   "t": "Alarmas y ascensores",
+   "p": "En un sistema de intrusión (alarma de robo), ¿cuál es la función de los contactos magnéticos?",
+   "o": [
+    "Detectar el movimiento de una persona dentro de una habitación con magnetismo",
+    "Detectar la apertura de puertas o ventanas mediante la separación de un imán",
+    "Captar el sonido de la rotura de un cristal, al aproximar un imán"
+   ],
+   "c": 1,
+   "e": "Una pieza va en el marco y el imán en la hoja: al abrir se separan y salta la alarma."
+  },
+  {
+   "n": "26",
+   "t": "Mantenimiento",
+   "p": "Si realizas una tarea de limpieza y engrasado programado de los carriles de un ascensor cada 3 meses, ¿qué tipo de mantenimiento estás ejecutando?",
+   "o": [
+    "Mantenimiento preventivo",
+    "Mantenimiento predictivo",
+    "Mantenimiento correctivo"
+   ],
+   "c": 0,
+   "e": "Está programado por tiempo (cada 3 meses) y se hace antes de que falle: preventivo."
+  },
+  {
+   "n": "27",
+   "t": "Audiovisuales",
+   "p": "¿Cuál es la principal diferencia entre un archivo de audio en formato WAV y uno en formato MP3?",
+   "o": [
+    "El formato WAV permite reproducción inalámbrica y el MP3 no",
+    "El WAV es audio sin compresión (calidad original), mientras que el MP3 utiliza compresión con pérdida para reducir el tamaño del archivo",
+    "El MP3 es un formato exclusivo para discos duros y el WAV para ordenadores"
+   ],
+   "c": 1,
+   "e": "WAV: sin comprimir y pesado. MP3: comprimido con pérdida y ligero."
+  },
+  {
+   "n": "28",
+   "t": "Audiovisuales",
+   "p": "¿Qué formato de archivo es el estándar más utilizado actualmente para vídeo digital debido a su excelente relación entre calidad de imagen y poco peso del archivo (ideal para Smart TV y streaming)?",
+   "o": [
+    "MP4",
+    "JPG",
+    "GIF"
+   ],
+   "c": 0,
+   "e": "El MP4 es el único formato de vídeo con sonido de los tres."
+  },
+  {
+   "n": "29",
+   "t": "Audiovisuales",
+   "p": "En la tecnología Bluetooth para reproducción inalámbrica, ¿cuál es la limitación técnica más importante que debemos tener en cuenta en un entorno de trabajo?",
+   "o": [
+    "Que solo permite transmitir archivos de imagen, pero no de sonido en tiempo real",
+    "Su corto alcance de cobertura, que generalmente no supera los 10 metros sin obstáculos",
+    "Que requiere obligatoriamente una conexión a Internet de alta velocidad para emparejar los dispositivos"
+   ],
+   "c": 1,
+   "e": "Lo normal son unos 10 metros sin obstáculos; las paredes lo acortan."
+  },
+  {
+   "n": "30",
+   "t": "Ofimática y reprografía",
+   "p": "En el procesador de textos LibreOffice Writer, ¿qué combinación de teclas se utiliza por defecto para copiar datos en el portapapeles de forma rápida?",
+   "o": [
+    "Ctrl + P",
+    "Ctrl + G",
+    "Ctrl + C"
+   ],
+   "c": 2,
+   "e": "Ctrl + C copia. Ctrl + X corta y Ctrl + V pega."
+  },
+  {
+   "n": "31",
+   "t": "Calefacción y climatización",
+   "p": "Aunque no corresponde a una normativa de seguridad o técnica específica, sino a una convención técnica de fabricación, ¿qué significado tiene la letra S en el tapón del radiador de calefacción?",
+   "o": [
+    "Indica que el tapón tiene rosca a izquierdas, sentido antihorario para apretar",
+    "Indica que el tapón tiene rosca a derechas, sentido horario para apretar",
+    "Indica que el tapón es menor de una pulgada"
+   ],
+   "c": 0,
+   "e": "La S es de rosca a izquierdas («sinistra», izquierda en italiano): se aprieta al revés de lo normal."
+  },
+  {
+   "n": "32",
+   "t": "Fontanería",
+   "p": "Indique cuál de las siguientes herramientas NO es característica de fontanería.",
+   "o": [
+    "Botador",
+    "Tenaza de sifón",
+    "Llave de lavabo"
+   ],
+   "c": 0,
+   "e": "El botador es de carpintero: hunde la cabeza de los clavos."
+  },
+  {
+   "n": "33",
+   "t": "Organización municipal",
+   "p": "¿Dónde puede usted solicitar autorización para reparar la llave de paso de su toma de agua, con intervención municipal? Señale la respuesta correcta o la más correcta.",
+   "o": [
+    "En la mayoría de las Juntas Municipales",
+    "En la mayoría de las Juntas Vecinales",
+    "En ninguna de las dos, únicamente en los Negociados de Información y Atención al Ciudadano en la planta baja del Edificio Seminario"
+   ],
+   "c": 1,
+   "e": "La ficha municipal del trámite dice que también se puede hacer en las Juntas Vecinales."
+  },
+  {
+   "n": "34",
+   "t": "Organización municipal",
+   "p": "Si necesita la prestación de servicios para que un semáforo sea desplazado por motivo de unas obras, ¿dónde realizaría la solicitud?",
+   "o": [
+    "En la mayoría de las Juntas Vecinales y en las Juntas Municipales",
+    "Únicamente en la mayoría de las Juntas Vecinales y la Unidad de Alumbrado Público",
+    "En ninguna de las dos opciones anteriores"
+   ],
+   "c": 0,
+   "e": "El trámite de retirar o desplazar farolas y semáforos se puede hacer en las Juntas Municipales y en las Vecinales."
+  },
+  {
+   "n": "35",
+   "t": "Protección contra incendios",
+   "p": "Un patinete eléctrico que han dejado en la entrada del edificio público en el que está trabajando se ha incendiado sin previo aviso produciendo graves daños y peligro. Según un criterio técnico, ¿qué clase de fuego es y cómo actuaría a continuación? Señale la respuesta correcta o más correcta.",
+   "o": [
+    "Es un incendio tipo D; avisar al 112 y, hasta que llegaran los bomberos, se contendría con extintores de CO2, sin dejar acceder a nadie y evitando la inhalación de humo",
+    "Es un fuego de metal puro, no se puede contener con extintores normales, hay que avisar al 112 e impedir el paso por esa entrada evitando la inhalación de humo",
+    "Según la normativa técnica internacional, se trata de clase L, hay que avisar al 112 y proceder a evacuar la zona inmediatamente"
+   ],
+   "c": 2,
+   "e": "La norma ISO 3941:2026 creó la clase L para las baterías de ion-litio. Avisar y evacuar: echan gases tóxicos y pueden volver a arder."
+  },
+  {
+   "n": "36",
+   "t": "Protección contra incendios",
+   "p": "Si decide utilizar un extintor de incendio para sofocar un conato, ¿dónde debe situarse respecto al fuego?",
+   "o": [
+    "A favor del viento (si es en exterior) y siempre con una vía de evacuación a sus espaldas",
+    "Lo más cerca posible de las llamas para aumentar la presión del agente extintor",
+    "En contra del viento para que el agente extintor sea empujado hacia el foco"
+   ],
+   "c": 0,
+   "e": "A favor del viento quiere decir con el viento a la espalda: el humo y el agente se alejan de ti. Y siempre con salida detrás."
+  },
+  {
+   "n": "37",
+   "t": "Prevención de riesgos",
+   "p": "En aplicación de lo dispuesto en el artículo 10 del Real Decreto 773/1997 sobre la utilización de equipos de protección individual (EPI), los trabajadores, con arreglo a su formación y siguiendo las instrucciones recibidas, deberán realizar una serie de acciones. Indique de las expuestas a continuación cuál es la correcta o la más correcta.",
+   "o": [
+    "Colocar el equipo de protección individual después de su utilización en el lugar indicado para ello",
+    "Informar de inmediato a su superior jerárquico directo de cualquier defecto, anomalía o daño apreciado en el equipo de protección individual utilizado que, a su juicio, pueda entrañar una pérdida de su eficacia protectora",
+    "Ambas son correctas"
+   ],
+   "c": 2,
+   "e": "Las dos son obligaciones del art. 10, letras b) y c)."
+  },
+  {
+   "n": "38",
+   "t": "Prevención de riesgos",
+   "p": "Según la OIT (Organización Internacional del Trabajo), corroborado por el propio Ayuntamiento de Zaragoza, una de las causas que provoca accidentes laborales con mayor frecuencia es:",
+   "o": [
+    "La falta de atención a las señales de advertencia",
+    "La manipulación manual de cargas",
+    "La manipulación de sustancias químicas"
+   ],
+   "c": 1,
+   "e": "La manipulación manual de cargas está entre las causas más frecuentes de accidente, sobre todo por lesiones de espalda."
+  },
+  {
+   "n": "39",
+   "t": "Prevención de riesgos",
+   "p": "Ante la detección de un incendio en un edificio público, ¿cuál es el orden correcto de actuación según el protocolo general de emergencias?",
+   "o": [
+    "Socorrer a los heridos, avisar a los bomberos y proteger el área",
+    "Avisar al 112, socorrer a los heridos y proteger las pertenencias de valor",
+    "Proteger (a uno mismo y el entorno), avisar (112) y socorrer (a las víctimas si es posible)"
+   ],
+   "c": 2,
+   "e": "Regla PAS, siempre en ese orden: Proteger, Avisar, Socorrer."
+  },
+  {
+   "n": "40",
+   "t": "Organización municipal",
+   "p": "¿Quién se encarga de la elección del Alcalde de Barrio?",
+   "o": [
+    "La Alcaldesa",
+    "El Concejal Presidente del Distrito Rural",
+    "Los vecinos de dicho barrio"
+   ],
+   "c": 2,
+   "e": "Al Alcalde de Barrio lo eligen los propios vecinos."
+  },
+  {
+   "n": "41",
+   "t": "Albañilería",
+   "p": "Morteros para fábricas. Resistencia: el mortero ordinario para fábricas convencionales no será inferior a:",
+   "o": [
+    "M4",
+    "M2",
+    "M1"
+   ],
+   "c": 2,
+   "e": "DB-SE-F: el ordinario para fábricas convencionales, M1 como mínimo."
+  },
+  {
+   "n": "42",
+   "t": "Albañilería",
+   "p": "El mortero y el hormigón de relleno se emplearán:",
+   "o": [
+    "Después de iniciarse el fraguado",
+    "Antes de finalizar el fraguado",
+    "Antes de iniciarse el fraguado"
+   ],
+   "c": 2,
+   "e": "Hay que usarlos antes de que empiecen a fraguar; después se desechan."
+  },
+  {
+   "n": "43",
+   "t": "Albañilería",
+   "p": "«Instrumento óptico para establecer puntos en el mismo plano horizontal (nivelación)». De las señaladas, indicar la respuesta que se ajusta a la descripción:",
+   "o": [
+    "Teodolito",
+    "Garlopa",
+    "Artesa"
+   ],
+   "c": 0,
+   "e": "El teodolito es el único instrumento óptico de los tres."
+  },
+  {
+   "n": "44",
+   "t": "Organización municipal",
+   "p": "Organigrama del Ayuntamiento de Zaragoza. ¿Cuál de los siguientes apartados NO corresponde a ningún Área, como estructura adscrita?",
+   "o": [
+    "Área de Economía, Transformación Digital y Transparencia",
+    "Área de Hacienda y Movilidad",
+    "Área de Presidencia, Relaciones Institucionales y Seguridad Ciudadana"
+   ],
+   "c": 1,
+   "e": "Según la plantilla, «Hacienda y Movilidad» no es un área del organigrama.",
+   "aviso": "El organigrama municipal cambia: repásalo en zaragoza.es antes del examen."
+  },
+  {
+   "n": "45",
+   "t": "Organización municipal",
+   "p": "La información telefónica en el Ayuntamiento de Zaragoza a través del servicio de información 010 puede realizarse:",
+   "o": [
+    "De lunes a domingo",
+    "De lunes a viernes",
+    "De lunes a sábado"
+   ],
+   "c": 1,
+   "e": "El 010 atiende de lunes a viernes. El tribunal corrigió la plantilla provisional, que decía «de lunes a sábado»."
+  },
+  {
+   "n": "46",
+   "t": "Organización municipal",
+   "p": "La Oficina de Relaciones con la Ciudadanía del Ayuntamiento de Zaragoza está ubicada en:",
+   "o": [
+    "Vía Hispanidad, 20",
+    "Plaza del Pilar, 18",
+    "Plaza del Pilar, 22"
+   ],
+   "c": 1,
+   "e": "Está en la Casa Consistorial, plaza del Pilar, 18."
+  },
+  {
+   "n": "47",
+   "t": "Procedimiento administrativo",
+   "p": "Según la Ley de Procedimiento Administrativo Común de las Administraciones Públicas, a los solos efectos de entender cumplida la obligación de notificar dentro del plazo máximo de duración de los procedimientos, será suficiente la notificación que contenga, cuando menos:",
+   "o": [
+    "El intento de notificación debidamente acreditado",
+    "El texto íntegro de la resolución",
+    "El texto íntegro de la resolución y el intento de notificación debidamente acreditado"
+   ],
+   "c": 2,
+   "e": "Art. 40.4: hacen falta las dos cosas."
+  },
+  {
+   "n": "48",
+   "t": "Procedimiento administrativo",
+   "p": "«Los actos administrativos serán objeto de publicación cuando así lo establezcan las normas reguladoras de cada procedimiento o cuando lo aconsejen razones de interés público apreciadas por el órgano competente». Señale el apartado correcto:",
+   "o": [
+    "No. Serán objeto de publicación en todos los casos",
+    "Sí. La afirmación es correcta",
+    "Solo serán objeto de publicación cuando lo establezca el órgano político competente"
+   ],
+   "c": 1,
+   "e": "Es el texto del art. 45.1."
+  },
+  {
+   "n": "49",
+   "t": "Procedimiento administrativo",
+   "p": "«Cada Administración deberá mantener (X) de los documentos electrónicos que correspondan a procedimientos finalizados, en los términos establecidos en la normativa reguladora aplicable». Señale a qué se refiere (X):",
+   "o": [
+    "Un archivo electrónico, según las materias",
+    "Un archivo electrónico único",
+    "Un archivo electrónico y un archivo en papel"
+   ],
+   "c": 1,
+   "e": "Art. 17.1: un archivo electrónico único."
+  },
+  {
+   "n": "50",
+   "t": "Organización municipal",
+   "p": "Módulos de escenarios portátiles. La máxima sobrecarga repartida admitida por unidad de superficie será de:",
+   "o": [
+    "1.500 kg/m²",
+    "1.200 kg/m²",
+    "1.000 kg/m²"
+   ],
+   "c": 2,
+   "e": "Ordenanza fiscal 24.23, características técnicas: 1.000 kg/m². Además, 500 kg como máximo en cada pie."
+  },
+  {
+   "n": "R1",
+   "t": "Carpintería",
+   "p": "¿Cómo se llama el larguero, de las puertas batientes, donde se engozna en el marco de uno de los lados longitudinales?",
+   "o": [
+    "Larguero durmiente o larguero de colguel",
+    "Larguero hastial",
+    "Larguero compás"
+   ],
+   "c": 0,
+   "e": "El durmiente es el larguero del marco donde se engozna la puerta."
+  },
+  {
+   "n": "R2",
+   "t": "Ofimática y reprografía",
+   "p": "En una hoja de cálculo de LibreOffice Calc, ¿cómo se debe iniciar siempre una fórmula para que el programa realice el cálculo correctamente?",
+   "o": [
+    "Con un guion (-)",
+    "Con la palabra «SUMA»",
+    "Con el signo igual (=)"
+   ],
+   "c": 2,
+   "e": "Toda fórmula empieza por =."
+  },
+  {
+   "n": "R3",
+   "t": "Prevención de riesgos",
+   "p": "En caso de presenciar un grave accidente de trabajo de un compañero, ¿qué teléfono de emergencia de los indicados a continuación usará para solicitar ayuda?",
+   "o": [
+    "080",
+    "006",
+    "3636"
+   ],
+   "c": 0,
+   "e": "El 080 es el de los bomberos. Si saliera el 112, sería la mejor opción."
+  },
+  {
+   "n": "R4",
+   "t": "Empleado público (EBEP)",
+   "p": "De acuerdo con el artículo 23 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público:",
+   "o": [
+    "El sueldo es una retribución básica",
+    "Los trienios no constituyen una retribución básica",
+    "Las respuestas a) y b) son correctas"
+   ],
+   "c": 0,
+   "e": "Art. 23: son retribuciones básicas el sueldo y los trienios."
+  },
+  {
+   "n": "R5",
+   "t": "Empleado público (EBEP)",
+   "p": "De acuerdo con el artículo 39.1 del Real Decreto Legislativo 5/2015, de 30 de octubre (Estatuto Básico del Empleado Público), los órganos específicos de representación de los funcionarios son:",
+   "o": [
+    "Los Delegados de Personal y las Juntas de Personal",
+    "Los Delegados de Personal",
+    "Las Juntas de Personal"
+   ],
+   "c": 0,
+   "e": "Art. 39.1: los Delegados de Personal y las Juntas de Personal."
+  }
+ ]
+}

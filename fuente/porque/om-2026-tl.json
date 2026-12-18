@@ -1,0 +1,622 @@
+{
+ "om-2026-tl-1-1": {
+  "a": "p-titulos",
+  "x": [
+   "El Título II es «De la Corona».",
+   null,
+   "El Título IV es «Del Gobierno y de la Administración»."
+  ]
+ },
+ "om-2026-tl-1-2": {
+  "a": "p-partidos",
+  "x": [
+   "No son el único: la Constitución dice «fundamental».",
+   null,
+   "La b) es literal del artículo 6."
+  ]
+ },
+ "om-2026-tl-1-3": {
+  "a": "o-prov",
+  "x": [
+   "Es cierta, pero falta la otra mitad del artículo.",
+   "Es cierta, pero falta que también es una entidad local.",
+   null
+  ]
+ },
+ "om-2026-tl-1-4": {
+  "a": "p-nacion",
+  "x": [
+   null,
+   "El Estatuto no la llama región.",
+   "Falta «histórica», que es la expresión exacta."
+  ]
+ },
+ "om-2026-tl-1-5": {
+  "a": "j-elec",
+  "x": [
+   null,
+   "Rinde cuentas ante las Cortes, no ante el Tribunal Superior.",
+   "La b) es falsa, así que no valen las dos."
+  ]
+ },
+ "om-2026-tl-1-6": {
+  "a": "a54",
+  "x": [
+   "También pueden empezar a solicitud del interesado.",
+   "También pueden empezar de oficio.",
+   null
+  ]
+ },
+ "om-2026-tl-1-7": {
+  "a": "a80-1",
+  "x": [
+   "No son preceptivos, sino facultativos.",
+   "El principio es el de la ley, pero cambia «facultativos» por «preceptivos».",
+   null
+  ]
+ },
+ "om-2026-tl-1-8": {
+  "a": "z-nombra",
+  "x": [
+   "El Pleno controla al Gobierno, pero no nombra a sus miembros.",
+   null,
+   "No es una competencia del Pleno, así que no hay nada que delegar."
+  ]
+ },
+ "om-2026-tl-1-9": {
+  "a": "i-plusurb",
+  "x": [
+   "Los terrenos rústicos no pagan este impuesto.",
+   null,
+   "Sobra «rústica»: solo urbana."
+  ]
+ },
+ "om-2026-tl-1-10": {
+  "a": "i-ivtmex",
+  "x": [
+   "Es el impuesto de matriculación, que no es municipal.",
+   null,
+   "La a) no es un impuesto municipal."
+  ]
+ },
+ "om-2026-tl-1-11": {
+  "a": "h-piecabra",
+  "x": [
+   null,
+   "El botador hace lo contrario: hunde la cabeza del clavo.",
+   "El bruñidor alisa y saca brillo; no arranca clavos."
+  ]
+ },
+ "om-2026-tl-1-12": {
+  "a": "s-mecan",
+  "x": [
+   "La norma no fija una altura única.",
+   null,
+   "Ni es una altura única ni se mide desde el umbral."
+  ]
+ },
+ "om-2026-tl-1-13": {
+  "a": "c-d4",
+  "x": [
+   "D1 es solo para interior seco.",
+   "D3 aguanta humedad o exterior protegido, no la exposición directa.",
+   null
+  ]
+ },
+ "om-2026-tl-1-14": {
+  "a": "c-nuez",
+  "x": [
+   "Las guardas impiden que gire una llave que no es la suya.",
+   "El pomo es el tirador que se agarra con la mano, por fuera.",
+   null
+  ]
+ },
+ "om-2026-tl-1-15": {
+  "a": "c-leva",
+  "x": [
+   null,
+   "La corta no es obligatoria, y «siempre» ya debe hacerte dudar.",
+   "No son intercambiables: con la leva equivocada la cerradura puede no accionar."
+  ]
+ },
+ "om-2026-tl-1-16": {
+  "a": "d-casamp",
+  "x": [
+   "Sí es de la Dirección: art. 5 a).",
+   null,
+   "Sí es de la Dirección: art. 5 b)."
+  ]
+ },
+ "om-2026-tl-1-17": {
+  "a": "d-albreq",
+  "x": [
+   "Es cierta, pero falta la condición de la b).",
+   "Es cierta, pero faltan las condiciones de la a).",
+   null
+  ]
+ },
+ "om-2026-tl-1-18": {
+  "a": "d-ccgrave",
+  "x": [
+   "Leve es «tratar incorrectamente» (art. 54.1 b), que suena parecido.",
+   null,
+   "Muy grave es, por ejemplo, obstruir el funcionamiento del centro."
+  ]
+ },
+ "om-2026-tl-1-19": {
+  "a": "d-gascon",
+  "x": [
+   "No está en la plaza de los Sitios.",
+   null,
+   "No está en la plaza de los Sitios."
+  ]
+ },
+ "om-2026-tl-1-20": {
+  "a": "v-22",
+  "x": [
+   "No es la medida estándar de la cinta ancha.",
+   null,
+   "No es la medida estándar de la cinta ancha."
+  ]
+ },
+ "om-2026-tl-1-21": {
+  "a": "m-energia",
+  "x": [
+   "El voltio mide la tensión.",
+   "El ohmio mide la resistencia.",
+   null
+  ]
+ },
+ "om-2026-tl-1-22": {
+  "a": "u-parp",
+  "x": [
+   null,
+   "El luxómetro mide la luz: no forma parte de la luminaria.",
+   "El condensador no arranca el tubo."
+  ]
+ },
+ "om-2026-tl-1-23": {
+  "a": "c-tierra",
+  "x": [
+   "El azul es el neutro.",
+   "El negro es una fase.",
+   null
+  ]
+ },
+ "om-2026-tl-1-24": {
+  "a": "m-pred",
+  "x": [
+   "El preventivo va por calendario o por uso, sin medir el estado.",
+   "El correctivo repara cuando ya se ha roto.",
+   null
+  ]
+ },
+ "om-2026-tl-1-25": {
+  "a": "l-magnet",
+  "x": [
+   "El movimiento lo detecta el volumétrico (infrarrojos o microondas).",
+   null,
+   "El sonido lo capta el detector de rotura de cristal, que no usa imán."
+  ]
+ },
+ "om-2026-tl-1-26": {
+  "a": "m-prev",
+  "x": [
+   null,
+   "El predictivo actúa según mediciones, no por calendario.",
+   "No hay avería que corregir."
+  ]
+ },
+ "om-2026-tl-1-27": {
+  "a": "m-wav",
+  "x": [
+   "Que se reproduzca sin cables depende del equipo, no del formato.",
+   null,
+   "Los dos se guardan y se reproducen en cualquier equipo."
+  ]
+ },
+ "om-2026-tl-1-28": {
+  "a": "m-mp4",
+  "x": [
+   null,
+   "JPG es para fotos.",
+   "GIF es para imágenes o animaciones cortas sin sonido."
+  ]
+ },
+ "om-2026-tl-1-29": {
+  "a": "m-bt",
+  "x": [
+   "Transmite sonido en tiempo real: así van los altavoces y auriculares.",
+   null,
+   "Los aparatos se emparejan entre sí, sin Internet."
+  ]
+ },
+ "om-2026-tl-1-30": {
+  "a": "a-x",
+  "x": [
+   "Ctrl + P abre la ventana de imprimir.",
+   "Ctrl + G no copia.",
+   null
+  ]
+ },
+ "om-2026-tl-1-31": {
+  "a": "c-tapon",
+  "x": [
+   null,
+   "La rosca a derechas se marca con una D.",
+   "La letra indica el sentido de la rosca, no el tamaño."
+  ]
+ },
+ "om-2026-tl-1-32": {
+  "a": "r-herram",
+  "x": [
+   null,
+   "Sirve para las tuercas del sifón.",
+   "Sirve para las tuercas del grifo, por debajo del lavabo."
+  ]
+ },
+ "om-2026-tl-1-33": {
+  "a": "d-llave",
+  "x": [
+   "La ficha de este trámite no nombra las Juntas Municipales. No lo mezcles con el de farolas y semáforos, que sí.",
+   null,
+   "No es «únicamente»: también vale en las Juntas Vecinales."
+  ]
+ },
+ "om-2026-tl-1-34": {
+  "a": "d-semaf",
+  "x": [
+   null,
+   "Faltan las Juntas Municipales, y el «únicamente» es falso.",
+   "La a) es correcta."
+  ]
+ },
+ "om-2026-tl-1-35": {
+  "a": "f-clasel",
+  "x": [
+   "La clase D es de metales, y el CO₂ no enfría la batería.",
+   "Una batería de ion-litio no es metal puro.",
+   null
+  ]
+ },
+ "om-2026-tl-1-36": {
+  "a": "f-uso",
+  "x": [
+   null,
+   "Acercarse no da más presión y te quemas: se empieza a unos 2-3 m.",
+   "Con el viento de cara te llegan el humo, las llamas y el propio agente."
+  ]
+ },
+ "om-2026-tl-1-37": {
+  "a": "o-epi10",
+  "x": [
+   "Es cierta (art. 10 b), pero la otra también.",
+   "Es cierta (art. 10 c), pero la otra también.",
+   null
+  ]
+ },
+ "om-2026-tl-1-38": {
+  "a": "g-oit",
+  "x": [
+   "No es la que da la plantilla como más frecuente.",
+   null,
+   "Puede ser grave, pero no es la más frecuente."
+  ]
+ },
+ "om-2026-tl-1-39": {
+  "a": "r-pas",
+  "x": [
+   "Está al revés: socorrer va lo último.",
+   "Falta proteger a las personas primero; los objetos no cuentan.",
+   null
+  ]
+ },
+ "om-2026-tl-1-40": {
+  "a": "c-eligen",
+  "x": [
+   "La Alcaldesa no elige: lo hacen los vecinos.",
+   "No lo elige ningún concejal.",
+   null
+  ]
+ },
+ "om-2026-tl-1-41": {
+  "a": "m-m4",
+  "x": [
+   "M4 es el mínimo de los de junta delgada y los ligeros.",
+   "El mínimo es más bajo: M1.",
+   null
+  ]
+ },
+ "om-2026-tl-1-42": {
+  "a": "m-fragua",
+  "x": [
+   "Cuando ya fragua, no agarra bien.",
+   "Antes de «finalizar» es tarde: ya habría empezado.",
+   null
+  ]
+ },
+ "om-2026-tl-1-43": {
+  "a": "t-teod",
+  "x": [
+   null,
+   "La garlopa es un cepillo largo de carpintero.",
+   "La artesa es el recipiente donde se amasa el yeso o el mortero."
+  ]
+ },
+ "om-2026-tl-1-44": {
+  "a": "d-areas",
+  "x": [
+   "Según la plantilla, sí es un área.",
+   null,
+   "Según la plantilla, sí es un área."
+  ]
+ },
+ "om-2026-tl-1-45": {
+  "a": "d-010",
+  "x": [
+   "Los fines de semana no atiende.",
+   null,
+   "Era la respuesta provisional; el tribunal la cambió."
+  ]
+ },
+ "om-2026-tl-1-46": {
+  "a": "d-orc",
+  "x": [
+   "Vía Hispanidad, 20 es el edificio Seminario.",
+   null,
+   "El número es el 18."
+  ]
+ },
+ "om-2026-tl-1-47": {
+  "a": "a40-4",
+  "x": [
+   "Falta el texto íntegro de la resolución.",
+   "Falta el intento de notificación acreditado.",
+   null
+  ]
+ },
+ "om-2026-tl-1-48": {
+  "a": "a45-1",
+  "x": [
+   "No se publican todos: lo normal es notificar al interesado.",
+   null,
+   "No depende solo del órgano: también lo fijan las normas de cada procedimiento."
+  ]
+ },
+ "om-2026-tl-1-49": {
+  "a": "a17-1",
+  "x": [
+   "No se divide por materias: es único.",
+   null,
+   "La ley no pide un archivo en papel."
+  ]
+ },
+ "om-2026-tl-1-50": {
+  "a": "d-escen",
+  "x": [
+   "Supera el máximo permitido.",
+   "Supera el máximo permitido.",
+   null
+  ]
+ },
+ "om-2026-tl-1-R1": {
+  "a": "u-durm",
+  "x": [
+   null,
+   "No es el nombre de ese larguero.",
+   "No es el nombre de ese larguero."
+  ]
+ },
+ "om-2026-tl-1-R2": {
+  "a": "e-igual",
+  "x": [
+   "El guion es el signo de restar.",
+   "SUMA es una función, y también necesita el = delante: =SUMA(…).",
+   null
+  ]
+ },
+ "om-2026-tl-1-R3": {
+  "a": "r-080",
+  "x": [
+   null,
+   "No es un teléfono de emergencias.",
+   "No es un teléfono de emergencias."
+  ]
+ },
+ "om-2026-tl-1-R4": {
+  "a": "a23",
+  "x": [
+   null,
+   "Los trienios sí son retribución básica.",
+   "La b) es falsa."
+  ]
+ },
+ "om-2026-tl-1-R5": {
+  "a": "a39-1",
+  "x": [
+   null,
+   "Faltan las Juntas de Personal.",
+   "Faltan los Delegados de Personal."
+  ]
+ },
+ "om-2026-tl-2-1": {
+  "a": "i-flot",
+  "x": [
+   "En la cisterna no hay pérdida: no entra agua.",
+   "Sería así con el flotador bloqueado abajo. Arriba, la válvula está cerrada.",
+   null,
+   "El fluxor sí pierde por la junta rota."
+  ]
+ },
+ "om-2026-tl-2-2": {
+  "a": "i-flotdesc",
+  "x": [
+   "Es verdad para la descarga, pero la avería es del flotador.",
+   "Puede pasar, pero tampoco arregla el flotador.",
+   "Sigue hablando de la descarga, no del flotador.",
+   null
+  ]
+ },
+ "om-2026-tl-2-3": {
+  "a": "i-fluxjunta",
+  "x": [
+   null,
+   "El filtro retenedor no es lo que falla.",
+   "El cartucho se cambia cuando el fluxor no corta, y aquí el problema es una junta.",
+   "El cartucho no está averiado, y el estropajo de acero raya las piezas."
+  ]
+ },
+ "om-2026-tl-2-4": {
+  "a": "m-prensa",
+  "x": [
+   "El gebo es un arreglo de urgencia, no una reparación duradera.",
+   null,
+   "El multicapa no se electrosuelda; eso es para polietileno.",
+   "La compresión puede aflojarse, y dentro de la pared no se puede reapretar."
+  ]
+ },
+ "om-2026-tl-2-5": {
+  "a": "f-polvoabc",
+  "x": [
+   "El CO₂ apaga mal los sólidos con brasa, como las cortinas.",
+   "Nunca agua sobre aceite ardiendo: salpica y extiende el fuego.",
+   null,
+   "El polvo no pierde eficacia porque haya habido agua."
+  ]
+ },
+ "om-2026-tl-2-6": {
+  "a": "t-noct",
+  "x": [
+   "Ese no es el que se pide por la hora de descarga.",
+   "No es una mudanza: es una entrega de material.",
+   null,
+   "La c) es correcta."
+  ]
+ },
+ "om-2026-tl-2-7": {
+  "a": "t-permisos",
+  "x": [
+   null,
+   "Sí está en la lista de la ordenanza.",
+   "Sí está, y también el de doble sentido.",
+   "Sí está: es el primero de la lista."
+  ]
+ },
+ "om-2026-tl-2-8": {
+  "a": "d-escen",
+  "x": [
+   null,
+   "El módulo mide 2 × 1 m, no 1 × 1.",
+   "La altura es de 1 m o de 0,50 m, no de 0,90.",
+   "Fallan la planta y la altura."
+  ]
+ },
+ "om-2026-tl-2-9": {
+  "a": "h-amol",
+  "x": [
+   "La alcotana es una herramienta de mano, sin motor.",
+   null,
+   "El martillo neumático rompe a golpes y no lleva disco.",
+   "Sirven para tirar de cargas o elevarlas."
+  ]
+ },
+ "om-2026-tl-2-10": {
+  "a": "m-dosif",
+  "x": [
+   "El ligero se define por su baja densidad.",
+   null,
+   "Por resistencia es al revés: se fija la resistencia que debe alcanzar.",
+   "«De obra» dice dónde se hace, no cómo se especifica."
+  ]
+ },
+ "om-2026-tl-2-11": {
+  "a": "v-cinta",
+  "x": [
+   "Depende de la prueba: no se puede descartar.",
+   null,
+   "Es al revés: si no sube del todo, sí hay que abrirlo.",
+   "Nada indica que falle la polea: lo que se ve es la cinta suelta."
+  ]
+ },
+ "om-2026-tl-2-12": {
+  "a": "v-atasca",
+  "x": [
+   "Es posible, pero las otras dos también.",
+   "Es posible, pero las otras dos también.",
+   "Es posible, pero las otras dos también.",
+   null
+  ]
+ },
+ "om-2026-tl-2-13": {
+  "a": "v-topes",
+  "x": [
+   null,
+   "No hace falta en todas: basta con lamas alternas.",
+   "Con un solo tope la lama aún se puede ir hacia el otro lado.",
+   "La plantilla solo da por buena la a)."
+  ]
+ },
+ "om-2026-tl-2-14": {
+  "a": "v-motor",
+  "x": [
+   "Es cierta, pero falta calcular el peso.",
+   "Es cierta, pero falta medir el tubo.",
+   "No son universales: cambian el diámetro, el largo y la fuerza.",
+   null
+  ]
+ },
+ "om-2026-tl-2-15": {
+  "a": "c-desm",
+  "x": [
+   "Sin llave no se puede alinear la leva.",
+   null,
+   "Con la puerta abierta llegas al tornillo del canto, pero la leva sigue sin alinear.",
+   "Cerrada es peor: ni siquiera llegas al tornillo del canto."
+  ]
+ },
+ "om-2026-tl-2-16": {
+  "a": "v-c2",
+  "x": [
+   "Muy poca sección: se calentaría.",
+   "No es una sección normalizada.",
+   null,
+   "Es la de cocina y horno (25 A): de más para esto."
+  ]
+ },
+ "om-2026-tl-2-17": {
+  "a": "l-sensor",
+  "x": [
+   "El luxómetro solo mide; no regula nada.",
+   "El amperímetro mide corriente, no luz.",
+   null,
+   "El temporizador apaga por tiempo, sin mirar la luz que entra."
+  ]
+ },
+ "om-2026-tl-2-18": {
+  "a": "i-volt",
+  "x": [
+   "Mide la intensidad, y va en serie.",
+   "Es una resistencia variable, no un aparato de medida.",
+   null,
+   "Suena a tensión, pero mide la arterial."
+  ]
+ },
+ "om-2026-tl-2-19": {
+  "a": "c-borna",
+  "x": [
+   "Cortan y pelan el cable, pero no aprietan la borna.",
+   "Sujeta o corta, pero no aprieta el tornillo.",
+   null,
+   "La punta Torx es de estrella y no encaja en la ranura."
+  ]
+ },
+ "om-2026-tl-2-20": {
+  "a": "p-dif",
+  "x": [
+   "El PIA protege contra sobrecargas y cortocircuitos, no contra fugas a tierra.",
+   null,
+   "El relé térmico protege motores.",
+   "El driver está en la luminaria, no en el cuadro."
+  ]
+ }
+}

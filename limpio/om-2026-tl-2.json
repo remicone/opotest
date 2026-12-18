@@ -1,0 +1,302 @@
+{
+ "ex": "om-2026-tl-2",
+ "op": "OM",
+ "fecha": "2026-05-24",
+ "plantilla": "definitiva",
+ "titulo": "Oficial de Mantenimiento · Turno libre (conv. 1710) · 2º ejercicio (supuestos)",
+ "nota": "Ninguna pregunta anulada.",
+ "sup": {
+  "1": {
+   "titulo": "Supuesto 1 · Averías de agua y organización de un evento",
+   "texto": "Se están realizando diversas labores de mantenimiento en el edificio público en el que estamos trabajando. El contador de agua marca un incremento en el consumo mensual, por lo que suponemos que existe una o varias roturas en la instalación de agua interior. Durante la revisión de mantenimiento, se identifican dos averías en un núcleo de aseos."
+  },
+  "2": {
+   "titulo": "Supuesto 2 · Reparaciones en un Centro Cívico",
+   "texto": "En el Centro Cívico en el que estamos trabajando hay que hacer una serie de reparaciones en varias aulas. Todos los trabajos a realizar son de cerrajería, persianas y electricidad."
+  }
+ },
+ "preg": [
+  {
+   "n": "1",
+   "t": "Supuesto · Fontanería",
+   "p": "En un inodoro, la válvula de flotador de la cisterna se encuentra bloqueada mecánicamente en su nivel máximo de carrera, por lo que el mecanismo ha perdido su capacidad de retracción, enclavado en el asiento de la válvula. En un urinario de pie, un fluxor temporizado de instalación mural de 1\" presenta una rotura en la junta de estanqueidad del racor de salida. Ante un uso continuado de la instalación, ¿cuál de las dos situaciones supone una mayor pérdida de agua? Señale la respuesta correcta o más correcta.",
+   "o": [
+    "Ambas por igual, producen una pérdida pequeña pero continua de agua",
+    "La cisterna del inodoro, porque no permite el cierre del sistema y está «tirando» agua continuamente",
+    "El fluxor, porque aunque la fuga se produce solo al accionarlo, en la cisterna no entra agua y no hay pérdida",
+    "Ninguna produce pérdidas de agua, por lo que no son el motivo del exceso de consumo"
+   ],
+   "c": 2,
+   "e": "El flotador bloqueado arriba deja la entrada cerrada: la cisterna no se llena y no pierde. El fluxor sí pierde, cada vez que se usa.",
+   "s": "1"
+  },
+  {
+   "n": "2",
+   "t": "Supuesto · Fontanería",
+   "p": "Para solucionar el problema del inodoro (la válvula de flotador de la cisterna está bloqueada en su nivel máximo), vamos a sustituir el mecanismo de descarga. Indique cuál de las siguientes afirmaciones, teniendo en cuenta el origen de la mala función, es la correcta o la más correcta.",
+   "o": [
+    "Para sustituir el mecanismo de descarga actual basta con girar y soltar la pieza",
+    "Si el mecanismo es muy antiguo puede que haya que retirar la base y para eso será necesario retirar la cisterna",
+    "Para proceder a sustituir el nuevo mecanismo de descarga hay que cerrar la llave de paso y soltar la tuerca del manguito con una llave fija",
+    "Ninguna de las opciones soluciona el problema en el flotador (boya)"
+   ],
+   "c": 3,
+   "e": "La avería está en el flotador, que es la entrada de agua. Cambiar la descarga, que es la salida, no la arregla.",
+   "s": "1"
+  },
+  {
+   "n": "3",
+   "t": "Supuesto · Fontanería",
+   "p": "Para reparar el fluxor de pulgada de superficie (tiene rota la junta de estanqueidad del racor de salida), ¿qué operación u operaciones realizaría? Señale la respuesta correcta o más correcta.",
+   "o": [
+    "Soltaría el fluxor, desenroscaría la base y cambiaría la junta dañada",
+    "Soltaría el fluxor y sustituiría el filtro retenedor y su junta",
+    "Para realizar una reparación que nos dure en el tiempo, desmontaría la cabeza del fluxor y sustituiría el cartucho con su junta, retén y collarín del retén",
+    "Desmontaría la cabeza del fluxor, sacaría el cartucho, limpiaría el interior con estropajo de acero, y sustituiría la junta de la base del cartucho"
+   ],
+   "c": 0,
+   "e": "Lo roto es la junta del racor de salida, así que se suelta el fluxor y se cambia esa junta.",
+   "s": "1"
+  },
+  {
+   "n": "4",
+   "t": "Supuesto · Fontanería",
+   "p": "Posteriormente se observa una gran mancha de agua en la pared de la cocina y se escucha un goteo continuo. Se pica la pared y se comprueba que el tubo multicapa de 20 mm tiene una fuga importante por una unión prensada. Indique cuál sería la forma más correcta y duradera de realizar la reparación de esta tubería.",
+   "o": [
+    "Colocaría un racor tipo «gebo» (universal metálico) sobre la unión con pérdida de agua y apretaría los tornillos hasta que quedara perfectamente ajustado sin fugas",
+    "Cortaría el tubo por encima y debajo de la unión prensada y colocaría un nuevo tubo que uniría mediante prensado mecánico sin soldadura",
+    "Cortaría el tubo, en la parte dañada, colocaría el manguito uniendo las dos partes y lo electrosoldaría",
+    "Cortaría el tubo antes y después de la unión y utilizaría un racor de compresión para multicapa"
+   ],
+   "c": 1,
+   "e": "Se quita el tramo malo y se pone tubo nuevo con accesorios prensados: es lo más fiable dentro de una pared.",
+   "s": "1"
+  },
+  {
+   "n": "5",
+   "t": "Supuesto · Protección contra incendios",
+   "p": "En estos momentos presencia un incendio que se ha originado por un cortocircuito (causado por la fuga de agua anterior) que ha prendido unas cortinas en la cocina y comienza a afectar a un bidón de aceite cercano. Tras realizar el corte del suministro eléctrico de forma segura y comprobar que no hay riesgo de electrocución por el agua acumulada, ¿qué acción y medio de extinción son los más adecuados según los protocolos de autoprotección?",
+   "o": [
+    "Utilizar un extintor de CO2 para evitar dejar residuos en el aceite y facilitar su posterior reciclaje",
+    "Emplear una manguera de la BIE más cercana aplicando el agua de forma pulverizada sobre el aceite para refrigerarlo",
+    "Utilizar un extintor de polvo ABC, atacando las llamas en la base y manteniendo una distancia de seguridad",
+    "Abandonar el lugar inmediatamente, ya que el polvo químico es ineficaz ante incendios donde ha habido presencia de agua"
+   ],
+   "c": 2,
+   "e": "Arden a la vez sólidos (cortinas, clase A) y un líquido (aceite, clase B): el polvo ABC vale para los dos.",
+   "s": "1"
+  },
+  {
+   "n": "6",
+   "t": "Tráfico",
+   "p": "Entre otros asuntos, debemos ayudar en la organización de la descarga del material necesario para realizar la actividad programada en las instalaciones municipales. La mercancía llega al equipamiento a las 22:00 horas del día previsto para la descarga; es por ello que la empresa transportista deberá tramitar:",
+   "o": [
+    "Un permiso especial de tránsito y circulación",
+    "Un permiso especial por mudanza",
+    "Un permiso especial por descarga nocturna",
+    "Ninguna de las anteriores es correcta"
+   ],
+   "c": 2,
+   "e": "Ordenanza de Movilidad, art. 98: cargar o descargar entre las 21:00 y las 7:00 necesita un permiso especial. Las 22:00 entran en ese horario.",
+   "s": "1"
+  },
+  {
+   "n": "7",
+   "t": "Tráfico",
+   "p": "Se hace necesario facilitar información a la empresa constructora que está realizando ciertos trabajos en la vía pública. Deberá tramitar los permisos conforme a la Ordenanza de Movilidad Urbana de Zaragoza, donde se establecen los tipos de permisos que podrán otorgarse. De los siguientes permisos, ¿cuál NO está recogido en su articulado?",
+   "o": [
+    "Permiso de obras de zanjas transversales peatonales",
+    "Permiso de obras en vías ciclistas",
+    "Permiso de obras en acera y calzada en vías de sentido único",
+    "Permiso de obras en acera o zonas peatonales"
+   ],
+   "c": 0,
+   "e": "La lista de la ordenanza no incluye zanjas transversales peatonales. El que sí existe es el de canalización longitudinal.",
+   "s": "1"
+  },
+  {
+   "n": "8",
+   "t": "Organización municipal",
+   "p": "Uno de los ciudadanos habituales del equipamiento plantea la cuestión de solicitar al Ayuntamiento el préstamo de un escenario portátil, para un evento privado. Todas las cuestiones referidas a este asunto están reguladas en la Ordenanza fiscal n.º 24.23; en cuanto a la tarifa, la cuantía de los precios a satisfacer se establece en base al número de módulos de:",
+   "o": [
+    "2 x 1 m en planta y 1 m de altura",
+    "1 x 1 m en planta y 1 m de altura",
+    "2 x 1 m en planta y 0,90 m de altura",
+    "1 x 1 m en planta y 0,90 m de altura"
+   ],
+   "c": 0,
+   "e": "La ordenanza cuenta módulos de 2 × 1 m en planta y 1 m (o 0,50 m) de altura.",
+   "s": "1"
+  },
+  {
+   "n": "9",
+   "t": "Cerrajería",
+   "p": "Otra de las tareas encargadas al personal de mantenimiento del equipamiento es la de realizar ciertas reparaciones; para ello debemos conocer ciertas herramientas. ¿Qué herramienta es la de la imagen adjunta?",
+   "o": [
+    "Alcotana",
+    "Amoladora o rotaflex",
+    "Martillo neumático",
+    "Tráctel o polipasto"
+   ],
+   "c": 1,
+   "e": "Es una amoladora: motor eléctrico, disco con protector y empuñadura lateral.",
+   "s": "1",
+   "img": "img/om-2026-tl-p9.jpg"
+  },
+  {
+   "n": "10",
+   "t": "Supuesto · Albañilería",
+   "p": "Por último, se ha decidido por personal competente en la materia que se use, para la reparación de un desconchado, un mortero que tiene la siguiente denominación: «Mortero elaborado con una dosificación establecida, cuyas propiedades se suponen ligadas a ella». De los apartados siguientes indique el que hace referencia a la denominación:",
+   "o": [
+    "Mortero ligero",
+    "Mortero por dosificación",
+    "Mortero por resistencia",
+    "Mortero de obra"
+   ],
+   "c": 1,
+   "e": "Se fijan las proporciones y de ellas se dan por supuestas las propiedades: por dosificación.",
+   "s": "1"
+  },
+  {
+   "n": "11",
+   "t": "Cerrajería",
+   "p": "En el Aula n.º 1 hemos visto que la persiana de una de las ventanas está abajo del todo, la cinta se ve colgando de la parte del cajón de la persiana y donde el recogedor no se ve nada de cinta. ¿Habrá que abrir el cajón de la persiana para repararla?",
+   "o": [
+    "No será necesario",
+    "Sí será necesario, si probamos a estirar de la cinta que cuelga y la persiana no llega a subir del todo",
+    "No será necesario, si probamos a estirar de la cinta que cuelga y la persiana no llega a subir del todo",
+    "No es obligatorio abrir el cajón para su reparación porque el problema está en la polea"
+   ],
+   "c": 1,
+   "e": "Se prueba tirando de la cinta que cuelga. Si la persiana no sube del todo, hay que abrir el cajón para llegar al eje y a la cinta.",
+   "s": "2"
+  },
+  {
+   "n": "12",
+   "t": "Cerrajería",
+   "p": "En otra ventana del Aula n.º 2, se ve la persiana abajo del todo y cuando intentamos subirla, al tirar de la cinta, vemos que solamente sube unos 15 centímetros, pero solo del lado derecho, y se queda atascada y ya no sube más. ¿Cuál sería la causa de este problema?",
+   "o": [
+    "La cinta que une la última lama al tambor (o rulo) se ha roto en el lado de la persiana que no sube",
+    "El fleje, del lado que no sube la persiana, se ha roto",
+    "El tambor de la persiana se ha descolgado del lado que no sube la persiana",
+    "Las tres respuestas anteriores a), b) y c) son correctas"
+   ],
+   "c": 3,
+   "e": "Las tres averías hacen lo mismo: un lado deja de tirar, la persiana sube torcida y se atasca.",
+   "s": "2"
+  },
+  {
+   "n": "13",
+   "t": "Cerrajería",
+   "p": "Nos ha dicho la directora del centro que en el Aula n.º 5 hay una persiana que sube y baja muy mal; hay tramos que sube fácil y otros va bastante dura; pero se puede subir y bajar, con dificultad. Con la ayuda de dos escaleras, los dos oficiales de mantenimiento del Centro retiramos la tapa del cajón de la persiana y observamos que muchas lamas no están perfectamente alineadas en los extremos: unas desplazadas hacia la derecha y algunas otras hacia la izquierda. ¿Cómo se podría solucionar definitivamente este problema?",
+   "o": [
+    "Se solucionaría si, una lama sin otra, llevasen topes laterales (o patines) en sus dos extremos",
+    "Se solucionaría si todas las lamas llevasen topes (o patines) laterales en sus dos extremos",
+    "Se solucionaría si, una lama sin otra, llevasen topes laterales (o patines) en uno de sus extremos",
+    "Las tres respuestas anteriores a), b) y c) son correctas"
+   ],
+   "c": 0,
+   "e": "Topes en los dos extremos de una lama sí y otra no: cada lama con topes sujeta a sus vecinas.",
+   "s": "2"
+  },
+  {
+   "n": "14",
+   "t": "Cerrajería",
+   "p": "Nos han encargado que tomemos las medidas para motorizar la persiana del despacho n.º 3 de la segunda planta. ¿Cuáles son las medidas que tendremos que realizar para poder hacer el pedido del motor adecuado?",
+   "o": [
+    "Hay que ver la forma del tubo (o rulo): redondo, medir el diámetro; si es hexagonal u octogonal (el más común), medir entre planos. También habrá que medir el largo del tubo, porque si la persiana es muy estrecha igual no nos cabe el motor dentro",
+    "Hay que medir la superficie de la persiana para poder calcular el peso y así tener en cuenta la potencia del motor",
+    "No es necesario medir nada, los motores de persiana son universales",
+    "Las respuestas a) y b) son correctas"
+   ],
+   "c": 3,
+   "e": "Hacen falta las dos: el tubo, para que el motor quepa, y la superficie, para saber el peso que levanta.",
+   "s": "2"
+  },
+  {
+   "n": "15",
+   "t": "Cerrajería",
+   "p": "¿Será necesario tener la llave para poder sacar un bombillo como el de la imagen y poder sustituirlo por otro similar?",
+   "o": [
+    "No es necesario tener la llave para realizar el trabajo",
+    "Sí es necesario tener la llave para realizar el trabajo",
+    "No es necesario tener la llave si la hoja de la puerta está abierta",
+    "No es necesario tener la llave si la hoja de la puerta está cerrada"
+   ],
+   "c": 1,
+   "e": "Hay que girar la llave para alinear la leva con el cuerpo; si sobresale, el bombillo no sale.",
+   "s": "2",
+   "img": "img/om-2026-tl-p15.jpg"
+  },
+  {
+   "n": "16",
+   "t": "Supuesto · Electricidad",
+   "p": "Nos piden poner una toma de corriente de 16 A para enchufar una lámpara, ¿qué sección de cable normalizada sería la más adecuada para dar alimentación a la toma de corriente?",
+   "o": [
+    "1 mm²",
+    "2 mm²",
+    "2,5 mm²",
+    "6 mm²"
+   ],
+   "c": 2,
+   "e": "Tomas de 16 A: cable de 2,5 mm² (circuito C2 del REBT).",
+   "s": "2"
+  },
+  {
+   "n": "17",
+   "t": "Iluminación",
+   "p": "Para cumplir la normativa, tenemos que instalar un aparato que controle la intensidad de luz que emiten las luminarias en función de la luz que nos entra por las ventanas. ¿Qué aparato es el que tendríamos que instalar?",
+   "o": [
+    "Luxómetro",
+    "Amperímetro",
+    "Sensor de luminosidad",
+    "Interruptor temporizado"
+   ],
+   "c": 2,
+   "e": "El sensor mide la luz natural y regula las luminarias: si entra mucha, bajan.",
+   "s": "2"
+  },
+  {
+   "n": "18",
+   "t": "Supuesto · Electricidad",
+   "p": "Hay un ordenador en el Aula 5 que parece que no tiene tensión. ¿Con qué aparato podemos comprobar la tensión en la toma de corriente?",
+   "o": [
+    "Amperímetro",
+    "Potenciómetro",
+    "Voltímetro",
+    "Tensiómetro"
+   ],
+   "c": 2,
+   "e": "La tensión se mide con el voltímetro, en paralelo.",
+   "s": "2"
+  },
+  {
+   "n": "19",
+   "t": "Supuesto · Electricidad",
+   "p": "Nos avisan que no hay luz en un aula y cuando revisamos la caja de empalmes vemos un cable negro de 1,5 mm² suelto. ¿Qué herramienta es la más adecuada para volver a conectar el cable en la borna de empalme?",
+   "o": [
+    "Tijeras de electricista",
+    "Alicate",
+    "Destornillador plano",
+    "Destornillador Torx"
+   ],
+   "c": 2,
+   "e": "Las bornas de empalme llevan un tornillo de ranura: se aprietan con un destornillador plano pequeño.",
+   "s": "2"
+  },
+  {
+   "n": "20",
+   "t": "Supuesto · Electricidad",
+   "p": "Arreglando una luminaria, hemos conectado sin darnos cuenta el cable de tierra con el de fase y ha saltado la luz. Nos vamos al cuadro de baja tensión y vemos que se ha disparado el siguiente elemento:",
+   "o": [
+    "PIA 10 A",
+    "Diferencial",
+    "Relé térmico",
+    "Driver de la luminaria"
+   ],
+   "c": 1,
+   "e": "Si la fase toca la tierra, la corriente se va por la tierra y no vuelve por el neutro: es una fuga y salta el diferencial.",
+   "s": "2"
+  }
+ ]
+}

@@ -24,6 +24,7 @@ La protección contra incendios en España se reparte entre varias normas que **
 - **Agente extintor**: el producto que, aplicado al fuego, lo apaga **actuando sobre uno o varios lados del tetraedro**. El **agua** es el agente extintor más común (enfría). Mecanismos: **enfriamiento** (quitar calor: agua), **sofocación** (quitar oxígeno: CO₂, espuma, mantas), **eliminación** del combustible (cortar la fuga de gas) e **inhibición** de la reacción en cadena (polvo). {#f-agente}
 ### Clases de fuego (UNE-EN 2)
 - **A** sólidos que forman **brasa** (madera, papel, tejidos) · **B** **líquidos** o sólidos licuables (gasolina, aceites, disolventes, ceras) · **C** **gases** (butano, propano, gas natural) · **D** **metales** (magnesio, sodio) · **F** **aceites y grasas de cocina**. {#f-clases}
+- **Clase L** (ISO 3941, de 2026): **baterías de ion-litio** (patinetes, móviles). **Avisar al 112 y evacuar**: echan gases tóxicos y pueden volver a arder. {#f-clasel}
 ### Qué agente para cada clase (tabla de la UNE 23010)
 | Agente | A sólidos | B líquidos | C gases | Observaciones |
 |---|---|---|---|---|

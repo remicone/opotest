@@ -41,6 +41,8 @@ La norma suprema, título a título, con el artículo de cada dato. Texto consol
 - **Castellano** (art. 3): todos los españoles tienen **el deber de conocerlo y el derecho a usarlo**. {#p-castell}
 - **Bandera** (art. 4): **tres franjas horizontales, roja, amarilla y roja; la amarilla es de doble anchura que cada una de las rojas**. {#p-bandera}
 - **Art. 6, partidos políticos; art. 7, sindicatos y asociaciones empresariales; art. 8, Fuerzas Armadas**. {#p-sindic}
+- **Partidos políticos** (art. 6): **instrumento fundamental para la participación política**. Fundamental, no único. {#p-partidos}
+- **Títulos**: I derechos y deberes, II Corona, **III Cortes Generales**, IV Gobierno y Administración, V relaciones entre Gobierno y Cortes, VI Poder Judicial, VII Economía y Hacienda, VIII organización territorial, IX Tribunal Constitucional y X reforma. {#p-titulos}
 - **Los poderes públicos promueven las condiciones para que la libertad y la igualdad sean reales y efectivas** (art. 9.2). {#p-92}
 - **El art. 9.3 garantiza siete principios**: {#p-93}
   - legalidad;

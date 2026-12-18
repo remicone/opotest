@@ -56,6 +56,7 @@ Alta tensión y centros de transformación, ascensores, alarmas, mantenimiento (
 
 ## Alarmas y grupo electrógeno
 - **Detector volumétrico de intrusión**: **infrarrojos pasivos (calor) o microondas**. {#l-volum}
+- **Contacto magnético**: **detecta que se abre una puerta o ventana, porque el imán se separa**. {#l-magnet}
 - **Central armada**: **está activada y saltará si un detector se activa**. {#l-armada}
 - **Al cerrar el edificio**: **comprobar que no queda nadie, cerrar puertas y ventanas y activar la alarma con el código**. {#l-cerrar}
 - **Central de incendios en avería**: **hay un fallo del sistema que revisar**, como un cable cortado. Alarma es otra cosa: posible fuego. {#l-averia}
@@ -65,6 +66,7 @@ Alta tensión y centros de transformación, ascensores, alarmas, mantenimiento (
 ## Mantenimiento
 - **Correctivo**: se repara tras la avería. **Preventivo**: por tiempo o por uso.
 - **Predictivo**: **vigila el estado del equipo (vibraciones, termografía, aceites) para intervenir antes del fallo**. {#m-pred}
+- **Tarea programada por tiempo** (limpiar y engrasar cada 3 meses): es **preventivo**. {#m-prev}
 - **Técnico-legal**: **el que exige la normativa (REBT, RITE, RIPCI, ascensores), con periodicidades fijadas**. {#m-legal}
 - **Plan de mantenimiento**: **inventario de equipos, tareas, periodicidades y responsables**. {#m-plan}
 - **Termografía**: **detecta puntos calientes (conexiones flojas, sobrecargas) sin contacto y en servicio**. {#m-termog}
