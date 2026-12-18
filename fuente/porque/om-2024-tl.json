@@ -1,0 +1,541 @@
+{
+ "om-2024-tl-1-1": {
+  "a": "ce105",
+  "x": [
+   "La Constitución no la exige siempre: dice «cuando proceda».",
+   null,
+   "No es la expresión del artículo."
+  ]
+ },
+ "om-2024-tl-1-2": {
+  "a": "a69-3",
+  "x": [
+   null,
+   "El día siguiente sirve para contar plazos (art. 30.3), no para estos efectos.",
+   "No hay que esperar a ningún plazo."
+  ]
+ },
+ "om-2024-tl-1-3": {
+  "a": "a76-1",
+  "x": [
+   null,
+   "La propuesta de resolución tiene en cuenta esas alegaciones, pero no marca el límite.",
+   "La resolución llega después; el límite es la audiencia."
+  ]
+ },
+ "om-2024-tl-1-4": {
+  "a": "a80-1",
+  "x": [
+   "Hay informes preceptivos y vinculantes si una norma lo dice.",
+   null,
+   "Es al revés: son facultativos por defecto; la norma expresa es la excepción."
+  ]
+ },
+ "om-2024-tl-1-5": {
+  "x": [
+   "Suena parecido, pero la ley dice «los intereses generales».",
+   "No es la expresión de la ley.",
+   null
+  ]
+ },
+ "om-2024-tl-1-6": {
+  "a": "p-organiz",
+  "x": [
+   "Faltan las comarcas.",
+   null,
+   "Faltan los municipios y las provincias."
+  ]
+ },
+ "om-2024-tl-1-7": {
+  "a": "x-aguas",
+  "x": [
+   "Con la ejecutiva solo aplicaría normas del Estado.",
+   "No se reparte con el Estado: el agua no sale de Aragón.",
+   null
+  ]
+ },
+ "om-2024-tl-1-8": {
+  "a": "i-oblig",
+  "x": [
+   "El de vehículos es obligatorio: no es «podrán».",
+   null,
+   "El IBI es obligatorio: no es «podrán»."
+  ]
+ },
+ "om-2024-tl-1-9": {
+  "a": "m-prov",
+  "x": [
+   null,
+   "No existe esa excepción.",
+   "La b) es falsa."
+  ]
+ },
+ "om-2024-tl-1-10": {
+  "a": "a13",
+  "x": [
+   "Es cierta, pero incompleta: falta la idoneidad.",
+   "Es cierta, pero incompleta: faltan el mérito y la capacidad.",
+   null
+  ]
+ },
+ "om-2024-tl-1-11": {
+  "x": [
+   "Puede ser, pero no es la única causa.",
+   "Puede ser, pero no es la única causa.",
+   null
+  ]
+ },
+ "om-2024-tl-1-12": {
+  "x": [
+   null,
+   "No existen roscas en tercios de pulgada.",
+   "La b) es falsa."
+  ]
+ },
+ "om-2024-tl-1-13": {
+  "a": "m-frio",
+  "x": [
+   null,
+   "Lo que las separa es la temperatura; no «curan» como un adhesivo.",
+   "El cobre se suelda de las dos formas."
+  ]
+ },
+ "om-2024-tl-1-14": {
+  "a": "i-fluxor",
+  "x": [
+   null,
+   "Precisamente la sustituye.",
+   "No trabaja con cisterna."
+  ]
+ },
+ "om-2024-tl-1-16": {
+  "a": "m-phantom",
+  "x": [
+   null,
+   "El dinámico funciona sin alimentación.",
+   "El ordenador da señal de línea y no necesita phantom."
+  ]
+ },
+ "om-2024-tl-1-17": {
+  "x": [
+   "Es el A4.",
+   "No es ningún formato DIN: 2 × 210 son 420, no 410.",
+   null
+  ]
+ },
+ "om-2024-tl-1-18": {
+  "x": [
+   "Boca abajo es sobre el cristal, no en el alimentador.",
+   null,
+   "No da igual: si se pone al revés, se copia la cara equivocada."
+  ]
+ },
+ "om-2024-tl-1-19": {
+  "x": [
+   "Es cierta, pero la b) también.",
+   "Es cierta, pero la a) también.",
+   null
+  ]
+ },
+ "om-2024-tl-1-20": {
+  "a": "d-curva",
+  "x": [
+   null,
+   "Faltan el enlentecimiento y el afrontamiento.",
+   "No hay fase de «transición» y falta el afrontamiento."
+  ]
+ },
+ "om-2024-tl-1-21": {
+  "a": "p-oro",
+  "x": [
+   null,
+   "Sin la puesta a tierra serían cuatro.",
+   "Sin la señalización serían cuatro."
+  ]
+ },
+ "om-2024-tl-1-23": {
+  "x": [
+   null,
+   "La polea es de la transmisión, no del motor.",
+   "La correa es de la transmisión, no del motor."
+  ]
+ },
+ "om-2024-tl-1-24": {
+  "a": "m-ilum",
+  "x": [
+   null,
+   "Eso es el flujo luminoso.",
+   "Eso es la luminancia (cd/m²)."
+  ]
+ },
+ "om-2024-tl-1-25": {
+  "x": [
+   "Eso es una lámpara incandescente.",
+   "Eso es un LED.",
+   null
+  ]
+ },
+ "om-2024-tl-1-27": {
+  "a": "c-3vias",
+  "x": [
+   "Justo se pone para ahorrar.",
+   null,
+   "No actúa sobre el gas, sino sobre el agua."
+  ]
+ },
+ "om-2024-tl-1-28": {
+  "a": "c-equil",
+  "x": [
+   "El purgador saca el aire, no equilibra.",
+   null,
+   "El tapón solo cierra un orificio."
+  ]
+ },
+ "om-2024-tl-1-29": {
+  "a": "c-bomba",
+  "x": [
+   "La caldera calienta el agua; no la empuja.",
+   "El detentor regula el caudal: añade resistencia.",
+   null
+  ]
+ },
+ "om-2024-tl-1-30": {
+  "x": [
+   "Falta la bomba principal, y el detector de humos es de la detección.",
+   null,
+   "Falta la jockey, y el botellón de CO2 es de la extinción por gas."
+  ]
+ },
+ "om-2024-tl-1-31": {
+  "x": [
+   null,
+   "También se aprovechan ramas y raíces, y no se exige grosor.",
+   "La madera no se define por hacer muebles."
+  ]
+ },
+ "om-2024-tl-1-32": {
+  "a": "h-escopl",
+  "x": [
+   "Son herramientas de cepillar.",
+   "Sirven para alisar y raspar.",
+   null
+  ]
+ },
+ "om-2024-tl-1-33": {
+  "a": "h-25",
+  "x": [
+   "Demasiado abierto: corta mal.",
+   null,
+   "Con 75° no corta: aplasta la fibra."
+  ]
+ },
+ "om-2024-tl-1-34": {
+  "a": "h-cotillo",
+  "x": [
+   "Están cambiadas: el cotillo es la ancha.",
+   null,
+   "Esos nombres no son de las partes del martillo."
+  ]
+ },
+ "om-2024-tl-1-35": {
+  "x": [
+   "Las guardas impiden que abra otra llave.",
+   "El pomo es lo que coge la mano, no la pieza interior.",
+   null
+  ]
+ },
+ "om-2024-tl-1-36": {
+  "x": [
+   "No son piezas del cilindro.",
+   null,
+   "Son herrajes de puertas y ventanas."
+  ]
+ },
+ "om-2024-tl-1-37": {
+  "x": [
+   null,
+   "En el eje se enrollan las lamas, no la cinta.",
+   "La guía solo conduce la cinta por la pared."
+  ]
+ },
+ "om-2024-tl-1-38": {
+  "x": [
+   "Las de seguridad son de lamas metálicas reforzadas, con guías y cajón.",
+   "En la veneciana las lamas se orientan y se recogen apiladas, no enrolladas.",
+   null
+  ]
+ },
+ "om-2024-tl-1-39": {
+  "x": [
+   "El daño es el resultado, no la capacidad de causarlo.",
+   null,
+   "El riesgo habla de probabilidad, no de capacidad intrínseca."
+  ]
+ },
+ "om-2024-tl-1-40": {
+  "x": [
+   "Se evalúan los que no se han podido evitar (art. 15.1 b).",
+   "Combatirlos en su origen va después (art. 15.1 c).",
+   null
+  ]
+ },
+ "om-2024-tl-1-41": {
+  "a": "m-116",
+  "x": [
+   null,
+   "La arena va la última: es la parte mayor (5).",
+   "El cemento se nombra primero."
+  ]
+ },
+ "om-2024-tl-1-42": {
+  "x": [
+   "Al contrario: hay que evitar que se ensucie.",
+   null,
+   "Los componentes se ponen al amasar, no después."
+  ]
+ },
+ "om-2024-tl-1-43": {
+  "a": "g-sr",
+  "x": [
+   null,
+   "Con ceniza volante sería un CEM II.",
+   "El puzolánico es el CEM IV."
+  ]
+ },
+ "om-2024-tl-1-44": {
+  "x": [
+   "Eso es un destornillador o una llave.",
+   "No sirve para marcar ni pintar.",
+   null
+  ]
+ },
+ "om-2024-tl-1-45": {
+  "x": [
+   null,
+   "La suma es el botón Σ.",
+   "El nombre va en plural, según la plantilla."
+  ]
+ },
+ "om-2024-tl-1-46": {
+  "x": [
+   "Herramientas no tiene «Nuevo».",
+   "Editar es para deshacer, copiar, pegar, buscar…",
+   null
+  ]
+ },
+ "om-2024-tl-1-47": {
+  "x": [
+   "No dependía de esa área, según la plantilla.",
+   null,
+   "No dependía de esa área, según la plantilla."
+  ]
+ },
+ "om-2024-tl-1-48": {
+  "x": [
+   null,
+   "No es la sede de este servicio, según la plantilla.",
+   "No es la sede de este servicio, según la plantilla."
+  ]
+ },
+ "om-2024-tl-1-49": {
+  "x": [
+   null,
+   "Eso es un revestimiento impermeable.",
+   "El betún es de los impermeabilizantes asfálticos."
+  ]
+ },
+ "om-2024-tl-1-50": {
+  "x": [
+   null,
+   "Ese grueso es de una rasilla.",
+   "Ese grueso es del hueco sencillo."
+  ]
+ },
+ "om-2024-tl-1-R1": {
+  "a": "m-terraja",
+  "x": [
+   "Para eso está el cortatubos.",
+   null,
+   "Para eso están el tornillo de banco o la mordaza."
+  ]
+ },
+ "om-2024-tl-1-R2": {
+  "x": [
+   "La eficacia va escrita en la etiqueta (por ejemplo, 21A-113B), no con colores.",
+   null,
+   "Se colocan donde sean visibles y accesibles, no por estética."
+  ]
+ },
+ "om-2024-tl-1-R4": {
+  "x": [
+   null,
+   "Se parece, pero la ley pone una fecha: el 31 de diciembre.",
+   "La fecha de la ley es el 31 de diciembre, no el 1 de enero."
+  ]
+ },
+ "om-2024-tl-1-R5": {
+  "x": [
+   "Es cierta, pero también va a la comunidad autónoma.",
+   "Es cierta, pero también va al Estado.",
+   null
+  ]
+ },
+ "om-2024-tl-2-1": {
+  "a": "c-xlr",
+  "x": [
+   "El 4 es un jack.",
+   "Los números están bien, pero no son RCA.",
+   null,
+   "El 14 y el 15 son conectores DIN."
+  ]
+ },
+ "om-2024-tl-2-2": {
+  "x": [
+   "La 6 no es HDMI: es un conector óptico de audio.",
+   "La 14 es un DIN.",
+   "La 7 es un minijack.",
+   null
+  ]
+ },
+ "om-2024-tl-2-3": {
+  "x": [
+   "El 6 es un conector óptico.",
+   "El 4 es un jack.",
+   "El 8 es un conector pequeño, no un speakon.",
+   null
+  ]
+ },
+ "om-2024-tl-2-5": {
+  "x": [
+   "El 1 y el 2 son XLR.",
+   "El 4 y el 5 son jack macho y hembra.",
+   "Ninguno de los dos es RCA.",
+   null
+  ]
+ },
+ "om-2024-tl-2-6": {
+  "a": "c-3vias",
+  "x": [
+   null,
+   "La bomba es el n.º 2.",
+   "Una caldera es un equipo, no una pieza de la tubería.",
+   "No hay baterías: son válvulas en la tubería."
+  ]
+ },
+ "om-2024-tl-2-7": {
+  "a": "c-bomba",
+  "x": [
+   "Las válvulas de 3 vías son el n.º 1.",
+   null,
+   "No es una caldera: va montada en la tubería.",
+   "No es una batería: es una bomba."
+  ]
+ },
+ "om-2024-tl-2-8": {
+  "x": [
+   "No tiene tres bocas ni actuador.",
+   "No tiene motor ni carátula de bomba.",
+   "Es un tramo de tubería, no un generador de calor.",
+   null
+  ]
+ },
+ "om-2024-tl-2-9": {
+  "x": [
+   "Es un aparato de medida, no una válvula.",
+   "No mueve ningún fluido.",
+   null,
+   "El de energía térmica es el n.º 3."
+  ]
+ },
+ "om-2024-tl-2-10": {
+  "x": [
+   null,
+   "Una bomba va en la tubería, no en la fachada.",
+   "El contador de gas es el n.º 4.",
+   "El vaso de expansión es un depósito conectado al circuito."
+  ]
+ },
+ "om-2024-tl-2-11": {
+  "x": [
+   "La manilla no sostiene la puerta.",
+   null,
+   "El bombillo no influye en la altura de la hoja.",
+   "La chapa solo recibe el resbalón."
+  ]
+ },
+ "om-2024-tl-2-12": {
+  "x": [
+   null,
+   "La polea enrolla la cinta, pero no la frena.",
+   "Con las guías más suaves bajaría todavía más deprisa.",
+   "Los topes impiden que se cuele en el cajón al subirla."
+  ]
+ },
+ "om-2024-tl-2-13": {
+  "x": [
+   "Teniendo la llave, no hace falta extractor: rompe el bombillo.",
+   "No hay que desmontar tapetas: basta con el tornillo del canto.",
+   null,
+   "Con la puerta cerrada no se llega al tornillo del canto."
+  ]
+ },
+ "om-2024-tl-2-14": {
+  "a": "v-tirant",
+  "x": [
+   "Los topes van en la lama de abajo (zócalo).",
+   "El pasacintas es la pieza por donde la cinta entra en la pared.",
+   null,
+   "El muelle del recogedor es una espiral, no una pletina."
+  ]
+ },
+ "om-2024-tl-2-15": {
+  "x": [
+   "Arriba, las lamas enrolladas tapan los tirantes.",
+   "A media altura siguen tapados y con peso.",
+   null,
+   "Con una vuelta en el tambor, los tirantes siguen tapados."
+  ]
+ },
+ "om-2024-tl-2-16": {
+  "a": "e-m6",
+  "x": [
+   "El CTE no pide tanto.",
+   null,
+   "Un año es para las cubiertas no transitables.",
+   "Es demasiado tiempo: el CTE pide 6 meses."
+  ]
+ },
+ "om-2024-tl-2-17": {
+  "a": "e-m1",
+  "x": [
+   "El CTE no pide tanto.",
+   "Seis meses es para las cubiertas transitables.",
+   null,
+   "Es demasiado tiempo: el mínimo es anual."
+  ]
+ },
+ "om-2024-tl-2-18": {
+  "x": [
+   "El CTE no pide tanto.",
+   null,
+   "Es una vez al año, no dos.",
+   "Tres años es para el revestimiento de las fachadas."
+  ]
+ },
+ "om-2024-tl-2-19": {
+  "x": [
+   "Diez años es para la limpieza de las llagas.",
+   "Cinco años es para la hoja principal.",
+   "Cuatro años no es el plazo del revestimiento.",
+   null
+  ]
+ },
+ "om-2024-tl-2-20": {
+  "x": [
+   "El CTE pide revisarla antes: cada 5 años.",
+   "Diez años es para la limpieza de las llagas.",
+   null,
+   "Tres años es para el revestimiento."
+  ]
+ }
+}

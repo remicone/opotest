@@ -1,0 +1,303 @@
+{
+ "ex": "om-2024-tl-2",
+ "op": "OM",
+ "fecha": "2024-11-23",
+ "plantilla": "definitiva",
+ "titulo": "Oficial de Mantenimiento · Turno libre (conv. 1519) · 2º ejercicio (supuestos)",
+ "nota": "Pregunta 4 anulada por el tribunal (no se incluye).",
+ "sup": {
+  "1": {
+   "titulo": "Supuesto 1 · Conexiones de sonido e imagen",
+   "texto": "Las preguntas se refieren a los números de la foto.",
+   "img": [
+    "img/om-2024-tl-s1.jpg"
+   ]
+  },
+  "2": {
+   "titulo": "Supuesto 2 · Instalación de calefacción",
+   "texto": "Cada elemento de las fotos lleva un número, del 1 al 5.",
+   "img": [
+    "img/om-2024-tl-s2a.jpg",
+    "img/om-2024-tl-s2b.jpg",
+    "img/om-2024-tl-s2c.jpg"
+   ]
+  },
+  "3": {
+   "titulo": "Supuesto 3 · Órdenes de trabajo en el Centro Cívico de Casablanca",
+   "texto": "Rosa Ramonero es la oficial de mantenimiento del Centro Cívico de Casablanca. Las preguntas son las órdenes de trabajo que tiene para el día de hoy."
+  },
+  "4": {
+   "titulo": "Supuesto 4 · Saneamiento y cubierta",
+   "texto": "En el Centro Cívico Delicias del municipio de Zaragoza, se hace necesario realizar el mantenimiento de las canales ubicadas en la terraza invertida, plana y transitable. No existe riesgo de caída a distinta altura al encontrarse delimitada entre dos volúmenes que sobrepasan la cota en la que se encuentra el elemento a mantener. También es necesario limpiar los sumideros de los locales húmedos del centro.\n\nPara un correcto funcionamiento de la instalación de saneamiento, se debe comprobar periódicamente la estanqueidad general de la red con sus posibles fugas, la existencia de olores y el mantenimiento del resto de elementos."
+  }
+ },
+ "preg": [
+  {
+   "n": "1",
+   "t": "Audiovisuales",
+   "p": "Es necesario instalar un cable para conectar un micrófono a la mesa de sonido. Para ello elegiremos uno que tenga conexiones de los tipos:",
+   "o": [
+    "Como el 4",
+    "1, 2 y 3, que son tipo RCA",
+    "1, 2 y 3, que son tipo XLR",
+    "14 y 15, que es la más utilizada"
+   ],
+   "c": 2,
+   "e": "El XLR de tres pines es el conector normal de micrófono: lleva audio balanceado. En la foto son el 1, el 2 y el 3.",
+   "s": "1"
+  },
+  {
+   "n": "2",
+   "t": "Audiovisuales",
+   "p": "Identifique la conexión HDMI macho:",
+   "o": [
+    "Es la 6",
+    "Es la 14",
+    "Es la 7",
+    "Es la 16"
+   ],
+   "c": 3,
+   "e": "La 16 es el HDMI macho. La 13 es el HDMI hembra.",
+   "s": "1"
+  },
+  {
+   "n": "3",
+   "t": "Audiovisuales",
+   "p": "Es necesario conectar un amplificador a unos altavoces mediante conectores speakon. ¿Cuál elegiría?",
+   "o": [
+    "El 6",
+    "El 4",
+    "El 8",
+    "El 12"
+   ],
+   "c": 3,
+   "e": "El 12 es el speakon: cilíndrico, con giro y pestillo de bloqueo. Es el conector de potencia entre amplificador y altavoz.",
+   "s": "1"
+  },
+  {
+   "n": "5",
+   "t": "Audiovisuales",
+   "p": "Un cable RCA macho-hembra deberá llevar los conectores:",
+   "o": [
+    "1 y 2",
+    "4 y 5",
+    "6 y 11",
+    "9 y 10"
+   ],
+   "c": 3,
+   "e": "El 10 es el RCA macho, con la patilla central, y el 9 es el RCA hembra.",
+   "s": "1"
+  },
+  {
+   "n": "6",
+   "t": "Supuesto · Calefacción y climatización",
+   "p": "Según el esquema de la imagen, los elementos con el n.º 1 representan:",
+   "o": [
+    "Válvulas de 3 vías",
+    "Bombas circuladoras",
+    "Calderas",
+    "Baterías de apoyo"
+   ],
+   "c": 0,
+   "e": "Son cuerpos de válvula con brida y un actuador eléctrico (la caja negra) que las mueve: válvulas de 3 vías motorizadas.",
+   "s": "2"
+  },
+  {
+   "n": "7",
+   "t": "Supuesto · Calefacción y climatización",
+   "p": "Según el esquema de la imagen, los elementos con el n.º 2 representan:",
+   "o": [
+    "Válvulas de 3 vías",
+    "Bombas circuladoras",
+    "Calderas",
+    "Baterías de apoyo"
+   ],
+   "c": 1,
+   "e": "Es una bomba circuladora Grundfos MAGNA1: se lee en la carátula.",
+   "s": "2"
+  },
+  {
+   "n": "8",
+   "t": "Supuesto · Calefacción y climatización",
+   "p": "Según el esquema de la imagen, los elementos con el n.º 3 representan:",
+   "o": [
+    "Válvulas de 3 vías",
+    "Bombas circuladoras",
+    "Calderas",
+    "Contador de energía térmica"
+   ],
+   "c": 3,
+   "e": "Es un medidor de caudal embridado en la tubería, con su cabezal electrónico: con el caudal y la temperatura se calcula la energía térmica.",
+   "s": "2"
+  },
+  {
+   "n": "9",
+   "t": "Supuesto · Calefacción y climatización",
+   "p": "Según el esquema de la imagen, los elementos con el n.º 4 representan:",
+   "o": [
+    "Válvulas de 3 vías",
+    "Bombas circuladoras",
+    "Contador de gas",
+    "Contador de energía térmica"
+   ],
+   "c": 2,
+   "e": "Es el contador de gas típico: caja metálica con entrada y salida por arriba y totalizador al frente.",
+   "s": "2"
+  },
+  {
+   "n": "10",
+   "t": "Supuesto · Calefacción y climatización",
+   "p": "Según el esquema de la imagen, los elementos con el n.º 5 representan:",
+   "o": [
+    "Sonda de temperatura exterior para el ajuste de la temperatura de impulsión",
+    "Bombas circuladoras",
+    "Contador de gas",
+    "Vaso de expansión"
+   ],
+   "c": 0,
+   "e": "Es una cajita en la fachada: mide la temperatura de la calle y la regulación ajusta con ella la del agua de impulsión.",
+   "s": "2"
+  },
+  {
+   "n": "11",
+   "t": "Supuesto · Carpintería",
+   "p": "La puerta que da acceso al aula 1 de la primera planta no va muy bien: al abrirla más de 90° roza un poco en el suelo y no se puede abrir del todo. ¿Cuál será el problema más corriente y que Rosa puede solucionar de forma rápida y sencilla?",
+   "o": [
+    "Habrá que cambiar la manilla por otra nueva",
+    "Sin desmontar la puerta, habrá que apretar los tornillos que sujetan las bisagras, para que la puerta vuelva a estar completamente vertical y ya no rozará",
+    "Si quitamos el bombillo de la cerradura de la puerta será suficiente para corregir el problema de rozar con el suelo",
+    "Cambiando la chapa del marco de la puerta, que aloja el resbalón y la cerradura, será suficiente para que la puerta no roce con el suelo"
+   ],
+   "c": 1,
+   "e": "Lo más corriente es que las bisagras se hayan aflojado y la hoja haya caído. Al apretarlas, vuelve a su sitio.",
+   "s": "3"
+  },
+  {
+   "n": "12",
+   "t": "Cerrajería",
+   "p": "En el aula 3, la persiana de la derecha tiene un problema: una vez que está subida, se va bajando poco a poco y al cabo de una hora ha bajado casi toda. ¿Cómo podrá Rosa solucionar este problema?",
+   "o": [
+    "Cuando esto pasa es porque la pestaña del recogedor no sujeta la cinta. Para resolverlo, cambiaremos el recogedor por uno nuevo",
+    "Desmontaremos la tapa del cajón de la persiana y cambiaremos la polea donde se aloja la cinta",
+    "Limpiaremos las guías por donde pasa la persiana para que deslice más suave",
+    "Cambiaremos los topes de la lama-zócalo de la persiana"
+   ],
+   "c": 0,
+   "e": "La pestaña del recogedor es la que frena la cinta. Si no la sujeta, el peso de la persiana la va arrastrando.",
+   "s": "3"
+  },
+  {
+   "n": "13",
+   "t": "Cerrajería",
+   "p": "En la puerta del almacén de productos de limpieza de la planta baja tenemos orden de cambiar el bombillo por otro nuevo, que nos ha dado la directora. ¿Qué operaciones, y en qué orden, serán realizadas para cambiar el bombillo, si la puerta está siempre cerrada con llave?",
+   "o": [
+    "Quitaremos el bombillo con un extractor, sin necesidad de abrir la puerta, y lo cambiaremos por el nuevo",
+    "Con la llave del bombillo que hay que retirar abriremos la puerta; una vez abierta, desmontaremos las tapetas del lado exterior de la puerta para poder acceder a la placa del pestillo y desde allí podremos cambiar el bombillo por la puerta",
+    "Con la llave del bombillo que hay que retirar abriremos la puerta; una vez abierta, en la cerradura soltaremos el «tornillo-impar» que sujeta el bombillo y, girando un poco la llave, liberaremos la leva para que salga el bombillo. Una vez extraído, haremos lo mismo con el bombillo nuevo, girando un poco la llave para que entre hasta su posición, y pondremos el tornillo que fija el bombillo (si fuese necesario, habrá que quitar la placa de la maneta para que salga más fácil)",
+    "Sin necesidad de abrir la puerta se puede soltar el «tornillo-impar» de la cerradura; girando un poco la llave, liberaremos la leva para que salga el bombillo. Una vez extraído, haremos lo mismo con el bombillo nuevo, girando un poco la llave para que entre hasta su posición, y pondremos el tornillo que fija el bombillo (si fuese necesario, habrá que quitar la placa de la maneta para que salga más fácil)"
+   ],
+   "c": 2,
+   "e": "El tornillo que sujeta el bombillo está en el canto de la puerta: hay que abrirla para llegar a él. Luego se gira un poco la llave para esconder la leva y el bombillo sale.",
+   "s": "3"
+  },
+  {
+   "n": "14",
+   "t": "Cerrajería",
+   "p": "La directora ha dejado estas dos piezas para sustituirlas en la ventana de su despacho. ¿Cómo se llaman y para qué sirven estos herrajes?",
+   "o": [
+    "Son topes de persiana y su función consiste en evitar que la persiana se pueda colgar cuando la subimos",
+    "Son pasacintas de persiana para facilitar que la cinta circule fácilmente por todo su recorrido",
+    "Son tirantes o flejes de persiana que permiten colgar esta del eje",
+    "Son los muelles que van en el interior del recogedor de la cinta en la pared"
+   ],
+   "c": 2,
+   "e": "Los tirantes o flejes unen la lama de arriba con el eje: de ellos cuelga la persiana.",
+   "s": "3",
+   "img": "img/om-2024-tl-p14.jpg"
+  },
+  {
+   "n": "15",
+   "t": "Cerrajería",
+   "p": "Una vez que ya sabemos que las dos piezas son los tirantes o flejes que cuelgan la persiana del eje, ¿cómo tiene que estar la persiana para que Rosa pueda cambiarlas?",
+   "o": [
+    "La persiana tiene que estar completamente arriba para facilitar el cambio de estas piezas",
+    "La persiana tiene que estar a media altura, concretamente en el centro, para facilitar el cambio de estas piezas",
+    "La persiana tiene que estar completamente abajo para facilitar el cambio de estas piezas",
+    "La persiana tiene que estar subida a una altura de 48 centímetros, para que quede una vuelta completa en el tambor y sea más fácil el cambio de estas piezas"
+   ],
+   "c": 2,
+   "e": "Con la persiana abajo del todo, el eje queda sin lamas: los tirantes se ven y no soportan peso.",
+   "s": "3"
+  },
+  {
+   "n": "16",
+   "t": "Supuesto · Fontanería",
+   "p": "¿Con qué periodicidad es necesario limpiar los sumideros de las cubiertas transitables y los botes sifónicos?",
+   "o": [
+    "Cada 3 meses",
+    "Cada 6 meses",
+    "Cada 12 meses",
+    "Cada 24 meses"
+   ],
+   "c": 1,
+   "e": "CTE DB-HS 5, apartado 7: cada 6 meses se limpian los sumideros de locales húmedos y cubiertas transitables y los botes sifónicos.",
+   "s": "4"
+  },
+  {
+   "n": "17",
+   "t": "Supuesto · Fontanería",
+   "p": "¿Con qué periodicidad es necesario limpiar los sumideros y calderetas de cubiertas no transitables?",
+   "o": [
+    "Al menos una vez al mes",
+    "Al menos una vez cada 6 meses",
+    "Al menos una vez al año",
+    "Al menos una vez cada 24 meses"
+   ],
+   "c": 2,
+   "e": "CTE DB-HS 5, apartado 7: una vez al año, como mínimo.",
+   "s": "4"
+  },
+  {
+   "n": "18",
+   "t": "Supuesto · Albañilería",
+   "p": "Comprobación de la posible existencia de filtraciones por fisuras y grietas en suelos. ¿Cada cuánto tiempo indica la normativa que debe realizarse?",
+   "o": [
+    "1 vez al mes",
+    "1 vez al año",
+    "2 veces al año",
+    "Cada 3 años"
+   ],
+   "c": 1,
+   "e": "CTE DB-HS 1, tabla 6.1 (suelos): cada año.",
+   "s": "4"
+  },
+  {
+   "n": "19",
+   "t": "Supuesto · Albañilería",
+   "p": "Además de las revisiones en las instalaciones mencionadas, deberá también comprobarse el estado de conservación del revestimiento: posible aparición de fisuras, desprendimientos, humedades y manchas. ¿Cada cuánto tiempo debe realizarse?",
+   "o": [
+    "Cada 10 años",
+    "Cada 5 años",
+    "Cada 4 años",
+    "Cada 3 años"
+   ],
+   "c": 3,
+   "e": "CTE DB-HS 1, tabla 6.1 (fachadas): el revestimiento, cada 3 años.",
+   "s": "4"
+  },
+  {
+   "n": "20",
+   "t": "Supuesto · Albañilería",
+   "p": "Comprobación de la posible existencia de grietas y fisuras, así como desplomes u otras deformaciones, en la hoja principal. ¿Cada cuánto tiempo debe realizarse?",
+   "o": [
+    "Cada 15 años",
+    "Cada 10 años",
+    "Cada 5 años",
+    "Cada 3 años"
+   ],
+   "c": 2,
+   "e": "CTE DB-HS 1, tabla 6.1 (fachadas): la hoja principal, cada 5 años.",
+   "s": "4"
+  }
+ ]
+}

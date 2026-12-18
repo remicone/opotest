@@ -1,0 +1,625 @@
+{
+ "ex": "om-2024-tl-1",
+ "op": "OM",
+ "fecha": "2024-11-23",
+ "plantilla": "definitiva",
+ "titulo": "Oficial de Mantenimiento · Turno libre (conv. 1519) · 1º ejercicio",
+ "nota": "Preguntas 15, 22, 26 y R3 anuladas por el tribunal (no se incluyen).",
+ "preg": [
+  {
+   "n": "1",
+   "t": "Procedimiento administrativo",
+   "p": "De acuerdo con el artículo 105 c) de la Constitución española, la Ley regulará el procedimiento a través del cual deben producirse los actos administrativos, garantizando la audiencia del interesado:",
+   "o": [
+    "En todo caso",
+    "Cuando proceda",
+    "Conforme a las leyes"
+   ],
+   "c": 1,
+   "e": "Art. 105 c) CE: la ley regula el procedimiento de los actos administrativos «garantizando, cuando proceda, la audiencia del interesado»."
+  },
+  {
+   "n": "2",
+   "t": "Procedimiento administrativo",
+   "p": "De acuerdo con el artículo 69.3 de la Ley 39/2015, las declaraciones responsables y las comunicaciones permitirán el reconocimiento o ejercicio de un derecho o bien el inicio de una actividad:",
+   "o": [
+    "Desde el día de su presentación",
+    "Desde el día siguiente a su presentación",
+    "En el plazo previsto expresamente en la legislación correspondiente"
+   ],
+   "c": 0,
+   "e": "Art. 69.3: surten efecto desde el mismo día en que se presentan, sin perjuicio de que la Administración lo compruebe después."
+  },
+  {
+   "n": "3",
+   "t": "Procedimiento administrativo",
+   "p": "De acuerdo con el artículo 76.1 de la Ley 39/2015, los interesados podrán aducir alegaciones y aportar documentos u otros elementos de juicio en cualquier momento del procedimiento anterior:",
+   "o": [
+    "Al trámite de audiencia",
+    "A la propuesta de resolución",
+    "A la resolución"
+   ],
+   "c": 0,
+   "e": "Art. 76.1: en cualquier momento anterior al trámite de audiencia."
+  },
+  {
+   "n": "4",
+   "t": "Procedimiento administrativo",
+   "p": "De acuerdo con el artículo 80.1 de la Ley 39/2015, los informes serán facultativos y no vinculantes:",
+   "o": [
+    "En todo caso",
+    "Salvo disposición expresa en contrario",
+    "Cuando así lo establezca la Ley"
+   ],
+   "c": 1,
+   "e": "Art. 80.1: esa es la regla general, «salvo disposición expresa en contrario»."
+  },
+  {
+   "n": "5",
+   "t": "Régimen jurídico (Ley 40/2015)",
+   "p": "De acuerdo con el artículo 3.1 de la Ley 40/2015, de Régimen Jurídico del Sector Público, las Administraciones Públicas sirven con objetividad:",
+   "o": [
+    "El interés público",
+    "El interés ciudadano",
+    "Los intereses generales"
+   ],
+   "c": 2,
+   "e": "Art. 3.1: «sirven con objetividad los intereses generales», la misma frase del art. 103.1 de la Constitución."
+  },
+  {
+   "n": "6",
+   "t": "Estatuto de Aragón",
+   "p": "De acuerdo con el artículo 5 del Estatuto de Autonomía de Aragón, Aragón estructura su organización territorial en:",
+   "o": [
+    "Municipios y provincias",
+    "Municipios, comarcas y provincias",
+    "Comarcas"
+   ],
+   "c": 1,
+   "e": "Art. 5: municipios, comarcas y provincias."
+  },
+  {
+   "n": "7",
+   "t": "Estatuto de Aragón",
+   "p": "De acuerdo con el artículo 72.1 del Estatuto de Autonomía de Aragón, en materia de aguas que discurran íntegramente por su territorio corresponde a la Comunidad Autónoma la competencia:",
+   "o": [
+    "Ejecutiva",
+    "Compartida",
+    "Exclusiva"
+   ],
+   "c": 2,
+   "e": "Art. 72.1: si el agua discurre entera por Aragón, la competencia es exclusiva."
+  },
+  {
+   "n": "8",
+   "t": "Haciendas locales",
+   "p": "De acuerdo con el artículo 59 del Real Decreto Legislativo 2/2004, texto refundido de la Ley reguladora de las Haciendas Locales:",
+   "o": [
+    "Los Ayuntamientos podrán establecer y exigir el Impuesto sobre Vehículos de Tracción Mecánica",
+    "Los Ayuntamientos exigirán el Impuesto sobre Actividades Económicas",
+    "Los Ayuntamientos podrán establecer y exigir el Impuesto sobre Bienes Inmuebles"
+   ],
+   "c": 1,
+   "e": "Los que «exigirán» (obligatorios) son IBI, IAE y vehículos. Los que «podrán establecer» (potestativos) son ICIO y plusvalía."
+  },
+  {
+   "n": "9",
+   "t": "Régimen local",
+   "p": "De acuerdo con el artículo 12.2 de la Ley 7/1985, reguladora de las Bases del Régimen Local:",
+   "o": [
+    "Cada municipio pertenecerá a una sola provincia",
+    "Un municipio puede pertenecer a más de una provincia si se trata de provincias de la misma Comunidad Autónoma",
+    "Las respuestas a) y b) son correctas"
+   ],
+   "c": 0,
+   "e": "Art. 12.2: «Cada municipio pertenecerá a una sola provincia», sin excepciones."
+  },
+  {
+   "n": "10",
+   "t": "Empleado público (EBEP)",
+   "p": "De acuerdo con el artículo 13.2 del Real Decreto Legislativo 5/2015 (TREBEP), la designación del personal directivo atenderá a:",
+   "o": [
+    "Principios de mérito y capacidad",
+    "Criterios de idoneidad",
+    "Las respuestas a) y b) son correctas"
+   ],
+   "c": 2,
+   "e": "Art. 13.2: principios de mérito y capacidad y criterios de idoneidad, con publicidad y concurrencia."
+  },
+  {
+   "n": "11",
+   "t": "Fontanería",
+   "p": "En unos baños del centro cívico hay un inodoro en el que no deja de caer agua. ¿Cuál puede ser la causa?",
+   "o": [
+    "El mecanismo de llenado no cierra",
+    "El mecanismo de descarga está roto",
+    "Ambas pueden ser correctas"
+   ],
+   "c": 2,
+   "e": "Si no cierra el llenado, el agua sube y rebosa por el descargador. Si no cierra la descarga, la cisterna pierde hacia la taza. En los dos casos cae agua sin parar."
+  },
+  {
+   "n": "12",
+   "t": "Fontanería",
+   "p": "Son roscas normalizadas usadas en fontanería las siguientes:",
+   "o": [
+    "3/8, 1/2, 3/4 y 1 pulgada",
+    "2/3 y 4/3 de pulgada",
+    "Ambas son correctas"
+   ],
+   "c": 0,
+   "e": "Las medidas de rosca van en octavos, cuartos, medios y pulgadas enteras. No hay medidas en tercios."
+  },
+  {
+   "n": "13",
+   "t": "Fontanería",
+   "p": "La principal diferencia entre soldadura blanda y soldadura fuerte es:",
+   "o": [
+    "La temperatura de fusión del material de aportación",
+    "El tiempo de curación de la soldadura",
+    "La blanda se emplea en cobre y la fuerte en acero"
+   ],
+   "c": 0,
+   "e": "En la blanda el material de aportación funde por debajo de 450 °C (estaño); en la fuerte, por encima (plata, cobre-fósforo)."
+  },
+  {
+   "n": "14",
+   "t": "Fontanería",
+   "p": "Un fluxor para inodoro es:",
+   "o": [
+    "Un sistema de descarga que no requiere de cisterna",
+    "Un sistema de descarga que requiere de cisterna",
+    "Un sistema de descarga que se puede instalar con cisterna o sin ella"
+   ],
+   "c": 0,
+   "e": "El fluxor da un gran caudal directamente de la red durante unos segundos y se cierra solo: no hay cisterna."
+  },
+  {
+   "n": "16",
+   "t": "Audiovisuales",
+   "p": "La mesa de sonido que se está utilizando solo tiene un canal con alimentación phantom. Este canal lo reservaremos para:",
+   "o": [
+    "Conectar un micrófono de condensador",
+    "Conectar un micrófono dinámico",
+    "Conectar un ordenador"
+   ],
+   "c": 0,
+   "e": "El micrófono de condensador necesita alimentación (phantom, normalmente 48 V) para funcionar."
+  },
+  {
+   "n": "17",
+   "t": "Ofimática y reprografía",
+   "p": "Una hoja de papel en formato DIN A3 mide:",
+   "o": [
+    "210 × 297 mm",
+    "410 × 297 mm",
+    "420 × 297 mm"
+   ],
+   "c": 2,
+   "e": "Un A3 son dos A4 juntos: 2 × 210 = 420 mm por 297 mm."
+  },
+  {
+   "n": "18",
+   "t": "Ofimática y reprografía",
+   "p": "En una fotocopiadora, los originales se colocan en el alimentador automático:",
+   "o": [
+    "Boca abajo",
+    "Boca arriba",
+    "Da igual"
+   ],
+   "c": 1,
+   "e": "En el alimentador automático el original va boca arriba. Sobre el cristal, en cambio, se pone boca abajo."
+  },
+  {
+   "n": "19",
+   "t": "Atención al ciudadano",
+   "p": "Según el manual de atención a la ciudadanía del Ayuntamiento de Zaragoza, la mejora de la calidad se basa en:",
+   "o": [
+    "El compromiso individual y considerar a cada persona como si fuera única",
+    "El autocontrol emocional y una actitud activa y de mejora continua",
+    "Ambas son correctas"
+   ],
+   "c": 2,
+   "e": "La plantilla oficial da por buenas las dos: compromiso individual y trato único, y autocontrol con actitud de mejora continua."
+  },
+  {
+   "n": "20",
+   "t": "Atención al ciudadano",
+   "p": "Según el manual de atención a la ciudadanía, la curva de hostilidad consta de las siguientes fases:",
+   "o": [
+    "Racional, de disparo, enlentecimiento, afrontamiento, enfriamiento y solución",
+    "Racional, de disparo, mantenimiento y resolución",
+    "Racional, de disparo, transición, enfriamiento y solución"
+   ],
+   "c": 0,
+   "e": "Orden: racional, disparo, enlentecimiento, afrontamiento, enfriamiento y solución."
+  },
+  {
+   "n": "21",
+   "t": "Electricidad",
+   "p": "¿Cuáles son las 5 reglas de oro para la protección frente al riesgo eléctrico?",
+   "o": [
+    "Abrir con corte efectivo las fuentes de tensión. Enclavamiento o bloqueo de aparatos de corte. Verificación de la ausencia de tensión. Puesta a tierra y en cortocircuito. Delimitación y señalización de la zona de trabajo",
+    "Las anteriores de la respuesta a) menos la puesta a tierra y en cortocircuito",
+    "Las anteriores de la respuesta a) menos la delimitación y señalización de la zona de trabajo"
+   ],
+   "c": 0,
+   "e": "Son cinco y en ese orden (RD 614/2001): cortar, bloquear, comprobar, poner a tierra y en cortocircuito, y señalizar."
+  },
+  {
+   "n": "23",
+   "t": "Electricidad",
+   "p": "Son partes constructivas de un motor trifásico:",
+   "o": [
+    "Rotor y estátor",
+    "Polea y cojinetes",
+    "Correa y ventilador"
+   ],
+   "c": 0,
+   "e": "El estátor es la parte fija, con los devanados; el rotor, la que gira. Son las dos partes del motor."
+  },
+  {
+   "n": "24",
+   "t": "Iluminación",
+   "p": "La iluminancia o iluminación es:",
+   "o": [
+    "El flujo luminoso recibido por unidad de superficie. Se mide en lux",
+    "La energía luminosa emitida por unidad de tiempo. Su unidad es el lumen",
+    "La intensidad luminosa en una dirección dada por unidad de superficie aparente luminosa o iluminada"
+   ],
+   "c": 0,
+   "e": "Iluminancia = flujo que llega / superficie. 1 lux = 1 lumen por m²."
+  },
+  {
+   "n": "25",
+   "t": "Iluminación",
+   "p": "En las lámparas o tubos fluorescentes:",
+   "o": [
+    "La emisión de luz es el resultado de la alta temperatura adquirida por un filamento",
+    "La emisión de luz se produce al paso de una corriente eléctrica de baja intensidad por un semiconductor",
+    "La emisión de luz es la consecuencia de la descarga eléctrica a través de vapor de mercurio a baja presión"
+   ],
+   "c": 2,
+   "e": "La descarga en el vapor de mercurio da ultravioleta y el recubrimiento del tubo lo convierte en luz visible."
+  },
+  {
+   "n": "27",
+   "t": "Calefacción y climatización",
+   "p": "Siguiendo criterios de eficiencia energética, la válvula de 3 vías en un circuito hidráulico de calefacción:",
+   "o": [
+    "No se pone por criterios de eficiencia",
+    "Nos permite regular la temperatura de impulsión y reducir el consumo de energía primaria",
+    "Nos permite regular el gas y reducir su presión"
+   ],
+   "c": 1,
+   "e": "Mezcla agua de ida con agua de retorno: impulsa solo a la temperatura necesaria y se gasta menos."
+  },
+  {
+   "n": "28",
+   "t": "Calefacción y climatización",
+   "p": "Para facilitar el equilibrado del circuito hidráulico, los radiadores deben poseer:",
+   "o": [
+    "Purgador y detentor",
+    "Detentor y llave",
+    "Tapón y llave"
+   ],
+   "c": 1,
+   "e": "Con el detentor se ajusta el caudal de cada radiador para equilibrar; con la llave se abre o se cierra."
+  },
+  {
+   "n": "29",
+   "t": "Calefacción y climatización",
+   "p": "Tiene por misión vencer las resistencias que ofrece el circuito al avance del agua por su interior:",
+   "o": [
+    "Caldera",
+    "Detentores",
+    "Bomba circuladora"
+   ],
+   "c": 2,
+   "e": "La bomba circuladora da la presión que vence las pérdidas de carga y mueve el agua."
+  },
+  {
+   "n": "30",
+   "t": "Protección contra incendios",
+   "p": "Un sistema de bombeo para BIE está formado por los siguientes elementos:",
+   "o": [
+    "Bomba mantenedora de presión (bomba jockey), valvulería, instrumentación, controles, detector de humos",
+    "Bomba principal, bomba mantenedora de presión (bomba jockey), valvulería, instrumentación, controles",
+    "Bomba principal, valvulería, instrumentación, controles, botellón CO2, disparador"
+   ],
+   "c": 1,
+   "e": "La bomba principal da el caudal en el incendio y la jockey mantiene la presión de la red y repone pequeñas fugas."
+  },
+  {
+   "n": "31",
+   "t": "Carpintería",
+   "p": "La madera es el material esencial del carpintero. ¿Qué se entiende por madera en general?",
+   "o": [
+    "Las partes de un árbol que económicamente pueden aprovecharse, siendo estas por lo general los troncos y también las ramas y las raíces",
+    "Únicamente los troncos y exclusivamente si son gordos",
+    "La madera, sea de la clase que sea, utilizada para hacer muebles macizos"
+   ],
+   "c": 0,
+   "e": "Es lo aprovechable del árbol: sobre todo el tronco, y también ramas y raíces."
+  },
+  {
+   "n": "32",
+   "t": "Carpintería",
+   "p": "Las herramientas más importantes para escoplear son:",
+   "o": [
+    "Los cepillos de desbastar y los guillames",
+    "Los bastrenes y las cuchillas",
+    "Los formones, los escoplos y las gubias, así como también los mazos"
+   ],
+   "c": 2,
+   "e": "Escoplear es abrir cajas: se corta con formón, escoplo o gubia y se golpea con el mazo."
+  },
+  {
+   "n": "33",
+   "t": "Carpintería",
+   "p": "¿Cuál es el ángulo de filo más apropiado para las herramientas de escoplear?",
+   "o": [
+    "45°",
+    "25°",
+    "75°"
+   ],
+   "c": 1,
+   "e": "Unos 25°: corta bien y el filo aguanta los golpes."
+  },
+  {
+   "n": "34",
+   "t": "Herramientas",
+   "p": "El martillo consta de dos partes:",
+   "o": [
+    "Una parte estrecha, llamada cotillo, y una parte ancha, llamada boca",
+    "Una parte ancha, llamada cotillo, y una parte estrecha, llamada boca",
+    "Una parte estrecha, llamada lumbrera, y otra parte ancha, llamada arma"
+   ],
+   "c": 1,
+   "e": "El cotillo es la parte ancha, con la que se golpea. A la parte estrecha este examen la llama «boca»; lo habitual es llamarla peña."
+  },
+  {
+   "n": "35",
+   "t": "Cerrajería",
+   "p": "En una cerradura, ¿cómo se llama el elemento realizado en fundición de acero, bronce y, actualmente en algunas de ellas, en plásticos de alto impacto, que sirve para accionar el pestillo de empuje por medio de una manija o picaporte?",
+   "o": [
+    "Guarda",
+    "Pomo",
+    "Nuez"
+   ],
+   "c": 2,
+   "e": "La nuez tiene el agujero cuadrado por el que pasa el eje de la manilla: al girar, retira el pestillo."
+  },
+  {
+   "n": "36",
+   "t": "Cerrajería",
+   "p": "¿Qué elementos son los que componen el interior del cilindro de un bombillo?",
+   "o": [
+    "Palanca retractora, palanca impulsora y diente",
+    "Resortes, pernos y contrapernos",
+    "Falleba, gozne y pestillo"
+   ],
+   "c": 1,
+   "e": "Los resortes empujan contrapernos y pernos; la llave correcta los alinea y el cilindro gira."
+  },
+  {
+   "n": "37",
+   "t": "Cerrajería",
+   "p": "En una persiana enrollable, ¿cómo se llama la pieza que está enganchada a la contera y ayuda a recoger la cinta cuando la persiana baja? Tiene que contener el mismo ancho de la cinta.",
+   "o": [
+    "Polea",
+    "Eje",
+    "Guía de cinta"
+   ],
+   "c": 0,
+   "e": "La polea (o disco) va en el extremo del eje, sobre la contera, y en ella se enrolla la cinta al bajar la persiana."
+  },
+  {
+   "n": "38",
+   "t": "Cerrajería",
+   "p": "¿Cómo se llaman las persianas, para exterior, que están hechas de listones de madera o PVC, dispuestos horizontalmente y unidos por una cuerda, que se enrollan hacia arriba cuando se levantan y se despliegan hacia abajo cuando se bajan?",
+   "o": [
+    "De seguridad",
+    "Venecianas",
+    "Alicantinas"
+   ],
+   "c": 2,
+   "e": "La alicantina es la de listones unidos por cuerda que se enrolla sobre sí misma, sin cajón."
+  },
+  {
+   "n": "39",
+   "t": "Prevención de riesgos",
+   "p": "¿A qué término corresponde la definición: «la capacidad intrínseca de una sustancia peligrosa o la potencialidad de una situación física para ocasionar daños a las personas, los bienes y al medio ambiente»?",
+   "o": [
+    "Daño",
+    "Peligro",
+    "Riesgo"
+   ],
+   "c": 1,
+   "e": "El peligro es la capacidad de hacer daño que tiene algo por sí mismo. El riesgo es la probabilidad de que ese daño ocurra."
+  },
+  {
+   "n": "40",
+   "t": "Prevención de riesgos",
+   "p": "¿Cuál es la medida más eficaz, y también la más difícil de llevar a término, encaminada a mejorar las condiciones de seguridad y salud en el trabajo, teniendo presentes los principios de la acción preventiva del artículo 15 de la Ley de Prevención de Riesgos Laborales?",
+   "o": [
+    "Evaluar el riesgo",
+    "Combatir el riesgo",
+    "Evitar el riesgo"
+   ],
+   "c": 2,
+   "e": "Es el primer principio del art. 15.1: evitar los riesgos. Si no hay riesgo, no hay nada que proteger."
+  },
+  {
+   "n": "41",
+   "t": "Albañilería",
+   "p": "Dosificación en volumen de los morteros: se designan por la proporción, en volumen, de los componentes fundamentales. La proporción 1:1:5 estará compuesta por:",
+   "o": [
+    "Cemento, cal y arena",
+    "Cemento, arena y cal",
+    "Cal, cemento y arena"
+   ],
+   "c": 0,
+   "e": "Con tres cifras, el orden es siempre cemento : cal : arena."
+  },
+  {
+   "n": "42",
+   "t": "Albañilería",
+   "p": "¿Cuál de las siguientes afirmaciones acerca de los morteros es correcta?",
+   "o": [
+    "El mortero se ensuciará durante su manipulación posterior",
+    "El mortero se empleará antes de iniciarse el fraguado",
+    "Al mortero se le añadirán aglomerantes, áridos, aditivos y agua después de su amasado"
+   ],
+   "c": 1,
+   "e": "Una vez empieza a fraguar pierde plasticidad y ya no agarra: hay que usarlo antes."
+  },
+  {
+   "n": "43",
+   "t": "Albañilería",
+   "p": "Las siglas CEM I-SR se corresponden a un:",
+   "o": [
+    "Cemento pórtland resistente a los sulfatos",
+    "Cemento pórtland con ceniza volante",
+    "Cemento puzolánico"
+   ],
+   "c": 0,
+   "e": "CEM I es pórtland y SR, resistente a los sulfatos."
+  },
+  {
+   "n": "44",
+   "t": "Herramientas",
+   "p": "¿Qué es una segueta?",
+   "o": [
+    "Es una herramienta para atornillar y ajustar piezas metálicas",
+    "Es una herramienta cuya función es pintar y señalizar",
+    "Es una herramienta cuya función es cortar o serrar"
+   ],
+   "c": 2,
+   "e": "Es una sierra de hoja muy fina montada en un arco, para cortes delicados y curvos."
+  },
+  {
+   "n": "45",
+   "t": "Ofimática y reprografía",
+   "p": "LibreOffice, hoja de cálculo (Calc). Las siglas f(x), ¿qué representan?",
+   "o": [
+    "Asistente: Funciones",
+    "Asistente: suma",
+    "Asistente: Función"
+   ],
+   "c": 0,
+   "e": "El botón f(x) abre el asistente de funciones. La plantilla oficial da por buena «Asistente: Funciones», en plural.",
+   "img": "img/om-2024-tl-p45.jpg"
+  },
+  {
+   "n": "46",
+   "t": "Ofimática y reprografía",
+   "p": "LibreOffice, hoja de cálculo (Calc). ¿Cómo podemos abrir una hoja de cálculo nueva desde la barra de menús?",
+   "o": [
+    "Haga clic en Herramientas, y luego seleccione Nuevo > Hoja de cálculo",
+    "Haga clic en Editar, y luego seleccione Nuevo > Hoja de cálculo",
+    "Haga clic en Archivo, y luego seleccione Nuevo > Hoja de cálculo"
+   ],
+   "c": 2,
+   "e": "Crear, abrir y guardar documentos está siempre en el menú Archivo."
+  },
+  {
+   "n": "47",
+   "t": "Organización municipal",
+   "p": "Organigrama del Ayuntamiento de Zaragoza. El Club Social de Empleados Municipales se incluye dentro de:",
+   "o": [
+    "Área de Presidencia, Relaciones Institucionales y Seguridad Ciudadana",
+    "Organización No Institucional",
+    "Área de Participación Ciudadana y Régimen Interior"
+   ],
+   "c": 1,
+   "e": "Según la plantilla oficial, figuraba en la «Organización No Institucional».",
+   "aviso": "El organigrama cambia con cada gobierno municipal: comprueba el actual en zaragoza.es."
+  },
+  {
+   "n": "48",
+   "t": "Organización municipal",
+   "p": "¿En qué dirección se ubica el Servicio de Centros Cívicos?",
+   "o": [
+    "Casa Jiménez. Calle Albareda",
+    "P.º de La Mina, 9 / C/ Canalejas, 6",
+    "Edificio Seminario. Vía Hispanidad, 20"
+   ],
+   "c": 0,
+   "e": "Según la plantilla oficial de 2024, en la Casa Jiménez, en la calle Albareda.",
+   "aviso": "Las sedes municipales cambian: comprueba la dirección actual en zaragoza.es."
+  },
+  {
+   "n": "49",
+   "t": "Albañilería",
+   "p": "La característica principal de un revestimiento exterior drenante es:",
+   "o": [
+    "Que deja pasar los líquidos",
+    "Que impide que los líquidos pasen",
+    "Que tiene betún o semejanza con él"
+   ],
+   "c": 0,
+   "e": "Drenar es dejar que el agua pase y se evacúe, en vez de acumularse."
+  },
+  {
+   "n": "50",
+   "t": "Albañilería",
+   "p": "Tabiquería interior con ladrillo hueco doble. Las medidas de la pieza serán:",
+   "o": [
+    "De 7 cm a 10 cm",
+    "De 2,5 cm a 3 cm",
+    "De 4 cm a 6 cm"
+   ],
+   "c": 0,
+   "e": "El hueco doble tiene dos filas de huecos y un grueso de unos 7 a 10 cm."
+  },
+  {
+   "n": "R1",
+   "t": "Fontanería",
+   "p": "En fontanería se utilizan las terrajas para:",
+   "o": [
+    "Cortar un tubo",
+    "Hacer una rosca macho en un tubo",
+    "Sujetar un tubo"
+   ],
+   "c": 1,
+   "e": "La terraja talla la rosca por fuera (macho). Por dentro se hace con un macho de roscar."
+  },
+  {
+   "n": "R2",
+   "t": "Protección contra incendios",
+   "p": "En lo que respecta a los extintores:",
+   "o": [
+    "Disponen de un código de colores para saber su capacidad de extinción",
+    "Disponen de un número troquelado que permite su identificación",
+    "Su emplazamiento por condiciones de estética puede cambiar"
+   ],
+   "c": 1,
+   "e": "Cada extintor lleva su número grabado, que lo identifica en las revisiones."
+  },
+  {
+   "n": "R4",
+   "t": "Haciendas locales",
+   "p": "De acuerdo con el artículo 169.2 del Real Decreto Legislativo 2/2004 (Haciendas Locales), la aprobación definitiva del presupuesto general por el Pleno de la corporación habrá de realizarse:",
+   "o": [
+    "Antes del día 31 de diciembre del año anterior al del ejercicio en que deba aplicarse",
+    "Antes del ejercicio en que deba aplicarse",
+    "Antes del 1 de enero del ejercicio en que deba aplicarse"
+   ],
+   "c": 0,
+   "e": "Art. 169.2: antes del 31 de diciembre del año anterior al ejercicio."
+  },
+  {
+   "n": "R5",
+   "t": "Haciendas locales",
+   "p": "De acuerdo con el artículo 169.4 del Real Decreto Legislativo 2/2004 (Haciendas Locales), del presupuesto general definitivamente aprobado se remitirá copia:",
+   "o": [
+    "A la Administración del Estado",
+    "A la correspondiente Comunidad Autónoma",
+    "Las respuestas a) y b) son correctas"
+   ],
+   "c": 2,
+   "e": "Art. 169.4: se remite copia a la Administración del Estado y a la comunidad autónoma."
+  }
+ ]
+}
