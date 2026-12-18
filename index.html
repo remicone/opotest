@@ -148,6 +148,10 @@ label.lab{display:block;font-size:14px;font-weight:600;margin:10px 0 6px}
 .rejilla{display:grid;grid-template-columns:repeat(auto-fill,minmax(44px,1fr));gap:6px;margin-top:10px}
 .rejilla button{height:42px;border-radius:10px;border:1px solid var(--line);background:var(--card);font-weight:700;font-size:14px}
 .rejilla button.si{background:var(--brand);border-color:var(--brand);color:#fff}
+.rejilla button.bien{background:var(--okbg);border-color:var(--ok);color:var(--ok)}
+.rejilla button.mal{background:var(--kobg);border-color:var(--ko);color:var(--ko)}
+.avance{display:flex;height:8px;background:var(--line);border-radius:99px;overflow:hidden;margin:8px 0 4px}
+.avance i{display:block;height:100%}
 .rejilla button.bl{background:var(--chip);color:var(--muted)}
 .rejilla button.aqui{outline:3px solid var(--brand2);outline-offset:1px}
 .back.small{font-size:14px;padding:6px 0}
@@ -246,6 +250,24 @@ function selectorOrigen() {
 }
 function activarOrigen(rehacer) {
   $app.querySelectorAll('[data-orig]').forEach(b => b.onclick = () => { S.origen = b.dataset.orig; delete S.soloOf; guardar(); rehacer(); });
+}
+// Qué preguntas entran en el examen del día, el test rápido y los temas: 'mezcla' (repaso + sin hacer), 'sinhacer', 'hechas' o 'azar'.
+const CRITERIOS = [['mezcla', '⚖️ Mezcla'], ['sinhacer', '🆕 Sin hacer'], ['hechas', '🔁 Ya hechas'], ['azar', '🎲 Al azar']];
+const criterio = () => CRITERIOS.some(c => c[0] === S.criterio) ? S.criterio : 'mezcla';
+// Unas pocas preguntas cayeron iguales en dos exámenes: si ya hiciste una, la gemela cuenta como hecha al elegir (y nunca salen juntas).
+const claves = new WeakMap();
+const clave = q => { let c = claves.get(q); if (!c) { c = (q.s || '') + (q.img || '') + '|' + (q.p + '|' + (q.cod || '') + '|' + q.o.slice().sort().join('|')).toLowerCase().replace(/\s+/g, ' '); claves.set(q, c); } return c; };
+const clavesHechas = () => new Set(B.preguntas.filter(q => S.q[q.id]).map(clave));
+function selectorCriterio() {
+  const bp = banco(), ya = clavesHechas(), hechas = bp.filter(q => S.q[q.id]).length, sin = bp.filter(q => !S.q[q.id] && !ya.has(clave(q))).length, c = criterio();
+  const n = { mezcla: bp.length, sinhacer: sin, hechas, azar: bp.length };
+  const txt = { mezcla: 'Hasta la mitad son de repaso (las que fallaste o ya toca recordar, primero las más falladas) y el resto, preguntas que no has hecho nunca.', sinhacer: 'Solo preguntas que no has hecho nunca. No se repite ninguna hasta que las acabes.', hechas: 'Solo preguntas que ya has hecho, para afianzarlas.', azar: 'Cualquiera, sin mirar si la has hecho o no.' };
+  return `<div class="card stack"><b>¿Nuevas o de repaso?</b>
+    <div class="seg" style="grid-template-columns:1fr 1fr">${CRITERIOS.map(([v, t]) => `<button data-crit="${v}" class="${c === v ? 'on' : ''}">${t}<br><span class="small">${n[v]}</span></button>`).join('')}</div>
+    <p class="muted small" style="margin:0">${txt[c]} Vale para el examen del día, el test rápido y los temas.</p></div>`;
+}
+function activarCriterio(rehacer) {
+  $app.querySelectorAll('[data-crit]').forEach(b => b.onclick = () => { S.criterio = b.dataset.crit; guardar(); const y = scrollY; rehacer(); scrollTo(0, y); });
 }
 const opNombre = c => c === 'ALL' ? 'Todas' : (B.oposiciones[c] || {}).corto || c;
 
@@ -513,16 +535,17 @@ function pantallaInicio() {
       <div class="lvl" style="margin:0"><i style="width:${Math.max(3, ecHechas / ec.ids.length * 100)}%"></i></div>
       <div class="row"><button class="btn primary" id="seguir" style="flex:2;padding:14px">Continuar</button><button class="btn" id="descartar" style="flex:1">Descartar</button></div></div>` : ''}
     ${selectorOrigen()}
+    ${selectorCriterio()}
     <button class="btn primary" id="diario">${hechoHoy ? '🎯 Otro examen de 20' : '🎯 Examen del día · 20 preguntas'}</button>
     <div class="menu">
       <button class="tile" id="fallos"><span class="ic">🩹</span><b>Repaso de fallos</b><span>${nFallos ? nFallos + ' preguntas que se te resisten' : 'Aún no tienes fallos'}</span></button>
       <button class="tile" id="top"><span class="ic">💀</span><b>Las más falladas</b><span>Examen con tus 20 peores preguntas</span></button>
       <button class="tile" id="temas"><span class="ic">📚</span><b>Por temas</b><span>Mira dónde flojeas y practica</span></button>
-      <button class="tile" id="oficial"><span class="ic">📝</span><b>Simulacro oficial</b><span>Un examen real completo</span></button>
+      <button class="tile" id="oficial"><span class="ic">📝</span><b>Exámenes oficiales</b><span>Completos, y qué preguntas llevas hechas</span></button>
       ${examenesAcademia().length ? `<button class="tile" id="academia"><span class="ic">🏫</span><b>Tests de academia</b><span>${examenesAcademia().length} tests por temas</span></button>` : ''}
       ${nSup ? `<button class="tile" id="supuestos"><span class="ic">📐</span><b>Supuestos prácticos</b><span>${nSup} casos con su enunciado, planos y esquemas</span></button>` : ''}
       <button class="tile" id="marcadas"><span class="ic">⭐</span><b>Mis marcadas</b><span>${nMarc ? nMarc + ' preguntas que guardaste' : 'Marca con ⭐ las que quieras repasar'}</span></button>
-      <button class="tile" id="rapido"><span class="ic">⚡</span><b>Test rápido</b><span>10 preguntas al azar</span></button>
+      <button class="tile" id="rapido"><span class="ic">⚡</span><b>Test rápido</b><span>10 preguntas</span></button>
       ${(B.siglas || []).length ? `<button class="tile" id="siglas"><span class="ic">🔤</span><b>Siglas</b><span>Qué significan las ${B.siglas.length} siglas del temario</span></button>` : ''}
       <button class="tile" id="hist"><span class="ic">📈</span><b>Mi progreso</b><span>${S.hist.length} tests hechos · mejor racha ${S.racha.max || 0}</span></button>
     </div>
@@ -533,7 +556,7 @@ function pantallaInicio() {
   on('volver', cerrarSesion); on('ajustes', pantallaAjustes);
   on('seguir', reanudar);
   on('descartar', () => { if (confirm('¿Descartar el test a medias? No cuenta para tu progreso.')) { delete S.enCurso; guardar(); pantallaInicio(); } });
-  activarOrigen(pantallaInicio);
+  activarOrigen(pantallaInicio); activarCriterio(pantallaInicio);
   on('supuestos', pantallaSupuestos);
   on('marcadas', () => nMarc ? empezar('marcadas') : toast('Durante un test, toca ☆ para guardar una pregunta'));
   activarOposicion(pantallaInicio);
@@ -553,7 +576,8 @@ function elegir(modo, extra) {
   const pool = banco(), h = hoy();
   const est = id => S.q[id];
   if (modo === 'oficial' || modo === 'academia') return B.preguntas.filter(q => q.ex === extra);
-  if (modo === 'tema') return barajar(pool.filter(q => q.t === extra)).slice(0, 15);
+  if (modo === 'parte') { const ids = new Set(extra.ids); return B.preguntas.filter(q => ids.has(q.id)); }
+  if (modo === 'tema') return porCriterio(pool.filter(q => q.t === extra), 15, true);
   if (modo === 'repasoLista') return extra.map(id => B.preguntas.find(q => q.id === id)).filter(Boolean);
   if (modo === 'supuesto') return B.preguntas.filter(q => q.s === extra);
   if (modo === 'marcadas') { const ids = new Set(pool.map(q => q.id)); return barajar(S.marcadas.filter(id => ids.has(id)).map(id => B.preguntas.find(q => q.id === id)).filter(Boolean)).slice(0, 30); }
@@ -562,23 +586,30 @@ function elegir(modo, extra) {
     const conFallos = pool.filter(q => est(q.id) && est(q.id).f > 0).sort((a, b) => (est(b.id).f - est(b.id).a * .5) - (est(a.id).f - est(a.id).a * .5));
     return conFallos.length >= 5 ? barajar(conFallos.slice(0, 20)) : null;
   }
-  const n = modo === 'rapido' ? 10 : 20;
-  // 1º las que tocan repasar hoy (más falladas primero), 2º nuevas, 3º el resto
+  return porCriterio(pool, modo === 'rapido' ? 10 : 20);
+}
+function porCriterio(pool, n, tema) {
+  const h = hoy(), est = id => S.q[id], crit = criterio(), ya = clavesHechas();
+  const sinHacer = q => !est(q.id) && !ya.has(clave(q));
+  const corta = l => { const v = new Set(); return l.filter(q => !v.has(clave(q)) && v.add(clave(q))).slice(0, n); };   // sin gemelas en el mismo test
+  if (crit === 'sinhacer') return corta(barajar(pool.filter(sinHacer)));
+  if (crit === 'hechas') return corta(barajar(pool.filter(q => est(q.id))));
+  if (crit === 'azar' || tema) return corta(barajar(pool));
+  // mezcla: 1º las que tocan repasar hoy (más falladas primero), 2º nuevas, 3º el resto
   const toca = barajar(pool.filter(q => est(q.id) && est(q.id).d <= h && est(q.id).b < 5)).sort((a, b) => est(b.id).f - est(a.id).f);
-  const nuevas = barajar(pool.filter(q => !est(q.id)));
-  const resto = barajar(pool.filter(q => est(q.id) && !(est(q.id).d <= h)));
-  const sel = [...toca.slice(0, Math.ceil(n / 2)), ...nuevas, ...toca.slice(Math.ceil(n / 2)), ...resto].slice(0, n);
-  return barajar(sel);
+  const nuevas = barajar(pool.filter(sinHacer));
+  const resto = barajar(pool.filter(q => !toca.includes(q) && !sinHacer(q)));
+  return barajar(corta([...toca.slice(0, Math.ceil(n / 2)), ...nuevas, ...toca.slice(Math.ceil(n / 2)), ...resto]));
 }
 
-const NOMBRES = { diario: 'Examen del día', fallos: 'Repaso de fallos', top: 'Las más falladas', rapido: 'Test rápido', tema: 'Práctica por tema', oficial: 'Simulacro oficial', academia: 'Test de academia', repasoLista: 'Repaso de fallos', supuesto: 'Supuesto práctico', marcadas: 'Mis marcadas' };
+const NOMBRES = { diario: 'Examen del día', fallos: 'Repaso de fallos', top: 'Las más falladas', rapido: 'Test rápido', tema: 'Práctica por tema', oficial: 'Simulacro oficial', academia: 'Test de academia', repasoLista: 'Repaso de fallos', supuesto: 'Supuesto práctico', marcadas: 'Mis marcadas', parte: 'Preguntas de un examen' };
 // En modo «automático»: los exámenes (diario, más falladas, simulacro) se corrigen al final, como el día del examen;
 // las prácticas (fallos, temas, rápido, supuestos, marcadas) al instante, que es como mejor se aprende.
-const MODOS_INSTANTE = ['academia', 'fallos', 'rapido', 'tema', 'repasoLista', 'supuesto', 'marcadas'];
+const MODOS_INSTANTE = ['academia', 'fallos', 'rapido', 'tema', 'repasoLista', 'supuesto', 'marcadas', 'parte'];
 function empezar(modo, extra) {
   const qs = elegir(modo, extra);
   if (!qs) return toast('Necesitas haber fallado al menos 5 preguntas');
-  if (!qs.length) return toast('No hay preguntas para esto todavía');
+  if (!qs.length) return toast(['diario', 'rapido', 'tema'].includes(modo) && criterio() === 'sinhacer' ? '¡Ya las has hecho todas! Cambia a «Mezcla» o «Ya hechas»' : ['diario', 'rapido', 'tema'].includes(modo) && criterio() === 'hechas' ? 'Aún no has hecho ninguna de estas' : 'No hay preguntas para esto todavía');
   const ec = S.enCurso;
   if (ec && ec.resp.some(r => r !== null) && !confirm(`Tienes a medias «${NOMBRES[ec.modo] || ec.modo}» (${ec.resp.filter(r => r !== null).length}/${ec.ids.length}). Si empiezas otro, se pierde. ¿Seguir?`)) return;
   const alMomento = S.corr === 'instante' ? true : S.corr === 'final' ? false : MODOS_INSTANTE.includes(modo);
@@ -746,29 +777,58 @@ function pantallaResultado(R) {
 // ---------- temas, oficiales, progreso ----------
 function pantallaTemas() {
   const m = {};
-  for (const q of banco()) { const t = m[q.t] = m[q.t] || { n: 0, a: 0, f: 0 }; t.n++; const s = S.q[q.id]; if (s) { t.a += s.a; t.f += s.f; } }
+  for (const q of banco()) { const t = m[q.t] = m[q.t] || { n: 0, h: 0, a: 0, f: 0 }; t.n++; const s = S.q[q.id]; if (s) { t.h++; t.a += s.a; t.f += s.f; } }
   const lista = Object.entries(m).map(([t, v]) => ({ t, ...v, pct: v.a + v.f ? v.a / (v.a + v.f) : null })).sort((x, y) => (x.pct ?? 2) - (y.pct ?? 2) || y.n - x.n);
   const color = p => p === null ? 'var(--line)' : p >= .75 ? 'var(--ok)' : p >= .5 ? '#eab308' : 'var(--ko)';
   render(`<div class="stack"><div class="top"><button class="back" id="volver">‹ Inicio</button></div>
     <h1>Por temas</h1><p class="muted">Los que peor llevas salen arriba. Toca uno para practicarlo con corrección al momento.</p>
+    ${selectorCriterio()}
     <div class="card" style="padding:4px 16px">${lista.map(x => `<button class="trow" data-t="${esc(x.t)}">
-      <span style="flex:1"><b style="font-size:15px">${esc(x.t)}</b><br><span class="muted small">${x.n} preguntas${x.pct !== null ? ` · ${Math.round(x.pct * 100)} % aciertos` : ' · sin empezar'}</span></span>
+      <span style="flex:1"><b style="font-size:15px">${esc(x.t)}</b><br><span class="muted small">${x.h} de ${x.n} hechas${x.pct !== null ? ` · ${Math.round(x.pct * 100)} % aciertos` : ' · sin empezar'}</span></span>
       <span class="tbar"><i style="width:${x.pct === null ? 0 : Math.max(6, x.pct * 100)}%;background:${color(x.pct)}"></i></span></button>`).join('')}</div></div>`);
   document.getElementById('volver').onclick = pantallaInicio;
+  activarCriterio(pantallaTemas);
   $app.querySelectorAll('[data-t]').forEach(b => b.onclick = () => empezar('tema', b.dataset.t));
+}
+
+// avance de un examen: de cada pregunta cuenta la última vez que la hiciste, en el modo que fuera
+const pregDe = id => B.preguntas.filter(q => q.ex === id);
+const estadoPreg = q => { const s = S.q[q.id]; return !s ? '' : s.b > 0 ? 'bien' : 'mal'; };
+function avanceDe(id) { const qs = pregDe(id), bien = qs.filter(q => estadoPreg(q) === 'bien').length, mal = qs.filter(q => estadoPreg(q) === 'mal').length; return { n: qs.length, bien, mal, sin: qs.length - bien - mal }; }
+function barraAvance(a) {
+  return `<div class="avance"><i style="width:${a.bien / a.n * 100}%;background:var(--ok)"></i><i style="width:${a.mal / a.n * 100}%;background:var(--ko)"></i></div>
+    <p class="muted small" style="margin:0">${a.sin === a.n ? 'Sin empezar' : `${a.n - a.sin} de ${a.n} hechas · ✅ ${a.bien} · ❌ ${a.mal}${a.sin ? ` · te faltan ${a.sin}` : ' · ¡completo!'}`}</p>`;
+}
+function pantallaExamen(id, modo, volver) {
+  const e = B.examenes.find(x => x.id === id), qs = pregDe(id), a = avanceDe(id);
+  const h = S.hist.filter(x => x.m === modo && x.ex === id), mejor = h.length ? Math.max(...h.map(x => x.nota)) : null;
+  const ids = est => qs.filter(q => estadoPreg(q) === est).map(q => q.id);
+  render(`<div class="stack"><div class="top"><button class="back" id="volver">‹ Exámenes</button></div>
+    <h1 style="font-size:22px">${esc(e.titulo)}</h1>
+    <div class="card"><p class="muted small" style="margin:0">${e.fecha ? esc(e.fecha) + ' · ' : ''}${a.n} preguntas${h.length ? ` · hecho entero ${h.length} ${h.length === 1 ? 'vez' : 'veces'} · mejor nota ${mejor.toFixed(1)}` : ' · nunca hecho entero'}</p>${barraAvance(a)}</div>
+    <button class="btn primary" id="entero">📝 Hacer el examen completo</button>
+    ${a.sin && a.sin < a.n ? `<button class="btn" id="sin">🆕 Solo las ${a.sin} que no he hecho</button>` : ''}
+    ${a.mal ? `<button class="btn" id="mal">🩹 Solo las ${a.mal} que fallé</button>` : ''}
+    <div class="card"><b>Pregunta a pregunta</b><p class="muted small">Verde: la última vez acertaste. Rojo: fallaste o la dejaste en blanco. Sin color: no la has hecho. Toca una para hacerla.</p>
+      <div class="rejilla">${qs.map(q => `<button data-q="${esc(q.id)}" class="${estadoPreg(q)}" aria-label="Pregunta ${esc(q.n)}: ${{ bien: 'acertada', mal: 'fallada', '': 'sin hacer' }[estadoPreg(q)]}">${esc(q.n)}</button>`).join('')}</div></div></div>`);
+  const on = (i, f) => { const b = document.getElementById(i); if (b) b.onclick = f; };
+  on('volver', volver); on('entero', () => empezar(modo, id));
+  on('sin', () => empezar('parte', { ex: id, ids: ids('') })); on('mal', () => empezar('parte', { ex: id, ids: ids('mal') }));
+  $app.querySelectorAll('[data-q]').forEach(b => b.onclick = () => empezar('parte', { ex: id, ids: [b.dataset.q] }));
 }
 
 function pantallaOficiales() {
   const exs = B.examenes.filter(e => !e.acad && P.ops.includes(e.op) && (S.op === 'ALL' || e.op === S.op)).sort((a, b) => b.fecha.localeCompare(a.fecha));
   const mejor = id => { const h = S.hist.filter(x => x.m === 'oficial' && x.ex === id); return h.length ? Math.max(...h.map(x => x.nota)) : null; };
   render(`<div class="stack"><div class="top"><button class="back" id="volver">‹ Inicio</button></div>
-    <h1>Simulacro oficial</h1><p class="muted">Exámenes reales completos, en su orden, con la plantilla oficial. Corrección al final, como el día del examen.</p>
+    <h1>Exámenes oficiales</h1><p class="muted">Exámenes reales con la plantilla oficial. Entra en uno para hacerlo entero, hacer solo lo que te falta o ver qué preguntas llevas hechas.</p>
+    <div class="card"><b>En total</b>${barraAvance(exs.map(e => avanceDe(e.id)).reduce((s, a) => ({ n: s.n + a.n, bien: s.bien + a.bien, mal: s.mal + a.mal, sin: s.sin + a.sin }), { n: 0, bien: 0, mal: 0, sin: 0 }))}</div>
     ${exs.map(e => { const m = mejor(e.id); return `<button class="card" style="width:100%;text-align:left" data-e="${e.id}">
       <div class="row between"><b>${esc(e.titulo)}</b>${m !== null ? `<span class="badge done">${m.toFixed(1)}</span>` : ''}</div>
-      <p class="muted small">${esc(e.fecha)} · ${e.n} preguntas · plantilla ${esc(e.plantilla)}${e.nota ? '<br>' + esc(e.nota) : ''}</p></button>`; }).join('')}
+      <p class="muted small">${esc(e.fecha)} · ${e.n} preguntas · plantilla ${esc(e.plantilla)}${e.nota ? '<br>' + esc(e.nota) : ''}</p>${barraAvance(avanceDe(e.id))}</button>`; }).join('')}
   </div>`);
   document.getElementById('volver').onclick = pantallaInicio;
-  $app.querySelectorAll('[data-e]').forEach(b => b.onclick = () => { empezar('oficial', b.dataset.e); });
+  $app.querySelectorAll('[data-e]').forEach(b => b.onclick = () => pantallaExamen(b.dataset.e, 'oficial', pantallaOficiales));
 }
 
 // tests de academia (respuesta: plantilla de la academia, leída de la negrita del PDF; explicaciones de Claude)
@@ -782,10 +842,10 @@ function pantallaAcademia() {
     <h1>Tests de academia</h1><p class="muted">Tests completos de la academia, en su orden. La respuesta correcta es la de la plantilla de la academia. Las explicaciones las ha puesto Claude comprobando el artículo en el BOE (en los tests más nuevos, de momento, solo el artículo en que se basa).</p>
     ${bloques.map(bl => `<h2 style="margin:8px 0 0">${esc(bl)}</h2>${exs.filter(e => (e.bloque || 'Otros') === bl).map(e => { const m = mejor(e.id); return `<button class="card" style="width:100%;text-align:left" data-e="${e.id}">
       <div class="row between"><b>${esc(e.titulo)}</b>${m !== null ? `<span class="badge done">${m.toFixed(1)}</span>` : ''}</div>
-      <p class="muted small">${e.n} preguntas${e.nota ? ' · ' + esc(e.nota) : ''}</p></button>`; }).join('')}`).join('')}
+      <p class="muted small">${e.n} preguntas${e.nota ? ' · ' + esc(e.nota) : ''}</p>${barraAvance(avanceDe(e.id))}</button>`; }).join('')}`).join('')}
   </div>`);
   document.getElementById('volver').onclick = pantallaInicio;
-  $app.querySelectorAll('[data-e]').forEach(b => b.onclick = () => { empezar('academia', b.dataset.e); });
+  $app.querySelectorAll('[data-e]').forEach(b => b.onclick = () => pantallaExamen(b.dataset.e, 'academia', pantallaAcademia));
 }
 
 function pantallaProgreso() {
