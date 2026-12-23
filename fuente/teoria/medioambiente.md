@@ -27,6 +27,7 @@ Residuos (Ley 7/2022), calidad del aire, ruido y licencias ambientales, con las 
 - **Puntos limpios fijos** (art. 60): la plantilla da como **no admisibles las baterías de automóvil**. {#z-punto}
 - **CTRUZ** (art. 66), el centro que trata los residuos urbanos: **no trata residuos sanitarios, aunque no sean peligrosos**. {#z-ctruz}
 - **Prohibir aparcar para limpiar una calle** (art. 21): **señales portátiles con la leyenda «limpieza pública» y el día y la hora**. {#z-aparcar}
+- **Contenedor lleno** (ordenanza de limpieza viaria y residuos domésticos de Zaragoza, obligaciones de los usuarios): **no se deja nada en ese contenedor ni en la calle**; hay que **llevarlo a otro contenedor de la misma fracción**. Ni junto al contenedor ni al de «resto». {#i26-lleno}
 
 ## Calidad del aire y clima
 - **Ley 34/2007**: calidad del aire y protección de la atmósfera. {#a-34}
@@ -54,6 +55,7 @@ Residuos (Ley 7/2022), calidad del aire, ruido y licencias ambientales, con las 
 - **Zona residencial, noche, en el exterior**: **55 dB(A)**. {#o-55}
 - **Ruido dentro de una vivienda adyacente, de noche**: **27 dB(A)**. {#o-27}
 - **Vestíbulo de locales con música** (art. 33): **1,20 m** libres del barrido de las puertas. {#o-120}
+- **Obras con maquinaria en la vía pública que hagan ruido**: **prohibidas entre las 22:00 y las 8:00, salvo autorización expresa**. {#i26-obras}
 
 ## Licencias ambientales (Ley 11/2014 de Aragón)
 - **Licencia de actividades clasificadas** (art. 71): **construcción, montaje, explotación, traslado o modificación sustancial, sean de titularidad pública o privada**. {#g-71}
@@ -61,3 +63,6 @@ Residuos (Ley 7/2022), calidad del aire, ruido y licencias ambientales, con las 
 - **Finalidad** (art. 73): **prevenir y reducir en origen las emisiones, y comprobar que la actividad cumple ordenanzas y urbanismo**. {#g-73}
 - **Autorización ambiental integrada** (anexo IV), cerdos: **más de 2.000 plazas de cebo de más de 30 kg**, o 750 de cerdas reproductoras. {#g-aai}
 - **Vertido industrial al alcantarillado**: lo autoriza **el Ayuntamiento**. A un cauce, la Confederación Hidrográfica. {#g-vertido}
+- **Fuera de la licencia ambiental de actividades clasificadas** (Ley 11/2014, art. 71): las actividades **sujetas a autorización ambiental integrada** y las del **art. 2 de la Ley 12/2012** de liberalización del comercio, que siguen su propio régimen. Las dos. {#i26-exclu}
+- **Evaluación de impacto ambiental ordinaria** (Ley 11/2014, art. 23.1): **los proyectos del anexo I**. Los del anexo II, los que puedan afectar a la Red Natura 2000 sin estar en ningún anexo y los del anexo I para ensayar métodos nuevos durante no más de dos años van, en principio, a la **simplificada**. {#i26-eia}
+- **Contenido de la autorización ambiental integrada**: protección del suelo y de las aguas subterráneas, gestión de los residuos según su jerarquía, condiciones de cierre de la instalación… **No incluye «la motivación del procedimiento simplificado»**, que es cosa de la evaluación de impacto ambiental. {#i26-aai}

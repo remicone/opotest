@@ -51,10 +51,13 @@ Identificación y firma electrónica, servicios comunes de la Administración, i
 - **Normas Técnicas de Interoperabilidad**: **desarrollan el ENI** (documento, expediente, digitalización, copiado auténtico…). {#n-nti}
 - **Licencia recomendada** para reutilizar aplicaciones (art. 16): **EUPL**, la licencia pública de la Unión Europea. {#n-eupl}
 - **Esquema Nacional de Seguridad (ENS)**: **RD 311/2022**. Sustituyó al RD 3/2010. {#n-ens}
+- **CTT, Centro de Transferencia de Tecnología** (portal del Gobierno de España, art. 158 Ley 40/2015): **está a disposición de todas las administraciones** y busca **un repositorio común de software y servicios para reutilizarlos** y **una base de conocimiento común sobre soluciones de administración electrónica**. Todo eso es cierto a la vez. {#i26-ctt}
 
 ## Protección de datos: normas y autoridad
 - **RGPD**: Reglamento (UE) 2016/679. La ley española que lo adapta es **la LO 3/2018, de Protección de Datos Personales y garantía de los derechos digitales (LOPDGDD)**. {#p-ley}
 - **Título V de la LO 3/2018**: **responsable y encargado del tratamiento**. Orden: I disposiciones generales, II principios, III derechos, IV tratamientos concretos. {#p-titulo5}
+- **Lo que la LO 3/2018 no aplica** (art. 2.2): a los tratamientos **excluidos del RGPD por su art. 2.2**, a los de **personas fallecidas** (salvo el art. 3) y a los sometidos a la normativa de **materias clasificadas**. Todas valen. {#i26-ambito}
+- **Encargado del tratamiento** (LO 3/2018, art. 33): su acceso a los datos para prestar un servicio al responsable **no se considera comunicación de datos**; si usa los datos para sus propias finalidades, **pasa a ser responsable**; al acabar, **el responsable decide** si los datos se destruyen, se devuelven o pasan a un nuevo encargado; y el encargado **puede conservarlos bloqueados** mientras puedan derivarse responsabilidades. {#i26-encarg}
 - **Autoridad de control en España**: **la Agencia Española de Protección de Datos (AEPD)**. {#p-aepd}
 - **Presidencia de la AEPD** (art. 48.2): la auxilia **un Adjunto en el que puede delegar sus funciones**. {#p-adjunto}
 - **Transferencias internacionales de datos** (art. 40): se rigen por **el RGPD, la LO 3/2018 con sus normas de desarrollo, y las circulares de la AEPD y de las autoridades autonómicas**. Valen todas. {#p-transf}

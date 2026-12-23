@@ -353,6 +353,7 @@ La **Ley 39/2015, de 1 de octubre**, del Procedimiento Administrativo Común (LP
 - **Anuncio y plazo de la información pública (art. 83.2)**: se anuncia en el **diario oficial**; puede examinar el expediente **cualquier persona**; el plazo de alegaciones **nunca es inferior a veinte días**. {#a83-2}
 - **No acudir a la información pública (art. 83.3)**: **no impide** a los interesados recurrir la resolución. Acudir **no da, por sí mismo, la condición de interesado**, pero sí derecho a una **respuesta razonada**. {#a83-3}
 - **Otras formas de participación (art. 83.4)**: las Administraciones **podrán** establecerlas, directamente o a través de organizaciones y asociaciones. {#a83-4}
+- **Información pública** (art. 83.2): el plazo para alegaciones **no puede ser inferior a veinte días**. No confundir con los 10 días del trámite de audiencia (art. 82). {#i26-infopub}
 
 ## Finalización del procedimiento (arts. 84 a 95)
 - **Formas de terminar (art. 84.1)**: **resolución, desistimiento, renuncia** al derecho (si no está prohibida) y **declaración de caducidad**. {#a84-1}

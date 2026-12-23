@@ -60,6 +60,7 @@ La protección contra incendios en España se reparte entre varias normas que **
 ### Dónde se ponen (RIPCI 2017)
 - **Radio de acción** de una BIE = **longitud de su manguera + 5 m** (los 5 m son el alcance del chorro). Todo el área protegida tiene que quedar dentro del radio de acción de alguna BIE. {#b-radio}
 - **Separación máxima entre una BIE y la más cercana: 50 m.** (El reglamento de 1993 añadía que ningún punto quedase a más de 25 m de una BIE: no confundir los 25 m con la separación entre BIE.) {#b-50}
+- **Dónde se ponen las BIE** (RIPCI, anexo I): **a 5 m como máximo de las salidas del sector**, medidos sobre un recorrido de evacuación y sin estorbar, salvo que otra BIE en otra salida ya cubra todo. {#i26-bie5}
 - A **5 m como máximo de las salidas** del sector, sin estorbar la evacuación. {#b-salidas}
 - Boquilla, válvula y apertura del armario a **1,50 m como máximo** del suelo (no 2 m). {#b-altura}
 - Red de tuberías **metálica**: **acero negro** o galvanizado, porque tiene que resistir el fuego (el polipropileno u otros plásticos no sirven en zonas expuestas). {#b-tuberia}
@@ -105,6 +106,7 @@ Son dos cosas distintas y el examen las cruza: la **resistencia** es de los **el
 - En puertas: **EI2 60-C5** = integridad y aislamiento 60 min; el **2** indica el criterio de medida del aislamiento y **C5** que tiene **dispositivo de autocierre** ensayado para uso frecuente (200.000 ciclos). {#r-c5}
 - Un elemento que **sostiene y además separa** (un pilar medianero entre dos naves, un forjado entre sectores) necesita **REI**; uno que solo sostiene, **R**; uno que solo separa, **EI**. {#r-pilares}
 - **Estructura** (DB-SI 6, tabla 3.1) en residencial, docente y **administrativo**: **R 60** hasta 15 m de altura de evacuación, **R 90 entre 15 y 28 m**, **R 120** por encima de 28 m (y R 120 en sótanos). {#r-si6}
+- **Paredes, techos y puertas de los sectores** (DB-SI 1, tabla 1.2) en **residencial vivienda**: **EI 60** hasta 15 m de altura de evacuación, **EI 90** entre 15 y 28 m y **EI 120 por encima de 28 m** (y en sótano). {#i26-ei120}
 ### Reacción al fuego (UNE-EN 13501-1, «euroclases»)
 - Clases **A1, A2, B, C, D, E y F**: **A1 = no combustible** (la mejor), F = sin clasificar. Se completan con **s1-s3** (producción de **humo**) y **d0-d2** (**gotas** inflamadas). Ejemplo: B-s1,d0. Las antiguas clases M0-M4 son de la norma española anterior. {#r-euro}
 

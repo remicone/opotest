@@ -31,6 +31,7 @@ El municipio y sus órganos (LRBRL y LOREG), el régimen especial de Zaragoza (L
 - **Gestión directa** (art. 85): **la propia entidad, organismo autónomo, entidad pública empresarial o sociedad mercantil de capital íntegramente público**. {#s-directa}
 - Elegir **entidad pública empresarial en lugar de organismo autónomo** exige **memoria que justifique que es más sostenible y eficiente**. {#s-memoria}
 - **Sociedad mercantil** (art. 206 de la Ley 7/1999 de Aragón): **gestión directa o indirecta según la participación local en el capital**. {#s-socied}
+- **Gestión de los servicios públicos locales** (LBRL, art. 85.2): **directa** (la propia entidad, organismo autónomo, entidad pública empresarial o sociedad mercantil 100 % local) o **indirecta, mediante las formas del contrato de concesión de servicios** (antes «gestión de servicios públicos») de la Ley de Contratos. Las formas del contrato son siempre gestión **indirecta**. {#i26-indirecta}
 
 ## Alcalde, tenientes y concejales
 - **Mandato de los concejales**: **4 años**. {#a-4}
@@ -154,6 +155,7 @@ El municipio y sus órganos (LRBRL y LOREG), el régimen especial de Zaragoza (L
 - **Cederlo gratis a una entidad privada** (art. 102): **sin ánimo de lucro y para fines de utilidad pública o interés social**. {#b-ceder}
 - El acuerdo de cesión gratuita de un bien **fija el plazo o dice que es en precario**. {#b-precario}
 - **Recuperación de oficio en cualquier momento y desahucio administrativo**: son para bienes de dominio público. Con uno patrimonial, **ninguna de esas opciones vale**. {#b-desah}
+- **Recuperar la posesión de sus bienes** (LBRL, art. 82.a): **los de dominio público, en cualquier momento; los patrimoniales, en el plazo de un año**. Si una opción lo dice al revés, está mal. {#i26-recup}
 - **Exención fiscal** (art. 180): **subvención indirecta o impropia**. {#b-exen}
 
 ## Patrimonio del Estado (Ley 33/2003)
@@ -163,6 +165,7 @@ El municipio y sus órganos (LRBRL y LOREG), el régimen especial de Zaragoza (L
 ## Haciendas locales: recursos y tributos (TRLRHL)
 - **Recursos** (art. 2): tributos propios y, entre otros, **participación en los tributos del Estado y de las comunidades autónomas**. {#h-recur}
 - **Tributos**: **tasas, contribuciones especiales e impuestos**. {#h-tres}
+- **Exclusivo de los municipios**: los impuestos no lo son (también hay impuestos estatales, autonómicos y el recargo provincial sobre el IAE, art. 134 TRLRHL), y el **IVA es un impuesto del Estado**. Por eso, ante «impuestos» o «IVA» como recurso exclusivo municipal, ninguna vale. {#i26-exclus}
 - **Los impuestos** son un recurso de **los municipios**. {#h-munic}
 - **Prestación personal y de transporte** (art. 128): recurso de **los municipios**. {#h-prest}
 - **Tasa**: por servicios **de recepción obligatoria o no prestados por el sector privado**. El precio público es voluntario y no es tributo. {#h-tasa}
@@ -206,6 +209,7 @@ El municipio y sus órganos (LRBRL y LOREG), el régimen especial de Zaragoza (L
 
 ## Presupuesto de la entidad local
 - **Presupuesto general** (art. 164): **el de la propia entidad y los de los organismos y empresas locales dependientes**. {#u-general}
+- **Qué integra el presupuesto general** (art. 164.1 TRLRHL): a) **el presupuesto de la propia entidad**; b) **los de sus organismos autónomos**; c) **los estados de previsión de gastos e ingresos de las sociedades mercantiles con capital 100 % de la entidad**. De esas sociedades no hay «presupuesto», sino **estados de previsión**. {#i26-164}
 - **La estructura del presupuesto** la fija **la Administración del Estado**. {#u-estruct}
 - **Orden EHA/3565/2008** (art. 4): detalle mínimo, **grupos de programas de gasto**. {#u-grupos}
 - **El presupuesto municipal lo aprueba el Pleno**. {#u-pleno}
@@ -230,6 +234,7 @@ El municipio y sus órganos (LRBRL y LOREG), el régimen especial de Zaragoza (L
 - **Obras** (art. 13): **ejecutar una obra, sola o con su proyecto, o alguno de los trabajos del anexo I**. {#k-obras}
 - **Concesión de servicios** (art. 15): se paga con **el derecho a explotar el servicio**. No es un contrato de servicios ni un arrendamiento: en la pregunta, ninguna. {#k-conces}
 - **Servicios** (art. 17): **no pueden incluir el ejercicio de autoridad pública**. {#k-autor}
+- **Ojo al artículo**: el art. 17 LCSP (contrato de **servicios**) dice que **no pueden ser objeto de él los servicios que impliquen ejercicio de la autoridad inherente a los poderes públicos**. La misma prohibición para la concesión de servicios está en otro artículo (el 284), no en el 17. {#i26-art17}
 - **Contrato menor** (art. 118): **menos de 40.000 € en obras y de 15.000 € en suministros o servicios**. {#k-menor}
 - **Valor estimado** (art. 101): **importe total sin IVA, con prórrogas y modificaciones previstas**. {#k-valor}
 - **Clasificación del empresario** en obras: desde **500.000 €**. {#k-500}

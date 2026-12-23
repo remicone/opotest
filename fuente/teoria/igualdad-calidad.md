@@ -5,6 +5,7 @@ temas: Igualdad y violencia de género; Igualdad; Gestión pública y calidad; C
 Igualdad entre mujeres y hombres (leyes, Plan de Igualdad y protocolo de acoso del Ayuntamiento de Zaragoza) y gestión de la calidad (modelos, normas ISO y marco del Ayuntamiento).
 
 ## LO 3/2007: igualdad de trato y discriminación
+- **Fundamento de la LO 3/2007** (art. 1.1): se dicta **en desarrollo de los artículos 9.2 y 14 de la Constitución** (igualdad real y efectiva, e igualdad ante la ley sin discriminación). Ni el 103 ni solo el 9.2. {#i26-art1}
 - **Igualdad de trato** (art. 3): ausencia de toda discriminación por razón de sexo, **especialmente la derivada de la maternidad, la asunción de obligaciones familiares y el estado civil**. {#i-art3}
 - **Discriminación directa** (art. 6.1): persona **tratada, en atención a su sexo, de manera menos favorable que otra en situación comparable**. {#i-directa}
 - **Trato desfavorable por embarazo o maternidad** (art. 8): es **discriminación directa por razón de sexo**. {#i-embar}

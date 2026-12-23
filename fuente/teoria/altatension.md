@@ -29,6 +29,7 @@ Alta tensión y centros de transformación, ascensores, alarmas, mantenimiento (
 - **Protección del transformador contra cortocircuitos** en media tensión: **ruptofusible** (interruptor-seccionador con fusibles) o interruptor automático. {#t-rupto}
 - **Celdas de SF6**: el **hexafluoruro de azufre es el medio aislante y de corte**. {#t-sf6}
 - **Maniobras**: con **las cinco reglas de oro y personal cualificado o autorizado** (RD 614/2001). {#t-manio}
+- **Inspección periódica de un centro de transformación** (ITC-RAT 23): por un **organismo de control, al menos cada tres años**. {#i26-ct3}
 
 ## Transformadores
 - **Relación de transformación**: **U1/U2 ≈ N1/N2**. Las corrientes van al revés. {#f-rel}

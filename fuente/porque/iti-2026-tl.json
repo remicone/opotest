@@ -1,0 +1,596 @@
+{
+ "iti-2026-tl-1": {
+  "a": "e-t10",
+  "x": [
+   "El VIII es «De la Organización Territorial del Estado».",
+   "El IX es «Del Tribunal Constitucional».",
+   null,
+   "La c) es la correcta."
+  ]
+ },
+ "iti-2026-tl-2": {
+  "a": "i26-art1",
+  "x": [
+   "Falta el 14, la igualdad ante la ley.",
+   "El 103 trata de la Administración pública, no de la igualdad.",
+   null,
+   "La c) es literal del artículo 1."
+  ]
+ },
+ "iti-2026-tl-3": {
+  "a": "p-poderes",
+  "x": [
+   "La historia y la identidad aparecen en el art. 1.1 y el preámbulo, no como origen de los poderes.",
+   "Las instituciones y el Derecho foral son lo que se conserva (art. 1.3), no de dónde emanan los poderes.",
+   "Ni la a) ni la b) son correctas.",
+   null
+  ]
+ },
+ "iti-2026-tl-4": {
+  "a": "c-circuns",
+  "x": [
+   "El municipio no es circunscripción de las Cortes de Aragón.",
+   "La comarca tampoco.",
+   null,
+   "Aragón entero no es una circunscripción única: hay tres, una por provincia."
+  ]
+ },
+ "iti-2026-tl-5": {
+  "a": "x-aguas",
+  "x": [
+   null,
+   "Compartida no: el art. 72 dice exclusiva para las aguas que no salen de Aragón.",
+   "Ejecutiva tampoco.",
+   "La a) es la correcta."
+  ]
+ },
+ "iti-2026-tl-6": {
+  "a": "a88-6",
+  "x": [
+   "Le falta la condición: solo si se incorporan al texto.",
+   null,
+   "Sí sirve, con esa condición.",
+   "La condición no es «los casos previstos en la Ley», sino que se incorporen al texto."
+  ]
+ },
+ "iti-2026-tl-7": {
+  "a": "i26-infopub",
+  "x": [
+   "Diez días es el mínimo del trámite de audiencia (art. 82), no el de la información pública.",
+   "Quince días no aparece en el art. 83.",
+   null,
+   "Un mes no es el mínimo: son veinte días."
+  ]
+ },
+ "iti-2026-tl-8": {
+  "a": "i26-art17",
+  "x": [
+   "La concesión de servicios tiene la misma prohibición, pero en otro artículo (el 284), no en el 17.",
+   null,
+   "La pregunta va del art. 17, que solo habla del contrato de servicios.",
+   "La b) es la correcta."
+  ]
+ },
+ "iti-2026-tl-9": {
+  "a": "i26-recup",
+  "x": [
+   "Está al revés: «en cualquier momento» es para los de dominio público.",
+   "Está al revés: el plazo de un año es para los patrimoniales.",
+   "Las dos están cambiadas, así que no pueden ser correctas.",
+   null
+  ]
+ },
+ "iti-2026-tl-10": {
+  "a": "i26-indirecta",
+  "x": [
+   "La gestión directa la hace la propia entidad o sus entes (organismo autónomo, entidad pública empresarial, sociedad 100 % local), sin contrato.",
+   null,
+   "No es indistinto: las formas del contrato son siempre gestión indirecta.",
+   "La b) es la correcta."
+  ]
+ },
+ "iti-2026-tl-11": {
+  "a": "h-tres",
+  "x": [
+   null,
+   "Las subvenciones son un recurso, pero no tributario.",
+   "Los precios públicos tampoco son tributos.",
+   "Ni la b) ni la c) son tributos."
+  ]
+ },
+ "iti-2026-tl-12": {
+  "a": "i26-exclus",
+  "x": [
+   "Los impuestos no son exclusivos de los municipios: las provincias tienen el recargo sobre el IAE, y hay impuestos estatales y autonómicos.",
+   "El IVA es un impuesto del Estado.",
+   "Ni la a) ni la b) son ciertas.",
+   null
+  ]
+ },
+ "iti-2026-tl-13": {
+  "a": "i26-164",
+  "x": [
+   "Sí se integra (art. 164.1.a).",
+   "Sí se integran (art. 164.1.b).",
+   null,
+   "Sí se integran (art. 164.1.c): es la forma correcta de decirlo."
+  ]
+ },
+ "iti-2026-tl-14": {
+  "a": "i26-encarg",
+  "x": [
+   null,
+   "Es cierta: art. 33.2.",
+   "Es cierta: art. 33.3.",
+   "Es cierta: art. 33.4."
+  ]
+ },
+ "iti-2026-tl-15": {
+  "a": "i26-ctt",
+  "x": [
+   "Es cierta, pero no es la única.",
+   "Es cierta, pero no es la única.",
+   "Es cierta, pero no es la única.",
+   null
+  ]
+ },
+ "iti-2026-tl-16": {
+  "a": "i26-carne",
+  "x": [
+   "El carné sí identifica a su titular ante terceros: la a) mete un «no» que no está.",
+   "Es al revés: la Administración sí reconoce la capacidad técnica.",
+   null,
+   "El artículo no dice que el carné capacite por sí solo: de las cuatro, la única que recoge es la c)."
+  ]
+ },
+ "iti-2026-tl-17": {
+  "a": "i26-audit",
+  "x": [
+   "Esa es la definición de «contrato de rendimiento energético».",
+   null,
+   "Esa es la de «eficiencia energética».",
+   "La b) es la correcta."
+  ]
+ },
+ "iti-2026-tl-18": {
+  "a": "i26-ambito",
+  "x": [
+   "Es cierta, pero no es la única.",
+   "Es cierta, pero no es la única.",
+   "Es cierta, pero no es la única.",
+   null
+  ]
+ },
+ "iti-2026-tl-19": {
+  "a": "i26-exclu",
+  "x": [
+   "Es cierta, pero no es la única.",
+   "Es cierta, pero no es la única.",
+   null,
+   "Las dos son ciertas."
+  ]
+ },
+ "iti-2026-tl-20": {
+  "a": "i26-eia",
+  "x": [
+   null,
+   "Los del anexo II van a la simplificada.",
+   "Esos van a la simplificada.",
+   "Esos también van a la simplificada, aunque estén en el anexo I."
+  ]
+ },
+ "iti-2026-tl-21": {
+  "a": "i26-aai",
+  "x": [
+   "Sí forma parte del contenido mínimo.",
+   "Sí forma parte del contenido mínimo.",
+   "Sí forma parte del contenido mínimo.",
+   null
+  ]
+ },
+ "iti-2026-tl-22": {
+  "a": "i26-226",
+  "x": [
+   null,
+   "La renovación de instalaciones va por declaración responsable (art. 227).",
+   "La primera ocupación va por declaración responsable (art. 227).",
+   "Los puntos de recarga van por declaración responsable (art. 227)."
+  ]
+ },
+ "iti-2026-tl-23": {
+  "a": "i26-227",
+  "x": [
+   "En edificios protegidos hace falta licencia (art. 226).",
+   null,
+   "Esas talas necesitan licencia (art. 226).",
+   "Las casas prefabricadas necesitan licencia (art. 226)."
+  ]
+ },
+ "iti-2026-tl-24": {
+  "a": "i26-tr3",
+  "x": [
+   "Falta el suelo.",
+   "Falta el aire.",
+   null,
+   "Faltan el aire y el agua."
+  ]
+ },
+ "iti-2026-tl-25": {
+  "a": "i26-categ",
+  "x": [
+   "Es cierta, pero no es la única.",
+   "Es cierta, pero no es la única.",
+   "Es cierta, pero no es la única.",
+   null
+  ]
+ },
+ "iti-2026-tl-26": {
+  "a": "i26-pp52",
+  "x": [
+   "Es cierta, pero no es la única.",
+   "Es cierta, pero no es la única.",
+   null,
+   "Las dos son ciertas."
+  ]
+ },
+ "iti-2026-tl-27": {
+  "a": "i26-pp55",
+  "x": [
+   "Es uno de ellos, pero no el único.",
+   "Es uno de ellos, pero no el único.",
+   "Es uno de ellos, pero no el único.",
+   null
+  ]
+ },
+ "iti-2026-tl-28": {
+  "a": "e-dist",
+  "x": [
+   "No siempre: sin música o con música de hasta 75 dB(A) no hay distancia.",
+   "Sí depende de la presión sonora: el límite son 75 dB(A).",
+   null,
+   "La c) es la correcta."
+  ]
+ },
+ "iti-2026-tl-29": {
+  "a": "c-mont",
+  "x": [
+   "La válvula de retención va la primera.",
+   null,
+   "La válvula de retención va la primera, no la última.",
+   "En el montante no hay contador, y el orden no es ese."
+  ]
+ },
+ "iti-2026-tl-30": {
+  "a": "c-div",
+  "x": [
+   "La válvula de retención va después del contador, no antes.",
+   "La llave de corte va antes del contador, no después.",
+   null,
+   "La c) es la correcta."
+  ]
+ },
+ "iti-2026-tl-31": {
+  "a": "i26-munic",
+  "x": [
+   null,
+   "Es al revés: los municipios sí velan por esos establecimientos.",
+   "No corresponde a los propietarios.",
+   "La b) y la c) son falsas."
+  ]
+ },
+ "iti-2026-tl-32": {
+  "a": "c-anticlima",
+  "x": [
+   "Va después de los contadores, no antes.",
+   "Va antes del equipo de tratamiento, no después.",
+   "Va en la base de los ascendentes, no arriba.",
+   null
+  ]
+ },
+ "iti-2026-tl-33": {
+  "a": "i26-lleno",
+  "x": [
+   null,
+   "Nunca se puede dejar junto al contenedor ni en la calle.",
+   "No se cambia de fracción: se busca otro contenedor de la misma.",
+   "La a) es la correcta."
+  ]
+ },
+ "iti-2026-tl-35": {
+  "a": "i26-saneam",
+  "x": [
+   "Los vertidos a cauces públicos los autoriza la Confederación Hidrográfica del Ebro.",
+   null,
+   "La cuenca la gestiona la Confederación Hidrográfica del Ebro.",
+   "La planificación hidrológica estatal la aprueba el Gobierno de España."
+  ]
+ },
+ "iti-2026-tl-36": {
+  "a": "i26-ajeno",
+  "x": [
+   "No se les exige la norma entera: solo unos criterios mínimos.",
+   "Sí se informan por el Servicio de Alumbrado Público.",
+   null,
+   "No basta con el REBT: se piden también los criterios municipales."
+  ]
+ },
+ "iti-2026-tl-37": {
+  "a": "i26-cruce",
+  "x": [
+   "Se queda corto: son 100 cm.",
+   "Se queda corto: son 100 cm.",
+   null,
+   "Se pasa: el mínimo son 100 cm."
+  ]
+ },
+ "iti-2026-tl-39": {
+  "a": "i26-obras",
+  "x": [
+   null,
+   "La franja empieza a las 22:00, no a las 20:00.",
+   "Sí hay excepción: la autorización expresa.",
+   "Mal la hora y mal lo de «sin excepciones»."
+  ]
+ },
+ "iti-2026-tl-40": {
+  "a": "i26-carpa",
+  "x": [
+   "La duración no exime de la licencia.",
+   null,
+   "En la vía pública también hace falta, y además ocupa dominio público.",
+   "Que la ley sea de Aragón no quita la autorización municipal: la da el Ayuntamiento."
+  ]
+ },
+ "iti-2026-tl-41": {
+  "a": "i26-ei120",
+  "x": [
+   "No siempre: hasta 15 m basta EI 60, y hasta 28 m, EI 90.",
+   null,
+   "A 10 m no cambia nada: hasta 15 m es EI 60.",
+   "Por encima de 15 m es EI 90; EI 120 llega por encima de 28 m."
+  ]
+ },
+ "iti-2026-tl-42": {
+  "a": "i-tipoc",
+  "x": [
+   "El tipo A (AV y AH desde el RD 164/2025) ocupa solo una parte de un edificio que comparte con otros establecimientos.",
+   "Igual que la a): el tipo A es parte de un edificio.",
+   null,
+   "El tipo D es un espacio abierto, no un edificio."
+  ]
+ },
+ "iti-2026-tl-43": {
+  "a": "z-granaltura",
+  "x": [
+   "Se queda corto: son 50 m.",
+   null,
+   "Se queda corto: son 50 m.",
+   "Se queda corto: son 50 m."
+  ]
+ },
+ "iti-2026-tl-44": {
+  "a": "i26-bie5",
+  "x": [
+   null,
+   "Diez metros no aparece en esta regla.",
+   "Los 25 m eran la distancia de cobertura del reglamento antiguo, no la distancia a la salida.",
+   "Un metro es demasiado poco: la regla dice 5 m."
+  ]
+ },
+ "iti-2026-tl-45": {
+  "a": "v-revis",
+  "x": [
+   null,
+   "Cuatro años no aparece en el RD 393/2007.",
+   "Cinco años es lo que pide ahora la Directriz Básica de 2026, no el RD 393/2007 por el que pregunta.",
+   "Cada año se hacen los simulacros, no la revisión del plan."
+  ]
+ },
+ "iti-2026-tl-46": {
+  "a": "i26-cordon",
+  "x": [
+   "En batería solo si se señaliza.",
+   "En espiga solo si se señaliza.",
+   null,
+   "La c) es la correcta."
+  ]
+ },
+ "iti-2026-tl-47": {
+  "a": "s-fase",
+  "x": [
+   null,
+   "El ciclo es la secuencia completa de todas las fases.",
+   "El nivel de servicio mide la calidad de la circulación (de A a F), no es parte del ciclo.",
+   "El intervalo es un tramo de tiempo dentro de la fase en que no cambian las luces."
+  ]
+ },
+ "iti-2026-tl-48": {
+  "a": "t-81",
+  "x": [
+   "Las de peligro son las triangulares.",
+   "Las de indicación informan, no prohíben.",
+   null,
+   "La c) es la correcta."
+  ]
+ },
+ "iti-2026-tl-49": {
+  "a": "s-2a",
+  "x": [
+   "Seis meses no es un plazo de inspección: los de la ITC AEM 1 son 2, 4 y 6 años.",
+   "Diez años no es ninguno de los plazos de inspección (2, 4 y 6 años).",
+   "Cada 4 años es para edificios de viviendas grandes (más de 20 viviendas o más de 4 plantas), no para los industriales o de pública concurrencia.",
+   null
+  ]
+ },
+ "iti-2026-tl-50": {
+  "a": "r-mem",
+  "x": [
+   "El proyecto se pide a partir de 70 kW, no de 150 kW.",
+   null,
+   "Por debajo de 5 kW no se pide nada, y de 5 a 70 kW basta memoria técnica.",
+   "La b) es la correcta."
+  ]
+ },
+ "iti-2026-tl-51": {
+  "a": "a-30kv",
+  "x": [
+   null,
+   "El límite es 30 kV.",
+   "El límite es 30 kV.",
+   "El límite es 30 kV."
+  ]
+ },
+ "iti-2026-tl-52": {
+  "a": "i26-ct3",
+  "x": [
+   "Cada año no es la inspección del organismo de control.",
+   "Son tres años, no dos.",
+   null,
+   "Son tres años, no cuatro."
+  ]
+ },
+ "iti-2026-tl-53": {
+  "a": "i26-acom",
+  "x": [
+   null,
+   "La potencia no es el motivo que da el reglamento.",
+   "La caída de tensión se arregla con la sección, no con otra acometida.",
+   "Trifásico o monofásico, la regla es la misma."
+  ]
+ },
+ "iti-2026-tl-54": {
+  "a": "d-tipo",
+  "x": [
+   "La tensión no es una de las condiciones tipo.",
+   null,
+   "La potencia tampoco.",
+   "La b) es la correcta."
+  ]
+ },
+ "iti-2026-tl-55": {
+  "a": "i26-lgacab",
+  "x": [
+   "Con aluminio el mínimo es 16 mm²; 10 mm² es el mínimo en cobre.",
+   null,
+   "También pueden ser de aluminio.",
+   "La a) y la c) son falsas."
+  ]
+ },
+ "iti-2026-tl-56": {
+  "a": "r-50200",
+  "x": [
+   "Le falta lo importante: que resistan el fuego.",
+   "Libre de halógenos no es lo mismo que resistente al fuego.",
+   null,
+   "La c) es la correcta."
+  ]
+ },
+ "iti-2026-tl-57": {
+  "a": "i-rig",
+  "x": [
+   "1.000 V es el sumando de la fórmula, no el mínimo.",
+   "Le sobra un cero: son 1.500 V.",
+   null,
+   "La c) es la correcta."
+  ]
+ },
+ "iti-2026-tl-58": {
+  "a": "i26-bt33",
+  "x": [
+   "Es cierta, pero no es la única.",
+   "Es cierta, pero no es la única.",
+   "Es cierta, pero no es la única.",
+   null
+  ]
+ },
+ "iti-2026-tl-59": {
+  "a": "e-60601",
+  "x": [
+   "La UNE 1000 no trata de salas de calderas.",
+   null,
+   "La UNE 2000 tampoco.",
+   "Sí la hay: la UNE 60601."
+  ]
+ },
+ "iti-2026-tl-60": {
+  "a": "i26-modif",
+  "x": [
+   "Es cierta, pero no es la única.",
+   "Es cierta, pero no es la única.",
+   "Es cierta, pero no es la única.",
+   null
+  ]
+ },
+ "iti-2026-tl-61": {
+  "a": "i26-gn",
+  "x": [
+   "Es al revés: el propano tiene más poder calorífico por m³.",
+   "Las fugas no se ven: se huelen, por el odorizante.",
+   "Es al revés: el que pesa y se acumula abajo es el propano (GLP).",
+   null
+  ]
+ },
+ "iti-2026-tl-62": {
+  "a": "i-aula",
+  "x": [
+   "7.000 K es una luz demasiado fría para un aula.",
+   null,
+   "Luz demasiado fría y un IRC de 60, por debajo del 80 mínimo.",
+   "El UGR no arregla un mal color ni un mal IRC."
+  ]
+ },
+ "iti-2026-tl-63": {
+  "a": "i26-bt",
+  "x": [
+   "La 3.0A es una tarifa antigua.",
+   "La 6.1TD es de alta tensión.",
+   "Son las tarifas antiguas, anteriores a 2021.",
+   null
+  ]
+ },
+ "iti-2026-tl-R1": {
+  "a": "i26-pe61",
+  "x": [
+   "Es cierta (art. 61).",
+   "Es cierta (art. 61).",
+   null,
+   "Es cierta (art. 61)."
+  ]
+ },
+ "iti-2026-tl-R2": {
+  "a": "i26-medir",
+  "x": [
+   null,
+   "No habla de línea recta ni excluye los jardines.",
+   "No se mide por zonas privadas.",
+   "Añade «desde la entrada principal», que no dice la regla."
+  ]
+ },
+ "iti-2026-tl-R3": {
+  "a": "i26-pu137",
+  "x": [
+   "Le falta «y detalle».",
+   null,
+   "Le faltan los cuadros de precios.",
+   "El pliego es de las obras y también de los servicios."
+  ]
+ },
+ "iti-2026-tl-R4": {
+  "a": "o-137",
+  "x": [
+   "Las islas no están en el art. 137 (aparecen en el 141).",
+   "Faltan los municipios y las provincias.",
+   null,
+   "Faltan las Comunidades Autónomas."
+  ]
+ },
+ "iti-2026-tl-R5": {
+  "a": "p-nacion",
+  "x": [
+   "El Estatuto no la llama región.",
+   "Falta «histórica».",
+   null,
+   "El Estatuto no dice «nación»."
+  ]
+ }
+}

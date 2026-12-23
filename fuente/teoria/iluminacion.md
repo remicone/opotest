@@ -58,3 +58,5 @@ Magnitudes fotométricas, color y calidad de la luz, lámparas, alumbrado interi
 - **Cálculo manual de luminancia y uniformidad**: **método de los nueve puntos**. {#v-nueve}
 - **Conductores** (ITC-BT-09): 6 mm² es la sección mínima en redes subterráneas; **no se exige baja emisión de humos ni canalización blindada**. {#v-cond}
 - **Tierra del báculo**: conductor de cobre de **16 mm²**. {#v-16}
+- **Alumbrado que no conserva el Ayuntamiento** (Normas Técnicas Municipales de Alumbrado Público de Zaragoza): debe cumplir **unos criterios mínimos de calidad, seguridad y homologación** y **lo informa el Servicio de Alumbrado Público**. {#i26-ajeno}
+- **Cruce con gas o telefonía** (mismas normas): **2 tubos de PVC-U liso PN6 de 110 mm, hormigonados al menos 100 cm a cada lado** de la canalización existente. {#i26-cruce}

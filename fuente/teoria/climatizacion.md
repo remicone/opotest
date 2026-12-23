@@ -65,6 +65,7 @@ Cómo funciona una calefacción y qué le pasa cuando falla, el aire acondiciona
 - **Instrucciones técnicas**: IT 1, diseño y dimensionado; IT 2, montaje; **IT 3, mantenimiento y uso**; IT 4, inspección. {#r-it3}
 - **Más de 70 kW**: **proyecto de técnico competente**. {#r-proy}
 - **De 5 a 70 kW**: **memoria técnica**, del **instalador habilitado o de un técnico**. Menos de 5 kW, nada. {#r-mem}
+- **Carné profesional en instalaciones térmicas** (RITE, art. 41, el texto que usan los exámenes): la Administración **reconoce** con él la capacidad técnica de su titular y lo **identifica ante terceros**, y **tiene validez en toda España** (art. 13.3 de la Ley 21/1992, de Industria). No capacita por sí solo para la actividad. {#i26-carne}
 - **Responsables de cumplirlo**: agentes de diseño, ejecución, mantenimiento e inspección, entidades de visado, titulares **y también los usuarios**. {#r-resp}
 - **ACS**: su diseño cumple **el RITE y el CTE**, los dos. {#r-acs}
 - **Energía renovable o residual** para parte de la demanda: en **edificios nuevos o sometidos a reforma**. {#r-renov}
@@ -103,6 +104,7 @@ Cómo funciona una calefacción y qué le pasa cuando falla, el aire acondiciona
 - **Gas natural**: casi todo **metano**. {#g-metano}
 - El gas natural pesa menos que el aire: los **detectores van cerca del techo**. {#g-techo}
 - **GLP** (butano y propano): **más pesado que el aire, se acumula abajo**. {#g-glp}
+- **Gas natural**: es **más ligero que el aire** (sube y se va por arriba), tiene **menos poder calorífico por m³ que el propano** y **no tiñe nada de ningún color**: se detecta porque se le añade un **olor** (odorizante). El que se acumula en sótanos es el GLP. {#i26-gn}
 - El GLP pesa más que el aire: su **ventilación va en la parte inferior**. {#g-glpvent}
 - **Ventilación directa** con aparatos de circuito abierto: **aporta aire para la combustión y evacúa fugas**. {#g-vent}
 - **Odorizante** (THT): sirve para **detectar fugas por el olfato**. {#g-olor}
@@ -115,6 +117,7 @@ Cómo funciona una calefacción y qué le pasa cuando falla, el aire acondiciona
 - **Llave de usuario**: **corta una sola instalación individual**. {#n-llave}
 - **Baja presión**: **hasta 0,05 bar**. Media, hasta 4; alta, más de 4. {#n-baja}
 - **ITC-ICG 07**: instalaciones receptoras **de hasta 5 bar**. {#n-icg07}
+- **Modificación de una instalación receptora** (ITC-ICG 07): la empresa instaladora la comunica al suministrador. Es modificación **cualquier cambio de material o trazado en más de 1 metro, cualquier ampliación del consumo y la sustitución de aparatos por otros de características técnicas distintas**. Las tres. {#i26-modif}
 - **Proyecto obligatorio**: **individuales de más de 70 kW**; comunes y acometidas interiores de más de 2.000 kW. {#n-proy}
 - El proyecto es obligatorio también **siempre que la red suministre a más de 5 bar**, sea cual sea el uso y la potencia. {#n-proy5}
 - **Inspección periódica** de la instalación receptora conectada a la red: cada **5 años**; se encarga la distribuidora o una empresa instaladora habilitada. {#n-5a}
@@ -161,6 +164,7 @@ Cómo funciona una calefacción y qué le pasa cuando falla, el aire acondiciona
 - **BMS**: **supervisa y controla de forma centralizada** climatización, iluminación y demás. {#f-bms}
 - **Para gestionar la energía**: **facturas, curva de consumo cada 15 minutos y contador de energía térmica**. {#f-datos}
 - **PVPC**: tarifa eléctrica **regulada hasta 10 kW**. {#f-pvpc}
+- **Auditoría energética** (RD 56/2016, art. 2): **procedimiento sistemático para conocer el perfil de consumo de energía** de un edificio, instalación, proceso o servicio y **determinar y cuantificar las posibilidades de ahorro a un coste eficiente**. No confundir con el **contrato de rendimiento energético** (inversiones pagadas con el ahorro) ni con la **eficiencia energética** (relación entre lo que se produce y la energía gastada). {#i26-audit}
 
 ## Cálculos y fluidos
 - **1 kWh = 3,6 MJ**, unas 860 kcal. {#x-mj}

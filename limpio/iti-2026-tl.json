@@ -1,0 +1,870 @@
+{
+ "ex": "iti-2026-tl",
+ "op": "ITI",
+ "titulo": "Ingeniero Técnico Industrial · Turno libre (conv. 1689) · 1º ejercicio",
+ "fecha": "2026-03-17",
+ "plantilla": "definitiva",
+ "nota": "Mismo formato que la oposición de 2026. Plantilla definitiva (13 y 29 de abril de 2026): la 12 cambió de a) a d); anuladas la 34, la 38 y la 64, sustituidas por R1, R2 y R3.",
+ "preg": [
+  {
+   "n": "1",
+   "t": "Constitución",
+   "p": "¿Qué título de la Constitución española tiene como epígrafe «De la reforma constitucional»?",
+   "o": [
+    "El Título VIII",
+    "El Título IX",
+    "El Título X",
+    "Ninguna de las respuestas anteriores es correcta"
+   ],
+   "c": 2,
+   "e": "El Título X (arts. 166 a 169) es «De la reforma constitucional»."
+  },
+  {
+   "n": "2",
+   "t": "Igualdad y violencia de género",
+   "p": "La Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres, establece en su artículo 1 que dicha Ley se dicta en desarrollo:",
+   "o": [
+    "Del artículo 9.2 de la Constitución",
+    "Del artículo 103 de la Constitución",
+    "De los artículos 9.2 y 14 de la Constitución",
+    "Ninguna de las respuestas anteriores es correcta"
+   ],
+   "c": 2,
+   "e": "Art. 1.1: «en desarrollo de los artículos 9.2 y 14 de la Constitución»."
+  },
+  {
+   "n": "3",
+   "t": "Estatuto de Aragón",
+   "p": "El artículo 1.2 del Estatuto de Autonomía de Aragón dice que los poderes de la Comunidad Autónoma de Aragón emanan:",
+   "o": [
+    "De su historia e identidad propia",
+    "De sus instituciones tradicionales, el Derecho foral y su cultura",
+    "Las respuestas a) y b) son correctas",
+    "Del pueblo aragonés y de la Constitución"
+   ],
+   "c": 3,
+   "e": "Art. 1.2: los poderes de la Comunidad «emanan del pueblo aragonés y de la Constitución»."
+  },
+  {
+   "n": "4",
+   "t": "Estatuto de Aragón",
+   "p": "El Estatuto de Autonomía de Aragón, en su artículo 37, relativo a la elección de Diputados y Diputadas de las Cortes de Aragón, establece que la circunscripción electoral será:",
+   "o": [
+    "El municipio",
+    "La comarca",
+    "La provincia",
+    "La Comunidad Autónoma"
+   ],
+   "c": 2,
+   "e": "Art. 37.4: la circunscripción electoral es la provincia."
+  },
+  {
+   "n": "5",
+   "t": "Estatuto de Aragón",
+   "p": "De acuerdo con el artículo 72 del Estatuto de Autonomía de Aragón, en materia de aguas que discurran íntegramente por su territorio corresponde a la Comunidad Autónoma la competencia:",
+   "o": [
+    "Exclusiva",
+    "Compartida",
+    "Ejecutiva",
+    "Ninguna de las respuestas anteriores es correcta"
+   ],
+   "c": 0,
+   "e": "Art. 72.1: aguas que discurren íntegramente por Aragón, competencia exclusiva."
+  },
+  {
+   "n": "6",
+   "t": "Procedimiento administrativo",
+   "p": "De acuerdo con el artículo 88.6 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, la aceptación de informes o dictámenes:",
+   "o": [
+    "Servirá de motivación a la resolución",
+    "Servirá de motivación a la resolución cuando se incorporen al texto de la misma",
+    "No servirá de motivación a la resolución",
+    "Servirá de motivación a la resolución en los casos previstos en la Ley"
+   ],
+   "c": 1,
+   "e": "Art. 88.6: la aceptación de informes o dictámenes sirve de motivación «cuando se incorporen al texto de la misma»."
+  },
+  {
+   "n": "7",
+   "t": "Procedimiento administrativo",
+   "p": "De acuerdo con el artículo 83 de la Ley 39/2015, si se acuerda un período de información pública se determinará el plazo para formular alegaciones, que en ningún caso podrá ser inferior:",
+   "o": [
+    "A diez días",
+    "A quince días",
+    "A veinte días",
+    "A un mes"
+   ],
+   "c": 2,
+   "e": "Art. 83.2: el plazo de información pública no puede ser inferior a veinte días."
+  },
+  {
+   "n": "8",
+   "t": "Contratos del sector público",
+   "p": "Según el artículo 17 de la Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, los servicios que impliquen ejercicio de la autoridad inherente a los poderes públicos no podrán ser objeto:",
+   "o": [
+    "De un contrato de concesión de servicios",
+    "De un contrato de servicios",
+    "Las respuestas a) y b) son correctas",
+    "Ninguna de las respuestas anteriores es correcta"
+   ],
+   "c": 1,
+   "e": "El art. 17 define el contrato de servicios y dice que no pueden ser objeto de él los que impliquen ejercicio de autoridad."
+  },
+  {
+   "n": "9",
+   "t": "Régimen local",
+   "p": "De acuerdo con el artículo 82 de la Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local, las entidades locales tienen la prerrogativa de recuperar por sí mismas la posesión de sus bienes:",
+   "o": [
+    "En cualquier momento cuando se trate de bienes patrimoniales",
+    "En el plazo de un año cuando se trate de bienes de dominio público",
+    "Las respuestas a) y b) son correctas",
+    "Ninguna de las respuestas anteriores es correcta"
+   ],
+   "c": 3,
+   "e": "Art. 82.a): los de dominio público, en cualquier momento; los patrimoniales, en el plazo de un año. Las opciones lo dicen al revés."
+  },
+  {
+   "n": "10",
+   "t": "Régimen local",
+   "p": "De acuerdo con el artículo 85 de la Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local, las distintas formas previstas para el contrato de gestión de servicios públicos en la Ley de Contratos del Sector Público:",
+   "o": [
+    "Constituyen formas de gestión directa de los servicios públicos",
+    "Constituyen formas de gestión indirecta de los servicios públicos",
+    "Pueden constituir formas de gestión directa o de gestión indirecta de los servicios públicos",
+    "Ninguna de las respuestas anteriores es correcta"
+   ],
+   "c": 1,
+   "e": "Art. 85.2.B: la gestión indirecta se hace mediante las formas del contrato de gestión de servicios públicos (hoy, concesión de servicios)."
+  },
+  {
+   "n": "11",
+   "t": "Haciendas locales",
+   "p": "Según el artículo 2 del Real Decreto Legislativo 2/2004, de 5 de marzo (texto refundido de la Ley Reguladora de las Haciendas Locales), ¿qué recurso de las haciendas locales tiene naturaleza tributaria?",
+   "o": [
+    "Las contribuciones especiales",
+    "Las subvenciones",
+    "Los precios públicos",
+    "Las respuestas b) y c) son correctas"
+   ],
+   "c": 0,
+   "e": "Los tributos locales son tasas, contribuciones especiales e impuestos (art. 2.1.b)."
+  },
+  {
+   "n": "12",
+   "t": "Haciendas locales",
+   "p": "De acuerdo con los artículos 59 y 128 del Real Decreto Legislativo 2/2004 (Haciendas Locales), ¿cuál de los siguientes recursos es exclusivo de los municipios?",
+   "o": [
+    "Los impuestos",
+    "El IVA",
+    "Las respuestas a) y b) son correctas",
+    "Ninguna de las respuestas anteriores es correcta"
+   ],
+   "c": 3,
+   "e": "Ninguno es exclusivo municipal: también hay impuestos de otras administraciones (y el recargo provincial sobre el IAE), y el IVA es del Estado. La plantilla provisional daba la a); el tribunal la cambió a la d)."
+  },
+  {
+   "n": "13",
+   "t": "Haciendas locales",
+   "p": "De acuerdo con el artículo 164 del Real Decreto Legislativo 2/2004 (Haciendas Locales), en el presupuesto general de la entidad local se integrarán una serie de documentos. Entre ellos no se encuentra:",
+   "o": [
+    "El presupuesto de la propia entidad",
+    "Los presupuestos de los organismos autónomos dependientes de la entidad",
+    "Los presupuestos de las sociedades mercantiles cuyo capital social pertenezca íntegramente a la entidad",
+    "Los estados de previsión de gastos e ingresos de las sociedades mercantiles cuyo capital social pertenezca íntegramente a la entidad"
+   ],
+   "c": 2,
+   "e": "Art. 164.1: de las sociedades mercantiles 100 % locales se integran sus «estados de previsión de gastos e ingresos», no sus «presupuestos»."
+  },
+  {
+   "n": "14",
+   "t": "Protección de datos",
+   "p": "Señale la afirmación que no es correcta según el artículo 33 «Encargado del tratamiento» de la Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales:",
+   "o": [
+    "El acceso por parte de un encargado de tratamiento a los datos personales que resulten necesarios para la prestación de un servicio al responsable se considerará comunicación de datos en todos los casos",
+    "Tendrá la consideración de responsable del tratamiento quien figurando como encargado utilizase los datos para sus propias finalidades",
+    "El responsable del tratamiento determinará si, cuando finalice la prestación de los servicios del encargado, los datos personales deben ser destruidos, devueltos al responsable o entregados, en su caso, a un nuevo encargado",
+    "El encargado del tratamiento podrá conservar, debidamente bloqueados, los datos en tanto pudieran derivarse responsabilidades de su relación con el responsable del tratamiento"
+   ],
+   "c": 0,
+   "e": "Art. 33.1: ese acceso «no se considerará comunicación de datos». La a) dice lo contrario, así que es la incorrecta."
+  },
+  {
+   "n": "15",
+   "t": "Administración electrónica",
+   "p": "El Centro de Transferencia de Tecnología (CTT):",
+   "o": [
+    "Está a disposición de cualquier administración pública",
+    "Tiene como objetivo crear un repositorio común de software y de servicios para su reutilización en las Administraciones públicas",
+    "Tiene como objetivo crear una base de conocimiento común sobre las diversas soluciones técnicas en el ámbito de la Administración electrónica",
+    "Todas las anteriores son ciertas"
+   ],
+   "c": 3,
+   "e": "El CTT (art. 158 de la Ley 40/2015) cumple las tres cosas a la vez."
+  },
+  {
+   "n": "16",
+   "t": "Instalaciones térmicas (RITE)",
+   "p": "El artículo 41 «Carné profesional en instalaciones térmicas de edificios» del Real Decreto 1027/2007, de 20 de julio (RITE), establece que:",
+   "o": [
+    "El carné profesional es el documento mediante el cual la Administración reconoce a la persona física titular del mismo la capacidad técnica para desempeñar las actividades de instalación y mantenimiento de las instalaciones térmicas de edificios, no identificándolo ante terceros para ejercer su profesión en el ámbito de este RITE",
+    "El carné profesional es el documento mediante el cual la Administración no reconoce a la persona física titular del mismo la capacidad técnica para desempeñar las actividades de instalación y mantenimiento de las instalaciones térmicas de edificios",
+    "El carné profesional tendrá validez en toda España, según lo establecido en el artículo 13.3 de la Ley 21/1992, de 16 de julio, de Industria",
+    "Este carné profesional capacita, por sí solo, para la realización de dicha actividad"
+   ],
+   "c": 2,
+   "e": "El carné tiene validez en todo el territorio español (art. 13.3 de la Ley de Industria)."
+  },
+  {
+   "n": "17",
+   "t": "Eficiencia energética",
+   "p": "De acuerdo con el Real Decreto 56/2016, de 12 de febrero (auditorías energéticas y eficiencia energética), se define auditoría energética como:",
+   "o": [
+    "Todo acuerdo contractual entre el beneficiario y el proveedor de una medida de mejora de la eficiencia energética, verificada y supervisada durante la vigencia del contrato, en el que las inversiones en dicha medida se abonan como resultado de un nivel de mejora de la eficiencia energética acordado contractualmente o de otro criterio de rendimiento energético acordado",
+    "Todo procedimiento sistemático destinado a obtener conocimientos adecuados del perfil de consumo de energía existente de un edificio o grupo de edificios, de una instalación u operación industrial o comercial, o de un servicio privado o público, así como para determinar y cuantificar las posibilidades de ahorro de energía a un coste eficiente e informar al respecto",
+    "La relación entre la producción de un rendimiento, servicio, bien o energía y el gasto de energía",
+    "Ninguna de las anteriores es correcta"
+   ],
+   "c": 1,
+   "e": "Art. 2: auditoría energética es un procedimiento sistemático para conocer el perfil de consumo y cuantificar el ahorro posible a un coste eficiente."
+  },
+  {
+   "n": "18",
+   "t": "Protección de datos",
+   "p": "El artículo 2 de la Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales, establece que la ley orgánica no se aplica a:",
+   "o": [
+    "Los tratamientos excluidos del ámbito de aplicación del Reglamento general de protección de datos por su artículo 2.2, sin perjuicio de lo dispuesto en los apartados 3 y 4 de este artículo",
+    "Los tratamientos de datos de personas fallecidas, sin perjuicio de lo establecido en el artículo 3",
+    "Los tratamientos sometidos a la normativa sobre protección de materias clasificadas",
+    "Todas las anteriores son correctas"
+   ],
+   "c": 3,
+   "e": "Art. 2.2: quedan fuera los tres casos."
+  },
+  {
+   "n": "19",
+   "t": "Medio ambiente y residuos",
+   "p": "De acuerdo con la Ley 11/2014, de 4 de diciembre, de Prevención y Protección Ambiental de Aragón, se excluirán del sometimiento a la licencia ambiental de actividades clasificadas los siguientes supuestos:",
+   "o": [
+    "Las actividades que estén sujetas al otorgamiento de autorización ambiental integrada",
+    "Las actividades incluidas en el artículo 2 de la Ley 12/2012, de 26 de diciembre, de medidas urgentes de liberalización del comercio y de determinados servicios, que estarán sujetas al régimen establecido en la citada Ley 12/2012",
+    "a) y b) son correctas",
+    "Ninguna de las anteriores es correcta"
+   ],
+   "c": 2,
+   "e": "Quedan fuera de la licencia ambiental de actividades clasificadas las dos: las que tienen autorización ambiental integrada y las de la Ley 12/2012."
+  },
+  {
+   "n": "20",
+   "t": "Medio ambiente y residuos",
+   "p": "De acuerdo con la Ley 11/2014, de 4 de diciembre, de Prevención y Protección Ambiental de Aragón, deberán someterse a una evaluación de impacto ambiental ordinaria los siguientes proyectos que se pretendan llevar a cabo en Aragón:",
+   "o": [
+    "Los comprendidos en el anexo I",
+    "Los comprendidos en el anexo II",
+    "Los proyectos no incluidos ni en el anexo I ni en el anexo II que puedan afectar de forma apreciable, directa o indirectamente, a Espacios Protegidos de la Red Natura 2000",
+    "Los proyectos del anexo I que sirven, exclusiva o principalmente, para desarrollar o ensayar nuevos métodos o productos, siempre que la duración del proyecto no sea superior a dos años"
+   ],
+   "c": 0,
+   "e": "Art. 23.1: van a evaluación ordinaria los proyectos del anexo I."
+  },
+  {
+   "n": "21",
+   "t": "Medio ambiente y residuos",
+   "p": "De acuerdo con la Ley 11/2014, de 4 de diciembre, de Prevención y Protección Ambiental de Aragón, el contenido mínimo de la Autorización Ambiental Integrada no incluirá:",
+   "o": [
+    "Las prescripciones que garanticen, en su caso, la protección del suelo y de las aguas subterráneas",
+    "Los procedimientos y métodos que se vayan a emplear para la gestión de los residuos generados por la instalación, teniendo en cuenta la jerarquía de gestión que establece la legislación básica en materia de residuos",
+    "Las condiciones en que debe llevarse a cabo el cierre de la instalación",
+    "La motivación de la aplicación del procedimiento simplificado"
+   ],
+   "c": 3,
+   "e": "La motivación del procedimiento simplificado es cosa de la evaluación de impacto ambiental, no de la autorización ambiental integrada."
+  },
+  {
+   "n": "22",
+   "t": "Urbanismo",
+   "p": "De acuerdo con el artículo 226 del Decreto Legislativo 1/2014, de 8 de julio (texto refundido de la Ley de Urbanismo de Aragón), están sujetos a licencia los siguientes actos:",
+   "o": [
+    "Movimientos de tierra, explanaciones, parcelaciones, segregaciones o actos de división de fincas en cualquier clase de suelo cuando no formen parte de un proyecto de reparcelación",
+    "Renovación de instalaciones en las construcciones",
+    "Primera ocupación de las edificaciones de nueva planta y de las casas prefabricadas",
+    "Instalación de puntos de recarga de vehículos eléctricos en edificios de uso colectivo"
+   ],
+   "c": 0,
+   "e": "Es literal del art. 226.1.a."
+  },
+  {
+   "n": "23",
+   "t": "Urbanismo",
+   "p": "De acuerdo con el artículo 227 del Decreto Legislativo 1/2014 (Ley de Urbanismo de Aragón), están sujetos a declaración responsable en materia de urbanismo los siguientes actos:",
+   "o": [
+    "Obras de todo tipo en edificaciones protegidas por sus valores culturales o paisajísticos en cuanto afecten a los elementos objeto de protección",
+    "Instalaciones de aprovechamiento de energía solar mediante paneles fotovoltaicos destinadas a autoconsumo sobre cubierta y edificaciones y pérgolas de aparcamientos de vehículos, cuando las instalaciones no superen un metro y medio de altura desde el plano de la cubierta, o, en el caso de cubierta inclinada, cuando los paneles se coloquen pegados a la cubierta en paralelo o no superando el metro de altura, excepto en edificios protegidos por razones patrimoniales u otras que requieran informes sectoriales específicos",
+    "Talas de masas arbóreas o de vegetación arbustiva que afecten a espacios de alto valor paisajístico o a paisajes protegidos",
+    "Ubicación de casas prefabricadas e instalaciones similares, ya sean provisionales o permanentes"
+   ],
+   "c": 1,
+   "e": "La fotovoltaica de autoconsumo en cubierta, dentro de esas alturas, va por declaración responsable (art. 227)."
+  },
+  {
+   "n": "24",
+   "t": "Urbanismo",
+   "p": "El apartado 2 del artículo 3 del Real Decreto Legislativo 7/2015, de 30 de octubre (texto refundido de la Ley de Suelo y Rehabilitación Urbana), establece que, en virtud del principio de desarrollo sostenible, las políticas de suelo deben contribuir en particular a:",
+   "o": [
+    "La prevención y minimización, en la mayor medida posible, de la contaminación del aire, el agua y el subsuelo",
+    "La prevención y minimización, en la mayor medida posible, de la contaminación del agua, el suelo y el subsuelo",
+    "La prevención y minimización, en la mayor medida posible, de la contaminación del aire, el agua, el suelo y el subsuelo",
+    "La prevención y minimización, en la mayor medida posible, de la contaminación del suelo y el subsuelo"
+   ],
+   "c": 2,
+   "e": "Art. 3.2.c: «del aire, el agua, el suelo y el subsuelo». Son cuatro."
+  },
+  {
+   "n": "25",
+   "t": "Urbanismo",
+   "p": "De acuerdo con el Decreto Legislativo 1/2014 (Ley de Urbanismo de Aragón), corresponde al plan general la clasificación de todo el suelo del término municipal, incluido el destinado a sistemas generales, en las siguientes clases y categorías:",
+   "o": [
+    "Suelo urbano, consolidado o no consolidado",
+    "Suelo urbanizable, delimitado o no delimitado",
+    "Suelo no urbanizable, especial o genérico",
+    "Todas las anteriores son correctas"
+   ],
+   "c": 3,
+   "e": "El plan general clasifica en las tres clases, cada una con sus dos categorías."
+  },
+  {
+   "n": "26",
+   "t": "Urbanismo",
+   "p": "El artículo 52 del Decreto Legislativo 1/2014 (Ley de Urbanismo de Aragón) establece que los planes parciales contendrán, además de las determinaciones establecidas en el artículo 42.1, las siguientes:",
+   "o": [
+    "La evaluación económica de la implantación de los servicios y la ejecución de las obras de urbanización y, en su caso, de las dotaciones",
+    "Los sistemas generales incluidos o adscritos",
+    "a) y b) son correctas",
+    "Ninguna de las anteriores es correcta"
+   ],
+   "c": 2,
+   "e": "El art. 52 incluye las dos determinaciones."
+  },
+  {
+   "n": "27",
+   "t": "Urbanismo",
+   "p": "De acuerdo con el artículo 55 del Decreto Legislativo 1/2014 (Ley de Urbanismo de Aragón), las determinaciones de los planes parciales se desarrollarán en los siguientes documentos:",
+   "o": [
+    "Memoria",
+    "Normas urbanísticas",
+    "Evaluación de los costes de urbanización y de implantación de servicios, analizando de manera detallada el impacto de la actuación en las Haciendas Públicas afectadas por la implantación y mantenimiento de las infraestructuras necesarias o la puesta en marcha y la prestación de los servicios resultantes, así como la suficiencia y adecuación del suelo destinado a usos productivos y residenciales",
+    "Todas las anteriores son correctas"
+   ],
+   "c": 3,
+   "e": "El art. 55 recoge los tres documentos (más los planos)."
+  },
+  {
+   "n": "28",
+   "t": "Actividades y espectáculos",
+   "p": "De acuerdo con la Ordenanza Municipal de Distancias Mínimas y Zonas Saturadas para actividades reguladas en la Ley 11/2005 de Espectáculos Públicos de Aragón, las distancias mínimas entre dos establecimientos, uno del epígrafe III.1 (bares, cafeterías) y otro del epígrafe III.7 (restaurante), son:",
+   "o": [
+    "150 m, siempre",
+    "150 m, si el restaurante dispone de equipo de música independientemente de la presión sonora del equipo",
+    "No existen distancias mínimas entre estos establecimientos, siempre que el restaurante, en caso de disponer de equipo de música, este sea hasta 75 dB(A)",
+    "Ninguna de las respuestas anteriores es correcta"
+   ],
+   "c": 2,
+   "e": "Entre cafetería y restaurante sin música, o con música de hasta 75 dB(A), no hay distancia mínima."
+  },
+  {
+   "n": "29",
+   "t": "CTE · Agua y saneamiento",
+   "p": "De acuerdo con el CTE, HS 4 Suministro de Agua, en una tubería ascendente o montante se podrán instalar los siguientes elementos, ordenados según el sentido de circulación del agua:",
+   "o": [
+    "Llave de corte, válvula de retención, llave de paso con grifo o tapón de vaciado",
+    "Válvula de retención, llave de corte, llave de paso con grifo o tapón de vaciado",
+    "Llave de corte, llave de paso con grifo o tapón de vaciado, válvula de retención",
+    "Llave de paso con grifo o tapón de vaciado, contador y válvula de retención"
+   ],
+   "c": 1,
+   "e": "HS 4: en la base de la ascendente, primero la válvula de retención, luego la llave de corte y luego la llave de paso con grifo o tapón de vaciado."
+  },
+  {
+   "n": "30",
+   "t": "CTE · Agua y saneamiento",
+   "p": "De acuerdo con el CTE, HS 4 Suministro de Agua, en una red con contadores divisionarios:",
+   "o": [
+    "Antes de cada contador se dispondrá una llave de corte y una válvula de retención",
+    "Después de cada contador se dispondrá una llave de corte y una válvula de retención",
+    "Antes de cada contador se dispondrá una llave de corte; después de cada contador, una válvula de retención",
+    "Ninguna de las anteriores es correcta"
+   ],
+   "c": 2,
+   "e": "HS 4: antes de cada contador divisionario, una llave de corte; después, una válvula de retención."
+  },
+  {
+   "n": "31",
+   "t": "Agua",
+   "p": "De acuerdo con el Real Decreto 140/2003, de 7 de febrero (criterios sanitarios de la calidad del agua de consumo humano), se establecen las siguientes responsabilidades de los municipios:",
+   "o": [
+    "Los municipios son responsables de asegurar que el agua suministrada a través de cualquier red de distribución, cisterna o depósito móvil en su ámbito territorial sea apta para el consumo en el punto de entrega al consumidor",
+    "Los municipios en ningún caso velarán por el cumplimiento de las obligaciones de los titulares de los establecimientos que desarrollen actividades comerciales o públicas en relación con lo que señala esta disposición",
+    "Corresponde a los propietarios el autocontrol de la calidad y el control en grifo del agua que consume en su domicilio",
+    "Todas las anteriores son correctas"
+   ],
+   "c": 0,
+   "e": "Art. 4: el municipio asegura que el agua de cualquier red, cisterna o depósito móvil de su territorio sea apta en el punto de entrega.",
+   "aviso": "El RD 140/2003 lo sustituyó el RD 3/2023, de 10 de enero. La idea, que el municipio asegura que el agua sea apta en el punto de entrega, se mantiene."
+  },
+  {
+   "n": "32",
+   "t": "CTE · Agua y saneamiento",
+   "p": "De acuerdo con el Documento Básico HS Salubridad, sección HS 4 Suministro de Agua, del vigente CTE, una instalación de suministro de agua dispondrá de sistemas antirretorno para evitar la inversión del flujo en los siguientes puntos:",
+   "o": [
+    "Antes de los contadores",
+    "Después del equipo de tratamiento de agua",
+    "En la parte superior de los ascendentes",
+    "Antes de los aparatos de refrigeración o climatización"
+   ],
+   "c": 3,
+   "e": "HS 4, apartado 2.1.2: antirretorno antes de los aparatos de refrigeración o climatización (entre otros puntos)."
+  },
+  {
+   "n": "33",
+   "t": "Medio ambiente y residuos",
+   "p": "De acuerdo con la ordenanza municipal de limpieza viaria y gestión de residuos domésticos del municipio de Zaragoza, se considera obligación de los usuarios del servicio:",
+   "o": [
+    "Ante la presencia de un contenedor lleno, deberán abstenerse de efectuar los depósitos de residuos en ese contenedor concreto o en la vía pública, debiéndose en tal caso llevar a otros contenedores de la fracción correspondiente",
+    "Solo en el caso de la presencia de un contenedor lleno, se permite efectuar los depósitos de residuos junto a ese contenedor concreto o en la vía pública, para que pueda ser gestionado por la recogida",
+    "Ante la presencia de un contenedor lleno de una fracción determinada (papel y cartón, envases ligeros…), se deberán efectuar los depósitos de los residuos en el contenedor correspondiente a resto",
+    "Ninguna de las anteriores es correcta"
+   ],
+   "c": 0,
+   "e": "Con el contenedor lleno no se deja nada ahí ni en la calle: se lleva a otro contenedor de la misma fracción."
+  },
+  {
+   "n": "35",
+   "t": "Agua",
+   "p": "Según el Reglamento Municipal de Prestación del Servicio de Saneamiento y Depuración de Aguas de la ciudad de Zaragoza, ¿cuál de las siguientes es una competencia del Ayuntamiento en relación con el servicio?",
+   "o": [
+    "Autorizar los vertidos a cauces públicos interurbanos",
+    "Establecer, regular y controlar las condiciones de los vertidos a la red municipal de saneamiento",
+    "Gestionar las cuencas hidrográficas del Ebro",
+    "Aprobar la planificación hidrológica estatal"
+   ],
+   "c": 1,
+   "e": "Al Ayuntamiento le toca la red municipal de saneamiento y lo que se vierte a ella."
+  },
+  {
+   "n": "36",
+   "t": "Iluminación",
+   "p": "De acuerdo con las Normas Técnicas Municipales para Instalaciones de Alumbrado Público del Ayuntamiento de Zaragoza, las instalaciones de alumbrado ejecutadas cuya conservación y mantenimiento no corresponda al Ayuntamiento deberán cumplir:",
+   "o": [
+    "Estrictamente lo preceptuado en las citadas normas, ya que es Alumbrado Público en todo caso",
+    "Unos criterios mínimos de calidad, seguridad y homologación, no debiendo informarse por el Servicio de Alumbrado Público del Ayuntamiento",
+    "Unos criterios mínimos de calidad, seguridad y homologación, debiendo informarse por el Servicio de Alumbrado Público del Ayuntamiento",
+    "Exclusivamente con el reglamento electrotécnico de baja tensión y la ITC-BT-09 (instalaciones de alumbrado exterior)"
+   ],
+   "c": 2,
+   "e": "Cumplen unos criterios mínimos y además las informa el Servicio de Alumbrado Público."
+  },
+  {
+   "n": "37",
+   "t": "Iluminación",
+   "p": "De acuerdo con las Normas Técnicas Municipales para Instalaciones de Alumbrado Público del Ayuntamiento de Zaragoza, los cruces de las canalizaciones de alumbrado público con las canalizaciones de gas o telefonía se resolverán mediante la disposición de 2 tubos de PVC-U liso, tipo PN6, de 110 mm de diámetro, hormigonados en una longitud:",
+   "o": [
+    "Como mínimo, de 50 cm a cada lado de la canalización existente",
+    "Como mínimo, de 70 cm a cada lado de la canalización existente",
+    "Como mínimo, de 100 cm a cada lado de la canalización existente",
+    "Como mínimo, de 120 cm a cada lado de la canalización existente"
+   ],
+   "c": 2,
+   "e": "Las normas municipales piden hormigonar al menos 100 cm a cada lado."
+  },
+  {
+   "n": "39",
+   "t": "Medio ambiente y residuos",
+   "p": "La Ordenanza para la protección contra Ruidos y Vibraciones en el término municipal de Zaragoza establece que los trabajos con empleo de maquinaria en vía pública que produzcan ruidos no podrán realizarse en horario:",
+   "o": [
+    "Entre las 22:00 h y las 8:00 h, excepto autorizaciones expresas",
+    "Entre las 20:00 h y las 8:00 h, excepto autorizaciones expresas",
+    "Entre las 22:00 h y las 8:00 h, sin excepciones",
+    "Entre las 20:00 h y las 8:00 h, sin excepciones"
+   ],
+   "c": 0,
+   "e": "De 22:00 a 8:00 no, salvo autorización expresa."
+  },
+  {
+   "n": "40",
+   "t": "Actividades y espectáculos",
+   "p": "¿Cuál de las siguientes afirmaciones es correcta según la normativa sobre espectáculos públicos y actividades recreativas en Zaragoza, para la instalación de una carpa en vía pública para una barra de bar?",
+   "o": [
+    "Los espectáculos públicos pueden celebrarse sin licencia municipal si duran menos de 24 horas",
+    "Es obligatorio disponer de la correspondiente licencia o autorización municipal antes de iniciar la actividad",
+    "No es necesario disponer de autorización municipal si es en una vía pública",
+    "Las actividades recreativas no están sujetas a autorización municipal al ser de aplicación la normativa del Gobierno de Aragón"
+   ],
+   "c": 1,
+   "e": "Hace falta licencia o autorización municipal antes de empezar."
+  },
+  {
+   "n": "41",
+   "t": "Protección contra incendios",
+   "p": "Según el DB SI del Código Técnico de la Edificación, en uso residencial vivienda, se exigirá una resistencia al fuego EI 120:",
+   "o": [
+    "Siempre",
+    "Cuando la altura de evacuación sea superior a 28 metros",
+    "Cuando la altura de evacuación sea superior a 10 metros",
+    "Cuando la altura de evacuación sea superior a 15 metros"
+   ],
+   "c": 1,
+   "e": "DB-SI 1, tabla 1.2: en vivienda, EI 120 cuando la altura de evacuación pasa de 28 m (y en sótano)."
+  },
+  {
+   "n": "42",
+   "t": "Protección contra incendios",
+   "p": "De acuerdo con el Reglamento de seguridad contra incendios en los establecimientos industriales (RSCIEI), el establecimiento que ocupa totalmente un edificio, con estructura portante y cerramiento independiente, que es adyacente a otro u otros edificios de otro establecimiento, o bien está a una distancia de separación igual o inferior a tres metros de otro u otros edificios de otro establecimiento, ya sean estos de uso industrial o de otros usos, es un establecimiento:",
+   "o": [
+    "Tipo AV",
+    "Tipo AH",
+    "Tipo B",
+    "Tipo D"
+   ],
+   "c": 2,
+   "e": "Tipo B: ocupa entero un edificio adosado o a 3 m o menos de otros."
+  },
+  {
+   "n": "43",
+   "t": "Protección contra incendios",
+   "p": "A efectos de la Ordenanza Municipal de Protección contra Incendios de Zaragoza (OMCIZ), se considera que un edificio es de gran altura cuando su altura de evacuación supera los:",
+   "o": [
+    "20 metros",
+    "50 metros",
+    "40 metros",
+    "30 metros"
+   ],
+   "c": 1,
+   "e": "OMCIZ, anexo III: gran altura es más de 50 m de altura de evacuación."
+  },
+  {
+   "n": "44",
+   "t": "Protección contra incendios",
+   "p": "Según el Reglamento de instalaciones de protección contra incendios, las bocas de incendio equipadas (BIE) se situarán siempre a una distancia máxima de… (señale la respuesta correcta) medida sobre un recorrido de evacuación, sin que constituyan obstáculo para su utilización, salvo en los casos donde ya exista otra BIE situada en otra salida de dicho sector y esta cubra toda la superficie a proteger, o salvo que la legislación específica disponga otra cosa:",
+   "o": [
+    "5 metros",
+    "10 metros",
+    "25 metros",
+    "1 metro"
+   ],
+   "c": 0,
+   "e": "RIPCI, anexo I: las BIE, a 5 m como máximo de las salidas del sector."
+  },
+  {
+   "n": "45",
+   "t": "Protección civil y emergencias",
+   "p": "Los planes de autoprotección contemplados en el Real Decreto 393/2007, de 23 de marzo (Norma Básica de Autoprotección), se revisarán, al menos, con una periodicidad:",
+   "o": [
+    "No superior a tres años",
+    "No superior a cuatro años",
+    "No superior a cinco años",
+    "No superior a 1 año"
+   ],
+   "c": 0,
+   "e": "RD 393/2007: revisión cada tres años como máximo.",
+   "aviso": "Hoy sería la c): desde el 10-10-2026 se aplica la Directriz Básica de autoprotección (Orden INT/1068/2026), que pide revisar el plan cada cinco años como máximo. La pregunta cita el RD 393/2007, por eso vale la a)."
+  },
+  {
+   "n": "46",
+   "t": "Tráfico",
+   "p": "Según la Ordenanza de Movilidad Urbana de Zaragoza, en ausencia de señalización o delimitación específica, el estacionamiento de los vehículos se deberá realizar:",
+   "o": [
+    "En batería",
+    "En espiga",
+    "En cordón",
+    "Todas las respuestas anteriores son falsas"
+   ],
+   "c": 2,
+   "e": "Sin señales, se aparca en cordón."
+  },
+  {
+   "n": "47",
+   "t": "Tráfico",
+   "p": "En lo referente a la regulación semafórica, a una fracción del ciclo durante la cual se efectúan simultáneamente varios movimientos, o bien uno solo, se le denomina:",
+   "o": [
+    "Fase",
+    "Ciclo",
+    "Nivel de servicio",
+    "Intervalo"
+   ],
+   "c": 0,
+   "e": "La fase es la parte del ciclo en que se permiten uno o varios movimientos a la vez."
+  },
+  {
+   "n": "48",
+   "t": "Tráfico",
+   "p": "Las señales verticales de prohibición son:",
+   "o": [
+    "Señales de advertencia de peligro",
+    "Señales de indicación",
+    "Señales de reglamentación",
+    "Todas las respuestas anteriores son falsas"
+   ],
+   "c": 2,
+   "e": "Las de prohibición (y las de obligación) son señales de reglamentación."
+  },
+  {
+   "n": "49",
+   "t": "Ascensores",
+   "p": "Según la ITC AEM 1 «Ascensores», ¿cada cuánto se deben realizar, como mínimo, las inspecciones periódicas en ascensores instalados en edificios de uso industrial o en lugares de pública concurrencia?",
+   "o": [
+    "Cada 6 meses",
+    "Cada 10 años",
+    "Cada 4 años",
+    "Cada 2 años"
+   ],
+   "c": 3,
+   "e": "ITC AEM 1, art. 11.4: cada 2 años en edificios industriales y de pública concurrencia."
+  },
+  {
+   "n": "50",
+   "t": "Instalaciones térmicas (RITE)",
+   "p": "Según el RITE, las instalaciones térmicas incluidas en su ámbito de aplicación deben ejecutarse sobre la base de una documentación técnica que, en función de su importancia, debe adoptar una de las siguientes modalidades (indicar la correcta):",
+   "o": [
+    "Cuando la potencia térmica nominal a instalar en generación de calor o frío sea mayor que 150 kW se requerirá la realización de un proyecto, redactado por técnico competente",
+    "Cuando la potencia térmica nominal a instalar en generación de calor o frío sea mayor o igual que 5 kW y menor o igual que 70 kW, el proyecto podrá ser sustituido por una memoria técnica",
+    "Si la potencia térmica es menor de 15 kW será necesario proyecto redactado por instalador",
+    "Todas las respuestas son falsas"
+   ],
+   "c": 1,
+   "e": "RITE, art. 15: de 5 a 70 kW basta la memoria técnica; por encima de 70 kW, proyecto."
+  },
+  {
+   "n": "51",
+   "t": "Alta tensión",
+   "p": "Según el artículo 21 del Reglamento de líneas eléctricas de alta tensión (ITC-LAT), las inspecciones periódicas de las líneas podrán sustituirse por revisiones o verificaciones que realicen técnicos titulados competentes, para líneas de tensión nominal:",
+   "o": [
+    "No superior a 30 kV",
+    "No superior a 40 kV",
+    "No superior a 50 kV",
+    "No superior a 60 kV"
+   ],
+   "c": 0,
+   "e": "Art. 21: en líneas de hasta 30 kV la inspección puede sustituirse por la revisión de un técnico titulado."
+  },
+  {
+   "n": "52",
+   "t": "Alta tensión",
+   "p": "En un centro de transformación, en relación con la seguridad, se efectuarán inspecciones periódicas de la instalación por organismos de control autorizados cada:",
+   "o": [
+    "Año",
+    "Dos años",
+    "Tres años",
+    "Cuatro años"
+   ],
+   "c": 2,
+   "e": "ITC-RAT 23: inspección por un organismo de control al menos cada tres años."
+  },
+  {
+   "n": "53",
+   "t": "Electricidad (REBT)",
+   "p": "Según el Reglamento Electrotécnico de Baja Tensión, se puede disponer de más de una acometida por edificio cuando:",
+   "o": [
+    "Sean necesarios suministros complementarios fijados en el R.E. de B.T.",
+    "La potencia necesaria sea superior a 100 kW",
+    "La caída de tensión sea elevada",
+    "Siempre que el suministro sea trifásico"
+   ],
+   "c": 0,
+   "e": "ITC-BT-11: por regla general una acometida por edificio; puede haber más si hacen falta suministros complementarios."
+  },
+  {
+   "n": "54",
+   "t": "Electricidad (REBT)",
+   "p": "Con respecto a las redes subterráneas de distribución, a efectos de determinar la intensidad máxima admisible, el Reglamento Electrotécnico de BT, en conductores directamente enterrados en zanja, considera unas condiciones tipo en las que se tienen en cuenta algunas de las siguientes variables:",
+   "o": [
+    "La tensión del suministro",
+    "La profundidad del terreno, resistividad térmica del terreno y temperatura del terreno",
+    "La potencia del suministro",
+    "Ninguna de las afirmaciones anteriores es correcta"
+   ],
+   "c": 1,
+   "e": "Las condiciones tipo son profundidad (0,70 m), resistividad térmica y temperatura del terreno (25 °C)."
+  },
+  {
+   "n": "55",
+   "t": "Electricidad (REBT)",
+   "p": "Según la ITC-BT-14, Instalaciones de enlace. Línea general de alimentación, los cables a utilizar serán:",
+   "o": [
+    "De sección mínima 10 mm² si son de aluminio",
+    "De cobre o aluminio, unipolares y aislados, siendo su tensión asignada 0,6/1 kV",
+    "Siempre serán de cobre",
+    "Las tres afirmaciones anteriores son válidas"
+   ],
+   "c": 1,
+   "e": "ITC-BT-14: cables de cobre o aluminio, unipolares y aislados, de 0,6/1 kV."
+  },
+  {
+   "n": "56",
+   "t": "Electricidad (REBT)",
+   "p": "En la instalación eléctrica destinada a un alumbrado de emergencia con batería centralizada, ¿qué es lo más importante que deben cumplir los conductores eléctricos?",
+   "o": [
+    "Los conductores serán de tensión asignada 0,6/1 kV y de emisión de humos y opacidad reducida",
+    "Los conductores serán de tensión asignada 0,6/1 kV y cero halógenos",
+    "Los conductores serán conformes a la norma UNE-EN 50200 y de emisión de humos y opacidad reducida",
+    "Ninguna de las respuestas anteriores es válida"
+   ],
+   "c": 2,
+   "e": "Con fuente centralizada, los cables tienen que resistir el fuego (UNE-EN 50200) para seguir funcionando durante el incendio."
+  },
+  {
+   "n": "57",
+   "t": "Electricidad (REBT)",
+   "p": "Las medidas de rigidez dieléctrica que se realizan en las instalaciones eléctricas de las viviendas se efectúan con:",
+   "o": [
+    "Tensión de ensayo con mínimo de 1.000 V a frecuencia industrial",
+    "Tensión de ensayo con mínimo de 15.000 V a frecuencia industrial",
+    "Tensión de ensayo con mínimo de 1.500 V a frecuencia industrial",
+    "Ninguna de las respuestas anteriores es válida"
+   ],
+   "c": 2,
+   "e": "ITC-BT-19: 2U + 1.000 V a frecuencia industrial, con un mínimo de 1.500 V."
+  },
+  {
+   "n": "58",
+   "t": "Electricidad (REBT)",
+   "p": "En las instalaciones temporales de obras, según el RE de Baja Tensión, se debe cumplir:",
+   "o": [
+    "La aparamenta y los elementos que estén a la intemperie serán IP45",
+    "Cada base o grupo de bases de tomas de corriente deben estar protegidas por dispositivos diferenciales de corriente residual como máximo de 30 mA",
+    "En la alimentación a cada aparato debe existir medios de corte omnipolar en carga",
+    "Las tres afirmaciones anteriores son válidas"
+   ],
+   "c": 3,
+   "e": "ITC-BT-33 pide las tres cosas."
+  },
+  {
+   "n": "59",
+   "t": "Gas",
+   "p": "Las instalaciones de calderas a gas para calefacción o ACS con potencia útil superior a 70 kW se realizarán, en cuanto a los requisitos de seguridad de los locales, de acuerdo con la ITC-ICG 07 y otras normas como:",
+   "o": [
+    "Norma UNE 1000",
+    "Norma UNE 60601",
+    "Norma UNE 2000",
+    "No hay norma UNE para este caso"
+   ],
+   "c": 1,
+   "e": "Las salas de calderas de gas de más de 70 kW siguen la UNE 60601."
+  },
+  {
+   "n": "60",
+   "t": "Gas",
+   "p": "Según la ITC-ICG 07 (instalaciones receptoras de combustibles gaseosos), la empresa instaladora que realice modificaciones de las instalaciones receptoras deberá comunicarlo al suministrador, entendiendo por modificación cualquier:",
+   "o": [
+    "Cambio de material o trazado en una longitud superior a 1 metro",
+    "Ampliación del consumo",
+    "Sustitución de aparatos por otros de diferentes características técnicas",
+    "Las tres afirmaciones anteriores son correctas"
+   ],
+   "c": 3,
+   "e": "La ITC-ICG 07 cuenta como modificación las tres cosas."
+  },
+  {
+   "n": "61",
+   "t": "Gas",
+   "p": "Desde el punto de vista de la seguridad, ¿qué afirmación es más apropiada respecto a los gases combustibles?",
+   "o": [
+    "El gas natural tiene mayor poder calorífico que el propano y por eso es más peligroso",
+    "El gas natural deja coloreada de color azul la zona en donde se producen fugas",
+    "El gas natural es más pesado que el propano y, por tanto, se puede acumular en sótanos",
+    "Ninguna de las afirmaciones anteriores es correcta"
+   ],
+   "c": 3,
+   "e": "Las tres son falsas: el gas natural tiene menos poder calorífico por m³ que el propano, no colorea nada y es más ligero que el aire."
+  },
+  {
+   "n": "62",
+   "t": "Iluminación",
+   "p": "Se está diseñando una instalación de alumbrado para un aula y un despacho y se piensa utilizar ciertos valores de temperatura de color (Tc) e índice de reproducción cromática (IRC o Ra). ¿Cuál de las siguientes opciones sería más recomendable si consideramos que el índice de deslumbramiento unificado (UGR) es de 19?",
+   "o": [
+    "Tc = 7.000 K e IRC = 85",
+    "Tc = 4.000 K e IRC = 85",
+    "Tc = 7.000 K e IRC = 60",
+    "Cualquiera de los tres anteriores si el UGR = 19"
+   ],
+   "c": 1,
+   "e": "Aulas y despachos: luz neutra (unos 4.000 K) e IRC de 80 o más."
+  },
+  {
+   "n": "63",
+   "t": "Electricidad (tarifas)",
+   "p": "Las tarifas de acceso para los suministros eléctricos efectuados a tensión inferior a 1 kV son las siguientes:",
+   "o": [
+    "3.0A",
+    "2.0TD y 6.1TD",
+    "2.0A y 3.0A",
+    "2.0TD y 3.0TD"
+   ],
+   "c": 3,
+   "e": "Desde la Circular 3/2020 de la CNMC, en baja tensión hay dos peajes: 2.0TD (hasta 15 kW) y 3.0TD (más de 15 kW)."
+  },
+  {
+   "n": "R1",
+   "t": "Urbanismo",
+   "p": "Señale la respuesta incorrecta, de acuerdo con el artículo 61 del Decreto Legislativo 1/2014 (Ley de Urbanismo de Aragón):",
+   "o": [
+    "Podrán formularse planes especiales, con carácter independiente o en desarrollo de directrices de ordenación territorial y del plan general de ordenación urbana, de conformidad con lo establecido en este capítulo",
+    "Los planes especiales contendrán las determinaciones necesarias para el desarrollo de las correspondientes directrices o plan general y, en su defecto, las propias de su naturaleza y finalidad, debidamente justificadas y desarrolladas en la memoria, planos, catálogos, ordenanzas, plan de etapas y evaluación de costes",
+    "En todo caso los planes especiales podrán sustituir al plan general en su función de instrumento de ordenación integral del territorio, por lo que podrán clasificar suelo, sin perjuicio de las limitaciones de uso que puedan establecer",
+    "Los planes especiales desarrollan y complementan las determinaciones del plan general de ordenación urbana y, salvo expresa previsión en contrario en este, podrán modificar su ordenación pormenorizada de acuerdo con los criterios y directrices en él previstos, sin alterar en modo alguno la ordenación estructural"
+   ],
+   "c": 2,
+   "e": "Es al revés: los planes especiales en ningún caso pueden sustituir al plan general ni clasificar suelo."
+  },
+  {
+   "n": "R2",
+   "t": "Actividades y espectáculos",
+   "p": "De acuerdo con la Ordenanza Municipal de Distancias Mínimas y Zonas Saturadas de Zaragoza, la medición de distancias se efectuará siempre:",
+   "o": [
+    "Por el vial o camino vial más corto",
+    "Por la línea recta más corta por calles, calzadas y plazas, en ningún caso por jardines, que constituyen una barrera adicional",
+    "Por viales y caminos, incluso zonas de uso privado siempre que estén sin edificar y sin vallar, permitiendo el acceso",
+    "Por el vial o camino más corto siempre desde la entrada principal"
+   ],
+   "c": 0,
+   "e": "La ordenanza mide siempre por el vial o camino vial más corto."
+  },
+  {
+   "n": "R3",
+   "t": "Urbanismo",
+   "p": "Los proyectos de urbanización, tal como establece el artículo 137 del Decreto Legislativo 1/2014 (Ley de Urbanismo de Aragón):",
+   "o": [
+    "Comprenderán una memoria descriptiva de las características de las obras, planos de situación y proyecto, cuadros de precios, presupuesto y pliego de condiciones de las obras y los servicios",
+    "Comprenderán una memoria descriptiva de las características de las obras, planos de situación, proyecto y detalle, cuadros de precios, presupuesto y pliego de condiciones de las obras y los servicios",
+    "Comprenderán una memoria descriptiva de las características de las obras, planos de situación, proyecto y detalle, presupuesto y pliego de condiciones de las obras y los servicios",
+    "Comprenderán una memoria descriptiva de las características de las obras, planos de situación, proyecto y detalle, cuadros de precios, presupuesto y pliego de condiciones de las obras, pero no de los servicios"
+   ],
+   "c": 1,
+   "e": "Art. 137: memoria, planos de situación, proyecto y detalle, cuadros de precios, presupuesto y pliego de condiciones de las obras y los servicios."
+  },
+  {
+   "n": "R4",
+   "t": "Constitución",
+   "p": "De acuerdo con el artículo 137 de la Constitución española, el Estado se organiza territorialmente:",
+   "o": [
+    "En municipios, provincias e islas",
+    "En Comunidades Autónomas",
+    "En municipios, provincias y Comunidades Autónomas",
+    "En municipios y provincias"
+   ],
+   "c": 2,
+   "e": "Art. 137: en municipios, provincias y las Comunidades Autónomas que se constituyan."
+  },
+  {
+   "n": "R5",
+   "t": "Estatuto de Aragón",
+   "p": "El artículo 1.1 del Estatuto de Autonomía de Aragón califica a Aragón como:",
+   "o": [
+    "Región",
+    "Nacionalidad",
+    "Nacionalidad histórica",
+    "Nación"
+   ],
+   "c": 2,
+   "e": "Art. 1.1: Aragón es una nacionalidad histórica."
+  }
+ ]
+}

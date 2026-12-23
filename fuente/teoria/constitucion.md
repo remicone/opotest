@@ -30,7 +30,7 @@ La norma suprema, título a título, con el artículo de cada dato. Texto consol
 | **VII** | **Economía y Hacienda** (arts. 128 a 136). No existe ninguno llamado «Hacienda Pública» | {#e-t7}
 | **VIII** | **De la Organización Territorial del Estado** (arts. 137 a 158) | {#e-t8}
 | IX | Del Tribunal Constitucional (arts. 159 a 165) |
-| X | De la reforma constitucional (arts. 166 a 169) |
+| X | De la reforma constitucional (arts. 166 a 169) | {#e-t10}
 
 ## Título preliminar: qué es España (arts. 1 a 9)
 - **España es un Estado social y democrático de Derecho** (art. 1.1). {#p-estado}

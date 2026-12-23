@@ -157,10 +157,12 @@ De lo básico (qué es la corriente y cómo se calcula) a lo que pide el reglame
 ## Instalación de enlace
 - **Acometida** (ITC-BT-11): parte de la red de distribución que **alimenta la caja general de protección o unidad funcional equivalente**. Puede ser aérea, subterránea o mixta. {#e-acom}
 - La responsable de la acometida es **la compañía eléctrica suministradora** (distribuidora). {#e-resp}
+- **Una acometida por edificio**, por regla general (ITC-BT-11). Puede haber más **cuando hagan falta los suministros complementarios** que fija el reglamento (socorro, reserva…). Ni la potencia, ni la caída de tensión ni que sea trifásico lo justifican. {#i26-acom}
 - **CGP** (**ITC-BT-13**): es el inicio de la instalación de enlace. Las ITC de enlace van seguidas: 12 esquemas, **13 CGP**, 14 LGA, 15 derivaciones individuales, 16 contadores y 17 cuadros. {#e-itc13}
 - Dentro de la CGP: **los fusibles de las tres fases**, que son la **protección de la línea general de alimentación**, **y una conexión amovible del neutro**. {#e-cgp}
 - **Cajas de protección y medida**: los equipos de medida, **entre 0,7 y 1,8 m** de altura. {#e-medida}
 - **LGA** (ITC-BT-14): une la CGP con la centralización de contadores. Sección mínima **10 mm² en cobre o 16 mm² en aluminio**. {#e-lga}
+- **Cables de la LGA**: **de cobre o aluminio, unipolares y aislados, de 0,6/1 kV**. Con aluminio el mínimo es 16 mm², no 10. {#i26-lgacab}
 - Los cables de la LGA son **de cobre o aluminio, unipolares y aislados, de 0,6/1 kV**. {#e-lgacable}
 - **Derivación individual** (ITC-BT-15): sección mínima **6 mm² de cobre para fases, neutro y protección**, más el hilo de mando rojo de 1,5 mm². {#e-di}
 
@@ -227,6 +229,7 @@ De lo básico (qué es la corriente y cómo se calcula) a lo que pide el reglame
 - **Piscinas y fuentes** (ITC-BT-31): en la **zona 0, IPX8**. {#r-ipx8}
 - **ITC-BT-33**: instalaciones provisionales y temporales de **obras**. {#r-33}
 - **Tomas de corriente en obras**: cada base o grupo de bases, protegido con **dispositivos diferenciales de 30 mA como máximo**. {#r-33dif}
+- **ITC-BT-33 completa**: aparamenta a la intemperie **IP45** como mínimo; cada base o grupo de bases con **diferencial de 30 mA**; y en la alimentación de cada aparato, **corte omnipolar en carga**. Las tres. {#i26-bt33}
 - **Quirófanos** (ITC-BT-38): esquema **IT médico, con transformador de aislamiento y vigilante de aislamiento**. {#r-38}
 - **ITC-BT-40**: **instalaciones generadoras** de baja tensión. {#r-40}
 - **Generador conectado a la red**: la **tasa de armónicos debe ser inferior a la establecida en la normativa**. Los cables, al 125 % de la intensidad máxima y caída del 1,5 %. {#r-40arm}
@@ -303,6 +306,7 @@ De lo básico (qué es la corriente y cómo se calcula) a lo que pide el reglame
 ## Tarifas, autoconsumo y automatización
 - **Peaje 2.0TD** (Circular 3/2020 de la CNMC): **tensión no superior a 1 kV y potencia contratada ≤ 15 kW en todos los periodos**. {#k-20}
 - **Peaje 3.0TD**: **tensión no superior a 1 kV y más de 15 kW en alguno de los seis periodos**. 6.1TD y siguientes, alta tensión. {#k-30}
+- **Peajes de acceso en baja tensión** (hasta 1 kV): **2.0TD y 3.0TD**. Los 2.0A y 3.0A eran los antiguos, anteriores a la Circular 3/2020. {#i26-bt}
 - **Antes de la Circular 3/2020** (RD 1164/2001), por encima de 1 kV se aplicaban las tarifas **3.1A y 6**. {#k-31}
 - **Autoconsumo**: **RD 244/2019**, reformado en noviembre de 2026. {#k-244}
 - **Gestión técnica de edificios**: protocolos **Modbus, BACnet, LON** y KNX. {#k-modbus}

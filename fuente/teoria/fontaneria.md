@@ -249,6 +249,7 @@ Caudal instantáneo mínimo (tabla 2.1 del DB-HS 4), en dm³/s:
 - **Incluido en la tasa** al reparar una toma: **la mano de obra del collarín y el grifo de toma, y el corte y la restitución del agua**. {#o-tasa}
 - **Componentes de la acometida** (art. 14): toma perpendicular a la fachada y llave de registro en arqueta de la acera. **No es correcto** que el contador deba ir lo más próximo posible a la llave de registro. {#o-art14}
 - **Ámbito de la Ordenanza**: **usuarios del abastecimiento y saneamiento, titulares de captaciones propias y profesionales y empresas** del sector. {#o-ambito}
+- **Reglamento del servicio de saneamiento y depuración de Zaragoza**: el Ayuntamiento **establece, regula y controla las condiciones de los vertidos a la red municipal de saneamiento**. Los vertidos a cauces públicos los autoriza la **Confederación Hidrográfica del Ebro**, que gestiona la cuenca; la planificación hidrológica es del Estado. {#i26-saneam}
 - **Inspección y control** (art. 94): **tomar muestras, hacer análisis y mediciones in situ y pedir la documentación** de gestión medioambiental. {#o-insp}
 - **Presión que evita el grupo de presión**: **1,5 kg/cm² en el punto más alto de consumo**. {#o-15}
 - **Doble batería de contadores**: permitida; **una batería queda sin conectar al bombeo si cumple las presiones mínimas**. {#o-doble}
@@ -278,6 +279,7 @@ Caudal instantáneo mínimo (tabla 2.1 del DB-HS 4), en dm³/s:
 - **Desinfectante que se controla** en la red: **cloro libre residual** (o combinado). {#l-cloro}
 - **Piscina de uso público** (RD 742/2013): cloro libre **de 0,5 a 2 mg/l** y pH de 7,2 a 8. {#l-pisc}
 - **Responsabilidad de los municipios** (RD 140/2003, art. 4): **asegurar que el agua suministrada es apta, velar por los establecimientos públicos, y el autocontrol y el control en grifo**; todas son ciertas. {#l-munic}
+- **Ojo a la redacción** (RD 140/2003, art. 4, hoy RD 3/2023): el municipio **asegura que el agua de cualquier red, cisterna o depósito móvil de su territorio sea apta en el punto de entrega**, y **sí vela** por los establecimientos públicos y comerciales. Si una opción dice «en ningún caso velarán» o carga el control en grifo a los propietarios, es falsa. {#i26-munic}
 - **Legionela**: se multiplica entre 20 y 45 °C. El ACS se **acumula a 60 °C como mínimo** y llega a 50 °C a los grifos (RD 487/2022, que sustituyó al RD 865/2003). {#l-60}
 - En instalaciones con acumulación y retorno, lo importante del mantenimiento es **controlar la proliferación y dispersión de la legionela**. {#l-mant}
 - **Menor probabilidad de legionela** (art. 2 del RD 865/2003): **agua fría de consumo, riego por aspersión urbano y fuentes ornamentales**, entre otras. {#l-menor}

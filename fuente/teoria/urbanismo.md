@@ -11,9 +11,11 @@ Ley de Urbanismo de Aragón (TRLUA) y PGOU de Zaragoza, licencias de actividad, 
 - **Ordenación del Territorio de Aragón** (DL 2/2015): la organización está en el **Título I**. {#u-terr}
 - **Objeto del TRLUA**: regular la actividad urbanística y el régimen del suelo. **No es su objeto «establecer condiciones de calidad de vida equivalentes»**; eso es ordenación del territorio. {#u-objeto}
 - **Principio de la actividad urbanística**: **participación ciudadana**. {#u-princ}
+- **Desarrollo sostenible** (TRLSRU, art. 3.2.c): las políticas de suelo contribuyen a **prevenir y minimizar la contaminación del aire, el agua, el suelo y el subsuelo**. Las cuatro: las trampas quitan una. {#i26-tr3}
 
 ## Clases de suelo
 - **Las tres clases**: **urbano, urbanizable y no urbanizable**. {#k-tres}
+- **Clases y categorías** (TRLUA, plan general): **urbano consolidado o no consolidado**; **urbanizable delimitado o no delimitado**; **no urbanizable especial o genérico**. Las tres juntas son la respuesta. {#i26-categ}
 - Las clases de suelo las establece **el Plan General de Ordenación Urbana**; ningún otro plan clasifica suelo. {#k-pgou}
 - **Urbano**: **consolidado y no consolidado**. {#k-urbano}
 - **Urbanizable**: delimitado y no delimitado.
@@ -28,18 +30,24 @@ Ley de Urbanismo de Aragón (TRLUA) y PGOU de Zaragoza, licencias de actividad, 
 - **Reserva en sectores industriales o terciarios** (art. 54 TRLUA): **8 %** de la superficie, para equipamientos o espacios libres. En residencial, 10 % para parques y 15 m² por vivienda para equipamientos (10 m² hasta 50 viviendas). {#p-8}
 - **Plan especial**: **contiene las determinaciones necesarias para desarrollar las directrices o el plan general o, en su defecto, las propias de su finalidad**. {#p-especial}
 - Una finalidad del plan especial: **desarrollar los sistemas generales**. No puede clasificar suelo. {#p-sistemas}
+- **Planes especiales** (art. 61): pueden ser independientes o desarrollar directrices o el plan general; desarrollan y complementan el plan general y pueden modificar su ordenación **pormenorizada**, nunca la estructural. **No pueden sustituir al plan general como instrumento de ordenación integral ni clasificar suelo**. {#i26-pe61}
 - **Plan especial de reforma interior** (art. 65): **actuaciones integradas en suelo ya edificado, para descongestionar, renovar usos, crear dotaciones o sanear barrios**. Solo en suelo urbano **no consolidado**. {#p-reforma}
 - **Estudio de detalle**: **concreta alineaciones, rasantes y volúmenes**. {#p-detalle}
 - **Proyecto de urbanización**: **proyecto de obras que hace posible la ejecución material del planeamiento**. {#p-urban}
 - **No puede modificar el planeamiento** y se tramita como los estudios de detalle. {#p-urbtram}
 - **Actuaciones aisladas**: se gestionan con **proyectos de obras ordinarias**. {#p-aislada}
+- **Planes parciales, determinaciones propias** (TRLUA, art. 52), además de las del art. 42.1: entre otras, **la evaluación económica de los servicios, las obras de urbanización y las dotaciones** y **los sistemas generales incluidos o adscritos**. {#i26-pp52}
+- **Documentos del plan parcial** (art. 55): **memoria, planos, normas urbanísticas y evaluación de los costes de urbanización y de implantación de servicios** (con su impacto en las Haciendas y la suficiencia del suelo productivo y residencial). Todos. {#i26-pp55}
+- **Proyectos de urbanización** (art. 137): **memoria descriptiva de las obras, planos de situación, proyecto y detalle, cuadros de precios, presupuesto y pliego de condiciones de las obras y los servicios**. Las trampas quitan «detalle», «cuadros de precios» o «los servicios». {#i26-pu137}
 
 ## Licencias urbanísticas
 - **Quién la da** (art. 226 TRLUA): **el Alcalde**. {#l-alcalde}
 - **Cómo se otorga**: **salvo el derecho de propiedad y sin perjuicio de terceros**. {#l-terceros}
 - **Necesitan licencia** (art. 226): **obras de nueva planta, salvo las de declaración responsable**. {#l-nueva}
 - También necesitan licencia **los movimientos de tierras, parcelaciones y las obras pequeñas si son de uso residencial**. {#l-tipos}
+- **Licencia** (art. 226.1.a, literal): **movimientos de tierra, explanaciones, parcelaciones, segregaciones o actos de división de fincas en cualquier clase de suelo, cuando no formen parte de un proyecto de reparcelación**. La renovación de instalaciones, la primera ocupación y los puntos de recarga en edificios colectivos van por **declaración responsable**. {#i26-226}
 - **Declaración responsable** (art. 227): **nueva planta de escasa entidad y sencillez técnica, sin uso residencial ni público y en una sola planta**. {#l-declar}
+- **Fotovoltaica de autoconsumo sobre cubierta** (art. 227): **declaración responsable** si los paneles **no pasan de 1,5 m sobre una cubierta plana** o van **pegados y en paralelo (o a menos de 1 m) en una inclinada**, salvo edificios protegidos. Obras en edificios protegidos, talas en paisajes protegidos y casas prefabricadas necesitan **licencia**. {#i26-227}
 - **Suspender licencias** para estudiar un cambio de planes: **el Ayuntamiento Pleno**. {#l-suspen}
 - **Primera ocupación**: **comprueba que la obra se ajusta a la licencia y se puede usar**. Desde 2021 se tramita con **declaración responsable** (art. 227 TRLUA). {#l-ocupa}
 - **Informe de evaluación del edificio (IEE)**, art. 29 del RDLeg 7/2015: **conservación, accesibilidad y eficiencia energética**. {#l-iee}
@@ -69,6 +77,8 @@ Ley de Urbanismo de Aragón (TRLUA) y PGOU de Zaragoza, licencias de actividad, 
 - **Actividad recreativa**: el público acude **a participar en ella o a recibir servicios de ocio**. En el espectáculo, presencia. {#e-recrea}
 - **Aparato de música** (art. 4 de la ordenanza de distancias): más de **75 dB(A) medidos a 3 metros** de los altavoces. {#e-75}
 - **Cafetería y restaurante sin música, o hasta 75 dB(A)**: **ninguna distancia mínima** entre ellos. {#e-dist}
+- **Carpa con barra de bar en la vía pública**: es un espectáculo o actividad recreativa ocasional, y **necesita licencia o autorización municipal antes de empezar**, aunque dure poco y sea en la calle (Ley 11/2005 de Aragón). {#i26-carpa}
+- **Cómo se miden las distancias** (ordenanza de distancias mínimas de Zaragoza): **siempre por el vial o camino vial más corto**. {#i26-medir}
 - **Bar con música de 82 dB(A)**: aislamiento de **63 dB (D125 de 57) y de 36 dB en fachada (D125 de 30)**. {#e-63}
 
 ## Tráfico: normas, límites y ordenanza
@@ -86,6 +96,7 @@ Ley de Urbanismo de Aragón (TRLUA) y PGOU de Zaragoza, licencias de actividad, 
 - **Carga y descarga nocturna** (Ordenanza de Movilidad, art. 98): **entre las 21:00 y las 7:00 hace falta un permiso especial**. {#t-noct}
 - **Permisos de obras en la vía pública** (Ordenanza de Movilidad): **acera o zonas peatonales; vías ciclistas; acera y calzada, de sentido único o de doble sentido; carril bus; y canalización longitudinal**. No hay ninguno de «zanjas transversales». {#t-permisos}
 - **Zonas 30**: el peatón puede cruzar **fuera de las zonas señalizadas, si lo hace sin riesgo**. {#t-zona30}
+- **Estacionamiento sin señales** (Ordenanza de Movilidad de Zaragoza): **en cordón** (en fila, paralelo al bordillo). En batería o en espiga solo si se señaliza. {#i26-cordon}
 
 ## Ingeniería de tráfico
 - **IMD**: **total de vehículos que pasan por una sección en un año, dividido por 365**. {#i-imd}
