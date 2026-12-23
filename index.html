@@ -64,6 +64,7 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
 .prog i{display:block;height:100%;background:var(--brand);transition:width .25s ease}
 .qmeta{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px}
 .tag{font-size:12px;padding:3px 8px;border-radius:8px;background:var(--chip);color:var(--muted);font-weight:600}
+.tag.rep{background:var(--warnbg);color:var(--warn)} .tag.prim{background:var(--okbg);color:var(--ok)}
 .qtext{font-size:18px;font-weight:600;line-height:1.4;margin:4px 0 16px;white-space:pre-wrap;overflow-wrap:anywhere}
 .qtext code,.opt code{font:14px/1.45 ui-monospace,Menlo,Consolas,monospace;display:block;background:var(--chip);border-radius:10px;padding:10px;margin-top:8px;font-weight:500;overflow-x:auto;white-space:pre}
 .opt span:last-child{white-space:pre-wrap;overflow-wrap:anywhere;min-width:0}
@@ -257,6 +258,18 @@ const criterio = () => CRITERIOS.some(c => c[0] === S.criterio) ? S.criterio : '
 // Unas pocas preguntas cayeron iguales en dos exámenes: si ya hiciste una, la gemela cuenta como hecha al elegir (y nunca salen juntas).
 const claves = new WeakMap();
 const clave = q => { let c = claves.get(q); if (!c) { c = (q.s || '') + (q.img || '') + '|' + (q.p + '|' + (q.cod || '') + '|' + q.o.slice().sort().join('|')).toLowerCase().replace(/\s+/g, ' '); claves.set(q, c); } return c; };
+// Etiqueta «Primera vez» / «Repetida» (mira tu historial antes de este test y las gemelas de otros exámenes).
+const gemelasIdx = new WeakMap();
+const gemelasDe = q => { let m = gemelasIdx.get(B.preguntas); if (!m) { m = new Map(); for (const p of B.preguntas) { const k = clave(p); if (!m.has(k)) m.set(k, []); m.get(k).push(p); } gemelasIdx.set(B.preguntas, m); } return m.get(clave(q)) || [q]; };
+const haceDias = f => { if (!f) return ''; const d = Math.round((new Date(hoy() + 'T12:00:00') - new Date(f + 'T12:00:00')) / 864e5); return d <= 0 ? 'hoy' : d === 1 ? 'ayer' : 'hace ' + d + ' días'; };
+function etiquetaRepetida(q) {
+  const gem = gemelasDe(q), nEx = new Set(gem.filter(p => p.of).map(p => p.ex)).size;
+  const cayo = nEx > 1 ? ` · cayó en ${nEx} exámenes` : '';
+  const g = S.q[q.id] ? q : gem.find(p => S.q[p.id]);
+  if (!g) return `<span class="tag prim">🆕 Primera vez${cayo}</span>`;
+  const s = S.q[g.id], n = (s.a || 0) + (s.f || 0), cuando = haceDias(s.u);
+  return `<span class="tag rep">🔁 Repetida · ${n === 1 ? '1 vez' : n + ' veces'} · la última ${s.b > 0 ? 'acertada ✓' : 'fallada ✗'}${cuando ? ' ' + cuando : ''}${g !== q ? ' (en otro examen)' : ''}${cayo}</span>`;
+}
 const clavesHechas = () => new Set(B.preguntas.filter(q => S.q[q.id]).map(clave));
 function selectorCriterio() {
   const bp = banco(), ya = clavesHechas(), hechas = bp.filter(q => S.q[q.id]).length, sin = bp.filter(q => !S.q[q.id] && !ya.has(clave(q))).length, c = criterio();
@@ -667,7 +680,7 @@ function pantallaPregunta() {
       <span class="row" style="gap:12px">${T.alMomento ? '' : `<span class="muted small" id="reloj">⏱ ${reloj(tiempoTest())}</span>`}
       ${T.alMomento ? `<span class="muted small">${T.i + 1} / ${T.qs.length}</span>` : `<button class="back small" id="hoja">${T.i + 1} / ${T.qs.length} ▦</button>`}</span></div>
     <div class="prog"><i style="width:${(T.alMomento ? T.i : T.resp.filter(x => x !== null).length) / T.qs.length * 100}%"></i></div>
-    <div class="row between" style="align-items:flex-start"><div class="qmeta"><span class="tag">${esc(q.t)}</span><span class="tag">${esc(opNombre(q.op))}</span><span class="tag">${q.of ? 'Oficial ' + esc((ex.fecha || '').slice(0, 4)) : q.ac ? (ex.plantilla && !/sin plantilla/.test(ex.plantilla) ? 'Academia · plantilla de la academia' : 'Academia · respuesta de Claude') : q.vf ? 'Nueva · comprobada con la norma' : 'Nueva · sin comprobar todavía'}</span></div>
+    <div class="row between" style="align-items:flex-start"><div class="qmeta"><span class="tag">${esc(q.t)}</span><span class="tag">${esc(opNombre(q.op))}</span><span class="tag">${q.of ? 'Oficial ' + esc((ex.fecha || '').slice(0, 4)) : q.ac ? (ex.plantilla && !/sin plantilla/.test(ex.plantilla) ? 'Academia · plantilla de la academia' : 'Academia · respuesta de Claude') : q.vf ? 'Nueva · comprobada con la norma' : 'Nueva · sin comprobar todavía'}</span>${etiquetaRepetida(q)}</div>
       <button class="marca ${S.marcadas.includes(q.id) ? 'on' : ''}" id="marca">${S.marcadas.includes(q.id) ? '★ Marcada' : '☆ Marcar'}</button></div>
     ${bloqueSupuesto(q, T.supAbierto !== q.s)}
     <div class="qtext">${esc(q.p)}${q.cod ? `<code>${esc(q.cod)}</code>` : ''}</div>
