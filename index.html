@@ -57,6 +57,12 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
 .tile .ic{font-size:24px}
 .tile b{font-size:15px}
 .tile span{font-size:12.5px;color:var(--muted)}
+.prq{border-top:1px solid var(--line);padding-top:14px;margin-top:14px}.prq:first-of-type{border-top:0;margin-top:0;padding-top:0}
+.prq .enun p,.prc p{margin:6px 0}.prq ul,.prc ul,.sol ul{margin:4px 0;padding-left:20px}.prc table,.sol table{border-collapse:collapse;font-size:13px;margin:6px 0;display:block;overflow-x:auto}.prc td,.prc th,.sol td,.sol th{border:1px solid var(--line);padding:4px 7px;vertical-align:top}
+textarea.resp{font:inherit;font-size:15px;line-height:1.45;min-height:110px;margin-top:8px}
+.sol{margin-top:10px;padding:10px 12px;border-radius:12px;background:var(--chip);border-left:4px solid var(--brand);font-size:14.5px}.sol p{margin:6px 0}.sol h3{font-size:15px;margin:8px 0 4px}
+.autoev{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}.autoev button{font-size:13px;padding:6px 10px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:inherit}.autoev button.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+.casos{display:flex;gap:6px;overflow-x:auto;padding-bottom:4px}.casos button{flex:0 0 auto;font-size:13px;font-weight:650;padding:7px 12px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:inherit}.casos button.on{background:var(--brand);color:#fff;border-color:var(--brand)}
 .badge{display:inline-block;font-size:12px;font-weight:700;padding:2px 8px;border-radius:99px;background:var(--kobg);color:var(--ko)}
 .done{background:var(--okbg);color:var(--ok)}
 /* test */
@@ -471,6 +477,58 @@ function pantallaSupuestos() {
   $app.querySelectorAll('[data-s]').forEach(b => b.onclick = () => empezar('supuesto', b.dataset.s));
 }
 
+// ---------- prácticos escritos: preguntas de desarrollo, tu respuesta en un hueco y la solución explicada (resuelta por Claude) ----------
+const practicosPerfil = () => (B.practicos || []).filter(p => P.ops.includes(p.op) && (S.op === 'ALL' || p.op === S.op));
+const pracClave = (pid, ci, n) => pid + '|' + ci + '|' + n;
+function pracAvance(p) {
+  const r = S.prac || {}; let n = 0, vistas = 0, bien = 0;
+  p.casos.forEach((c, ci) => c.q.forEach(q => { n++; const e = r[pracClave(p.id, ci, q.n)]; if (e && e.v) vistas++; if (e && e.a === 'b') bien++; }));
+  return { n, vistas, bien };
+}
+function pantallaPracticos() {
+  const lista = practicosPerfil();
+  render(`<div class="stack"><div class="top"><button class="back" id="volver">‹ Inicio</button></div>
+    <h1>Prácticos escritos</h1>
+    <p class="muted">Exámenes prácticos reales, con preguntas para contestar por escrito. Escribe tu respuesta y luego mira la solución paso a paso, con la norma y el artículo.</p>
+    <p class="aviso">✍️ Las soluciones las ha hecho Claude comprobando cada norma en el BOE: el tribunal no publica soluciones oficiales. Ante la duda, manda la norma.</p>
+    ${lista.map(p => { const a = pracAvance(p); return `<button class="card" style="width:100%;text-align:left" data-pr="${esc(p.id)}">
+      <div class="row between"><b>${esc(p.titulo)}</b>${a.vistas ? `<span class="badge ${a.vistas === a.n ? 'done' : ''}">${a.vistas}/${a.n}</span>` : ''}</div>
+      <p class="muted small">${esc(p.origen)}<br>${p.casos.length} supuestos · ${a.n} preguntas${a.bien ? ' · ✅ ' + a.bien + ' bien' : ''}</p></button>`; }).join('') || '<p class="muted">Todavía no hay prácticos de esta oposición.</p>'}
+  </div>`);
+  document.getElementById('volver').onclick = pantallaInicio;
+  $app.querySelectorAll('[data-pr]').forEach(b => b.onclick = () => pantallaPractico(b.dataset.pr, 0));
+}
+function pantallaPractico(pid, ci) {
+  const p = B.practicos.find(x => x.id === pid), c = p.casos[ci]; S.prac ||= {};
+  const AE = [['b', '✅ La tenía bien'], ['m', '🟡 A medias'], ['x', '❌ No la sabía']];
+  render(`<div class="stack"><div class="top"><button class="back" id="volver">‹ Prácticos</button></div>
+    <div><h1 style="margin-bottom:2px">${esc(p.titulo)}</h1><p class="muted small">${esc(p.origen)}${p.url ? ` · <a href="${esc(p.url)}" target="_blank" rel="noopener">convocatoria</a>` : ''}</p></div>
+    ${p.nota ? `<p class="muted small" style="margin:0">${esc(p.nota)}</p>` : ''}
+    ${p.casos.length > 1 ? `<div class="casos">${p.casos.map((x, i) => `<button data-caso="${i}" class="${i === ci ? 'on' : ''}">Supuesto ${i + 1}</button>`).join('')}</div>` : ''}
+    <div class="card prc"><h2 style="margin:0 0 6px;font-size:18px">${esc(c.t)}</h2>${mdHTML(c.e)}</div>
+    <div class="card">${c.q.map(q => { const k = pracClave(p.id, ci, q.n), e = S.prac[k] || {}; return `<div class="prq" data-k="${esc(k)}">
+      <div class="row between"><b>Pregunta ${esc(q.n)}</b><span class="muted small">${esc(q.pts)} p.</span></div>
+      <div class="enun">${mdHTML(q.p)}</div>
+      <textarea class="resp" placeholder="Escribe aquí tu respuesta (se guarda sola)…">${esc(e.r || '')}</textarea>
+      <button class="btn" data-ver style="margin-top:8px">${e.v ? 'Ocultar solución' : '👀 Ver solución'}</button>
+      <div class="solw" ${e.v ? '' : 'hidden'}><div class="sol"><div class="muted small"><b>Solución</b> · resuelta por Claude</div>${mdHTML(q.s)}</div>
+        <div class="autoev">${AE.map(([v, t]) => `<button data-ae="${v}" class="${e.a === v ? 'on' : ''}">${t}</button>`).join('')}</div></div>
+    </div>`; }).join('')}</div>
+    <div class="row">${ci > 0 ? '<button class="btn" id="ant" style="flex:1">‹ Supuesto anterior</button>' : ''}${ci < p.casos.length - 1 ? '<button class="btn primary" id="sig" style="flex:1">Siguiente supuesto ›</button>' : '<button class="btn primary" id="fin" style="flex:1">Terminar</button>'}</div>
+  </div>`);
+  const ir = i => pantallaPractico(pid, i);
+  document.getElementById('volver').onclick = pantallaPracticos;
+  $app.querySelectorAll('[data-caso]').forEach(b => b.onclick = () => ir(+b.dataset.caso));
+  const on = (id, f) => { const x = document.getElementById(id); if (x) x.onclick = f; };
+  on('ant', () => ir(ci - 1)); on('sig', () => ir(ci + 1)); on('fin', pantallaPracticos);
+  $app.querySelectorAll('.prq').forEach(d => {
+    const k = d.dataset.k, est = () => (S.prac[k] ||= {});
+    let t; d.querySelector('textarea').oninput = ev => { est().r = ev.target.value; clearTimeout(t); t = setTimeout(guardar, 400); };
+    d.querySelector('[data-ver]').onclick = ev => { const e = est(); e.v = !e.v; guardar(); d.querySelector('.solw').hidden = !e.v; ev.target.textContent = e.v ? 'Ocultar solución' : '👀 Ver solución'; };
+    d.querySelectorAll('[data-ae]').forEach(b => b.onclick = () => { est().a = b.dataset.ae; guardar(); d.querySelectorAll('[data-ae]').forEach(x => x.classList.toggle('on', x === b)); });
+  });
+}
+
 function pantallaPerfiles() {
   T = null;
   render(`<div class="stack">
@@ -557,6 +615,7 @@ function pantallaInicio() {
       <button class="tile" id="oficial"><span class="ic">📝</span><b>Exámenes oficiales</b><span>Completos, y qué preguntas llevas hechas</span></button>
       ${examenesAcademia().length ? `<button class="tile" id="academia"><span class="ic">🏫</span><b>Tests de academia</b><span>${examenesAcademia().length} tests por temas</span></button>` : ''}
       ${nSup ? `<button class="tile" id="supuestos"><span class="ic">📐</span><b>Supuestos prácticos</b><span>${nSup} casos con su enunciado, planos y esquemas</span></button>` : ''}
+        ${practicosPerfil().length ? `<button class="tile" id="practicos"><span class="ic">✍️</span><b>Prácticos escritos</b><span>${practicosPerfil().length} exámenes resueltos paso a paso</span></button>` : ''}
       <button class="tile" id="marcadas"><span class="ic">⭐</span><b>Mis marcadas</b><span>${nMarc ? nMarc + ' preguntas que guardaste' : 'Marca con ⭐ las que quieras repasar'}</span></button>
       <button class="tile" id="rapido"><span class="ic">⚡</span><b>Test rápido</b><span>10 preguntas</span></button>
       ${(B.siglas || []).length ? `<button class="tile" id="siglas"><span class="ic">🔤</span><b>Siglas</b><span>Qué significan las ${B.siglas.length} siglas del temario</span></button>` : ''}
@@ -571,6 +630,7 @@ function pantallaInicio() {
   on('descartar', () => { if (confirm('¿Descartar el test a medias? No cuenta para tu progreso.')) { delete S.enCurso; guardar(); pantallaInicio(); } });
   activarOrigen(pantallaInicio); activarCriterio(pantallaInicio);
   on('supuestos', pantallaSupuestos);
+  on('practicos', pantallaPracticos);
   on('marcadas', () => nMarc ? empezar('marcadas') : toast('Durante un test, toca ☆ para guardar una pregunta'));
   activarOposicion(pantallaInicio);
   on('diario', () => empezar('diario'));
