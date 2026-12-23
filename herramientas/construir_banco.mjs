@@ -155,7 +155,12 @@ const siglas = Object.entries(JSON.parse(fs.readFileSync(path.join(RAIZ, 'fuente
   .filter(([k, v]) => !k.startsWith('_') && v)
   .map(([k, v]) => { const d = typeof v === 'string' ? v : v.d; const re = typeof v === 'string' ? '' : v.re; if (re) new RegExp(re); return re ? [k, d, re] : [k, d]; });
 console.log(`Siglas en el glosario: ${siglas.length}`);
-fs.writeFileSync(SALIDA, JSON.stringify({ version: new Date().toISOString().slice(0, 16), perfiles, oposiciones, examenes, pdfs, pdfMarcas, supuestos, preguntas, teoria, anclas, siglas, leyes: Object.fromEntries(Object.entries(LEYES).map(([k, l]) => [k, { id: l.id, n: l.n }])) }));
+// Prácticos escritos (fuente/practicos/*.json, resueltos por Claude): preguntas de desarrollo con su solución, sin corrección automática
+const DPRAC = path.join(RAIZ, "fuente", "practicos");
+const practicos = fs.existsSync(DPRAC) ? fs.readdirSync(DPRAC).filter(f => f.endsWith(".json")).map(f => JSON.parse(fs.readFileSync(path.join(DPRAC, f), "utf8"))).sort((a, b) => b.fecha.localeCompare(a.fecha)) : [];
+for (const p of practicos) if (!oposiciones[p.op]) throw new Error(`práctico ${p.id}: oposición ${p.op} desconocida`);
+console.log(`Prácticos escritos: ${practicos.length} (${practicos.reduce((s, p) => s + p.casos.reduce((t, c) => t + c.q.length, 0), 0)} preguntas)`);
+fs.writeFileSync(SALIDA, JSON.stringify({ version: new Date().toISOString().slice(0, 16), perfiles, oposiciones, examenes, pdfs, pdfMarcas, supuestos, practicos, preguntas, teoria, anclas, siglas, leyes: Object.fromEntries(Object.entries(LEYES).map(([k, l]) => [k, { id: l.id, n: l.n }])) }));
 console.log(`Dónde lo dice la teoría: ${nCur} señaladas a mano, ${nAuto} automáticas (la línea contiene la respuesta), sin señalar por ficha:`, sinAncla);
 console.log(`Por qué no las otras: ${preguntas.filter(q => q.x).length} preguntas`);
 const porOp = {}; for (const q of preguntas) porOp[q.op] = (porOp[q.op] || 0) + 1;

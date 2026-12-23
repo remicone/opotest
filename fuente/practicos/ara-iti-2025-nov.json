@@ -1,0 +1,155 @@
+{
+ "id": "ara-iti-2025-nov",
+ "op": "ITI",
+ "fecha": "2025-11-27",
+ "titulo": "Autoclave (equipos a presión) · cámara frigorífica · factura eléctrica 6.1TD · línea de 400 kV",
+ "origen": "Gobierno de Aragón · ITI · 3er ejercicio · 27-11-2025 (turno de discapacidad) · 4 supuestos",
+ "url": "https://www.aragon.es/-/ingenieros-tecnicos-industriales.-subgrupo-a2.-turno-independiente-para-personas-con-discapacidad-fisica-o-sensorial.-oferta-de-empleo-publico-2022",
+ "nota": "Puntuación de cada pregunta entre paréntesis. El examen original trae el cartel de los apoyos, la ficha del aislador y el dibujo de la torre: están resumidos en el enunciado del supuesto 4.",
+ "casos": [
+  {
+   "t": "Supuesto 1 · Autoclave en una fábrica aeronáutica (equipos a presión)",
+   "e": "EMPRESA S.A. (Teruel) tiene un **autoclave**: **4 m³**, presión máxima de servicio **8 bar**, presión máxima admisible **10 bar**, presurizado con **vapor de agua**, de 105 a 180 °C.\n\nEn una **inspección de oficio** del Gobierno de Aragón, el funcionario revisa el expediente y encuentra:\n- **Comunicación de registro** con entrada el **30-12-2024**.\n- **Declaración UE** de conformidad (Directiva 2014/68/UE).\n- **Certificado de empresa instaladora firmado por un Ingeniero Técnico Industrial**, que dice que la instalación cumple y es segura, con un **anexo** de descripción, cálculos y justificación.\n- **Certificado de inspección periódica de nivel C** de un organismo de control, de **23-12-2024**.\n- **Declaración responsable del titular**: el equipo se instaló y puso en servicio el **1-6-2017** y se ha usado de forma continua y segura.\n\nEl **27-10-2025** se inspecciona la instalación. El funcionario levanta **acta con defectos** y da **10 días para alegaciones**. Pasado el plazo sin respuesta, **incoa el procedimiento**. Pero **antes de notificarse** la resolución que acuerda el inicio y da por pasado el plazo, **entran las alegaciones** del interesado.",
+   "q": [
+    {
+     "n": "a",
+     "pts": "2",
+     "p": "¿Es correcta la documentación de la comunicación de registro? Justifícalo solo con la normativa estatal.",
+     "s": "**No: es incompleta y, además, llega tarde.** Norma: **Reglamento de equipos a presión (RD 809/2021)**.\n\n**Qué equipo es.**\n- Vapor de agua: fluido del **grupo 2**.\n- PS · V = 10 bar × 4.000 L = **40.000 bar·L**: **categoría IV** (RD 709/2015, anexo II, cuadro 2).\n\n**¿Necesita proyecto?** Sí.\n- Anexo II.1.b): las instalaciones que pueden subir de presión por aporte de calor, «como **autoclaves**», con presión máxima de servicio × volumen de más de **10.000** necesitan **proyecto**.\n- Aquí son 8 × 4.000 = **32.000**.\n\n**Revisión de cada documento** (anexo II.4, puesta en servicio):\n- **Falta el proyecto de instalación** (anexo II.4.d), firmado por técnico titulado competente, con memoria, presupuesto y planos (anexo II.2). El «anexo» del certificado de la instaladora no es un proyecto.\n- **Certificado de dirección técnica o certificado de instalación de una empresa EIP-2** (anexo II.4.a y b). Si la instalación necesita proyecto, el certificado lo firma el técnico titulado de una empresa **EIP-2** y puede sustituir al de dirección técnica si incluye lo del anexo IV. Hay que comprobar que la empresa es **EIP-2 habilitada** y que firman la empresa y su responsable técnico: no basta con que lo firme «un ITI».\n- **Declaración UE de conformidad:** correcta (anexo II.4.c).\n- **Certificado de nivel C:** solo se exige en **equipos usados** (anexo II.4.c). No sustituye a ningún documento de los que faltan.\n- **Declaración responsable del titular:** no sustituye a la documentación. La comunidad autónoma puede cambiar la comunicación por una declaración responsable de que se tiene la documentación (art. 5.1), pero la documentación tiene que existir igualmente.\n\n**Plazo.**\n- Para poner en servicio un equipo de categorías I a IV hace falta **acreditarlo antes** ante la comunidad autónoma (art. 5.1).\n- Este se puso en servicio en **2017** y se comunicó en **diciembre de 2024**: ha funcionado **siete años sin la puesta en servicio** reglamentaria."
+    },
+    {
+     "n": "b",
+     "pts": "2,5",
+     "p": "Inspecciones periódicas: plazos, fechas límite, niveles y quién las hace.",
+     "s": "Norma: RD 809/2021, **art. 6** y **anexo III, tabla 1** (recipientes). Este equipo es **IV-2**: categoría IV, fluido del grupo 2.\n\n| Nivel | Qué es | Quién | Cada |\n|---|---|---|---|\n| **A** | En servicio: documentación e inspección visual (anexo III.2.1) | **Empresa instaladora** de equipos a presión | **3 años** |\n| **B** | Fuera de servicio: A + zonas críticas, espesores, accesorios de seguridad, ensayos no destructivos | **Organismo de control** | **6 años** |\n| **C** | Fuera de servicio: B + **prueba hidrostática** o sustitutoria | **Organismo de control** | **12 años** |\n\n**Desde cuándo.**\n- Los plazos cuentan desde la **fecha de fabricación** o desde la **última inspección periódica**. Si no se conoce la fecha de fabricación, desde el certificado de instalación (art. 6.5).\n- Tomando el 1-6-2017, al no darse la fecha de fabricación:\n  - **A** antes del 1-6-2020;\n  - **B** antes del 1-6-2023, **incumplida** porque no consta ninguna;\n  - **C** antes del 1-6-2029.\n- La inspección de **nivel C del 23-12-2024** incluye la B y la A, y **reinicia los plazos**. Próximas fechas límite:\n  - **Nivel A:** 23-12-2027 (empresa instaladora).\n  - **Nivel B:** 23-12-2030 (organismo de control).\n  - **Nivel C:** 23-12-2036 (organismo de control).\n- Son plazos **máximos**: el organismo de control puede acortarlos (art. 6.5).\n- Las fechas de B y C se apuntan en la **placa** del equipo (art. 6.7).\n- Los certificados de B y C los presenta el organismo de control a la comunidad autónoma (art. 6.6)."
+    },
+    {
+     "n": "c",
+     "pts": "1,5",
+     "p": "¿Qué procedimiento o procedimientos puede iniciar el órgano de industria ante la situación del último párrafo? Justifícalo.",
+     "s": "- **Procedimiento sancionador.**\n  - Ley 21/1992, de Industria, título V. Su **art. 31.2.b)** tipifica como **infracción grave** «la puesta en funcionamiento de instalaciones careciendo de la correspondiente autorización o inscripción registral, o sin la previa presentación de los documentos exigidos».\n  - Es justo lo del autoclave, que funcionó de 2017 a 2024 sin acreditar la puesta en servicio y sin proyecto.\n  - Se tramita con las especialidades del procedimiento sancionador de la **Ley 39/2015** (arts. 63, 64, 85, 89 y 90) y los principios de la **Ley 40/2015** (arts. 25 a 31).\n- **Requerimiento de subsanación o de adecuación a la norma.**\n  - Ley 21/1992, art. 10.1: las instalaciones deben ajustarse a los reglamentos.\n  - Se requiere al titular que presente el proyecto y el certificado correctos, y que corrija los defectos del acta.\n- **Paralización y medidas provisionales.** Si los defectos suponen **riesgo grave e inminente**:\n  - la Administración puede acordar la **paralización temporal** de la instalación (Ley 21/1992, art. 10.2; RD 809/2021, art. 6.10);\n  - y adoptar **medidas provisionales** (Ley 39/2015, art. 56).\n\nEl acta con plazo de alegaciones previo funciona como **actuaciones previas** (Ley 39/2015, art. 55) antes de iniciar el procedimiento."
+    },
+    {
+     "n": "d",
+     "pts": "1,5",
+     "p": "¿Hay que tener en cuenta las alegaciones presentadas fuera de plazo? Justifícalo.",
+     "s": "**Sí.**\n- **Ley 39/2015, art. 73.3:** a quien no cumple un trámite en plazo «se le podrá declarar decaído en su derecho al trámite correspondiente. No obstante, **se admitirá la actuación del interesado y producirá sus efectos legales, si se produjera antes o dentro del día que se notifique la resolución en la que se tenga por transcurrido el plazo**».\n- Las alegaciones entraron **antes** de notificarse la resolución que daba por pasado el plazo. Por tanto se admiten, **producen sus efectos** y hay que valorarlas.\n- Además, el art. 76.1 de la misma ley permite alegar en cualquier momento antes del trámite de audiencia."
+    }
+   ]
+  },
+  {
+   "t": "Supuesto 2 · Cámara frigorífica con R-134a en una planta química",
+   "e": "En una planta de procesamiento de productos químicos se proyecta una **cámara frigorífica de 25,2 m³** con **R-134a** (tetrafluoretano). La cámara está en la **planta calle**. Solo los **compresores, recipientes y condensadores** están **al aire libre**. **No** es un sistema herméticamente sellado.\n\nDetermina y razona cada concepto.",
+   "q": [
+    {
+     "n": "a",
+     "pts": "1,5",
+     "p": "Clasificación del local según su accesibilidad.",
+     "s": "**Categoría C, de acceso autorizado.**\n- RSIF (RD 552/2019), **art. 7.1.c)**: locales a los que solo entran personas autorizadas que conocen las precauciones de seguridad generales y específicas, y donde se fabrican, procesan o almacenan materiales o productos.\n- Una planta de procesamiento químico es eso.\n- Ojo: el último párrafo del art. 7 dice que **las cámaras frigoríficas no se consideran locales** a efectos de la carga máxima. Lo que se clasifica es el local donde está el sistema, es decir, la planta."
+    },
+    {
+     "n": "b",
+     "pts": "1,5",
+     "p": "Tipo de emplazamiento.",
+     "s": "**Tipo 2.**\n- RSIF, **art. 6.2**: compresores, recipientes y condensadores en sala de máquinas o **al aire libre**; enfriadores (evaporadores), tuberías y válvulas en espacios ocupados.\n- Aquí el evaporador está en la cámara, dentro de la planta, y el resto fuera."
+    },
+    {
+     "n": "c",
+     "pts": "0,75",
+     "p": "Categoría de toxicidad.",
+     "s": "**A (baja toxicidad).**\n- El R-134a es **A1** (IF-02, apéndice 1, tabla A).\n- La primera letra es la toxicidad (IF-04, apéndice 2, apartado b)."
+    },
+    {
+     "n": "d",
+     "pts": "0,75",
+     "p": "Límite de toxicidad.",
+     "s": "**0,25 kg/m³.**\n- IF-04, apéndice 2, apartado b: se toma el **mayor** entre el límite práctico y el ATEL/ODL de la tabla A de la IF-02.\n- R-134a: límite práctico **0,25** y ATEL/ODL **0,21** kg/m³, así que se toma **0,25 kg/m³**."
+    },
+    {
+     "n": "e",
+     "pts": "0,75",
+     "p": "Clase de inflamabilidad.",
+     "s": "**Clase 1: no inflamable.**\n- Es el «1» de A1 (IF-04, apéndice 2, apartado d).\n- En la tabla A de la IF-02 aparece como «NF»."
+    },
+    {
+     "n": "f",
+     "pts": "0,75",
+     "p": "Límite inferior de inflamabilidad.",
+     "s": "**No tiene.** Es un refrigerante no inflamable (clase 1); en la tabla A de la IF-02 figura como «NF»."
+    },
+    {
+     "n": "g",
+     "pts": "1,5",
+     "p": "Carga máxima admisible.",
+     "s": "**Sin límite de carga.**\n- **Por toxicidad** (IF-04, apéndice 1, tabla A): toxicidad A, local C, emplazamiento tipo 2.\n  - Si estuviera en plantas superiores sin salidas de emergencia o en sótanos, el límite sería toxicidad × volumen.\n  - En los demás casos, como esta **planta calle**: «**Sin límites de carga**».\n  - La nota (a) recuerda que, para lo que está al aire libre, hay que respetar el apartado 3.3.2 de la IF-04.\n- **Por inflamabilidad:** no se aplica, porque es clase 1 (IF-04, apéndice 2, apartado f).\n- Por eso no hay que calcular nada con el volumen de la cámara. Además, el art. 7 dice que las cámaras no cuentan como local para la carga máxima.\n- Si te pidieran el dato «toxicidad × volumen» por comparar: 0,25 × 25,2 = 6,3 kg. Aquí no es el límite que se aplica."
+    }
+   ]
+  },
+  {
+   "t": "Supuesto 3 · Revisión de una factura eléctrica 6.1TD (julio de 2025)",
+   "e": "Te piden revisar una factura del edificio de tu Dirección General con cargos por **excesos de potencia** y por **energía reactiva**.\n\n- Periodo: **1 al 31 de julio de 2025**. Tarifa **6.1TD**. Potencia contratada P1 = … = P6 = **500 kW**.\n- Cuartos de hora por encima de 500 kW:\n  - P1, **lunes 7-7-2025** a las 12:00: **540 kW**;\n  - P1, **martes 8-7-2025** a las 12:30: **530 kW**;\n  - P6, **domingo 13-7-2025** a las 14:00: **550 kW**.\n- Cobrado por excesos de potencia: **333,29 €**.\n- Cobrado por reactiva: P1 = **29,09 €**; P2 a P5 = 0 €; **P6 = 209,85 €**.\n\n| Periodo | P1 | P2 | P3 | P4 | P5 | P6 |\n|---|---|---|---|---|---|---|\n| Activa (kWh) | 10.000 | 16.000 | 0 | 0 | 0 | 15.000 |\n| Reactiva (kVArh) | 4.000 | 5.000 | 0 | 0 | 0 | 12.000 |\n\nLos precios están en la resolución de peajes de acceso vigente en la fecha de los consumos.",
+   "q": [
+    {
+     "n": "a",
+     "pts": "1,75",
+     "p": "Fórmula para calcular el importe del exceso de potencia, y su legislación.",
+     "s": "**Legislación**\n- **Circular 3/2020 de la CNMC** (metodología de los peajes de transporte y distribución), **art. 9.4.b)**, en la redacción de la **Circular 1/2025**, aplicable desde el 1-4-2025.\n- **Precios:** Resolución de la CNMC de 4-12-2024 (peajes de 2025), con el **anexo II** sustituido por la **Resolución de 6-3-2025**, con efectos desde el 1-4-2025.\n\n**Tipo de punto de medida**\n- Con 500 kW contratados es **tipo 2**: 450 kW o más (Reglamento de puntos de medida, RD 1110/2007).\n- Le toca la fórmula de los tipos 1, 2 y 3, que trabaja con **cuartos de hora**:\n\n**F_PD = Σ (p = 1 a 6) tep_p × √( Σ_j (Pd_j − Pc_p)² )**\n\n- **tep_p:** precio del exceso de potencia del periodo p, en €/kW.\n- **Pd_j:** potencia demandada en cada cuarto de hora j del periodo p en que se pasa de la contratada.\n- **Pc_p:** potencia contratada en el periodo p."
+    },
+    {
+     "n": "b",
+     "pts": "2",
+     "p": "Calcula el exceso de potencia a pagar y su importe. ¿Es correcto lo cobrado?",
+     "s": "**Hay que pagar 167,09 €. Lo cobrado (333,29 €) no es correcto.**\n\n**Precios de 6.1TD desde el 1-4-2025** (Resolución de 6-3-2025):\n- tep P1 = **3,332942 €/kW**;\n- tep P6 = **0,008771 €/kW**.\n\n**Periodos.** Julio es temporada alta en la península.\n- Lunes y martes a las 12:00–12:30 caen en **P1**.\n- El domingo, todo el día es **P6**.\n\n**Cálculo:**\n- **P1:** excesos de 40 kW y 30 kW. √(40² + 30²) = **50 kW**. 50 × 3,332942 = **166,65 €**.\n- **P6:** exceso de 50 kW. √(50²) = **50 kW**. 50 × 0,008771 = **0,44 €**.\n- **Total: 167,09 €.**\n\n**El error de la factura:** 333,29 € es (50 + 50) × 3,332942. Se aplicó **el precio de P1 también al exceso del domingo**, que es P6 y apenas cuesta. Hay que reclamar **166,20 €**."
+    },
+    {
+     "n": "c",
+     "pts": "1,75",
+     "p": "Método para calcular el importe del exceso de energía reactiva, y su legislación.",
+     "s": "**Legislación**\n- **Circular 3/2020 de la CNMC, art. 9.5.**\n- Precios: **anexo III de la Resolución de la CNMC de 4-12-2024** (peajes de 2025).\n\n**Método**\n1. Se aplica en **todos los periodos menos el P6**, y solo si la reactiva **pasa del 33 % de la activa** del periodo. Se factura **solo el exceso**: Er − 0,33 · Ea.\n2. Se calcula el **cos φ** de cada periodo: cos φ = Ea / √(Ea² + Er²), redondeado a dos decimales.\n3. Precio de la reactiva **inductiva**, periodos 1 a 5:\n\n| cos φ | €/kVArh |\n|---|---|\n| ≥ 0,95 | 0 |\n| 0,80 ≤ cos φ < 0,95 | **0,041554** |\n| < 0,80 | **0,062332** |\n\n4. Importe = exceso (kVArh) × precio.\n5. En P6 solo podría haber cargo por reactiva **capacitiva**, y su precio en 2025 es 0 €/kVArh."
+    },
+    {
+     "n": "d",
+     "pts": "2",
+     "p": "Calcula el exceso de reactiva a pagar y su importe. ¿Es correcto lo cobrado?",
+     "s": "**Hay que pagar 29,09 €. Lo cobrado (238,94 €) no es correcto: sobran los 209,85 € de P6.**\n\n| Periodo | 33 % de la activa | Reactiva | Exceso | cos φ | Precio | Importe |\n|---|---|---|---|---|---|---|\n| P1 | 3.300 | 4.000 | **700** | 0,93 | 0,041554 | **29,09 €** |\n| P2 | 5.280 | 5.000 | 0 | 0,95 | — | 0 € |\n| P3–P5 | — | 0 | 0 | — | — | 0 € |\n| P6 | (no se aplica) | 12.000 | — | 0,78 | — | **0 €** |\n\n- **P1:** correcto (29,09 €).\n- **P6: incorrecto.** El término de reactiva **no se aplica en el periodo 6** (Circular 3/2020, art. 9.5). Además, la reactiva capacitiva de P6 tiene precio 0.\n- **Total correcto: 29,09 €.** Hay que reclamar **209,85 €**."
+    }
+   ]
+  },
+  {
+   "t": "Supuesto 4 · Línea aérea de 400 kV (inspección de puesta en servicio)",
+   "e": "Plan de Inspección de seguridad industrial de Aragón: comprobar la línea aérea de alta tensión de **400 kV** «SET Moncayo – SET Gúdar».\n\n- Línea **recta**, unos **200 m**, simple circuito dúplex, **3 apoyos** de suspensión metálicos de celosía, **vanos de 100 m**, sobre **campos de cultivo**, terreno **llano**.\n- El **segundo apoyo** está a **23,5 m** de la arista exterior de la calzada de una carretera de la **Red de Carreteras del Estado** (vía convencional).\n- Altura máxima de la torre **32 m**. Altura útil del fuste (punto de anclaje de la cadena) **HU = 26 m**, igual para las tres fases. **Flecha máxima 6 m.**\n- Aislamiento: cadenas de **28 aisladores de vidrio** caperuza y vástago **U160BS**, **paso A = 170 mm** (diámetro 280 mm, línea de fuga 385 mm, 160 kN).\n- Conductor LA-510 dúplex, 2 cables de tierra OPGW-48, contaminación nivel III, 745 MVA.\n- **Cartel previsto en los apoyos:** un espacio para el **logotipo** de la empresa, un recuadro de **numeración del apoyo, tipo y fabricante** y un recuadro de **«señalización de tensión»**.\n\nResponde según el **RD 223/2008** (Reglamento de líneas de alta tensión) y sus ITC.",
+   "q": [
+    {
+     "n": "a",
+     "pts": "1",
+     "p": "Categoría de la línea según su tensión nominal.",
+     "s": "**Categoría especial.**\n- RD 223/2008, **art. 3**: «Categoría especial: las de tensión nominal **igual o superior a 220 kV**», además de las de menor tensión que formen parte de la red de transporte.\n- Tiene 400 kV."
+    },
+    {
+     "n": "b",
+     "pts": "1",
+     "p": "Tensión más elevada de la red.",
+     "s": "**Us = 420 kV.**\n- Para 400 kV nominales, la tensión más elevada normalizada es **420 kV**: ITC-LAT 07, tabla 15 de distancias de aislamiento y tablas de tensiones normalizadas.\n- Es la que se usa para entrar en las tablas de distancias. Para 420 kV: **Del = 2,80 m** y Dpp = 3,20 m."
+    },
+    {
+     "n": "c",
+     "pts": "2,5",
+     "p": "¿Se cumple la distancia mínima entre los conductores y el terreno exigida para 400 kV? (Sin contar los herrajes superior e inferior de la cadena.)",
+     "s": "**Sí: hay 15,24 m y se exigen 8,10 m.**\n\n**Distancia exigida.** ITC-LAT 07, apartado 5.5:\n- Altura mínima **Dadd + Del = 5,3 + Del**, con un mínimo de 6 m.\n- Del para Us = 420 kV es **2,80 m**: 5,3 + 2,80 = **8,10 m**.\n- Sobre **explotaciones agrícolas** el mínimo es 7 m. 8,10 m es mayor, así que manda 8,10 m.\n\n**Distancia real, en el punto más bajo del vano:**\n- Longitud de la cadena: 28 aisladores × 0,170 m = **4,76 m**.\n- Altura del conductor en el apoyo: 26 − 4,76 = **21,24 m**.\n- En el centro del vano, con la flecha máxima de 6 m y terreno llano: 21,24 − 6 = **15,24 m**.\n\n15,24 m ≥ 8,10 m: **cumple**, con margen."
+    },
+    {
+     "n": "d",
+     "pts": "1,5",
+     "p": "¿El cartel de los apoyos cumple la señalización mínima exigida?",
+     "s": "**No del todo: le falta la señal de riesgo eléctrico normalizada.**\n- ITC-LAT 07, **apartado 2.4.7** («Numeración, marcado y avisos de riesgo eléctrico»):\n  - **Numeración** de cada apoyo, legible desde el suelo: está.\n  - **Fabricante y tipo** del apoyo: están.\n  - **Aviso de riesgo de peligro eléctrico.** Es solo recomendado en general, pero **obligatorio en líneas de más de 66 kV** y en zonas frecuentadas. Tiene que cumplir la normativa de señalización de seguridad: la señal triangular amarilla de riesgo eléctrico del **RD 485/1997**.\n- El cartel solo trae un recuadro de «**señalización de tensión**» (el valor de la tensión). Eso no es la señal de advertencia de riesgo eléctrico normalizada.\n- En una línea de 400 kV esa señal es obligatoria: hay que añadirla en todos los apoyos."
+    },
+    {
+     "n": "e",
+     "pts": "1,5",
+     "p": "¿Es conforme la ubicación de los apoyos respecto a la carretera?",
+     "s": "**No.**\n- ITC-LAT 07, **apartado 5.7.a)**: en la Red de Carreteras del Estado, los apoyos van «preferentemente **detrás de la línea límite de edificación** y a una distancia a la arista exterior de la calzada **superior a vez y media su altura**».\n- **Línea límite de edificación** en una carretera convencional del Estado: **25 m** desde la arista exterior. El apoyo está a 23,5 m: **por delante** de esa línea.\n- **Vez y media la altura:** 1,5 × 32 m = **48 m**. 23,5 m < 48 m: **no cumple**.\n- Además, al estar dentro de la **zona de afección**, 50 m en carreteras convencionales del Estado, necesita **autorización** del Ministerio (apartado 5.7.c).\n- Solo cabría a menor distancia por circunstancias topográficas excepcionales, justificadas y aprobadas (apartado 5.7.d). En un terreno llano de cultivo no se dan."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,137 @@
+{
+ "id": "ara-iti-2025-feb",
+ "op": "ITI",
+ "fecha": "2025-02-13",
+ "titulo": "Sala de calderas · planta de hidrógeno · nave textil y amoniaco · recarga de coche eléctrico",
+ "origen": "Gobierno de Aragón · ITI · 3er ejercicio · febrero de 2025 · 4 supuestos",
+ "url": "https://www.aragon.es/-/ingenieros-tecnicos-industriales.-subgrupo-a2.-oposicion-turno-libre-de-estabilizacion-de-empleo-temporal-concurso-oposicion-.-oferta-de-empleo-publico-de-2022",
+ "nota": "Puntuación de cada pregunta entre paréntesis. ⚠️ Los incendios industriales se resuelven con el RD 2267/2004, vigente el día del examen; desde el 10-5-2025 rige el RD 164/2025. Si te sale un caso así, comprueba las tablas en el reglamento nuevo.",
+ "casos": [
+  {
+   "t": "Supuesto 1 · Edificio administrativo: salón de actos y sala de calderas (RITE)",
+   "e": "Edificio administrativo del Gobierno de Aragón en **Zaragoza**. Tiene un **salón de actos** acondicionado con una UTA con filtros, y una **sala de máquinas** con calderas de **gas natural** de **700 kW** para todo el edificio. La sala:\n\n- **a)** Está en un **semisótano**. Su techo está a 0,60 m sobre el nivel de la vía pública. Mide 6,4 × 6 m y tiene 2,5 m de alto.\n- **b)** Se entra por una puerta cortafuegos de doble hoja con cierre antipánico en el interior.\n- **c)** Fuera de la puerta hay un cartel: «Sala de Máquinas. Prohibida la entrada a toda persona ajena al servicio».\n- **d)** Dentro, en **carteles de papel sujetos con chinchetas**, figuran: instrucciones de parada con señal de alarma y corte rápido; datos del mantenedor; dirección y teléfono de bomberos y del responsable del edificio; puestos de extinción y extintores; plano con esquema de principio.\n- **e)** Hay una válvula de corte automática todo-nada en la alimentación de gas, **ubicada dentro de la sala**. Corta el gas si falla la corriente que la acciona y, si se dispara, se repone a mano.\n- **f)** El interruptor general está cerca de la puerta principal, **dentro de la sala**, y no corta la ventilación.\n- **g)** Iluminación media de **300 lux** con uniformidad media de **0,4**.\n- **h)** Desagüe por gravedad conectado al desagüe general del edificio, que está **1 m por debajo** del nivel de la vía pública.\n- **i)** Un acristalamiento de **0,8 × 1,2 m** comunica directamente con el exterior.\n- **k)** La toma de ventilación de la sala de calderas **comunica con la sala de máquinas de frío**.",
+   "q": [
+    {
+     "n": "1",
+     "pts": "1",
+     "p": "¿Qué filtros hacen falta, según el RITE, en la UTA del salón de actos? Justifícalo.",
+     "s": "**F5 + F7: prefiltro F5 y filtro final F7.** Si se considerase ODA 1 (aire limpio), bastaría F7.\n\nPaso a paso:\n- **Calidad del aire interior (IDA).** RITE, IT 1.1.4.2.2: los **salones de actos** son **IDA 3** (aire de calidad media).\n- **Calidad del aire exterior (ODA).** IT 1.1.4.2.4.3. Zaragoza es un entorno urbano con tráfico y partículas, así que lo razonable es **ODA 2**. Hay que justificar la elección; el enunciado no la da.\n- **Tabla 1.4.2.5:**\n\n| | IDA 1 | IDA 2 | IDA 3 | IDA 4 |\n|---|---|---|---|---|\n| ODA 1 | F9 | F8 | F7 | F5 |\n| ODA 2 | F7+F9 | F6+F8 | **F5+F7** | F5+F6 |\n| ODA 3 | F7+GF+F9 | F7+GF+F9 | F5+F7 | F5+F6 |\n\n- **Dónde va cada filtro:**\n  - Los prefiltros van a la entrada del aire exterior y a la del aire de retorno (IT 1.1.4.2.4.4).\n  - El filtro final va después de la sección de tratamiento (apartado 5).\n  - Los G4 o inferiores solo se admiten como secciones adicionales (apartado 7).\n  - Si la UTA tiene recuperador, va protegido con filtro: el que diga el fabricante o, como mínimo, F6 (apartado 8)."
+    },
+    {
+     "n": "2",
+     "pts": "1",
+     "p": "Tipo de control de la calidad del aire interior en el salón de actos. Justifícalo.",
+     "s": "**IDA-C6, control directo.**\n- RITE, IT 1.2.4.3.3, tabla 2.4.3.2: el IDA-C6 es un sistema controlado por sensores que miden parámetros de calidad del aire, CO₂ o compuestos orgánicos volátiles.\n- El apartado 4 lo exige expresamente: «El método IDA-C6 se empleará para locales de ocupación variable, como teatros, cines, **salones de actos**, aulas…»."
+    },
+    {
+     "n": "3",
+     "pts": "1",
+     "p": "¿Qué método usarías para el caudal mínimo de aire exterior, y qué valor tomarías en el salón de actos? Justifícalo.",
+     "s": "**Método A, indirecto por persona: 8 dm³/s por persona** (28,8 m³/h por persona).\n- RITE, IT 1.1.4.2.3: hay cinco métodos posibles.\n- El A (tabla 1.4.2.1) vale cuando la actividad metabólica ronda 1,2 met (gente sentada), hay pocas fuentes de contaminación aparte de las personas y no se fuma. Es justo un salón de actos.\n- Para **IDA 3** da **8 dm³/s·persona**. El caudal total es 8 × aforo del salón.\n- Encaja con el control IDA-C6 de la pregunta anterior: el sistema ajusta el caudal a la ocupación real.\n- Alternativa válida: el **método C, por concentración de CO₂**. Para IDA 3 son **800 ppm** por encima del aire exterior (tabla 1.4.2.3), pero la norma lo plantea sobre todo para locales con mucha actividad metabólica."
+    },
+    {
+     "n": "4",
+     "pts": "2",
+     "p": "Haz un informe, según el RITE, que justifique si son correctas o no las características de la sala de máquinas.",
+     "s": "Es una sala de máquinas porque pasa de 70 kW (IT 1.3.4.1.2.1). Al ser de gas se aplican la IT 1.3.4.1.2.2 (características comunes) y la 1.3.4.1.2.3 (salas con generadores a gas).\n\n**Ojo:** un edificio administrativo de la Administración con salón de actos es **institucional / de pública concurrencia**, así que la sala es **de riesgo alto** (IT 1.3.4.1.2.4.a).\n\n| Punto | ¿Correcto? | Por qué |\n|---|---|---|\n| a) Semisótano, 2,5 m de alto | **Sí** | Las salas de gas van en semisótano o más arriba (IT 1.3.4.1.2.3.1). La altura mínima es 2,50 m (IT 1.3.4.1.2.6.2): justo. |\n| b) Puerta con antipánico interior | **Sí** | La puerta debe abrirse fácilmente desde dentro aunque esté cerrada con llave (IT 1.3.4.1.2.2.d). Además, permeabilidad ≤ 1 l/(s·m²) (apartado b). |\n| c) Cartel exterior | **Sí** | Es el texto literal de la IT 1.3.4.1.2.2.e. |\n| d) Indicaciones en papel con chinchetas | **No** | El contenido está completo (i a v), pero deben estar «visibles y **debidamente protegidas**» (IT 1.3.4.1.2.2.p). Un papel con chinchetas no lo está. |\n| e) Válvula de corte dentro de la sala | **No** | Debe estar «**en el exterior de la sala**» (IT 1.3.4.1.2.3.4). Lo de cerrar si falla la energía y reponer a mano sí está bien (apartados 4 y 5). |\n| f) Interruptor general dentro, junto a la puerta | **No** | En una sala normal valdría (IT 1.3.4.1.2.2.i), pero en una de **riesgo alto** el interruptor general y el de ventilación van **fuera** de la sala, junto a un acceso (IT 1.3.4.1.2.4). No cortar la ventilación sí es correcto. |\n| g) 300 lux, uniformidad 0,4 | **No** | Mínimo 200 lux con uniformidad media **0,5** (IT 1.3.4.1.2.2.k). La iluminación cumple; la uniformidad no. |\n| h) Desagüe por gravedad | **No** | El suelo de la sala está a 2,5 − 0,6 = **1,9 m** bajo la calle y el desagüe general a 1 m. El agua no puede subir por gravedad: hace falta **bombeo** (IT 1.3.4.1.2.2.h: «por gravedad o, en caso necesario, por bombeo»). |\n| i) Acristalamiento de 0,8 × 1,2 m | **Insuficiente** | La superficie de baja resistencia mecánica tiene que ser V/100 con un mínimo de 1 m² (IT 1.3.4.1.2.3.2). V = 6,4 × 6 × 2,5 = 96 m³, así que hace falta **1 m²**; el vidrio tiene 0,96 m². Solo cumpliría si se le suman la puerta exterior o las rejillas de ventilación (apartado 3). |\n| k) Ventilación comunicada con la sala de frío | **No** | «No se permitirá ninguna toma de ventilación que comunique con otros locales cerrados» (IT 1.3.4.1.2.2.f). |\n\n**Conclusión:** hay que corregir d, e, f, g, h, i y k."
+    }
+   ]
+  },
+  {
+   "t": "Supuesto 2 · Planta de hidrógeno verde en un polígono",
+   "e": "«HIDRÓGENOS ARAGÓN, S.A.U.» proyecta una planta de **producción de hidrógeno** en un polígono industrial de un municipio aragonés **sin ordenanza de ruido**. La energía de los electrolizadores viene solo de una fotovoltaica aislada en la misma parcela.\n\n- Capacidad máxima: **5.000 t/año**, funcionando continuamente todo el año.\n- El hidrógeno **no se almacena**: se carga seguido en remolques presurizados, como mucho **dos a la vez de 1,3 t** cada uno. Nunca hay más de dos vehículos dentro.\n- Residuos peligrosos (aceites industriales) y no peligrosos (lodos de filtración, **envases de plástico y de cartón**).",
+   "q": [
+    {
+     "n": "1",
+     "pts": "1",
+     "p": "¿Debe el promotor someter el proyecto a Evaluación de Impacto Ambiental estratégica? Justifícalo.",
+     "s": "**No. La evaluación ambiental estratégica es para planes y programas, no para proyectos.**\n- Ley 21/2013, de evaluación ambiental, art. 6, y Ley 11/2014 de Aragón, título I: la evaluación **estratégica** se aplica a los planes y programas que adopte una Administración.\n- Una planta concreta es un **proyecto**. Lo que le toca es la **evaluación de impacto ambiental de proyectos**.\n- Ley 21/2013, **anexo II, grupo 6.i)**: «Instalaciones industriales para la producción de **hidrógeno electrolítico**… a partir de fuentes renovables» → **evaluación de impacto ambiental simplificada**.\n- Si se considerase «instalación química integrada» del anexo I sería ordinaria, pero el supuesto específico es el del anexo II."
+    },
+    {
+     "n": "2",
+     "pts": "1",
+     "p": "¿Está sometida a Autorización Ambiental Integrada? Justifícalo.",
+     "s": "**Sí, con la norma vigente en el examen.**\n- La AAI se exige a las actividades del anejo 1 del **texto refundido de prevención y control integrados de la contaminación (RDL 1/2016)**, recogidas también en la Ley 11/2014 de Aragón.\n- Su **epígrafe 4.2.a)**: «Instalaciones químicas para la fabricación de productos químicos inorgánicos como: gases y, en particular, … **el hidrógeno**…».\n- «Fabricación» significa a escala industrial y mediante transformación química. La electrólisis del agua lo es, y 5.000 t/año es escala industrial.\n- Ese epígrafe **no tiene umbral de capacidad**.\n\n⚠️ La Directiva (UE) 2024/1785, que reforma la de emisiones industriales, pone un umbral de **50 t/día** para el hidrógeno por electrólisis. Esta planta hace 5.000 / 365 ≈ 13,7 t/día. Cuando España la transponga, conviene comprobar si sigue necesitando AAI."
+    },
+    {
+     "n": "3",
+     "pts": "1",
+     "p": "¿Le afecta la normativa de control de los riesgos de accidentes graves (Seveso)? Justifícalo.",
+     "s": "**No.**\n- Norma: **RD 840/2015**. Anexo I, parte 2, sustancias nominadas: **hidrógeno**, umbral inferior **5 t** y superior **50 t**.\n- Cuenta la cantidad máxima que puede haber **a la vez** en el establecimiento. No hay almacenamiento y como mucho hay dos remolques de 1,3 t: **2,6 t**, más lo poco que haya en el proceso.\n- 2,6 t < 5 t: no llega ni al nivel inferior."
+    },
+    {
+     "n": "4",
+     "pts": "1",
+     "p": "Código LER de los envases de plástico y de cartón.",
+     "s": "Lista Europea de Residuos (Decisión 2014/955/UE), **capítulo 15 01**, «Envases (incluidos los residuos de envases de la recogida selectiva municipal)»:\n- envases de **papel y cartón**: **15 01 01**;\n- envases de **plástico**: **15 01 02**.\n\nSon no peligrosos: no llevan asterisco."
+    },
+    {
+     "n": "5",
+     "pts": "1",
+     "p": "Valores límite máximos de inmisión de ruido aplicables. Justifícalo.",
+     "s": "Sin ordenanza municipal se aplica la normativa autonómica (Ley 7/2010 de Aragón, de contaminación acústica) y la estatal básica: **RD 1367/2007**.\n- Su **art. 24.1**: toda nueva actividad industrial no puede transmitir al exterior más ruido que los límites de la **tabla B1 del anexo III**.\n- Está en un **polígono industrial**, área acústica de tipo **b**, sector de predominio industrial:\n\n| Índice | Día (L_K,d) | Tarde (L_K,e) | Noche (L_K,n) |\n|---|---|---|---|\n| Tipo b, industrial | **65 dB(A)** | **65 dB(A)** | **55 dB(A)** |\n\n- Como funciona día y noche, el que más condiciona es el de noche: **55 dB(A)**.\n- Si el ruido llegara a otras áreas, por ejemplo una residencial (55/55/45), se aplicarían sus límites en ellas."
+    }
+   ]
+  },
+  {
+   "t": "Supuesto 3 · Nave textil QUEFINOHILO y almacén de amoniaco (incendios)",
+   "e": "QUEFINOHILO S.L. fabrica textiles. Su establecimiento está **a más de 3 m de cualquier otra construcción**.\n\n- **Recinto de 750 m²:** zona de **producción de 500 m²**, que incluye el tratamiento de **apresto**, y zona de **almacenamiento de producto final de 250 m²**. En esta última hay estanterías con **80 m² útiles y 3 m de altura**.\n- **Almacén de amoniaco** para el apresto: recinto cerrado de **100 m²** con botellones a presión móviles que suman **4.250 kg**.\n\nDatos: poder calorífico del amoniaco **22 MJ/kg**; Ci = Ra = 1 para el almacén de amoniaco. Indicaciones de peligro del amoniaco: H221 (gas inflamable), H280, H314, **H331** (tóxico por inhalación) y H410.",
+   "q": [
+    {
+     "n": "1",
+     "pts": "1",
+     "p": "Carga de fuego del recinto de producción y almacenamiento.",
+     "s": "**Qs ≈ 1.040 MJ/m² → riesgo intrínseco medio 3.**\n\n- **Método.** RSCIEI (RD 2267/2004), anexo I, apartado 3.2.2: se suman la parte de producción (qs · S · Ci) y la de almacenamiento (qv · h · s · Ci), se multiplica por Ra y se divide por la superficie.\n- **Valores** de la tabla 1.2:\n  - «Textiles, apresto» (fabricación): **qs = 300 MJ/m²**, Ra = 1,0.\n  - «Textiles» (almacenamiento): **qv = 1.000 MJ/m³**, Ra = 2,0.\n- **Ci = 1,0** (tabla 1.1): los textiles son sólidos que empiezan a arder por encima de 200 °C.\n- **Ra = 2,0.** Se toma el de la actividad de mayor riesgo si ocupa al menos el 10 % de la superficie. El almacén ocupa 250/750 = 33 %.\n- **Cálculo:**\n  - Producción: 300 × 500 × 1 = 150.000 MJ.\n  - Almacenamiento: 1.000 × 3 × 80 × 1 = 240.000 MJ.\n  - Qs = (150.000 + 240.000) × 2,0 / 750 = **1.040 MJ/m²**.\n- **Tabla 1.3:** entre 850 y 1.275 MJ/m² es **medio 3**."
+    },
+    {
+     "n": "2",
+     "pts": "1",
+     "p": "Instalaciones contra incendios necesarias en el almacén de amoniaco.",
+     "s": "Al ser gas en botellas a presión móviles, manda la **ITC MIE APQ-5** (RD 656/2017), «Almacenamiento de gases en recipientes a presión móviles».\n\n**1. Categoría del almacén** (APQ-5, art. 3, tabla I):\n- Por toxicidad, fila amoniaco (H331): más de 2.500 kg es **categoría 5**. Aquí hay 4.250 kg.\n- Por inflamabilidad (H221), en Nm³: 4.250 kg / 0,76 kg/Nm³ ≈ **5.590 Nm³**, más de 3.000 Nm³, también **categoría 5**.\n\n**2. Dotación para categoría 5** (APQ-5, art. 6, tabla VI y sus notas):\n- **Extintores (nota 10):** 288B por cada 1.000 Nm³ de gas inflamable, como mínimo 5 extintores de 144B cada uno. 5,59 × 288 ≈ **1.610B**, por ejemplo **12 extintores de 144B**. El agente debe ser compatible con el amoniaco.\n- **BIE (nota 11):** nº = 2 + (Q − 2.000)/2.000, redondeando hacia arriba. 2 + (5.590 − 2.000)/2.000 = 3,8, así que **4 BIE**.\n- **Pulsadores** de alarma manual y **alumbrado de emergencia** (nota 9).\n- Agua suficiente para **enfriar los recipientes** (art. 5).\n\n**3. Por el RSCIEI:**\n- El almacén es un sector de 100 m² con Qs = 4.250 × 22 × 1 × 1 / 100 = **935 MJ/m²**, riesgo **medio 3**.\n- Por su tamaño solo le exige **extintores**. Las BIE del RSCIEI empiezan en 1.000 m² para el tipo C."
+    },
+    {
+     "n": "3",
+     "pts": "2",
+     "p": "El industrial solo puede instalar **tres BIE como máximo**. ¿Puede hacerlo manteniendo la capacidad de almacenamiento? Justifícalo solo con la protección contra incendios. Si se puede, ¿cuál es la instalación resultante?",
+     "s": "**Sí, bajando el almacén a categoría 4. No hace falta reducir los kilos.**\n- En categoría 5 hacen falta 4 BIE (pregunta anterior), así que tal cual no se puede.\n- La APQ-5 permite **reducir la categoría** (art. 7 y tabla VII). Para el amoniaco y otros tóxicos (art. 7.2): se puede bajar a la categoría inmediatamente inferior si se aplican **medidas correctoras eficaces, debidamente justificadas**, con **informe favorable de un organismo de control** y **autorización** de la Administración.\n- Medidas típicas, las de nivel 1 o 2 del art. 7:\n  - sistema fijo de agua pulverizada;\n  - muros cortafuegos EI-240 o EI-360;\n  - detección automática;\n  - vigilancia permanente;\n  - red de agua contra incendios reforzada.\n\n**Instalación resultante, categoría 4** (tabla VI):\n- **2 BIE** (cumple el máximo de 3);\n- **5 extintores de eficacia 144B**;\n- pulsadores de alarma y alumbrado de emergencia;\n- más las **medidas correctoras** con las que se ha justificado la reducción."
+    },
+    {
+     "n": "4",
+     "pts": "1",
+     "p": "Nivel de riesgo intrínseco del establecimiento, contando solo los dos recintos, y si cumple la superficie máxima de cada sector.",
+     "s": "**Nivel medio 3. Las superficies cumplen.**\n\n- **Configuración:** el establecimiento ocupa un edificio a más de 3 m de cualquier otro, así que es **tipo C** (RSCIEI, anexo I, apartado 2.1).\n- **Riesgo del edificio** (anexo I, apartado 3.3): es la media de cada sector ponderada por su superficie.\n  - Qe = (1.040 × 750 + 935 × 100) / (750 + 100) = 873.500 / 850 ≈ **1.028 MJ/m²**.\n  - Tabla 1.3: es **riesgo medio 3**.\n- **Superficie máxima por sector** (anexo II, tabla 2.1): en tipo C y riesgo medio 3 son **5.000 m²**.\n  - Recinto textil: 750 m², cumple.\n  - Almacén de amoniaco: 100 m², cumple.\n\n⚠️ En el RD 164/2025 vigente, comprueba los valores de las tablas, por si han cambiado."
+    }
+   ]
+  },
+  {
+   "t": "Supuesto 4 · Punto de recarga de coche eléctrico en una vivienda unifamiliar",
+   "e": "Punto de recarga en una **vivienda unifamiliar** con garaje cerrado de obra. Del cuadro general de mando y protección (CGMP) al cargador hay **40 m**.\n\n- Potencia máxima admisible según el certificado de la instalación: **11.500 W** monofásica a 230 V. Potencia contratada: 5.750 W; el ICP nunca ha saltado. La línea de enlace y la acometida son suficientes.\n- Vivienda de **250 m² útiles**: vestíbulo, 4 dormitorios, vestidor, cocina, salón comedor, 2 baños, cuarto de lavado, pasillos y garaje. Un jardín de 400 m² separa la casa del garaje.\n- El sistema de carga (**SAVE**) integra protección contra sobreintensidades, **protección contra sobretensiones tipo 3** y **diferencial de 30 mA**. Potencia máxima del cargador **3.680 W**. **No es modo de carga 4.**\n- Datos de cálculo: cos φ = 1; conductividad del cobre 58 m/(Ω·mm²); temperatura máxima del aire 40 °C.",
+   "q": [
+    {
+     "n": "1",
+     "pts": "0,75",
+     "p": "Justifica si vale la potencia máxima de alimentación con la nueva línea.",
+     "s": "**No vale: hay que ampliarla.**\n- Es una vivienda unifamiliar con un circuito propio desde su cuadro: **esquema 4a** (ITC-BT-52, apartado 3.1), circuito **C13**.\n- En el esquema 4 la previsión de cargas se hace con **simultaneidad 1,0** entre la recarga y el resto de la vivienda (ITC-BT-52, apartado 4.3).\n- La vivienda tiene 250 m², más de 160 m², así que es **electrificación elevada**: previsión mínima **9.200 W** (ITC-BT-10 e ITC-BT-25).\n- Nueva previsión: 9.200 + 3.680 = **12.880 W**, más que los 11.500 W admisibles (interruptor general de 50 A).\n- **Solución:** como la derivación individual es suficiente, subir el **interruptor general (IGA) a 63 A**, que da **14.490 W**, y actualizar el certificado. Si se mantuviera la previsión de 11.500 W para la casa, serían 15.180 W y haría falta un IGA mayor.\n- También vale instalar una gestión de carga que limite la recarga, pero el esquema 4a no la exige."
+    },
+    {
+     "n": "2",
+     "pts": "0,75",
+     "p": "Esquema unifilar actualizado, identificando cada elemento.",
+     "s": "El esquema dibujado, de arriba abajo:\n\n- **Contador** (y antes, la caja general de protección / caja de protección y medida).\n- **Derivación individual** (existente).\n- **CGMP de la vivienda:**\n  - **IGA 2P 63 A** (antes 50 A).\n  - **Protección contra sobretensiones**: transitorias **tipo 2** + permanentes, junto al origen (ITC-BT-52, apartado 6.4).\n  - Diferenciales y magnetotérmicos de los circuitos de la vivienda (C1 a C12, sin cambios).\n  - **Nuevo circuito C13 (recarga):** magnetotérmico **2P 16 A curva C** + diferencial **2P 30 mA clase A** (si no se aprovecha el del SAVE).\n- **Línea C13:** 40 m, cable de cobre de 2 × 2,5 mm² + protección 2,5 mm², 0,6/1 kV, por fachada.\n- **SAVE en el garaje:** su propio diferencial de 30 mA, su protección contra sobretensiones tipo 3 y su base o conector (modo 3).\n- **Toma de tierra** de la vivienda, unida al conductor de protección del C13."
+    },
+    {
+     "n": "3",
+     "pts": "1,5",
+     "p": "Características técnicas de las protecciones que hay que añadir o cambiar (el cuadro tiene sitio).",
+     "s": "- **IGA:** pasa de 50 A a **63 A**, 2 polos, poder de corte mínimo 4,5 kA (ITC-BT-17). Así llega a 14.490 W (pregunta 1).\n- **Magnetotérmico del C13:** **16 A**, 2 polos, curva C. Es el escalón de 3.680 W de la tabla 1 de la ITC-BT-52 (16 A → 3.680 W, una estación por circuito).\n- **Diferencial:** cada punto de conexión, **30 mA** como máximo y **clase A** (ITC-BT-52, apartado 6.1). Puede ir en la instalación fija **o dentro del SAVE**. El SAVE ya lo trae: si es clase A, no hace falta otro en el cuadro. Si se pone uno en el cuadro, que sea selectivo con el del SAVE.\n- **Sobretensiones** (ITC-BT-52, apartado 6.4: todos los circuitos protegidos frente a sobretensiones **temporales y transitorias**):\n  - **Temporales (permanentes):** protector para hasta 440 V entre fase y neutro, en el CGMP.\n  - **Transitorias:** protector **tipo 2** en el CGMP, cerca del origen. Con 40 m hasta el cargador puede hacer falta otro junto a él; el SAVE ya trae uno **tipo 3**, que debe estar **coordinado** con el del cuadro.\n- **Contador secundario:** opcional en el esquema 4a (ITC-BT-52, apartado 5.5)."
+    },
+    {
+     "n": "4",
+     "pts": "1",
+     "p": "Calcula la sección y características del cable al SAVE, que irá en superficie por una fachada de la vivienda, sin tubo y sin empotrar.",
+     "s": "**Cable de cobre 0,6/1 kV, de 2 × 2,5 mm² + 2,5 mm² de protección, del tipo RZ1-K (AS) o similar.**\n\n1. **Intensidad:** I = P / (U · cos φ) = 3.680 / 230 = **16 A**.\n2. **Caída de tensión.** ITC-BT-52, apartado 5: máximo **5 %** desde el origen del circuito hasta el punto de recarga, es decir 0,05 × 230 = 11,5 V. En monofásico:\n   - S = 2 · L · I / (γ · e) = 2 × 40 × 16 / (58 × 11,5) = **1,92 mm²**, así que como mínimo 2,5 mm².\n   - Comprobación con 2,5 mm²: e = 2 × 40 × 16 / (58 × 2,5) = 8,8 V, el **3,8 %** (menos del 5 %).\n3. **Sección mínima:** la ITC-BT-52 pide cobre de **2,5 mm²** como mínimo. Cumple.\n4. **Calentamiento:** cable directamente sobre pared (método C), 2 conductores cargados XLPE y 40 °C. Según la ITC-BT-19 / UNE-HD 60364-5-52, el de 2,5 mm² admite unos 30 A, más que 16 A, y el magnetotérmico de 16 A lo protege.\n5. **Tipo de cable:**\n   - En el esquema 4a el circuito lleva cables del mismo tipo que una derivación individual (ITC-BT-52, apartado 3.1 → ITC-BT-15): **no propagador del incendio y con emisión de humos y opacidad reducida**.\n   - Al ir **sin tubo por fachada**, el cable tiene que tener cubierta, ser de **0,6/1 kV** y resistir los rayos UV y la intemperie (ITC-BT-30).\n   - Por ejemplo **RZ1-K (AS) 0,6/1 kV 3G2,5** (fase, neutro y protección), grapado a la pared y protegido frente a golpes donde haga falta."
+    }
+   ]
+  }
+ ]
+}
